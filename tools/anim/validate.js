@@ -18,10 +18,10 @@ const inW = (w, t) => (w || []).some((x) => t >= x[0] && t < x[1]);
 if (tl.hud) R('FAIL', 'timeline has a `hud` (HP bars are forbidden)'); else R('PASS', 'no HUD / HP bars');
 const round = texts.filter((x) => /\bROUND\b/i.test(x.text)); round.length ? R('FAIL', `ROUND text found at ${round.map((x) => x.t0.toFixed(1)).join(', ')}`) : R('PASS', 'no ROUND cards');
 // ---- 2. duration / shots / tempo
-(D >= 85 && D <= 100) ? R('PASS', `duration ${D.toFixed(1)} s (85-100)`) : R('WARN', `duration ${D.toFixed(1)} s outside 85-100`);
+(D >= 120 && D <= 150) ? R('PASS', `duration ${D.toFixed(1)} s (120-150)`) : R('WARN', `duration ${D.toFixed(1)} s outside 120-150`);
 const placeholders = shots.filter((s) => splits.some((p) => s.t >= (p.t0 || 0) - 0.01 && s.t < Math.min(p.end, p.shatter) - 0.05));
 const realShots = shots.length - placeholders.length;
-(realShots >= 50 && realShots <= 60) ? R('PASS', `${realShots} shots (+${placeholders.length} under split-roll)`) : R('WARN', `${realShots} shots outside 50-60 (+${placeholders.length} under split-roll)`);
+(realShots >= 70 && realShots <= 85) ? R('PASS', `${realShots} shots (+${placeholders.length} under split-roll)`) : R('WARN', `${realShots} shots outside 70-85 (+${placeholders.length} under split-roll)`);
 const lens = shots.map((s, i) => (i + 1 < shots.length ? shots[i + 1].t : D) - s.t), longs = shots.filter((s, i) => lens[i] > 3.2 && !placeholders.includes(s));
 longs.length ? R('WARN', `shots longer than 3.2 s at ${longs.map((s) => s.t.toFixed(1)).join(', ')}`) : R('PASS', 'no shot longer than 3.2 s');
 const still = shots.filter((s) => !placeholders.includes(s) && !['pov', 'povgate'].includes(s.type) && !(s.push && s.push !== 1) && !s.pan && !s.follow && s.type !== 'follow');
@@ -70,7 +70,7 @@ const sp = opt('script');
 if (sp && fs.existsSync(sp)) {
   const s = fs.readFileSync(sp, 'utf8'), lines = s.split('\n').filter((l) => l.startsWith('>'));
   const words = lines.join(' ').replace(/\([^)]*\)/g, ' ').replace(/[>*]/g, ' ').split(/\s+/).filter((w) => /[a-z0-9]/i.test(w)).length;
-  (words >= 200 && words <= 245) ? R('PASS', `script ${words} words (200-240)`) : R('WARN', `script ${words} words (target 200-240)`);
+  (words >= 280 && words <= 360) ? R('PASS', `script ${words} words (280-360)`) : R('WARN', `script ${words} words (target 280-360)`);
   const multiKw = lines.filter((l) => (l.match(/\*[^*]+\*/g) || []).length > 1); multiKw.length ? R('WARN', `${multiKw.length} line(s) with more than one *keyword*`) : R('PASS', 'max one *keyword* per line');
   const voices = new Set((s.match(/\((\w+)'s voice/gi) || []).map((x) => x.toLowerCase())); voices.size >= 2 ? R('PASS', `character voices: ${[...voices].join(', ')}`) : R('WARN', 'fewer than 2 character voices in the script');
   /\(story\)|câu chuyện/i.test(s) ? R('PASS', 'invented details flagged "(story)"') : R('WARN', 'no "(story)" flag: make sure every invented detail is marked');

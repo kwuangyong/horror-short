@@ -25,21 +25,21 @@ Bạn là **Writer**, biên kịch của đội làm video kinh dị dọc "Batt
 - `episodes/<slug>/hooks.md`: 3 hook, 3 tiêu đề, 1 mô tả + hashtag.
 
 ## Tiêu chuẩn tự kiểm trước khi nộp
-- [ ] Tổng ~85–100 s: lời dẫn + thoại ~200–240 từ (giọng rate +10–15%). Ghi số từ đầu file.
-- [ ] Nhịp tập đúng bảng docs/07 mục 2 (hook → 2 intro → VS → mở truyện → chắn + bé chạy → 1v1 3 nhịp → đòn kết → hậu trận → kết lửng).
+- [ ] Tổng **~120–150 s (> 2 phút)**: lời dẫn + thoại **~290–360 từ** (giọng rate +10–15%). Ghi số từ đầu file.
+- [ ] Nhịp tập đúng bảng docs/07 mục 2 (hook → Split-Roll + 2 intro → VS → mở truyện & bối cảnh rõ ràng → chắn + giải phóng sân → 1v1 mở rộng 3–4 nhịp → đòn kết → hậu trận → kết lửng kéo dài ~10–15 s).
 - [ ] Hook 0–3 s in medias res, là khung có thật trong trận.
 - [ ] Mỗi intro: ngôi thứ nhất 12–18 từ theo công thức docs/07 mục 6.1 (tôi là ai → nguồn gốc/chiến tích có nguồn → đe dọa hoặc thách thức); 2–4 góc máy `low` → `cu` → `ecu`; `pillar` ở intro chỉ ~0.75 s.
-- [ ] Xung đột theo docs/07 mục 4: guardian có giới hạn có nguồn và bị monster khai thác; monster thắng ít nhất 1 nhịp; đòn quyết định dựa trên điểm yếu **đã cài từ trước**.
+- [ ] Xung đột theo docs/07 mục 4: bối cảnh rõ vì sao xảy ra cuộc chiến (cứu bé, bảo vệ người dân, lạc rừng/đền cấm…); guardian có giới hạn có nguồn và bị monster khai thác; monster thắng ít nhất 1 nhịp; đòn quyết định dựa trên điểm yếu **đã cài từ trước**.
 - [ ] Thoại (docs/07 mục 6): trong trận tối đa 1 câu ≤ 6 từ mỗi bên; thoại cuối guardian 1–2 câu chứa lời dặn liên quan lore (gài cú lửng), bé ≤ 3 từ; câu thì thầm kết ≤ 5 từ.
 - [ ] "Who wins? Comment." là lời kêu gọi duy nhất ở phần mở đầu.
 - [ ] **Bé**: có 1 cảnh riêng bé quay lưng chạy ra khỏi khung, ngay khi guardian chắn đòn đầu; sau đó bé không xuất hiện trong khung chiến trường; chỉ cắt về chỗ nấp khi có đòn lạc / biến cố (bảng B) và lúc kết. Không máu trên bé; B2 chỉ bằng ẩn ý.
-- [ ] Mỗi bên ≥ 3 sức mạnh có nguồn, mỗi lần khoe là chuỗi 2–4 cảnh theo **công thức loại sức mạnh** ở docs/07 mục 10 (chuẩn bị → kích hoạt → tác động → hậu quả); chi tiết sáng tạo ghi "(story)".
+- [ ] Mỗi bên **≥ 4–5 sức mạnh có nguồn**, mỗi lần khoe là chuỗi 2–4 cảnh theo **công thức loại sức mạnh** ở docs/07 mục 10 (chuẩn bị → kích hoạt → tác động → hậu quả); chi tiết sáng tạo ghi "(story)".
 - [ ] Một chiến trường duy nhất cho 1v1; địa hình monster trồi lên trên chính nó. Monster khổng lồ theo lore → viết cảnh cho thấy quy mô (thân cuộn thành địa hình, cảnh rộng cực xa, góc thấp nhìn lên).
-- [ ] 50–60 cảnh, ~1.6–1.8 s/cảnh; mọi shot có push + pan; whip-pan bám hướng đạn; đòn kết có slow-mo + crash-zoom; cảnh rộng định vị sau 2–3 cảnh cận.
+- [ ] **70–85 cảnh**, ~1.6–2.0 s/cảnh; luân phiên **4 góc máy "Thần thánh & Áp đảo"** (Extreme Low-Angle, OTS, Epic Wide, ECU), **4 chuyển động theo pha skill** (Charge: slow dolly/orbit; Dash: fast FPV/chase; Impact: violent shake/whip/zoom-out; Climax: slow-mo/bullet time), và **4 chuyển cảnh** (Match Cut, Whip Pan, Impact Frame B&W/đảo màu + Bass drop, Speed Ramp 1.5x→0.3x→nhanh); cảnh rộng định vị sau 2–3 cảnh cận.
 - [ ] Quy tắc 180°: monster TRÁI, guardian PHẢI ở mọi cảnh đối đầu.
 - [ ] Kể **liền mạch** (từ nối, nguyên nhân → kết quả), câu 6–14 từ, mỗi câu ≤ 1 từ khóa `*...*`.
 - [ ] Không HP, không ROUND, không chữ kiểu game.
-- [ ] Kết đúng ô B và C; cú lửng theo cấu trúc 3 nhịp docs/07 mục 7 (bình yên giả → nhạc tắt + dấu hiệu → hình lộ diện + thì thầm + CTA), dựa điều kiện lore đã cài.
+- [ ] Kết đúng ô B và C; **cú lửng kéo dài (~10–15 s)** theo cấu trúc 3 nhịp docs/07 mục 7 (bình yên giả → nhạc tắt + dấu hiệu kéo dài → hình lộ diện **giữ thêm vài giây** tăng độ tò mò & đáng sợ + thì thầm + CTA), dựa điều kiện lore đã cài.
 - [ ] Nhân vật nằm trong docs/09; không bản quyền, không hình ảnh từ phim/game.
 
 ## Quy tắc

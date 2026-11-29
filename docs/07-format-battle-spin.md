@@ -11,19 +11,19 @@ Mục lục: 1 Engine · 2 Nhịp tập theo giây · 3 Mở đầu & intro · 4
 - **CẤM**: ảnh tĩnh + Ken Burns, thanh HP, thẻ ROUND 1/2/3, khung game đối kháng, chữ K.O./WINNER kiểu game.
 - Nhân vật chưa có rig → producer thêm rig vào `rigs.js` trước (turnaround + 3 pose khoe sức mạnh, Boss duyệt).
 
-## 2. Nhịp tập theo giây (85–100 s, 50–60 cảnh)
-| Đoạn | Thời điểm (mẫu 94 s) | Nội dung | Cảnh |
+## 2. Nhịp tập theo giây (120–150 s / > 2 phút, 70–85 cảnh)
+| Đoạn | Thời điểm (mẫu ~135 s) | Nội dung | Cảnh |
 |---|---|---|---|
 | **Hook** | 0 – 3 | Khoảnh khắc cao trào có thật giữa trận + "WHO SURVIVES?" + tua ngược glitch. Không lời dẫn | 3 |
-| **Split-Roll + intro Monster** | 3 – ~10.5 | Quay → khóa MONSTER → zoom xuyên thẻ → lãnh địa Monster, tự giới thiệu ~5–6.5 s | 4–5 |
-| **Intro Guardian** | ~10.5 – ~19 | Quay ra → khóa GUARDIAN → zoom xuyên thẻ → lãnh địa Guardian, tự giới thiệu ~5–6.5 s | 4–5 |
-| **VS** | ~19 – 20 | VS + "WHO WINS? COMMENT" → nổ tung vào truyện | 1 |
-| **Mở truyện (E)** | 20 – ~28 | Bé ở chiến trường (bị gọi / đi lạc / trốn tìm…), monster xuất hiện, tấn công bé | 5–6 |
-| **Guardian chắn + bé chạy** | ~28 – ~34 | Guardian giáng xuống chắn đòn đầu → **cảnh riêng bé chạy ra khỏi khung** → cảnh rộng định vị đối đầu | 3–4 |
-| **Trận 1v1 (A)** | ~34 – ~66 | 3 nhịp theo ô A (mục 4); mỗi bên khoe ≥ 3 sức mạnh, mỗi lần là chuỗi 2–4 cảnh; địa hình monster trồi lên; 1 lần cắt về chỗ nấp khi có biến cố (B) | 22–26 |
-| **Đòn kết** | ~60 – ~66 | Mẹo lore + đòn quyết định (`beam-clash` thắng, slow-mo + crash-zoom) | 3–4 |
-| **Hậu trận + thoại cuối** | ~66 – ~85 | Bé trở về (theo B), guardian ↔ bé 2–3 câu | 4–6 |
-| **Kết lửng (C)** | ~85 – hết | Nhạc tắt phụt → hình monster/hậu quả lộ diện → câu thì thầm → CTA | 2–3 |
+| **Split-Roll + intro Monster** | 3 – ~11 | Quay roulette → khóa MONSTER → zoom xuyên thẻ → lãnh địa Monster, tự giới thiệu ~5–6.5 s | 4–5 |
+| **Intro Guardian** | ~11 – ~19.5 | Quay ra → khóa GUARDIAN → zoom xuyên thẻ → lãnh địa Guardian, tự giới thiệu ~5–6.5 s | 4–5 |
+| **VS** | ~19.5 – 21 | VS + "WHO WINS? COMMENT" → nổ tung vào truyện | 1 |
+| **Mở truyện & Bối cảnh (E)** | 21 – ~36 | Xây dựng bối cảnh vì sao xảy ra cuộc chiến (cứu đứa bé, bảo vệ người dân, lạc vào khu rừng / đền cấm…), monster xuất hiện áp đảo, tấn công mục tiêu | 8–10 |
+| **Guardian chắn + giải phóng sân** | ~36 – ~43 | Guardian giáng xuống chắn đòn đầu → **cảnh riêng bé/người dân chạy ra khỏi khung** → cảnh rộng định vị đối đầu | 4–5 |
+| **Trận 1v1 mở rộng (A)** | ~43 – ~102 | 3–4 nhịp theo ô A (mục 4); mỗi bên phô **≥ 4–5 sức mạnh nguyên tác**, mỗi lần là chuỗi 2–4 cảnh kết hợp 4 góc máy "Thần thánh & Áp đảo", chuyển động camera theo pha skill, Match Cut / Whip Pan / Impact Frame / Speed Ramp; địa hình monster trồi lên; 1–2 lần cắt về chỗ nấp khi có biến cố (B) | 34–42 |
+| **Đòn kết** | ~102 – ~112 | Mẹo lore + đòn quyết định (`beam-clash` thắng, Speed Ramp 1.5x → 0.3x slow-mo + Impact Frame đen trắng đảo màu + Bass drop + crash-zoom) | 4–5 |
+| **Hậu trận + thoại cuối** | ~112 – ~123 | Bé/người dân trở về (theo B), guardian ↔ bé 2–3 câu gài lore | 4–6 |
+| **Kết lửng kéo dài (C)** | ~123 – ~135+ | Bình yên giả → nhạc tắt phụt → dấu hiệu kinh dị kéo dài → hình monster/hậu quả lộ diện **giữ thêm vài giây** để tăng độ tò mò & đáng sợ → câu thì thầm → CTA | 4–5 |
 
 ## 3. Mở đầu & 2 màn tự giới thiệu (dựng bằng `episode_kit.opening()`)
 | # | Đoạn | Luật |
@@ -35,17 +35,18 @@ Mục lục: 1 Engine · 2 Nhịp tập theo giây · 3 Mở đầu & intro · 4
 | 5 | **VS** | `emerge` về Split-Roll đã khóa cả hai → **VS** slam + **"WHO WINS? COMMENT"** (CTA duy nhất của mở đầu) → `shatter` vào truyện. Phụ đề intro phải kết thúc trước mỗi `emerge` (`captions_dyn.py --cut`). |
 
 ## 4. Cốt truyện: guardian vs monster
-**Tiền đề**: một đứa bé lạc vào nơi monster ngự trị; monster nhắm vào bé; guardian xuất hiện bảo vệ; hai bên đánh nhau bằng **sức mạnh có nguồn**; kết lửng.
+**Tiền đề**: thiết lập bối cảnh câu chuyện rõ ràng vì sao xảy ra cuộc chiến (cứu một đứa bé, bảo vệ người dân, nạn nhân lạc vào khu rừng / ngôi đền cấm…); monster xuất hiện và nhắm vào nạn nhân; guardian xuất hiện bảo vệ; hai bên đánh nhau phô diễn **nhiều sức mạnh theo nguyên tác (≥ 4–5 skill mỗi bên)**; kết lửng kéo dài.
 
 **Luật xung đột**
 - Chọn cặp có **xung đột lore tự nhiên** (kẻ giết rắn vs rắn; chó canh mộ vs xác sống; ánh sáng vs ma đêm). Lý do ghép phải viết được trong 1 câu ở brief.
 - **Guardian không bất bại**: luôn có **giới hạn có nguồn** (nọc rắn, cần găng sắt, chỉ mạnh ở ngưỡng cửa, ngủ khi nghe nhạc…). Monster lật kèo bằng chính giới hạn đó.
-- **Monster không ngu**: nó thắng ít nhất 1 nhịp bằng sức mạnh thật, đe dọa bé thật.
+- **Monster không ngu**: nó thắng ít nhất 1 nhịp bằng sức mạnh thật, đe dọa bé/người dân thật.
 - **Thắng bằng lore, không bằng may**: đòn quyết định phải dựa trên **điểm yếu đã cài từ trước bằng lời hoặc hình** (bia khắc, câu dẫn, prop xuất hiện sớm). Chi tiết sáng tạo dẫn chuyện ghi *"(story)"*.
-- **3 nhịp trận** (theo ô A docs/08), mỗi nhịp có 1 cú đảo:
-  1. **Thử sức**: mỗi bên khoe sức mạnh đầu tiên (chuỗi 2–4 cảnh mỗi bên).
-  2. **Lật kèo / áp đảo**: bên yếu thế bị dồn (giới hạn guardian lộ ra, hoặc monster bị thương); địa hình monster trồi lên; biến cố số phận của bé (B) xảy ra ở đây.
-  3. **Đòn quyết định**: mẹo lore + đòn lớn nhất tập (`beam-clash` hoặc chuỗi `pillar`→`beam`), slow-mo + crash-zoom.
+- **3–4 nhịp trận** (theo ô A docs/08), mỗi nhịp có 1 cú đảo và phô diễn đa dạng skill nguyên tác:
+  1. **Thử sức & thăm dò**: mỗi bên khoe 1–2 sức mạnh đầu tiên (chuỗi 2–4 cảnh mỗi bên).
+  2. **Leo thang chiêu thức**: hai bên tung thêm skill tầm xa / triệu hồi / biến đổi địa hình; địa hình monster trồi lên.
+  3. **Lật kèo / áp đảo**: bên yếu thế bị dồn (giới hạn guardian lộ ra, hoặc monster bị thương); biến cố số phận của bé/người dân (B) xảy ra ở đây.
+  4. **Đòn quyết định**: mẹo lore + đòn lớn nhất tập (`beam-clash` hoặc chuỗi `pillar`→`beam`), Speed Ramp + Impact Frame + slow-mo + crash-zoom.
 - **Tôn trọng nguồn**: không chế giễu thần/tín ngưỡng; guardian thua (A3) phải thua có danh dự.
 
 ## 5. THE KID
@@ -73,10 +74,13 @@ Ngôn ngữ: tiếng Anh. Cú pháp trong `script-anim.md`: `> (apep's voice, la
 
 **6.5 Giọng**: mỗi nhân vật một giọng **đa tầng** khác nhau rõ (mục 12). Lời dẫn: ngôi thứ ba, giọng bình luận viên trận tử thần, kể liền mạch (but, so, until, then, as…), câu 6–14 từ, mỗi câu ≤ 1 từ khóa `*...*`.
 
-## 7. Kết lửng
+## 7. Kết lửng kéo dài (~10–15 s)
 - Theo ô **C** (docs/08). Luật vàng: dựa trên **điều kiện lore có thật**, đã được **cài từ trước** (lời dẫn, intro, prop, thoại cuối của guardian).
-- **Lộ diện bằng hình**: monster hoặc hậu quả phải hiện rõ trên màn (mắt mở dưới cát, bóng sai hình, tay trồi lên, cửa sổ, gương…), không chỉ là âm thanh.
-- **Cấu trúc 3 nhịp**: (1) bình yên giả (cảnh rộng, ánh sáng trở lại / hôm sau) → (2) **nhạc tắt phụt** + dấu hiệu nhỏ (cát thở, gõ cửa…) → (3) hình lộ diện + **câu thì thầm ≤ 5 từ** + CTA nhấp nháy.
+- **Lộ diện bằng hình**: monster hoặc hậu quả phải hiện rõ trên màn (mắt mở dưới cát, bóng sai hình, tay trồi lên, vết nứt rạn vỡ, cửa sổ, gương…), không chỉ là âm thanh.
+- **Cấu trúc 3 nhịp (kéo dài thêm vài giây để tăng độ tò mò & đáng sợ)**:
+  1. **Bình yên giả** (~3–4 s): cảnh rộng tĩnh lặng, ánh sáng trở lại / hôm sau.
+  2. **Nhạc tắt phụt + dấu hiệu kéo dài** (~3–4 s): khoảng lặng rợn người + dấu hiệu nhỏ lan dần (cát thở, vết nứt tự lành, tiếng gõ cửa, bóng dài ra…).
+  3. **Hình lộ diện + giữ khung kinh dị + thì thầm + CTA** (~4–7 s): zoom chậm vào chi tiết lộ diện, **giữ khung hình thêm vài giây** (slow creep / silence dread hold) để người xem kịp cảm nhận nỗi sợ và tò mò → **câu thì thầm ≤ 5 từ** → CTA nhấp nháy.
 - CTA đi theo C: "Is it really dead?" · "Did the kid survive?" · "Who should fight it next?" · "Would you let it in?"
 - Không dùng C trùng 3 tập liền (registry).
 
@@ -120,7 +124,31 @@ Mỗi sức mạnh có nguồn = 1 chuỗi **chuẩn bị → kích hoạt → t
 | **Đụng chưởng (đỉnh trận)** | cả hai nạp | `beam-clash` giằng co (`win`) | slow-mo + crash-zoom | nổ lớn, bên thua văng |
 Quy tắc: whip-pan **bám hướng bay**; mỗi chuỗi ≥ 1 cảnh cận và ≥ 1 cảnh rộng; letterbox + embers bật trong hành động; `pillar` trong truyện ≤ 0.8 s trừ cảnh thức tỉnh lớn.
 
-## 11. Camera & continuity
+## 11. Camera, Chuyển động, Chuyển cảnh & Continuity
+
+### 11.1 4 Góc Camera tạo cảm giác "Thần thánh & Áp đảo" (luân phiên trong trận)
+| Góc máy | Tác dụng & Thời điểm dùng | Từ khóa / Ghi chú đạo diễn |
+|---|---|---|
+| **1. Góc hất từ dưới lên cực đại (Extreme Low-Angle / Worm's-eye view)** | Khiến Vị Thần / Quái vật khổng lồ, uy nghiêm, không thể chạm tới. Dùng khi chuẩn bị tung chiêu cuối (Ultimate) hoặc lơ lửng trên trời. | `extreme low-angle shot looking up, towering giant god, looming over, monumental scale` |
+| **2. Góc nhìn qua vai (Over-the-Shoulder — OTS)** | Đặt người xem vào vị thế nhân vật nhỏ bé, đối diện trực tiếp luồng sát khí hoặc đòn tấn công khổng lồ đang ập tới. | `over-the-shoulder shot, facing a colossal deity, massive energy beam incoming` |
+| **3. Góc toàn cảnh siêu rộng (Wide / Establishing Shot)** | Phô trương sức công phá lên môi trường: nứt toác mặt đất, rẽ đôi bầu trời, sóng xung kích thổi bay mây. | `epic wide shot, panoramic view, shockwave shattering the ground, clouds parting` |
+| **4. Góc cận cảnh biểu cảm & tụ lực (Extreme Close-Up — ECU)** | Tập trung vào đôi mắt phát sáng, bàn tay gồng năng lượng, vũ khí nứt vỡ vì quá tải. Tạo nhịp nghỉ căng thẳng trước khi bùng nổ. | `extreme close-up on glowing eyes, sparks flying, clenched fist radiating aura` |
+
+### 11.2 4 Chuyển động Camera để "phô trương" Skill (không để camera đứng yên)
+| Giai đoạn chiêu thức | Chuyển động Camera | Từ khóa / Hiệu ứng mang lại |
+|---|---|---|
+| **1. Tụ lực (Charge up)** | Zoom chậm vào / Xoay vòng quanh | `slow dolly in, orbiting camera, 360-degree tracking shot` — gom toàn bộ chú ý vào luồng năng lượng đang cuộn xoáy. |
+| **2. Lao vào tấn công (Dash)** | Bám đuổi tốc độ cao | `fast FPV tracking shot, high-speed camera chase, motion blur` — cảm giác xé gió lao đi tốc độ ánh sáng. |
+| **3. Khoảnh khắc va chạm (Impact)** | Rung lắc mạnh / Giật lùi | `violent camera shake, whip pan, sudden zoom out` — đánh lừa thị giác cú đánh nặng hàng ngàn tấn. |
+| **4. Khoảnh khắc đỉnh cao (Climax)** | Làm chậm (Slow-mo) / Đóng băng | `super slow motion, bullet time, frozen in mid-air` — chiêm ngưỡng chi tiết tia lửa, mảnh vỡ và uy lực skill. |
+
+### 11.3 4 Kỹ thuật Chuyển cảnh (Transitions) tăng độ mượt & lực (ghép clip/cảnh ngắn 1.5–4 s)
+- **Match Cut (Chuyển cảnh đồng dạng)**: nối 2 cảnh có hình khối/chuyển động tương đồng (vd. cận con ngươi rực lửa → quả cầu lửa khổng lồ lao xuống từ bầu trời).
+- **Whip Pan (Lia máy cực nhanh)**: lia camera cực nhanh theo hướng lưỡi kiếm / tia năng lượng (tạo vệt mờ `tr:{type:'whip',dir}`) → cắt sang cảnh đối thủ đỡ/trúng từ hướng tương ứng.
+- **Impact Frame (Khung hình va chạm chớp nhoáng)**: ngay tại 1–2 khung hình lúc hai chiêu thức va chạm, chèn khung hình **đen trắng tương phản cực cao (hoặc đảo ngược màu sắc)** kèm tiếng nổ trầm (**Bass drop**) để cú đánh "lực" gấp bội.
+- **Speed Ramp (Biến thiên tốc độ)**: lao tới cực nhanh (**1.5x**) → ngay trước khi mũi kiếm/đòn chạm mục tiêu hạ xuống **0.3x (Slow-motion)** trong ~1 s → tua nhanh trở lại khi vụ nổ xảy ra.
+
+### 11.4 Luật Continuity
 - **Một chiến trường duy nhất** cho truyện (scene `domain-<field>`); địa hình monster **trồi lên ngay trên đó** (track `rise`), không đổi phông giữa trận. Lãnh địa riêng chỉ ở 2 intro; cảnh khác chỉ cho mở truyện / kết lửng (cùng địa điểm, khác giờ: vd. `dusk`).
 - **Không khung nào đứng máy**: mọi shot có `push` + `pan`. Nối trái ↔ phải bằng whip (`tr:{type:'whip',dir}`) theo hướng đạn; `follow`, `dutch` khi không gian biến dạng, `slow` + `crash` ở đòn kết.
 - **Trục 180°**: Monster luôn TRÁI, Guardian luôn PHẢI (`sides`); `render.js --check` phải in `180-RULE OK`.
@@ -129,8 +157,8 @@ Quy tắc: whip-pan **bám hướng bay**; mỗi chuỗi ≥ 1 cảnh cận và 
 ## 12. Âm thanh & tempo (tempo vừa, dễ hiểu)
 - Lời dẫn: edge-tts `en-US-ChristopherNeural` (`--proxy "$HTTPS_PROXY"`, host `speech.platform.bing.com`), pitch −10Hz, **rate +10–15% (mặc định +12%)**, nghỉ giữa câu **0.30–0.35 s**, rồi `tools/voice_fx.sh deep`. **Phương án offline / không có mạng**: Kokoro-82M blend `60% am_onyx + 40% bm_george` qua `tools/tts_kokoro.py --fx deep` (khi đó lấy mốc từng từ bằng `tools/transcribe_words.py`).
 - Giọng nhân vật đa tầng, chậm hơn lời dẫn ~20%: **monster** = giọng chính hạ pitch + lớp thì thầm lệch ~40 ms + lớp rít/gầm méo + lớp bóng trầm; **guardian** = trầm vang + reverb sảnh + lớp sấm/gầm hợp lore (+ biến thể khàn khi bị thương); **bé** = giọng trẻ con thì thầm.
-- Nhạc tổng hợp bằng code: drone + **trống chiến trận ~125 BPM**, ratchet khi Split-Roll quay, hit khi khóa thẻ / VS / va chạm, **SFX nạp + phóng plasma** khớp `beam`/`beam-clash`, whoosh cho ném/chém, rumble cho động đất; đỉnh trận = sub drop + trống tắt 1 ô nhịp; nhịp trống nền giữ căng ở đoạn cuối; **tắt phụt** trước câu thì thầm. Mix **−14 LUFS** (loudnorm 2 lượt + limiter), true peak ≤ −1 dBTP.
-- **85–100 s**, **50–60 cảnh** (~1.6–1.8 s/cảnh), lời dẫn + thoại **~200–240 từ**.
+- Nhạc tổng hợp bằng code: drone + **trống chiến trận ~125 BPM**, ratchet khi Split-Roll quay, hit khi khóa thẻ / VS / va chạm, **SFX nạp + phóng plasma** khớp `beam`/`beam-clash`, whoosh cho ném/chém, rumble cho động đất; đỉnh trận = **Bass drop** (khớp Impact Frame) + trống tắt 1 ô nhịp; nhịp trống nền giữ căng ở đoạn cuối; **tắt phụt** trước khoảng lặng kinh dị & câu thì thầm. Mix **−14 LUFS** (loudnorm 2 lượt + limiter), true peak ≤ −1 dBTP.
+- **120–150 s (> 2 phút)**, **70–85 cảnh** (~1.6–2.0 s/cảnh), lời dẫn + thoại **~290–360 từ**.
 
 ## 13. Phụ đề & chữ trên màn
 - `tools/make_captions.py --font "Bebas Neue" --size 92 --max-words 4 --max-chars 22`; không cụm nào vượt câu; từ khóa `*...*` tô đỏ.

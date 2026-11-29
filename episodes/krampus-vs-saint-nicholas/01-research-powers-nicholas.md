@@ -1,0 +1,33 @@
+# 01 · Bảng sức mạnh có nguồn: Saint Nicholas of Myra (GUARDIAN)
+
+> Scout · 2026-11-29. Quy tắc docs/08 mục G: mỗi dòng có nguồn gốc + link; suy diễn ghi "(story, suy từ ...)". Ultimate đánh dấu **[ULTIMATE]**.
+> Hạn chế lượt này: nhiều trang gốc không mở được (DNS lỗi); cột "Nguồn" ghi rõ *snippet* (đoạn trích tìm kiếm) hoặc *link chưa mở*.
+
+| # | Tên sức mạnh | Mô tả (truyền thuyết) | Nguồn gốc + link | Hình ảnh hóa (fx / prop / rig) | Giới hạn có nguồn |
+|---|---|---|---|---|---|
+| 1 | **Ném vàng hộ mệnh** (ném túi/quả cầu vàng) | Ông lén ném 3 túi vàng qua cửa sổ, vàng rơi vào giày/tất phơi trước lò; là chi tiết giải cứu 3 cô gái không có hồi môn | [Mental Floss, St Nicholas legends](https://www.mentalfloss.com/st-nicholas-legends) (snippet); [St Nicholas Center](https://www.stnicholascenter.org/who-is-st-nicholas) (link chưa mở) | `orbs` vàng ném theo đường cong, ánh `glint`; ném qua khung cửa sổ = cảnh "ném từ ngoài vào" (story) | Phải ném **lặng lẽ, ẩn danh** trong truyện gốc: không đánh trực diện, không bộc lộ danh tính |
+| 2 | **Dẹp bão, lặng sóng** (cứu tàu) | Thủy thủ đang bão cầu nguyện, ông hiện ra và bão lắng (mô tả trong snippet tìm kiếm) | [Maritime Executive](https://maritime-executive.com/editorials/the-original-shipping-miracle-st-nicholas-and-the-grain) (snippet); [Catholic Company](https://www.catholiccompany.com/magazine/st-nicholas-facts-legends-6175) (link). **CHƯA XÁC MINH** chi tiết bão trên trang gốc | `pillar` xanh/bạc từ dưới đất, hiệu ứng `wind` đẩy ngược; biển/tuyết lặng xuống (địa hình) | Phép lạ chỉ có **khi có người cầu nguyện**; không dùng bão làm vũ khí trực tiếp |
+| 3 | **Hồi sinh 3 cậu bé** (hộ mệnh phục sinh) | Gã chủ quán giết 3 học trò, nhét vào thùng muối; ông cứu, cả ba sống lại (snippet tìm kiếm) | [Mental Floss](https://www.mentalfloss.com/st-nicholas-legends) (snippet); [Christian Iconography, Golden Legend](https://christianiconography.info/goldenLegend/nicholas.htm) (link chưa mở) | `glint` + `aura` trắng-vàng bao quanh bé; ánh sáng `pillar` mở khi bé "sống lại"; **ẩn ý, không máu**. Phù hợp ô B2 | Chỉ cứu được khi **chưa quá muộn** theo truyện; không cứu người có tội (story, suy từ "người vô tội") |
+| 4 | **Báo mộng / tầm nhìn** | Ông hiện trong mộng Constantine và quan Ablabius để thả 3 tướng bị oan; cũng hiện trong mộng thương nhân | [St Nicholas Center, The Emperor Dreams](https://www.stnicholascenter.org/who-is-st-nicholas/stories-legends/traditional-stories/life-of-nicholas/emperor-dreams) (link chưa mở); [Maritime Executive](https://maritime-executive.com/article/the-original-shipping-miracle-st-nicholas-and-the-grain) (snippet) | Cảnh **mộng**: viền sáng, lớp mờ (blur), `beam` mảnh từ trên xuống; dùng để gài thông tin hoặc hé lộ lore (story) | Không có đòn sát thương; chỉ truyền thông tin. Không dùng để thao túng người tỉnh |
+| 5 | **[ULTIMATE] Xích thánh trói quỷ** | Nicholas buộc Krampus phải đi theo hầu, xích làm dấu hiệu quyền lệnh; trong tục Alps, Krampus là quỷ **bị ràng buộc** bởi thánh | [Wikipedia, Krampus](https://en.wikipedia.org/wiki/Krampus) (snippet); [Moon Honey Travel](https://www.moonhoneytravel.com/krampuslauf-krampus-parade/) (snippet); [LOC Folklife blog](https://blogs.loc.gov/folklife/2025/12/krampus-origins-and-development-of-a-winter-devil/) (link chưa mở). **NGUỒN YẾU**: nguồn sử liệu gốc CHƯA XÁC MINH, chỉ là diễn giải dân gian | `beam` vàng từ tay thánh → hai vòng xích sáng (`orbs` nối `glint`) siết quanh monster; xích **kéo lê trên tuyết** (âm thanh) | **Không phải phép diệt**: xích chỉ trói/làm chậm; chỉ có hiệu lực khi quái vật **đang ở dưới quyền thánh** (story). Phải dùng sau khi quái vật đã bắt được bé hoặc gần chết; cần Boss duyệt nguồn trước khi dùng làm Ultimate |
+| 6 | **Lúa đủ, kho không hao** (phúc đức nhân bội) | Ông xin các tàu chở lúa chia mỗi tàu 100 muyes; lời hứa không hao, khi tới kho vẫn đủ | [Christian Iconography, Golden Legend](https://christianiconography.info/goldenLegend/nicholas.htm) (link chưa mở, số liệu từ snippet bản Caxton); [Maritime Executive](https://maritime-executive.com/article/the-original-shipping-miracle-st-nicholas-and-the-grain) (snippet) | Không phải đòn đánh. Dùng làm **buff** trên bé hoặc hào quang trên guardian: `aura` vàng lan ra, tiếng `chime` nhẹ (story) | Không dùng để hồi máu trực tiếp; chỉ cho cảnh "bảo vệ/ban đủ" |
+
+## Ghi chú cho Boss
+- **Số lượng**: 6 sức mạnh, 1 Ultimate (#5). Đạt ≥ 5 và có link. Lưu ý #5 **nguồn yếu**: nếu Boss yêu cầu Ultimate có sử liệu mạnh, thay bằng #3 (hồi sinh 3 cậu bé, có nguồn Golden Legend qua snippet) và chuyển #5 thành "xích" ở cấp đòn thường.
+- **Đòn chiến đấu thật sự**: Nicholas **không có đòn sát thương trực tiếp** trong các nguồn đã thấy. Ông đánh bằng **ánh sáng, vàng, phép giải cứu và xích** (khi đã có lore Alps). Cần thiết kế cảnh đánh (beam/orbs) ở mức "phép lạ" chứ không phải vũ khí.
+- **Giới hạn tổng hợp cho nhịp lật kèo** (xem file lore): già, giám mục; không tự phạt trẻ; phép lạ cần người gặp nạn cầu nguyện; xích chỉ trói khi quái vật ở dưới quyền thánh.
+- **Tôn trọng tín ngưỡng**: không biến Nicholas thành trò hề, không dùng hình Santa thương mại; xích là biểu tượng tôn giáo dân gian, dựng cảnh có trang trọng.
+
+## Nguồn (tổng)
+1. [Mental Floss, St Nicholas legends](https://www.mentalfloss.com/st-nicholas-legends) (snippet)
+2. [Maritime Executive, original shipping miracle](https://maritime-executive.com/article/the-original-shipping-miracle-st-nicholas-and-the-grain) (snippet)
+3. [Maritime Executive, editorial](https://maritime-executive.com/editorials/the-original-shipping-miracle-st-nicholas-and-the-grain) (snippet)
+4. [Catholic Company, St. Nicholas facts and legends](https://www.catholiccompany.com/magazine/st-nicholas-facts-legends-6175) (link)
+5. [Christian Iconography, Golden Legend Nicholas](https://christianiconography.info/goldenLegend/nicholas.htm) (link chưa mở)
+6. [St Nicholas Center, Who is St Nicholas](https://www.stnicholascenter.org/who-is-st-nicholas) (link chưa mở)
+7. [St Nicholas Center, The Emperor Dreams](https://www.stnicholascenter.org/who-is-st-nicholas/stories-legends/traditional-stories/life-of-nicholas/emperor-dreams) (link chưa mở)
+8. [Wikipedia, Krampus](https://en.wikipedia.org/wiki/Krampus) (snippet)
+9. [Moon Honey Travel, Krampuslauf](https://www.moonhoneytravel.com/krampuslauf-krampus-parade/) (snippet)
+10. [LOC Folklife blog, Krampus origins 2025](https://blogs.loc.gov/folklife/2025/12/krampus-origins-and-development-of-a-winter-devil/) (link chưa mở)
+
+Nguồn bổ sung nếu mở được: [Golden Legend, Fordham](https://sourcebooks.web.fordham.edu/basis/goldenlegend/GL-vol2-nicholas.asp) (chưa mở). Bản Golden Legend là public domain; bản dịch Ryan 1941 có thể còn bản quyền.

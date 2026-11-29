@@ -1,0 +1,1830 @@
+[
+  {
+    "section": 1,
+    "text": "I am Koschei, the Deathless King.",
+    "speaker": "koschei",
+    "line_first": true,
+    "id": 0,
+    "file": "clips/u_00.wav",
+    "dur": 2.257,
+    "words": [
+      [
+        "I",
+        0.0,
+        0.101
+      ],
+      [
+        "am",
+        0.115,
+        0.24
+      ],
+      [
+        "Koschei",
+        0.268,
+        0.892
+      ],
+      [
+        "the",
+        1.101,
+        1.225
+      ],
+      [
+        "Deathless",
+        1.239,
+        1.683
+      ],
+      [
+        "King",
+        1.711,
+        2.128
+      ]
+    ]
+  },
+  {
+    "section": 1,
+    "text": "I hid my soul beyond death's reach.",
+    "speaker": "koschei",
+    "line_first": false,
+    "id": 1,
+    "file": "clips/u_01.wav",
+    "dur": 2.185,
+    "words": [
+      [
+        "I",
+        0.0,
+        0.082
+      ],
+      [
+        "hid",
+        0.11,
+        0.291
+      ],
+      [
+        "my",
+        0.319,
+        0.473
+      ],
+      [
+        "soul",
+        0.501,
+        0.878
+      ],
+      [
+        "beyond",
+        0.906,
+        1.31
+      ],
+      [
+        "death's",
+        1.324,
+        1.645
+      ],
+      [
+        "reach",
+        1.659,
+        2.106
+      ]
+    ]
+  },
+  {
+    "section": 1,
+    "text": "Tonight, your village dies.",
+    "speaker": "koschei",
+    "line_first": false,
+    "id": 2,
+    "file": "clips/u_02.wav",
+    "dur": 1.849,
+    "words": [
+      [
+        "Tonight",
+        0.0,
+        0.379
+      ],
+      [
+        "your",
+        0.588,
+        0.783
+      ],
+      [
+        "village",
+        0.811,
+        1.214
+      ],
+      [
+        "dies",
+        1.242,
+        1.772
+      ]
+    ]
+  },
+  {
+    "section": 1,
+    "text": "I am Valkyrie, Chooser of the Slain.",
+    "speaker": "valkyrie",
+    "line_first": true,
+    "id": 3,
+    "file": "clips/u_03.wav",
+    "dur": 2.593,
+    "words": [
+      [
+        "I",
+        0.0,
+        0.084
+      ],
+      [
+        "am",
+        0.097,
+        0.279
+      ],
+      [
+        "Valkyrie",
+        0.292,
+        1.019
+      ],
+      [
+        "Chooser",
+        1.279,
+        1.694
+      ],
+      [
+        "of",
+        1.707,
+        1.824
+      ],
+      [
+        "the",
+        1.837,
+        1.941
+      ],
+      [
+        "Slain",
+        1.954,
+        2.512
+      ]
+    ]
+  },
+  {
+    "section": 1,
+    "text": "I guide the worthy to Valhalla.",
+    "speaker": "valkyrie",
+    "line_first": false,
+    "id": 4,
+    "file": "clips/u_04.wav",
+    "dur": 2.041,
+    "words": [
+      [
+        "I",
+        0.0,
+        0.06
+      ],
+      [
+        "guide",
+        0.073,
+        0.447
+      ],
+      [
+        "the",
+        0.46,
+        0.563
+      ],
+      [
+        "worthy",
+        0.576,
+        1.091
+      ],
+      [
+        "to",
+        1.104,
+        1.246
+      ],
+      [
+        "Valhalla",
+        1.259,
+        1.967
+      ]
+    ]
+  },
+  {
+    "section": 1,
+    "text": "No tyrant escapes my spear.",
+    "speaker": "valkyrie",
+    "line_first": false,
+    "id": 5,
+    "file": "clips/u_05.wav",
+    "dur": 2.113,
+    "words": [
+      [
+        "No",
+        0.0,
+        0.204
+      ],
+      [
+        "tyrant",
+        0.216,
+        0.794
+      ],
+      [
+        "escapes",
+        0.807,
+        1.295
+      ],
+      [
+        "my",
+        1.308,
+        1.462
+      ],
+      [
+        "spear",
+        1.475,
+        2.014
+      ]
+    ]
+  },
+  {
+    "section": 2,
+    "text": "A black blizzard tore through the sleeping village, dragging terrified villagers toward a cursed fortress.",
+    "speaker": "narrator",
+    "line_first": true,
+    "id": 6,
+    "file": "clips/u_06.wav",
+    "dur": 4.968,
+    "words": [
+      [
+        "A",
+        0.0,
+        0.05
+      ],
+      [
+        "black",
+        0.061,
+        0.376
+      ],
+      [
+        "blizzard",
+        0.387,
+        0.736
+      ],
+      [
+        "tore",
+        0.748,
+        1.006
+      ],
+      [
+        "through",
+        1.018,
+        1.164
+      ],
+      [
+        "the",
+        1.175,
+        1.265
+      ],
+      [
+        "sleeping",
+        1.277,
+        1.648
+      ],
+      [
+        "village",
+        1.659,
+        2.042
+      ],
+      [
+        "dragging",
+        2.256,
+        2.639
+      ],
+      [
+        "terrified",
+        2.65,
+        3.168
+      ],
+      [
+        "villagers",
+        3.179,
+        3.641
+      ],
+      [
+        "toward",
+        3.652,
+        3.866
+      ],
+      [
+        "a",
+        3.877,
+        3.934
+      ],
+      [
+        "cursed",
+        3.945,
+        4.305
+      ],
+      [
+        "fortress",
+        4.316,
+        4.913
+      ]
+    ]
+  },
+  {
+    "section": 2,
+    "text": "One kid broke free into the dark courtyard, stumbling past a chained iron chest beneath a dead oak.",
+    "speaker": "narrator",
+    "line_first": true,
+    "id": 7,
+    "file": "clips/u_07.wav",
+    "dur": 5.16,
+    "words": [
+      [
+        "One",
+        0.0,
+        0.214
+      ],
+      [
+        "kid",
+        0.225,
+        0.462
+      ],
+      [
+        "broke",
+        0.473,
+        0.732
+      ],
+      [
+        "free",
+        0.744,
+        1.037
+      ],
+      [
+        "into",
+        1.048,
+        1.206
+      ],
+      [
+        "the",
+        1.217,
+        1.341
+      ],
+      [
+        "dark",
+        1.353,
+        1.578
+      ],
+      [
+        "courtyard",
+        1.589,
+        2.085
+      ],
+      [
+        "stumbling",
+        2.311,
+        2.784
+      ],
+      [
+        "past",
+        2.796,
+        3.089
+      ],
+      [
+        "a",
+        3.1,
+        3.145
+      ],
+      [
+        "chained",
+        3.157,
+        3.517
+      ],
+      [
+        "iron",
+        3.529,
+        3.833
+      ],
+      [
+        "chest",
+        3.844,
+        4.16
+      ],
+      [
+        "beneath",
+        4.171,
+        4.442
+      ],
+      [
+        "a",
+        4.453,
+        4.532
+      ],
+      [
+        "dead",
+        4.543,
+        4.746
+      ],
+      [
+        "oak",
+        4.758,
+        5.096
+      ]
+    ]
+  },
+  {
+    "section": 2,
+    "text": "Then Koschei descended, towering like a skeletal god, raising necrotic fire to erase the last witness.",
+    "speaker": "narrator",
+    "line_first": true,
+    "id": 8,
+    "file": "clips/u_08.wav",
+    "dur": 5.736,
+    "words": [
+      [
+        "Then",
+        0.0,
+        0.208
+      ],
+      [
+        "Koschei",
+        0.219,
+        0.669
+      ],
+      [
+        "descended",
+        0.681,
+        1.21
+      ],
+      [
+        "towering",
+        1.412,
+        1.817
+      ],
+      [
+        "like",
+        1.829,
+        1.986
+      ],
+      [
+        "a",
+        1.997,
+        2.054
+      ],
+      [
+        "skeletal",
+        2.065,
+        2.515
+      ],
+      [
+        "god",
+        2.526,
+        2.853
+      ],
+      [
+        "raising",
+        3.1,
+        3.427
+      ],
+      [
+        "necrotic",
+        3.438,
+        3.877
+      ],
+      [
+        "fire",
+        3.888,
+        4.214
+      ],
+      [
+        "to",
+        4.226,
+        4.349
+      ],
+      [
+        "erase",
+        4.361,
+        4.755
+      ],
+      [
+        "the",
+        4.766,
+        4.856
+      ],
+      [
+        "last",
+        4.867,
+        5.149
+      ],
+      [
+        "witness",
+        5.16,
+        5.689
+      ]
+    ]
+  },
+  {
+    "section": 3,
+    "text": "Suddenly, the Aurora split the sky, and a silver Valkyrie crashed down to shield the child.",
+    "speaker": "narrator",
+    "line_first": true,
+    "id": 9,
+    "file": "clips/u_09.wav",
+    "dur": 5.04,
+    "words": [
+      [
+        "Suddenly",
+        0.0,
+        0.483
+      ],
+      [
+        "the",
+        0.595,
+        0.696
+      ],
+      [
+        "Aurora",
+        0.707,
+        1.121
+      ],
+      [
+        "split",
+        1.133,
+        1.413
+      ],
+      [
+        "the",
+        1.424,
+        1.513
+      ],
+      [
+        "sky",
+        1.525,
+        1.939
+      ],
+      [
+        "and",
+        2.152,
+        2.286
+      ],
+      [
+        "a",
+        2.297,
+        2.342
+      ],
+      [
+        "silver",
+        2.353,
+        2.712
+      ],
+      [
+        "Valkyrie",
+        2.723,
+        3.272
+      ],
+      [
+        "crashed",
+        3.283,
+        3.686
+      ],
+      [
+        "down",
+        3.697,
+        3.955
+      ],
+      [
+        "to",
+        3.966,
+        4.044
+      ],
+      [
+        "shield",
+        4.055,
+        4.369
+      ],
+      [
+        "the",
+        4.38,
+        4.436
+      ],
+      [
+        "child",
+        4.447,
+        4.974
+      ]
+    ]
+  },
+  {
+    "section": 3,
+    "text": "The kid bolted into the shadows, leaving the deathless king face to face with Odin's warrior.",
+    "speaker": "narrator",
+    "line_first": true,
+    "id": 10,
+    "file": "clips/u_10.wav",
+    "dur": 4.512,
+    "words": [
+      [
+        "The",
+        0.0,
+        0.058
+      ],
+      [
+        "kid",
+        0.07,
+        0.341
+      ],
+      [
+        "bolted",
+        0.353,
+        0.681
+      ],
+      [
+        "into",
+        0.692,
+        0.862
+      ],
+      [
+        "the",
+        0.873,
+        0.953
+      ],
+      [
+        "shadows",
+        0.964,
+        1.485
+      ],
+      [
+        "leaving",
+        1.711,
+        1.983
+      ],
+      [
+        "the",
+        1.994,
+        2.084
+      ],
+      [
+        "deathless",
+        2.096,
+        2.503
+      ],
+      [
+        "king",
+        2.515,
+        2.741
+      ],
+      [
+        "face",
+        2.752,
+        3.058
+      ],
+      [
+        "to",
+        3.069,
+        3.171
+      ],
+      [
+        "face",
+        3.182,
+        3.499
+      ],
+      [
+        "with",
+        3.511,
+        3.646
+      ],
+      [
+        "Odin's",
+        3.658,
+        3.975
+      ],
+      [
+        "warrior",
+        3.986,
+        4.507
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "Valkyrie charged like living lightning, driving her silver spear straight through Koschei's hollow chest.",
+    "speaker": "narrator",
+    "line_first": true,
+    "id": 11,
+    "file": "clips/u_11.wav",
+    "dur": 5.112,
+    "words": [
+      [
+        "Valkyrie",
+        0.0,
+        0.512
+      ],
+      [
+        "charged",
+        0.523,
+        0.939
+      ],
+      [
+        "like",
+        0.95,
+        1.107
+      ],
+      [
+        "living",
+        1.118,
+        1.388
+      ],
+      [
+        "lightning",
+        1.399,
+        1.792
+      ],
+      [
+        "driving",
+        2.028,
+        2.376
+      ],
+      [
+        "her",
+        2.387,
+        2.5
+      ],
+      [
+        "silver",
+        2.511,
+        2.859
+      ],
+      [
+        "spear",
+        2.87,
+        3.196
+      ],
+      [
+        "straight",
+        3.207,
+        3.499
+      ],
+      [
+        "through",
+        3.51,
+        3.667
+      ],
+      [
+        "Koschei's",
+        3.679,
+        4.24
+      ],
+      [
+        "hollow",
+        4.251,
+        4.532
+      ],
+      [
+        "chest",
+        4.543,
+        5.038
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "Fool.",
+    "speaker": "koschei",
+    "line_first": true,
+    "id": 12,
+    "file": "clips/u_12.wav",
+    "dur": 0.625,
+    "words": [
+      [
+        "Fool",
+        0.0,
+        0.55
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "My soul isn't here.",
+    "speaker": "koschei",
+    "line_first": false,
+    "id": 13,
+    "file": "clips/u_13.wav",
+    "dur": 1.393,
+    "words": [
+      [
+        "My",
+        0.0,
+        0.095
+      ],
+      [
+        "soul",
+        0.124,
+        0.579
+      ],
+      [
+        "isn't",
+        0.594,
+        0.864
+      ],
+      [
+        "here",
+        0.893,
+        1.32
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "Yet Koschei only laughed, because a king without a soul inside his body cannot be slain by steel.",
+    "speaker": "narrator",
+    "line_first": true,
+    "id": 14,
+    "file": "clips/u_14.wav",
+    "dur": 5.424,
+    "words": [
+      [
+        "Yet",
+        0.0,
+        0.152
+      ],
+      [
+        "Koschei",
+        0.163,
+        0.759
+      ],
+      [
+        "only",
+        0.77,
+        1.04
+      ],
+      [
+        "laughed",
+        1.051,
+        1.5
+      ],
+      [
+        "because",
+        1.691,
+        1.972
+      ],
+      [
+        "a",
+        1.983,
+        2.051
+      ],
+      [
+        "king",
+        2.062,
+        2.354
+      ],
+      [
+        "without",
+        2.365,
+        2.657
+      ],
+      [
+        "a",
+        2.669,
+        2.714
+      ],
+      [
+        "soul",
+        2.725,
+        3.073
+      ],
+      [
+        "inside",
+        3.084,
+        3.489
+      ],
+      [
+        "his",
+        3.5,
+        3.624
+      ],
+      [
+        "body",
+        3.635,
+        3.938
+      ],
+      [
+        "cannot",
+        3.95,
+        4.264
+      ],
+      [
+        "be",
+        4.275,
+        4.376
+      ],
+      [
+        "slain",
+        4.388,
+        4.747
+      ],
+      [
+        "by",
+        4.758,
+        4.882
+      ],
+      [
+        "steel",
+        4.893,
+        5.376
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "So Koschei shattered the courtyard, summoning twelve iron chains from his dungeon to drag the angel down.",
+    "speaker": "narrator",
+    "line_first": true,
+    "id": 15,
+    "file": "clips/u_15.wav",
+    "dur": 5.328,
+    "words": [
+      [
+        "So",
+        0.0,
+        0.218
+      ],
+      [
+        "Koschei",
+        0.23,
+        0.702
+      ],
+      [
+        "shattered",
+        0.713,
+        1.084
+      ],
+      [
+        "the",
+        1.095,
+        1.162
+      ],
+      [
+        "courtyard",
+        1.174,
+        1.668
+      ],
+      [
+        "summoning",
+        1.904,
+        2.32
+      ],
+      [
+        "twelve",
+        2.331,
+        2.669
+      ],
+      [
+        "iron",
+        2.68,
+        2.995
+      ],
+      [
+        "chains",
+        3.006,
+        3.354
+      ],
+      [
+        "from",
+        3.366,
+        3.478
+      ],
+      [
+        "his",
+        3.489,
+        3.613
+      ],
+      [
+        "dungeon",
+        3.624,
+        4.017
+      ],
+      [
+        "to",
+        4.029,
+        4.119
+      ],
+      [
+        "drag",
+        4.13,
+        4.433
+      ],
+      [
+        "the",
+        4.445,
+        4.535
+      ],
+      [
+        "angel",
+        4.546,
+        4.872
+      ],
+      [
+        "down",
+        4.883,
+        5.276
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "Valkyrie flared her Valhalla aura, calling down a storm of radiant spears that shattered every chain.",
+    "speaker": "narrator",
+    "line_first": true,
+    "id": 16,
+    "file": "clips/u_16.wav",
+    "dur": 5.04,
+    "words": [
+      [
+        "Valkyrie",
+        0.0,
+        0.501
+      ],
+      [
+        "flared",
+        0.512,
+        0.804
+      ],
+      [
+        "her",
+        0.815,
+        0.916
+      ],
+      [
+        "Valhalla",
+        0.928,
+        1.377
+      ],
+      [
+        "aura",
+        1.388,
+        1.68
+      ],
+      [
+        "calling",
+        1.904,
+        2.208
+      ],
+      [
+        "down",
+        2.219,
+        2.432
+      ],
+      [
+        "a",
+        2.443,
+        2.488
+      ],
+      [
+        "storm",
+        2.499,
+        2.848
+      ],
+      [
+        "of",
+        2.859,
+        2.96
+      ],
+      [
+        "radiant",
+        2.971,
+        3.297
+      ],
+      [
+        "spears",
+        3.308,
+        3.712
+      ],
+      [
+        "that",
+        3.723,
+        3.836
+      ],
+      [
+        "shattered",
+        3.847,
+        4.251
+      ],
+      [
+        "every",
+        4.262,
+        4.498
+      ],
+      [
+        "chain",
+        4.509,
+        4.947
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "But Koschei unleashed his necrotic beam, and Valkyrie's runic shield cracked under endless deathless power.",
+    "speaker": "narrator",
+    "line_first": true,
+    "id": 17,
+    "file": "clips/u_17.wav",
+    "dur": 5.352,
+    "words": [
+      [
+        "But",
+        0.0,
+        0.104
+      ],
+      [
+        "Koschei",
+        0.115,
+        0.665
+      ],
+      [
+        "unleashed",
+        0.676,
+        1.103
+      ],
+      [
+        "his",
+        1.114,
+        1.215
+      ],
+      [
+        "necrotic",
+        1.227,
+        1.665
+      ],
+      [
+        "beam",
+        1.676,
+        1.945
+      ],
+      [
+        "and",
+        2.181,
+        2.282
+      ],
+      [
+        "Valkyrie's",
+        2.293,
+        2.888
+      ],
+      [
+        "runic",
+        2.9,
+        3.18
+      ],
+      [
+        "shield",
+        3.192,
+        3.551
+      ],
+      [
+        "cracked",
+        3.562,
+        3.921
+      ],
+      [
+        "under",
+        3.933,
+        4.18
+      ],
+      [
+        "endless",
+        4.191,
+        4.505
+      ],
+      [
+        "deathless",
+        4.516,
+        4.887
+      ],
+      [
+        "power",
+        4.898,
+        5.325
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "Pinned and bleeding light, Valkyrie heard a shout as the kid kicked the cursed egg into the open.",
+    "speaker": "narrator",
+    "line_first": true,
+    "id": 18,
+    "file": "clips/u_18.wav",
+    "dur": 4.44,
+    "words": [
+      [
+        "Pinned",
+        0.0,
+        0.21
+      ],
+      [
+        "and",
+        0.221,
+        0.334
+      ],
+      [
+        "bleeding",
+        0.345,
+        0.661
+      ],
+      [
+        "light",
+        0.672,
+        0.932
+      ],
+      [
+        "Valkyrie",
+        1.134,
+        1.653
+      ],
+      [
+        "heard",
+        1.664,
+        1.856
+      ],
+      [
+        "a",
+        1.867,
+        1.901
+      ],
+      [
+        "shout",
+        1.912,
+        2.284
+      ],
+      [
+        "as",
+        2.295,
+        2.386
+      ],
+      [
+        "the",
+        2.397,
+        2.487
+      ],
+      [
+        "kid",
+        2.498,
+        2.78
+      ],
+      [
+        "kicked",
+        2.791,
+        3.039
+      ],
+      [
+        "the",
+        3.051,
+        3.141
+      ],
+      [
+        "cursed",
+        3.152,
+        3.479
+      ],
+      [
+        "egg",
+        3.49,
+        3.693
+      ],
+      [
+        "into",
+        3.704,
+        3.873
+      ],
+      [
+        "the",
+        3.885,
+        3.975
+      ],
+      [
+        "open",
+        3.986,
+        4.392
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "Your judgment is here!",
+    "speaker": "valkyrie",
+    "line_first": true,
+    "id": 19,
+    "file": "clips/u_19.wav",
+    "dur": 1.393,
+    "words": [
+      [
+        "Your",
+        0.0,
+        0.089
+      ],
+      [
+        "judgment",
+        0.102,
+        0.701
+      ],
+      [
+        "is",
+        0.714,
+        0.879
+      ],
+      [
+        "here",
+        0.892,
+        1.274
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "Koschei screamed and fired everything, clashing dead green fire against the blinding judgment of Valhalla.",
+    "speaker": "narrator",
+    "line_first": true,
+    "id": 20,
+    "file": "clips/u_20.wav",
+    "dur": 5.256,
+    "words": [
+      [
+        "Koschei",
+        0.0,
+        0.429
+      ],
+      [
+        "screamed",
+        0.44,
+        0.833
+      ],
+      [
+        "and",
+        0.844,
+        0.934
+      ],
+      [
+        "fired",
+        0.945,
+        1.315
+      ],
+      [
+        "everything",
+        1.326,
+        1.785
+      ],
+      [
+        "clashing",
+        2.009,
+        2.447
+      ],
+      [
+        "dead",
+        2.458,
+        2.671
+      ],
+      [
+        "green",
+        2.682,
+        2.951
+      ],
+      [
+        "fire",
+        2.962,
+        3.332
+      ],
+      [
+        "against",
+        3.343,
+        3.635
+      ],
+      [
+        "the",
+        3.646,
+        3.713
+      ],
+      [
+        "blinding",
+        3.724,
+        4.139
+      ],
+      [
+        "judgment",
+        4.15,
+        4.543
+      ],
+      [
+        "of",
+        4.554,
+        4.643
+      ],
+      [
+        "Valhalla",
+        4.655,
+        5.215
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "Valkyrie's spear pierced the egg, snapping the hidden needle in two\u2014and the deathless king shattered into ash.",
+    "speaker": "narrator",
+    "line_first": true,
+    "id": 21,
+    "file": "clips/u_21.wav",
+    "dur": 5.712,
+    "words": [
+      [
+        "Valkyrie's",
+        0.0,
+        0.559
+      ],
+      [
+        "spear",
+        0.57,
+        0.897
+      ],
+      [
+        "pierced",
+        0.908,
+        1.224
+      ],
+      [
+        "the",
+        1.235,
+        1.303
+      ],
+      [
+        "egg",
+        1.314,
+        1.596
+      ],
+      [
+        "snapping",
+        1.833,
+        2.272
+      ],
+      [
+        "the",
+        2.284,
+        2.34
+      ],
+      [
+        "hidden",
+        2.351,
+        2.622
+      ],
+      [
+        "needle",
+        2.633,
+        2.892
+      ],
+      [
+        "in",
+        2.904,
+        3.016
+      ],
+      [
+        "two",
+        3.028,
+        3.343
+      ],
+      [
+        "and",
+        3.636,
+        3.749
+      ],
+      [
+        "the",
+        3.76,
+        3.85
+      ],
+      [
+        "deathless",
+        3.862,
+        4.29
+      ],
+      [
+        "king",
+        4.301,
+        4.538
+      ],
+      [
+        "shattered",
+        4.549,
+        4.944
+      ],
+      [
+        "into",
+        4.955,
+        5.169
+      ],
+      [
+        "ash",
+        5.181,
+        5.643
+      ]
+    ]
+  },
+  {
+    "section": 5,
+    "text": "As the blizzard faded and the villagers walked free, the wounded Valkyrie knelt beside the trembling child.",
+    "speaker": "narrator",
+    "line_first": true,
+    "id": 22,
+    "file": "clips/u_22.wav",
+    "dur": 5.208,
+    "words": [
+      [
+        "As",
+        0.0,
+        0.135
+      ],
+      [
+        "the",
+        0.147,
+        0.249
+      ],
+      [
+        "blizzard",
+        0.26,
+        0.61
+      ],
+      [
+        "faded",
+        0.621,
+        0.983
+      ],
+      [
+        "and",
+        0.994,
+        1.108
+      ],
+      [
+        "the",
+        1.119,
+        1.175
+      ],
+      [
+        "villagers",
+        1.187,
+        1.65
+      ],
+      [
+        "walked",
+        1.661,
+        1.955
+      ],
+      [
+        "free",
+        1.967,
+        2.317
+      ],
+      [
+        "the",
+        2.566,
+        2.667
+      ],
+      [
+        "wounded",
+        2.679,
+        3.006
+      ],
+      [
+        "Valkyrie",
+        3.018,
+        3.538
+      ],
+      [
+        "knelt",
+        3.549,
+        3.786
+      ],
+      [
+        "beside",
+        3.798,
+        4.148
+      ],
+      [
+        "the",
+        4.159,
+        4.216
+      ],
+      [
+        "trembling",
+        4.227,
+        4.634
+      ],
+      [
+        "child",
+        4.645,
+        5.165
+      ]
+    ]
+  },
+  {
+    "section": 5,
+    "text": "Go home, little warrior.",
+    "speaker": "valkyrie",
+    "line_first": true,
+    "id": 23,
+    "file": "clips/u_23.wav",
+    "dur": 1.921,
+    "words": [
+      [
+        "Go",
+        0.0,
+        0.141
+      ],
+      [
+        "home",
+        0.154,
+        0.611
+      ],
+      [
+        "little",
+        0.925,
+        1.251
+      ],
+      [
+        "warrior",
+        1.264,
+        1.852
+      ]
+    ]
+  },
+  {
+    "section": 5,
+    "text": "Never touch what falls from a deathless king.",
+    "speaker": "valkyrie",
+    "line_first": false,
+    "id": 24,
+    "file": "clips/u_24.wav",
+    "dur": 2.737,
+    "words": [
+      [
+        "Never",
+        0.0,
+        0.297
+      ],
+      [
+        "touch",
+        0.31,
+        0.69
+      ],
+      [
+        "what",
+        0.704,
+        0.927
+      ],
+      [
+        "falls",
+        0.94,
+        1.399
+      ],
+      [
+        "from",
+        1.412,
+        1.596
+      ],
+      [
+        "a",
+        1.609,
+        1.688
+      ],
+      [
+        "deathless",
+        1.701,
+        2.2
+      ],
+      [
+        "king",
+        2.213,
+        2.646
+      ]
+    ]
+  },
+  {
+    "section": 5,
+    "text": "...Okay.",
+    "speaker": "kid",
+    "line_first": true,
+    "id": 25,
+    "file": "clips/u_25.wav",
+    "dur": 0.537,
+    "words": [
+      [
+        "Okay",
+        0.0,
+        0.489
+      ]
+    ]
+  },
+  {
+    "section": 6,
+    "text": "The next morning, the village was quiet again, and the snow looked clean.",
+    "speaker": "narrator",
+    "line_first": true,
+    "id": 26,
+    "file": "clips/u_26.wav",
+    "dur": 3.696,
+    "words": [
+      [
+        "The",
+        0.0,
+        0.031
+      ],
+      [
+        "next",
+        0.042,
+        0.302
+      ],
+      [
+        "morning",
+        0.313,
+        0.663
+      ],
+      [
+        "the",
+        0.9,
+        0.979
+      ],
+      [
+        "village",
+        0.99,
+        1.318
+      ],
+      [
+        "was",
+        1.329,
+        1.476
+      ],
+      [
+        "quiet",
+        1.487,
+        1.826
+      ],
+      [
+        "again",
+        1.837,
+        2.199
+      ],
+      [
+        "and",
+        2.413,
+        2.504
+      ],
+      [
+        "the",
+        2.515,
+        2.605
+      ],
+      [
+        "snow",
+        2.616,
+        2.944
+      ],
+      [
+        "looked",
+        2.955,
+        3.215
+      ],
+      [
+        "clean",
+        3.226,
+        3.633
+      ]
+    ]
+  },
+  {
+    "section": 6,
+    "text": "My soul needs a vessel.",
+    "speaker": "koschei_whisper",
+    "line_first": true,
+    "id": 27,
+    "file": "clips/u_27.wav",
+    "dur": 1.645,
+    "words": [
+      [
+        "My",
+        0.0,
+        0.103
+      ],
+      [
+        "soul",
+        0.135,
+        0.568
+      ],
+      [
+        "needs",
+        0.6,
+        0.873
+      ],
+      [
+        "a",
+        0.889,
+        0.969
+      ],
+      [
+        "vessel",
+        1.001,
+        1.61
+      ]
+    ]
+  }
+]

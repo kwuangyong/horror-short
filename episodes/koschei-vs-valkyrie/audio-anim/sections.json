@@ -1,0 +1,213 @@
+{
+  "duration": 137.161,
+  "sections": {
+    "1": [
+      {
+        "id": 0,
+        "spk": "koschei",
+        "t0": 5.2,
+        "t1": 7.457,
+        "text": "I am Koschei, the Deathless King."
+      },
+      {
+        "id": 1,
+        "spk": "koschei",
+        "t0": 7.737,
+        "t1": 9.923,
+        "text": "I hid my soul beyond death's reach."
+      },
+      {
+        "id": 2,
+        "spk": "koschei",
+        "t0": 10.203,
+        "t1": 12.052,
+        "text": "Tonight, your village dies."
+      },
+      {
+        "id": 3,
+        "spk": "valkyrie",
+        "t0": 14.252,
+        "t1": 16.845,
+        "text": "I am Valkyrie, Chooser of the Slain."
+      },
+      {
+        "id": 4,
+        "spk": "valkyrie",
+        "t0": 17.125,
+        "t1": 19.166,
+        "text": "I guide the worthy to Valhalla."
+      },
+      {
+        "id": 5,
+        "spk": "valkyrie",
+        "t0": 19.446,
+        "t1": 21.56,
+        "text": "No tyrant escapes my spear."
+      }
+    ],
+    "2": [
+      {
+        "id": 6,
+        "spk": "narrator",
+        "t0": 23.76,
+        "t1": 28.728,
+        "text": "A black blizzard tore through the sleeping village, dragging terrified villagers toward a cursed fortress."
+      },
+      {
+        "id": 7,
+        "spk": "narrator",
+        "t0": 29.278,
+        "t1": 34.438,
+        "text": "One kid broke free into the dark courtyard, stumbling past a chained iron chest beneath a dead oak."
+      },
+      {
+        "id": 8,
+        "spk": "narrator",
+        "t0": 34.988,
+        "t1": 40.725,
+        "text": "Then Koschei descended, towering like a skeletal god, raising necrotic fire to erase the last witness."
+      }
+    ],
+    "3": [
+      {
+        "id": 9,
+        "spk": "narrator",
+        "t0": 41.275,
+        "t1": 46.315,
+        "text": "Suddenly, the Aurora split the sky, and a silver Valkyrie crashed down to shield the child."
+      },
+      {
+        "id": 10,
+        "spk": "narrator",
+        "t0": 46.865,
+        "t1": 51.377,
+        "text": "The kid bolted into the shadows, leaving the deathless king face to face with Odin's warrior."
+      }
+    ],
+    "4": [
+      {
+        "id": 11,
+        "spk": "narrator",
+        "t0": 52.727,
+        "t1": 57.839,
+        "text": "Valkyrie charged like living lightning, driving her silver spear straight through Koschei's hollow chest."
+      },
+      {
+        "id": 12,
+        "spk": "koschei",
+        "t0": 58.389,
+        "t1": 59.015,
+        "text": "Fool."
+      },
+      {
+        "id": 13,
+        "spk": "koschei",
+        "t0": 59.295,
+        "t1": 60.688,
+        "text": "My soul isn't here."
+      },
+      {
+        "id": 14,
+        "spk": "narrator",
+        "t0": 61.238,
+        "t1": 66.662,
+        "text": "Yet Koschei only laughed, because a king without a soul inside his body cannot be slain by steel."
+      },
+      {
+        "id": 15,
+        "spk": "narrator",
+        "t0": 68.012,
+        "t1": 73.341,
+        "text": "So Koschei shattered the courtyard, summoning twelve iron chains from his dungeon to drag the angel down."
+      },
+      {
+        "id": 16,
+        "spk": "narrator",
+        "t0": 73.891,
+        "t1": 78.931,
+        "text": "Valkyrie flared her Valhalla aura, calling down a storm of radiant spears that shattered every chain."
+      },
+      {
+        "id": 17,
+        "spk": "narrator",
+        "t0": 80.281,
+        "t1": 85.633,
+        "text": "But Koschei unleashed his necrotic beam, and Valkyrie's runic shield cracked under endless deathless power."
+      },
+      {
+        "id": 18,
+        "spk": "narrator",
+        "t0": 86.183,
+        "t1": 90.624,
+        "text": "Pinned and bleeding light, Valkyrie heard a shout as the kid kicked the cursed egg into the open."
+      },
+      {
+        "id": 19,
+        "spk": "valkyrie",
+        "t0": 91.174,
+        "t1": 92.567,
+        "text": "Your judgment is here!"
+      },
+      {
+        "id": 20,
+        "spk": "narrator",
+        "t0": 93.917,
+        "t1": 99.173,
+        "text": "Koschei screamed and fired everything, clashing dead green fire against the blinding judgment of Valhalla."
+      },
+      {
+        "id": 21,
+        "spk": "narrator",
+        "t0": 101.773,
+        "t1": 107.485,
+        "text": "Valkyrie's spear pierced the egg, snapping the hidden needle in two\u2014and the deathless king shattered into ash."
+      }
+    ],
+    "5": [
+      {
+        "id": 22,
+        "spk": "narrator",
+        "t0": 108.835,
+        "t1": 114.044,
+        "text": "As the blizzard faded and the villagers walked free, the wounded Valkyrie knelt beside the trembling child."
+      },
+      {
+        "id": 23,
+        "spk": "valkyrie",
+        "t0": 114.594,
+        "t1": 116.515,
+        "text": "Go home, little warrior."
+      },
+      {
+        "id": 24,
+        "spk": "valkyrie",
+        "t0": 116.795,
+        "t1": 119.532,
+        "text": "Never touch what falls from a deathless king."
+      },
+      {
+        "id": 25,
+        "spk": "kid",
+        "t0": 120.082,
+        "t1": 120.62,
+        "text": "...Okay."
+      }
+    ],
+    "6": [
+      {
+        "id": 26,
+        "spk": "narrator",
+        "t0": 122.42,
+        "t1": 126.116,
+        "text": "The next morning, the village was quiet again, and the snow looked clean."
+      },
+      {
+        "id": 27,
+        "spk": "koschei_whisper",
+        "t0": 131.316,
+        "t1": 132.961,
+        "text": "My soul needs a vessel."
+      }
+    ]
+  }
+}

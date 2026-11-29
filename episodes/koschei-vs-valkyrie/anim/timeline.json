@@ -1,0 +1,1554 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "duration": 137.161,
+  "sides": {
+    "left": "koschei",
+    "right": "valkyrie"
+  },
+  "domains": {
+    "buyan": {
+      "bg": [
+        "#07120e",
+        "#10281e"
+      ],
+      "motif": "spires",
+      "accent": "#38ff88"
+    },
+    "valhalla": {
+      "bg": [
+        "#071422",
+        "#12304a"
+      ],
+      "motif": "columns",
+      "accent": "#7cf4ff"
+    },
+    "castle": {
+      "bg": [
+        "#0a101a",
+        "#162438"
+      ],
+      "motif": "monoliths",
+      "accent": "#7cf4ff"
+    }
+  },
+  "actors": {
+    "koschei": {
+      "kind": "koschei",
+      "x": 310,
+      "y": 1240,
+      "scale": 1.32,
+      "flip": false,
+      "aura": {
+        "color": "#38ff88",
+        "intensity": 0.85
+      },
+      "rim": "#6bffa8",
+      "vis": [
+        [
+          0,
+          103.773
+        ]
+      ]
+    },
+    "valkyrie": {
+      "kind": "valkyrie",
+      "x": 770,
+      "y": 1240,
+      "scale": 1.24,
+      "flip": true,
+      "aura": {
+        "color": "#7cf4ff",
+        "intensity": 0.9
+      },
+      "rim": "#c4f8ff",
+      "vis": [
+        [
+          0,
+          3
+        ],
+        [
+          13.8,
+          23
+        ],
+        [
+          41.275,
+          122.42
+        ]
+      ]
+    },
+    "kid": {
+      "kind": "kid",
+      "x": 640,
+      "y": 1360,
+      "scale": 0.82,
+      "flip": true,
+      "vis": [
+        [
+          23,
+          49.065000000000005
+        ],
+        [
+          87.90610000000001,
+          90.10610000000001
+        ],
+        [
+          108.835,
+          137.161
+        ]
+      ]
+    }
+  },
+  "cues": [
+    {
+      "actor": "koschei",
+      "t0": 0,
+      "t1": 3,
+      "action": "strike"
+    },
+    {
+      "actor": "koschei",
+      "t0": 5,
+      "t1": 11.8,
+      "action": "talk"
+    },
+    {
+      "actor": "koschei",
+      "t0": 23,
+      "t1": 52.727,
+      "action": "special"
+    },
+    {
+      "actor": "koschei",
+      "t0": 52.727,
+      "t1": 55.227,
+      "action": "idle"
+    },
+    {
+      "actor": "koschei",
+      "t0": 55.227,
+      "t1": 58.389,
+      "action": "hurt"
+    },
+    {
+      "actor": "koschei",
+      "t0": 58.389,
+      "t1": 68.012,
+      "action": "talk"
+    },
+    {
+      "actor": "koschei",
+      "t0": 68.012,
+      "t1": 80.281,
+      "action": "special"
+    },
+    {
+      "actor": "koschei",
+      "t0": 80.281,
+      "t1": 93.917,
+      "action": "strike"
+    },
+    {
+      "actor": "koschei",
+      "t0": 93.917,
+      "t1": 100.573,
+      "action": "roar"
+    },
+    {
+      "actor": "koschei",
+      "t0": 100.573,
+      "t1": 103.773,
+      "action": "defeat"
+    },
+    {
+      "actor": "valkyrie",
+      "t0": 0,
+      "t1": 3,
+      "action": "attack"
+    },
+    {
+      "actor": "valkyrie",
+      "t0": 14,
+      "t1": 21.2,
+      "action": "talk"
+    },
+    {
+      "actor": "valkyrie",
+      "t0": 41.275,
+      "t1": 42.775,
+      "action": "land-hero"
+    },
+    {
+      "actor": "valkyrie",
+      "t0": 42.775,
+      "t1": 52.727,
+      "action": "block"
+    },
+    {
+      "actor": "valkyrie",
+      "t0": 52.727,
+      "t1": 69.512,
+      "action": "attack"
+    },
+    {
+      "actor": "valkyrie",
+      "t0": 69.512,
+      "t1": 73.891,
+      "action": "hurt"
+    },
+    {
+      "actor": "valkyrie",
+      "t0": 73.891,
+      "t1": 82.281,
+      "action": "power-up"
+    },
+    {
+      "actor": "valkyrie",
+      "t0": 82.281,
+      "t1": 83.781,
+      "action": "block"
+    },
+    {
+      "actor": "valkyrie",
+      "t0": 83.781,
+      "t1": 91.174,
+      "action": "kneel"
+    },
+    {
+      "actor": "valkyrie",
+      "t0": 91.174,
+      "t1": 96.917,
+      "action": "power-up"
+    },
+    {
+      "actor": "valkyrie",
+      "t0": 96.917,
+      "t1": 108.835,
+      "action": "attack"
+    },
+    {
+      "actor": "valkyrie",
+      "t0": 108.835,
+      "t1": 114.594,
+      "action": "kneel"
+    },
+    {
+      "actor": "valkyrie",
+      "t0": 114.594,
+      "t1": 122.42,
+      "action": "talk"
+    },
+    {
+      "actor": "kid",
+      "t0": 23,
+      "t1": 29,
+      "action": "run"
+    },
+    {
+      "actor": "kid",
+      "t0": 29,
+      "t1": 46.865,
+      "action": "cower"
+    },
+    {
+      "actor": "kid",
+      "t0": 46.865,
+      "t1": 49.065000000000005,
+      "action": "run"
+    },
+    {
+      "actor": "kid",
+      "t0": 87.90610000000001,
+      "t1": 90.10610000000001,
+      "action": "peek"
+    },
+    {
+      "actor": "kid",
+      "t0": 108.835,
+      "t1": 120.082,
+      "action": "look-up"
+    },
+    {
+      "actor": "kid",
+      "t0": 120.082,
+      "t1": 122.42,
+      "action": "talk"
+    },
+    {
+      "actor": "kid",
+      "t0": 122.42,
+      "t1": 137.161,
+      "action": "walk"
+    }
+  ],
+  "shots": [
+    {
+      "t": 0,
+      "type": "ecu",
+      "scene": "domain-castle",
+      "actor": "valkyrie",
+      "push": 1.18,
+      "pan": [
+        -20,
+        0
+      ]
+    },
+    {
+      "t": 1,
+      "type": "wide",
+      "push": 1.2,
+      "pan": [
+        0,
+        -16
+      ]
+    },
+    {
+      "t": 2,
+      "type": "cu",
+      "actor": "koschei",
+      "push": 1,
+      "pan": [
+        12,
+        0
+      ]
+    },
+    {
+      "t": 5,
+      "type": "low",
+      "scene": "domain-buyan",
+      "actor": "koschei",
+      "push": 1.12,
+      "pan": [
+        0,
+        -24
+      ]
+    },
+    {
+      "t": 7.267,
+      "type": "cu",
+      "actor": "koschei",
+      "push": 1.1,
+      "pan": [
+        12,
+        -8
+      ]
+    },
+    {
+      "t": 9.533,
+      "type": "ecu",
+      "actor": "koschei",
+      "push": 1.16,
+      "pan": [
+        0,
+        -10
+      ]
+    },
+    {
+      "t": 14,
+      "type": "low",
+      "scene": "domain-valhalla",
+      "actor": "valkyrie",
+      "push": 1.12,
+      "pan": [
+        0,
+        -24
+      ]
+    },
+    {
+      "t": 16.4,
+      "type": "cu",
+      "actor": "valkyrie",
+      "push": 1.1,
+      "pan": [
+        -12,
+        -8
+      ]
+    },
+    {
+      "t": 18.8,
+      "type": "ecu",
+      "actor": "valkyrie",
+      "push": 1.16,
+      "pan": [
+        0,
+        -10
+      ]
+    },
+    {
+      "t": 23,
+      "type": "wide",
+      "scene": "domain-castle",
+      "push": 1.08,
+      "pan": [
+        -30,
+        10
+      ]
+    },
+    {
+      "t": 25.284,
+      "type": "low",
+      "actor": "koschei",
+      "push": 1.14,
+      "pan": [
+        0,
+        -24
+      ],
+      "dutch": -6
+    },
+    {
+      "t": 27.569,
+      "type": "wide",
+      "push": 1,
+      "pan": [
+        26,
+        -10
+      ]
+    },
+    {
+      "t": 29.853,
+      "type": "follow",
+      "actor": "kid",
+      "push": 1.1,
+      "pan": [
+        40,
+        0
+      ]
+    },
+    {
+      "t": 32.138,
+      "type": "cu",
+      "actor": "kid",
+      "push": 1.12,
+      "pan": [
+        0,
+        -12
+      ]
+    },
+    {
+      "t": 34.422,
+      "type": "insert",
+      "actor": "kid",
+      "push": 1.18,
+      "pan": [
+        12,
+        8
+      ]
+    },
+    {
+      "t": 36.706,
+      "type": "low",
+      "actor": "koschei",
+      "push": 1.16,
+      "pan": [
+        0,
+        -32
+      ],
+      "tr": {
+        "type": "whip",
+        "dir": "L"
+      }
+    },
+    {
+      "t": 38.991,
+      "type": "ecu",
+      "actor": "koschei",
+      "push": 1.2,
+      "pan": [
+        0,
+        -10
+      ]
+    },
+    {
+      "t": 41.275,
+      "type": "wide",
+      "push": 1,
+      "pan": [
+        0,
+        -24
+      ]
+    },
+    {
+      "t": 43.565,
+      "type": "low",
+      "actor": "valkyrie",
+      "push": 1.14,
+      "pan": [
+        0,
+        -28
+      ]
+    },
+    {
+      "t": 45.856,
+      "type": "cu",
+      "actor": "valkyrie",
+      "push": 1.12,
+      "pan": [
+        -20,
+        0
+      ],
+      "tr": {
+        "type": "whip",
+        "dir": "R"
+      }
+    },
+    {
+      "t": 48.146,
+      "type": "follow",
+      "actor": "kid",
+      "push": 1.1,
+      "pan": [
+        50,
+        0
+      ]
+    },
+    {
+      "t": 50.437,
+      "type": "wide",
+      "push": 1.08,
+      "pan": [
+        0,
+        -12
+      ]
+    },
+    {
+      "t": 52.727,
+      "type": "ecu",
+      "actor": "valkyrie",
+      "push": 1.18,
+      "pan": [
+        0,
+        -8
+      ]
+    },
+    {
+      "t": 54.255,
+      "type": "follow",
+      "actor": "valkyrie",
+      "push": 1.14,
+      "pan": [
+        -60,
+        0
+      ]
+    },
+    {
+      "t": 55.784,
+      "type": "versus",
+      "push": 1.12,
+      "pan": [
+        -30,
+        0
+      ],
+      "tr": {
+        "type": "whip",
+        "dir": "L"
+      },
+      "a": "koschei",
+      "b": "valkyrie"
+    },
+    {
+      "t": 57.313,
+      "type": "cu",
+      "actor": "koschei",
+      "push": 1,
+      "pan": [
+        -18,
+        8
+      ]
+    },
+    {
+      "t": 58.841,
+      "type": "wide",
+      "push": 1.08,
+      "pan": [
+        16,
+        -10
+      ]
+    },
+    {
+      "t": 60.37,
+      "type": "ecu",
+      "actor": "koschei",
+      "push": 1.2,
+      "pan": [
+        0,
+        -10
+      ]
+    },
+    {
+      "t": 61.898,
+      "type": "low",
+      "actor": "koschei",
+      "push": 1.14,
+      "pan": [
+        0,
+        -24
+      ]
+    },
+    {
+      "t": 63.426,
+      "type": "cu",
+      "actor": "koschei",
+      "push": 1.1,
+      "pan": [
+        10,
+        -8
+      ]
+    },
+    {
+      "t": 64.955,
+      "type": "versus",
+      "push": 1.1,
+      "pan": [
+        24,
+        0
+      ],
+      "tr": {
+        "type": "whip",
+        "dir": "R"
+      },
+      "a": "koschei",
+      "b": "valkyrie"
+    },
+    {
+      "t": 66.484,
+      "type": "cu",
+      "actor": "valkyrie",
+      "push": 1.02,
+      "pan": [
+        20,
+        6
+      ]
+    },
+    {
+      "t": 68.012,
+      "type": "low",
+      "actor": "koschei",
+      "push": 1.15,
+      "pan": [
+        0,
+        -24
+      ],
+      "dutch": -8
+    },
+    {
+      "t": 69.239,
+      "type": "wide",
+      "push": 1.1,
+      "pan": [
+        0,
+        -18
+      ]
+    },
+    {
+      "t": 70.466,
+      "type": "cu",
+      "actor": "valkyrie",
+      "push": 1.14,
+      "pan": [
+        -16,
+        10
+      ],
+      "tr": {
+        "type": "whip",
+        "dir": "R"
+      }
+    },
+    {
+      "t": 71.693,
+      "type": "versus",
+      "push": 1.08,
+      "pan": [
+        18,
+        -8
+      ],
+      "a": "koschei",
+      "b": "valkyrie"
+    },
+    {
+      "t": 72.92,
+      "type": "ecu",
+      "actor": "valkyrie",
+      "push": 1.2,
+      "pan": [
+        0,
+        -14
+      ]
+    },
+    {
+      "t": 74.147,
+      "type": "wide",
+      "push": 1,
+      "pan": [
+        0,
+        26
+      ]
+    },
+    {
+      "t": 75.373,
+      "type": "versus",
+      "push": 1.12,
+      "pan": [
+        -32,
+        0
+      ],
+      "tr": {
+        "type": "whip",
+        "dir": "L"
+      },
+      "a": "koschei",
+      "b": "valkyrie"
+    },
+    {
+      "t": 76.6,
+      "type": "cu",
+      "actor": "koschei",
+      "push": 1,
+      "pan": [
+        -16,
+        8
+      ]
+    },
+    {
+      "t": 77.827,
+      "type": "wide",
+      "push": 1.1,
+      "pan": [
+        12,
+        -12
+      ]
+    },
+    {
+      "t": 79.054,
+      "type": "cu",
+      "actor": "valkyrie",
+      "push": 1.1,
+      "pan": [
+        -10,
+        -8
+      ]
+    },
+    {
+      "t": 80.281,
+      "type": "low",
+      "actor": "koschei",
+      "push": 1.16,
+      "pan": [
+        0,
+        -28
+      ]
+    },
+    {
+      "t": 81.37,
+      "type": "ecu",
+      "actor": "koschei",
+      "push": 1.22,
+      "pan": [
+        0,
+        -8
+      ]
+    },
+    {
+      "t": 82.46,
+      "type": "versus",
+      "push": 1.14,
+      "pan": [
+        36,
+        0
+      ],
+      "tr": {
+        "type": "whip",
+        "dir": "R"
+      },
+      "a": "koschei",
+      "b": "valkyrie"
+    },
+    {
+      "t": 83.549,
+      "type": "cu",
+      "actor": "valkyrie",
+      "push": 1.16,
+      "pan": [
+        16,
+        6
+      ]
+    },
+    {
+      "t": 84.638,
+      "type": "ecu",
+      "actor": "valkyrie",
+      "push": 1.22,
+      "pan": [
+        0,
+        8
+      ]
+    },
+    {
+      "t": 85.728,
+      "type": "wide",
+      "push": 1,
+      "pan": [
+        28,
+        -10
+      ]
+    },
+    {
+      "t": 86.817,
+      "type": "cu",
+      "actor": "valkyrie",
+      "push": 1.08,
+      "pan": [
+        0,
+        16
+      ]
+    },
+    {
+      "t": 87.906,
+      "type": "insert",
+      "actor": "kid",
+      "push": 1.16,
+      "pan": [
+        20,
+        0
+      ]
+    },
+    {
+      "t": 88.995,
+      "type": "cu",
+      "actor": "koschei",
+      "push": 1.14,
+      "pan": [
+        12,
+        -8
+      ]
+    },
+    {
+      "t": 90.085,
+      "type": "wide",
+      "push": 1.08,
+      "pan": [
+        -14,
+        -8
+      ]
+    },
+    {
+      "t": 91.174,
+      "type": "low",
+      "actor": "valkyrie",
+      "push": 1.16,
+      "pan": [
+        0,
+        -26
+      ]
+    },
+    {
+      "t": 92.94,
+      "type": "ecu",
+      "actor": "koschei",
+      "push": 1.2,
+      "pan": [
+        0,
+        -10
+      ]
+    },
+    {
+      "t": 94.706,
+      "type": "versus",
+      "push": 1.12,
+      "pan": [
+        0,
+        -14
+      ],
+      "a": "koschei",
+      "b": "valkyrie"
+    },
+    {
+      "t": 96.472,
+      "type": "wide",
+      "push": 1.1,
+      "pan": [
+        0,
+        -18
+      ],
+      "dutch": 5
+    },
+    {
+      "t": 98.238,
+      "type": "follow",
+      "actor": "valkyrie",
+      "push": 1.18,
+      "pan": [
+        -56,
+        0
+      ],
+      "tr": {
+        "type": "whip",
+        "dir": "L"
+      }
+    },
+    {
+      "t": 100.005,
+      "type": "ecu",
+      "actor": "valkyrie",
+      "push": 1.24,
+      "pan": [
+        -12,
+        0
+      ],
+      "slow": 0.3
+    },
+    {
+      "t": 101.771,
+      "type": "wide",
+      "push": 1.28,
+      "pan": [
+        0,
+        -16
+      ],
+      "crash": true
+    },
+    {
+      "t": 103.537,
+      "type": "cu",
+      "actor": "koschei",
+      "push": 1,
+      "pan": [
+        -12,
+        18
+      ]
+    },
+    {
+      "t": 105.303,
+      "type": "wide",
+      "push": 1,
+      "pan": [
+        0,
+        -10
+      ]
+    },
+    {
+      "t": 107.069,
+      "type": "cu",
+      "actor": "valkyrie",
+      "push": 1.08,
+      "pan": [
+        0,
+        12
+      ]
+    },
+    {
+      "t": 108.835,
+      "type": "wide",
+      "push": 1.06,
+      "pan": [
+        20,
+        -12
+      ]
+    },
+    {
+      "t": 111.099,
+      "type": "cu",
+      "actor": "valkyrie",
+      "push": 1.08,
+      "pan": [
+        0,
+        10
+      ]
+    },
+    {
+      "t": 113.363,
+      "type": "cu",
+      "actor": "valkyrie",
+      "push": 1.1,
+      "pan": [
+        -8,
+        0
+      ]
+    },
+    {
+      "t": 115.627,
+      "type": "cu",
+      "actor": "valkyrie",
+      "push": 1.08,
+      "pan": [
+        8,
+        0
+      ]
+    },
+    {
+      "t": 117.892,
+      "type": "cu",
+      "actor": "kid",
+      "push": 1.1,
+      "pan": [
+        0,
+        -6
+      ]
+    },
+    {
+      "t": 120.156,
+      "type": "wide",
+      "push": 1,
+      "pan": [
+        0,
+        -10
+      ]
+    },
+    {
+      "t": 122.42,
+      "type": "wide",
+      "scene": "domain-castle",
+      "push": 1.06,
+      "pan": [
+        22,
+        -6
+      ]
+    },
+    {
+      "t": 124.877,
+      "type": "cu",
+      "actor": "kid",
+      "push": 1.08,
+      "pan": [
+        12,
+        0
+      ]
+    },
+    {
+      "t": 127.334,
+      "type": "ecu",
+      "actor": "kid",
+      "push": 1.14,
+      "pan": [
+        0,
+        14
+      ]
+    },
+    {
+      "t": 129.791,
+      "type": "wide",
+      "actor": "kid",
+      "push": 1.12,
+      "pan": [
+        -10,
+        10
+      ]
+    },
+    {
+      "t": 132.247,
+      "type": "cu",
+      "actor": "kid",
+      "push": 1.16,
+      "pan": [
+        0,
+        -8
+      ]
+    },
+    {
+      "t": 134.704,
+      "type": "ecu",
+      "actor": "kid",
+      "push": 1.2,
+      "pan": [
+        0,
+        -6
+      ]
+    }
+  ],
+  "fx": [
+    {
+      "type": "pillar",
+      "t0": 5,
+      "x": 860,
+      "y": 1120,
+      "w": 150,
+      "color": "#38ff88",
+      "dur": 0.75
+    },
+    {
+      "type": "pillar",
+      "t0": 14,
+      "x": 220,
+      "y": 1120,
+      "w": 150,
+      "color": "#7cf4ff",
+      "dur": 0.75
+    },
+    {
+      "type": "slash",
+      "t0": 0.35,
+      "dur": 0.55,
+      "x": 540,
+      "y": 920,
+      "ang": -28,
+      "color": "#e8fbff"
+    },
+    {
+      "type": "slash",
+      "t0": 0.55,
+      "dur": 0.55,
+      "x": 540,
+      "y": 940,
+      "ang": 28,
+      "color": "#38ff88"
+    },
+    {
+      "type": "impact",
+      "t0": 1,
+      "dur": 0.45,
+      "x": 540,
+      "y": 920,
+      "color": "#ffffff"
+    },
+    {
+      "type": "rise",
+      "t0": 24.2,
+      "dur": 4,
+      "kind": "spire",
+      "color": "#1b3828"
+    },
+    {
+      "type": "pillar",
+      "t0": 41.275,
+      "dur": 0.75,
+      "x": 760,
+      "color": "#7cf4ff"
+    },
+    {
+      "type": "impact",
+      "t0": 43.074999999999996,
+      "dur": 0.4,
+      "x": 660,
+      "y": 980,
+      "color": "#7cf4ff"
+    },
+    {
+      "type": "slash",
+      "t0": 54.927,
+      "dur": 0.45,
+      "x": 420,
+      "y": 940,
+      "ang": -18,
+      "color": "#e8fbff"
+    },
+    {
+      "type": "impact",
+      "t0": 55.227,
+      "dur": 0.4,
+      "x": 360,
+      "y": 940,
+      "color": "#e8fbff"
+    },
+    {
+      "type": "glint",
+      "t0": 58.389,
+      "dur": 0.5,
+      "actor": "koschei",
+      "marker": "eye",
+      "color": "#38ff88"
+    },
+    {
+      "type": "rise",
+      "t0": 68.812,
+      "dur": 5.5,
+      "kind": "monolith",
+      "color": "#24342e"
+    },
+    {
+      "type": "pillar",
+      "t0": 74.29100000000001,
+      "dur": 0.7,
+      "x": 760,
+      "color": "#7cf4ff"
+    },
+    {
+      "type": "orbs",
+      "t0": 75.09100000000001,
+      "dur": 2.2,
+      "from": "valkyrie",
+      "to": "koschei",
+      "count": 9,
+      "color": "#9ef2ff"
+    },
+    {
+      "type": "beam",
+      "t0": 81.881,
+      "dur": 2.4,
+      "from": "koschei",
+      "to": "valkyrie",
+      "color": "#38ff88"
+    },
+    {
+      "type": "impact",
+      "t0": 83.68100000000001,
+      "dur": 0.5,
+      "x": 740,
+      "y": 940,
+      "color": "#38ff88"
+    },
+    {
+      "type": "beam-clash",
+      "t0": 94.31700000000001,
+      "dur": 3.4,
+      "left": "koschei",
+      "right": "valkyrie",
+      "colL": "#38ff88",
+      "colR": "#7cf4ff",
+      "win": "R"
+    },
+    {
+      "type": "impact",
+      "t0": 100.573,
+      "dur": 0.7,
+      "x": 540,
+      "y": 920,
+      "color": "#ffffff"
+    },
+    {
+      "type": "glint",
+      "t0": 130.116,
+      "dur": 2.2,
+      "actor": "kid",
+      "marker": "eye",
+      "color": "#38ff88"
+    }
+  ],
+  "text": [
+    {
+      "t0": 1.8,
+      "t1": 2.95,
+      "text": "WHO SURVIVES?",
+      "x": 540,
+      "y": 400,
+      "size": 120,
+      "color": "#f2f0ea",
+      "anim": "slam",
+      "shadow": "#144d2a",
+      "shadowDx": 8,
+      "shadowDy": 10
+    },
+    {
+      "t0": 5.2,
+      "t1": 11.82,
+      "text": "KOSCHEI",
+      "x": 540,
+      "y": 300,
+      "size": 118,
+      "color": "#f2f0ea",
+      "anim": "slam",
+      "shadow": "#144d2a",
+      "bg": {
+        "fill": "#0a0614",
+        "stroke": "#38ff88",
+        "sw": 6
+      }
+    },
+    {
+      "t0": 5.6,
+      "t1": 11.82,
+      "text": "SLAVIC DEATHLESS SORCERER",
+      "x": 540,
+      "y": 425,
+      "size": 40,
+      "color": "#38ff88",
+      "anim": "pop"
+    },
+    {
+      "t0": 14.2,
+      "t1": 21.22,
+      "text": "VALKYRIE",
+      "x": 540,
+      "y": 300,
+      "size": 118,
+      "color": "#f2f0ea",
+      "anim": "slam",
+      "shadow": "#1b4f72",
+      "bg": {
+        "fill": "#0a0614",
+        "stroke": "#7cf4ff",
+        "sw": 6
+      }
+    },
+    {
+      "t0": 14.6,
+      "t1": 21.22,
+      "text": "NORSE WARRIOR OF VALHALLA",
+      "x": 540,
+      "y": 425,
+      "size": 40,
+      "color": "#7cf4ff",
+      "anim": "pop"
+    },
+    {
+      "t0": 21.32,
+      "t1": 23.1,
+      "text": "VS",
+      "x": 540,
+      "y": 780,
+      "size": 380,
+      "color": "#f2f0ea",
+      "anim": "slam",
+      "shadow": "#c4121f",
+      "shadowDx": 16,
+      "shadowDy": 18,
+      "spacing": 6
+    },
+    {
+      "t0": 21.62,
+      "t1": 23.1,
+      "text": "WHO WINS?  COMMENT",
+      "x": 540,
+      "y": 1000,
+      "size": 70,
+      "color": "#7cf4ff",
+      "anim": "blink",
+      "shadow": "#000"
+    },
+    {
+      "text": "DID THE KID REALLY ESCAPE?",
+      "t0": 133.26100000000002,
+      "t1": 137.061,
+      "x": 540,
+      "y": 1580,
+      "size": 68,
+      "color": "#38ff88",
+      "anim": "pop"
+    }
+  ],
+  "glitch": [
+    [
+      2.45,
+      3
+    ]
+  ],
+  "flash": [
+    {
+      "t0": 2.62,
+      "dur": 0.14,
+      "amp": 0.85
+    },
+    {
+      "t0": 5,
+      "dur": 0.2,
+      "amp": 0.9,
+      "color": "#ffffff"
+    },
+    {
+      "t0": 14,
+      "dur": 0.2,
+      "amp": 0.9,
+      "color": "#ffffff"
+    },
+    {
+      "t0": 21.32,
+      "dur": 0.2,
+      "amp": 0.9
+    },
+    {
+      "t0": 100.573,
+      "dur": 0.16,
+      "amp": 1,
+      "color": "#ffffff"
+    }
+  ],
+  "shake": [
+    {
+      "t0": 1.8,
+      "dur": 0.4,
+      "amp": 14
+    },
+    {
+      "t0": 4.3,
+      "dur": 0.4,
+      "amp": 18
+    },
+    {
+      "t0": 13.3,
+      "dur": 0.4,
+      "amp": 18
+    },
+    {
+      "t0": 5,
+      "dur": 0.5,
+      "amp": 18
+    },
+    {
+      "t0": 14,
+      "dur": 0.5,
+      "amp": 18
+    },
+    {
+      "t0": 21.32,
+      "dur": 0.5,
+      "amp": 26
+    },
+    {
+      "t0": 41.275,
+      "dur": 0.5,
+      "amp": 18
+    },
+    {
+      "t0": 55.227,
+      "dur": 0.4,
+      "amp": 16
+    },
+    {
+      "t0": 76.09100000000001,
+      "dur": 0.5,
+      "amp": 18
+    },
+    {
+      "t0": 83.68100000000001,
+      "dur": 0.6,
+      "amp": 22
+    },
+    {
+      "t0": 100.573,
+      "dur": 0.9,
+      "amp": 28
+    }
+  ],
+  "cinema": [
+    [
+      0,
+      2.95
+    ],
+    [
+      5,
+      11.850000000000001
+    ],
+    [
+      14,
+      21.25
+    ],
+    [
+      52.727,
+      108.835
+    ]
+  ],
+  "embers": [
+    [
+      0,
+      2.95,
+      "#38ff88"
+    ],
+    [
+      5,
+      11.8,
+      "#38ff88"
+    ],
+    [
+      14,
+      21.2,
+      "#7cf4ff"
+    ],
+    [
+      23,
+      108.835,
+      "#7cf4ff"
+    ]
+  ],
+  "splits": [
+    {
+      "t0": 3,
+      "shatter": 999,
+      "end": 5.02,
+      "left": {
+        "kind": "koschei",
+        "N": 16,
+        "label": "KOSCHEI",
+        "subLabel": "THE DEATHLESS",
+        "fx": 0,
+        "fy": 260,
+        "fscale": 0.48,
+        "idle": "idle",
+        "lockT": 4.3
+      },
+      "right": {
+        "kind": "valkyrie",
+        "N": 20,
+        "label": "VALKYRIE",
+        "subLabel": "CHOOSER OF THE SLAIN",
+        "fx": 0,
+        "fy": 260,
+        "fscale": 0.48,
+        "idle": "idle",
+        "spin": 9
+      },
+      "dive": {
+        "t0": 4.35,
+        "t1": 5,
+        "side": "L"
+      }
+    },
+    {
+      "t0": 11.82,
+      "shatter": 999,
+      "end": 14.02,
+      "left": {
+        "kind": "koschei",
+        "N": 16,
+        "label": "KOSCHEI",
+        "subLabel": "THE DEATHLESS",
+        "fx": 0,
+        "fy": 260,
+        "fscale": 0.48,
+        "idle": "idle",
+        "locked": true
+      },
+      "right": {
+        "kind": "valkyrie",
+        "N": 20,
+        "label": "VALKYRIE",
+        "subLabel": "CHOOSER OF THE SLAIN",
+        "fx": 0,
+        "fy": 260,
+        "fscale": 0.48,
+        "idle": "idle",
+        "lockT": 13.3
+      },
+      "emerge": {
+        "t0": 11.82,
+        "t1": 12.17,
+        "side": "L"
+      },
+      "dive": {
+        "t0": 13.4,
+        "t1": 14,
+        "side": "R"
+      }
+    },
+    {
+      "t0": 21.259999999999998,
+      "shatter": 23,
+      "end": 23.9,
+      "left": {
+        "kind": "koschei",
+        "N": 16,
+        "label": "KOSCHEI",
+        "subLabel": "THE DEATHLESS",
+        "fx": 0,
+        "fy": 260,
+        "fscale": 0.48,
+        "idle": "idle",
+        "locked": true
+      },
+      "right": {
+        "kind": "valkyrie",
+        "N": 20,
+        "label": "VALKYRIE",
+        "subLabel": "CHOOSER OF THE SLAIN",
+        "fx": 0,
+        "fy": 260,
+        "fscale": 0.48,
+        "idle": "idle",
+        "locked": true
+      },
+      "emerge": {
+        "t0": 21.259999999999998,
+        "t1": 21.62,
+        "side": "R"
+      }
+    }
+  ]
+}

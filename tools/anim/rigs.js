@@ -4376,7 +4376,148 @@
   };
   SOLDIER.fade = SOLDIER.idle;
 
-  const ACTIONS = { grim: GRIM, vry: VRY, kid: KID, fisherman: FISHERMAN, cerberus: CERB, bec: BEC, apep: APEP, thor: THOR, typhon: TYPHON, cthulhu: CTHULHU, scp682: SCP682, pegasus: PEGASUS, zeus: ZEUS, scp096: SCP096, medusa: MEDUSA, soldier: SOLDIER };
-  const RIGS = { grim: buildGrim, vry: buildVry, kid: buildKid, fisherman: buildFisherman, cerberus: buildCerberus, bec: buildBec, apep: buildApep, thor: buildThor, typhon: buildTyphon, cthulhu: buildCthulhu, scp682: buildScp682, pegasus: buildPegasus, zeus: buildZeus, scp096: buildScp096, medusa: buildMedusa, soldier: buildSoldier };
+  // ---- KOSCHEI THE DEATHLESS (Slavic skeletal sorcerer king, jagged bone crown, tattered cloak, necrotic green aura, bone cleaver) ----
+  const T = (el, x, y, r) => el.setAttribute('transform', `translate(${x} ${y}) rotate(${r || 0})`);
+  function buildKoschei() {
+    const root = $('g'), body = $('g', {}, root);
+    const cloak = $('path', { d: 'M-52,-130 Q-108,20 -86,188 L86,188 Q108,20 52,-130 Z', fill: '#12181c' }, body);
+    const legL = $('g', { transform: 'translate(-20 0)' }, body);
+    $('polygon', { points: '-9,0 9,0 6,110 -8,110', fill: '#222c2a' }, legL);
+    const shinL = $('g', { transform: 'translate(0 105)' }, legL);
+    $('polygon', { points: '-7,0 7,0 10,96 -10,96', fill: '#192220' }, shinL);
+    const legR = $('g', { transform: 'translate(20 0)' }, body);
+    $('polygon', { points: '-9,0 9,0 8,110 -6,110', fill: '#222c2a' }, legR);
+    const shinR = $('g', { transform: 'translate(0 105)' }, legR);
+    $('polygon', { points: '-7,0 7,0 10,96 -10,96', fill: '#192220' }, shinR);
+    const torso = $('g', {}, body);
+    $('polygon', { points: '-46,-132 46,-132 30,8 -30,8', fill: '#1b2422' }, torso);
+    for (const ry of [-108, -86, -64, -42]) $('path', { d: `M-32,${ry} Q0,${ry + 12} 32,${ry}`, stroke: '#8ea89a', 'stroke-width': 6, fill: 'none', 'stroke-linecap': 'round' }, torso);
+    $('ellipse', { cx: 0, cy: -74, rx: 14, ry: 22, fill: '#2aff7a', opacity: 0.35 }, torso);
+    const armL = $('g', { transform: 'translate(-44 -122)' }, torso);
+    $('polygon', { points: '-10,0 10,0 6,86 -8,86', fill: '#263430' }, armL);
+    const foreL = $('g', { transform: 'translate(0 82)' }, armL);
+    $('polygon', { points: '-8,0 8,0 4,84 -6,84', fill: '#94afa0' }, foreL);
+    const armR = $('g', { transform: 'translate(44 -122)' }, torso);
+    $('polygon', { points: '-10,0 10,0 8,86 -6,86', fill: '#263430' }, armR);
+    const foreR = $('g', { transform: 'translate(0 82)' }, armR);
+    $('polygon', { points: '-8,0 8,0 6,84 -4,84', fill: '#94afa0' }, foreR);
+    const weapon = $('g', { transform: 'translate(6 78)' }, foreR);
+    $('polygon', { points: '-6,-210 6,-210 10,60 -10,60', fill: '#3a4a44' }, weapon);
+    $('polygon', { points: '4,-210 44,-148 24,-96 6,-110', fill: '#9ef5b8', opacity: 0.9 }, weapon);
+    const hand = $('circle', { cx: 14, cy: -140, r: 2, fill: 'none' }, weapon);
+    const head = $('g', { transform: 'translate(0 -142)' }, torso);
+    $('ellipse', { cx: 0, cy: -34, rx: 32, ry: 40, fill: '#cfd8ce' }, head);
+    $('polygon', { points: '-36,-62 -40,-108 -20,-80 0,-118 20,-80 40,-108 36,-62', fill: '#485952' }, head);
+    $('polygon', { points: '-18,-10 18,-10 14,14 -14,14', fill: '#b0bdb2' }, head);
+    const jaw = $('g', { transform: 'translate(0 2)' }, head);
+    $('polygon', { points: '-15,-6 15,-6 12,14 -12,14', fill: '#121a16' }, jaw);
+    const eyeL = $('circle', { cx: -12, cy: -38, r: 6.5, fill: '#38ff88' }, head);
+    const eyeR = $('circle', { cx: 12, cy: -38, r: 6.5, fill: '#38ff88' }, head);
+    const eye = $('circle', { cx: 12, cy: -38, r: 2, fill: 'none' }, head);
+    const mouth = $('circle', { cx: 0, cy: 2, r: 2, fill: 'none' }, jaw);
+    return {
+      root, fills: [], markers: { eye, mouth, hand }, N: { bodyY: 0, bodyRot: 0, head: 0, mouth: 0.1, aL: [16, -24], aR: [-22, -38], lL: [-6, 8], lR: [8, -6], eyeGlow: 1 },
+      apply(p) {
+        T(body, 0, p.bodyY || 0, p.bodyRot || 0);
+        T(head, 0, -142, p.head || 0);
+        T(jaw, 0, 2 + (p.mouth || 0) * 14, 0);
+        const aL = p.aL || [16, -24], aR = p.aR || [-22, -38], lL = p.lL || [-8, 12], lR = p.lR || [10, -8];
+        T(armL, -44, -122, aL[0]); T(foreL, 0, 82, aL[1]);
+        T(armR, 44, -122, aR[0]); T(foreR, 0, 82, aR[1]);
+        T(legL, -20, 0, lL[0]); T(shinL, 0, 105, lL[1]);
+        T(legR, 20, 0, lR[0]); T(shinR, 0, 105, lR[1]);
+        const eg = p.eyeGlow === undefined ? 1 : p.eyeGlow;
+        eyeL.setAttribute('r', 5.5 + 3.5 * eg); eyeR.setAttribute('r', 5.5 + 3.5 * eg);
+      },
+    };
+  }
+  const KOSCHEI = {
+    idle: (c) => ({ bodyY: Math.sin(c.lt * 2.6) * 5, bodyRot: Math.sin(c.lt * 1.4) * 2, head: Math.sin(c.lt * 2.1) * 3, mouth: 0.12 + 0.08 * Math.sin(c.lt * 3), aL: [18 + Math.sin(c.lt * 2) * 6, -28], aR: [-24 - Math.sin(c.lt * 2) * 6, -42], lL: [-6, 8], lR: [8, -6], eyeGlow: 1 }),
+    talk: (c) => ({ bodyY: Math.sin(c.lt * 3) * 4, bodyRot: 3, head: Math.sin(c.lt * 5) * 4, mouth: 0.2 + 0.75 * (c.amp || Math.abs(Math.sin(c.lt * 11))), aL: [24, -46], aR: [-34, -54], lL: [-6, 8], lR: [8, -6], eyeGlow: 1.3 }),
+    strike: (c) => { const s = Math.sin(clamp(c.u) * Math.PI); return { bodyY: -12 * s, bodyRot: 18 * s, head: -8 * s, mouth: 0.85 * s, aL: [40 * s, -40], aR: [-115 * s, -20], lL: [-20 * s, 22 * s], lR: [24 * s, -12 * s], eyeGlow: 1.6 }; },
+    special: (c) => ({ bodyY: -18 + Math.sin(c.lt * 6) * 6, bodyRot: -6, head: -12, mouth: 0.75 + 0.2 * Math.sin(c.lt * 14), aL: [-96, -24], aR: [-112, -18], lL: [-10, 14], lR: [12, -10], eyeGlow: 2.0 }),
+    roar: (c) => ({ bodyY: -10, bodyRot: -10, head: -18, mouth: 1.0, aL: [-78, -32], aR: [-88, -28], lL: [-14, 16], lR: [14, -14], eyeGlow: 2.0 }),
+    hurt: (c) => ({ bodyY: 16, bodyRot: -18, head: 14, mouth: 0.9, aL: [44, 16], aR: [28, 22], lL: [-22, 32], lR: [18, 20], eyeGlow: 0.6 }),
+    defeat: (c) => { const k = clamp(c.u); return { bodyY: 80 * k, bodyRot: -42 * k, head: 28 * k, mouth: 1.0, aL: [60 * k, 40 * k], aR: [70 * k, 30 * k], lL: [-30 * k, 50 * k], lR: [20 * k, 40 * k], eyeGlow: Math.max(0, 1 - k * 1.4) }; },
+  };
+  KOSCHEI.rise = KOSCHEI.special; KOSCHEI.appear = KOSCHEI.idle; KOSCHEI.recoil = KOSCHEI.hurt;
+
+  // ---- VALKYRIE (Norse Chooser of the Slain, silver-ice wings, winged helm, Runic shield, Spear of Valhalla) ----
+  function buildValkyrie() {
+    const root = $('g'), body = $('g', {}, root);
+    const wingL = $('g', { transform: 'translate(-22 -118)' }, body);
+    $('polygon', { points: '0,0 -170,-92 -192,16 -110,64 -16,24', fill: '#d6f4ff', opacity: 0.92 }, wingL);
+    $('polygon', { points: '-20,12 -140,-44 -154,28 -86,58', fill: '#7ce4ff', opacity: 0.65 }, wingL);
+    const wingR = $('g', { transform: 'translate(22 -118)' }, body);
+    $('polygon', { points: '0,0 170,-92 192,16 110,64 16,24', fill: '#d6f4ff', opacity: 0.92 }, wingR);
+    $('polygon', { points: '20,12 140,-44 154,28 86,58', fill: '#7ce4ff', opacity: 0.65 }, wingR);
+    const legL = $('g', { transform: 'translate(-18 16)' }, body);
+    $('polygon', { points: '-10,0 10,0 8,96 -10,96', fill: '#2b3d4f' }, legL);
+    const shinL = $('g', { transform: 'translate(0 92)' }, legL);
+    $('polygon', { points: '-8,0 8,0 11,92 -11,92', fill: '#9ebad0' }, shinL);
+    const legR = $('g', { transform: 'translate(18 16)' }, body);
+    $('polygon', { points: '-10,0 10,0 10,96 -8,96', fill: '#2b3d4f' }, legR);
+    const shinR = $('g', { transform: 'translate(0 92)' }, legR);
+    $('polygon', { points: '-8,0 8,0 11,92 -11,92', fill: '#9ebad0' }, shinR);
+    const torso = $('g', {}, body);
+    $('polygon', { points: '-38,-126 38,-126 30,22 -30,22', fill: '#c8dce8' }, torso);
+    $('polygon', { points: '-24,-108 24,-108 14,-24 -14,-24', fill: '#35506b' }, torso);
+    $('polygon', { points: '-34,18 34,18 46,84 -46,84', fill: '#1f3246' }, torso);
+    const armL = $('g', { transform: 'translate(-40 -116)' }, torso);
+    $('polygon', { points: '-9,0 9,0 7,78 -7,78', fill: '#b8d0e0' }, armL);
+    const foreL = $('g', { transform: 'translate(0 74)' }, armL);
+    $('polygon', { points: '-7,0 7,0 6,72 -6,72', fill: '#d8ebf5' }, foreL);
+    const shield = $('g', { transform: 'translate(-10 56)' }, foreL);
+    $('ellipse', { cx: 0, cy: 0, rx: 38, ry: 48, fill: '#2a4660', stroke: '#9ef2ff', 'stroke-width': 5 }, shield);
+    $('circle', { cx: 0, cy: 0, r: 16, fill: '#7ce8ff', opacity: 0.7 }, shield);
+    const armR = $('g', { transform: 'translate(40 -116)' }, torso);
+    $('polygon', { points: '-9,0 9,0 7,78 -7,78', fill: '#b8d0e0' }, armR);
+    const foreR = $('g', { transform: 'translate(0 74)' }, armR);
+    $('polygon', { points: '-7,0 7,0 6,72 -6,72', fill: '#d8ebf5' }, foreR);
+    const spear = $('g', { transform: 'translate(6 64)' }, foreR);
+    $('rect', { x: -4, y: -230, width: 8, height: 340, rx: 3, fill: '#dff7ff' }, spear);
+    $('polygon', { points: '0,-276 16,-222 -16,-222', fill: '#ffffff' }, spear);
+    const hand = $('circle', { cx: 0, cy: -250, r: 2, fill: 'none' }, spear);
+    const head = $('g', { transform: 'translate(0 -138)' }, torso);
+    $('ellipse', { cx: 0, cy: -30, rx: 26, ry: 32, fill: '#f2d8c4' }, head);
+    $('path', { d: 'M-28,-38 Q0,-72 28,-38 L24,-18 L-24,-18 Z', fill: '#c8dce8' }, head);
+    $('polygon', { points: '-26,-42 -58,-86 -16,-54', fill: '#e8fbff' }, head);
+    $('polygon', { points: '26,-42 58,-86 16,-54', fill: '#e8fbff' }, head);
+    const eyeL = $('circle', { cx: -9, cy: -30, r: 4.5, fill: '#7cf4ff' }, head);
+    const eyeR = $('circle', { cx: 9, cy: -30, r: 4.5, fill: '#7cf4ff' }, head);
+    const eye = $('circle', { cx: -9, cy: -30, r: 2, fill: 'none' }, head);
+    const mouth = $('ellipse', { cx: 0, cy: -10, rx: 7, ry: 2, fill: '#8a4a4a' }, head);
+    return {
+      root, fills: [], markers: { eye, mouth, hand }, N: { bodyY: 0, bodyRot: 0, head: 0, wing: 0, mouth: 0.05, aL: [18, -32], aR: [-22, -36], lL: [-6, 8], lR: [8, -6], eyeGlow: 1 },
+      apply(p) {
+        T(body, 0, p.bodyY || 0, p.bodyRot || 0);
+        T(head, 0, -138, p.head || 0);
+        const w = p.wing || 0;
+        T(wingL, -22, -118, w); T(wingR, 22, -118, -w);
+        const aL = p.aL || [12, -28], aR = p.aR || [-18, -32], lL = p.lL || [-6, 8], lR = p.lR || [8, -6];
+        T(armL, -40, -116, aL[0]); T(foreL, 0, 74, aL[1]);
+        T(armR, 40, -116, aR[0]); T(foreR, 0, 74, aR[1]);
+        T(legL, -18, 16, lL[0]); T(shinL, 0, 92, lL[1]);
+        T(legR, 18, 16, lR[0]); T(shinR, 0, 92, lR[1]);
+        mouth.setAttribute('ry', 2 + (p.mouth || 0) * 6);
+        const eg = p.eyeGlow === undefined ? 1 : p.eyeGlow;
+        eyeL.setAttribute('r', 4 + 2.5 * eg); eyeR.setAttribute('r', 4 + 2.5 * eg);
+      },
+    };
+  }
+  const VALKYRIE = {
+    idle: (c) => ({ bodyY: Math.sin(c.lt * 2.8) * 6, bodyRot: Math.sin(c.lt * 1.6) * 2, head: 0, wing: Math.sin(c.lt * 3.2) * 12, mouth: 0.05, aL: [18, -32], aR: [-22, -36], lL: [-6, 8], lR: [8, -6], eyeGlow: 1 }),
+    'land-hero': (c) => ({ bodyY: 16, bodyRot: -8, head: 6, wing: -18, mouth: 0.1, aL: [34, -44], aR: [-42, -26], lL: [-22, 34], lR: [24, 18], eyeGlow: 1.5 }),
+    talk: (c) => ({ bodyY: Math.sin(c.lt * 2.8) * 4, bodyRot: -2, head: Math.sin(c.lt * 4) * 3, wing: Math.sin(c.lt * 3) * 8, mouth: 0.15 + 0.75 * (c.amp || Math.abs(Math.sin(c.lt * 10))), aL: [18, -32], aR: [-26, -38], lL: [-6, 8], lR: [8, -6], eyeGlow: 1.2 }),
+    attack: (c) => { const s = Math.sin(clamp(c.u) * Math.PI); return { bodyY: -18 * s, bodyRot: -18 * s, head: 8 * s, wing: -28 * s, mouth: 0.7 * s, aL: [32 * s, -48], aR: [-118 * s, -12], lL: [-18 * s, 20 * s], lR: [22 * s, -14 * s], eyeGlow: 1.8 }; },
+    'power-up': (c) => ({ bodyY: -26 + Math.sin(c.lt * 8) * 5, bodyRot: 6, head: -10, wing: -24 + Math.sin(c.lt * 10) * 14, mouth: 0.6, aL: [46, -54], aR: [-126, -10], lL: [-10, 14], lR: [10, -10], eyeGlow: 2.0 }),
+    block: (c) => ({ bodyY: 8, bodyRot: 10, head: -6, wing: 14, mouth: 0.2, aL: [-54, -22], aR: [26, -42], lL: [-16, 22], lR: [20, 14], eyeGlow: 1.4 }),
+    hurt: (c) => ({ bodyY: 22, bodyRot: 22, head: -14, wing: 28, mouth: 0.85, aL: [-20, 18], aR: [44, 24], lL: [-24, 36], lR: [18, 22], eyeGlow: 0.5 }),
+    kneel: (c) => ({ bodyY: 54, bodyRot: -6, head: 10, wing: 22, mouth: 0.15, aL: [24, -18], aR: [-18, -14], lL: [-34, 62], lR: [32, 48], eyeGlow: 0.8 }),
+  };
+  VALKYRIE.stagger = VALKYRIE.hurt; VALKYRIE.run = VALKYRIE.attack; VALKYRIE.walk = VALKYRIE.idle;
+
+  const ACTIONS = { grim: GRIM, vry: VRY, kid: KID, fisherman: FISHERMAN, cerberus: CERB, bec: BEC, apep: APEP, thor: THOR, typhon: TYPHON, cthulhu: CTHULHU, scp682: SCP682, pegasus: PEGASUS, zeus: ZEUS, scp096: SCP096, medusa: MEDUSA, soldier: SOLDIER, koschei: KOSCHEI, valkyrie: VALKYRIE };
+  const RIGS = { grim: buildGrim, vry: buildVry, kid: buildKid, fisherman: buildFisherman, cerberus: buildCerberus, bec: buildBec, apep: APEP ? buildApep : buildApep, thor: buildThor, typhon: buildTyphon, cthulhu: buildCthulhu, scp682: buildScp682, pegasus: buildPegasus, zeus: buildZeus, scp096: buildScp096, medusa: buildMedusa, soldier: buildSoldier, koschei: buildKoschei, valkyrie: buildValkyrie };
   Object.assign(G, { ACTIONS, RIGS });
 })(window);

@@ -1,0 +1,1826 @@
+[
+  {
+    "word": "I",
+    "start": 5.2,
+    "end": 5.301,
+    "spk": "koschei"
+  },
+  {
+    "word": "am",
+    "start": 5.315,
+    "end": 5.44,
+    "spk": "koschei"
+  },
+  {
+    "word": "Koschei",
+    "start": 5.468,
+    "end": 6.092,
+    "spk": "koschei"
+  },
+  {
+    "word": "the",
+    "start": 6.301,
+    "end": 6.425,
+    "spk": "koschei"
+  },
+  {
+    "word": "Deathless",
+    "start": 6.439,
+    "end": 6.883,
+    "spk": "koschei"
+  },
+  {
+    "word": "King",
+    "start": 6.911,
+    "end": 7.328,
+    "spk": "koschei"
+  },
+  {
+    "word": "I",
+    "start": 7.737,
+    "end": 7.819,
+    "spk": "koschei"
+  },
+  {
+    "word": "hid",
+    "start": 7.847,
+    "end": 8.028,
+    "spk": "koschei"
+  },
+  {
+    "word": "my",
+    "start": 8.056,
+    "end": 8.21,
+    "spk": "koschei"
+  },
+  {
+    "word": "soul",
+    "start": 8.238,
+    "end": 8.615,
+    "spk": "koschei"
+  },
+  {
+    "word": "beyond",
+    "start": 8.643,
+    "end": 9.047,
+    "spk": "koschei"
+  },
+  {
+    "word": "death's",
+    "start": 9.061,
+    "end": 9.382,
+    "spk": "koschei"
+  },
+  {
+    "word": "reach",
+    "start": 9.396,
+    "end": 9.843,
+    "spk": "koschei"
+  },
+  {
+    "word": "Tonight",
+    "start": 10.203,
+    "end": 10.582,
+    "spk": "koschei"
+  },
+  {
+    "word": "your",
+    "start": 10.791,
+    "end": 10.986,
+    "spk": "koschei"
+  },
+  {
+    "word": "village",
+    "start": 11.014,
+    "end": 11.417,
+    "spk": "koschei"
+  },
+  {
+    "word": "dies",
+    "start": 11.445,
+    "end": 11.975,
+    "spk": "koschei"
+  },
+  {
+    "word": "I",
+    "start": 14.252,
+    "end": 14.336,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "am",
+    "start": 14.349,
+    "end": 14.531,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "Valkyrie",
+    "start": 14.544,
+    "end": 15.271,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "Chooser",
+    "start": 15.531,
+    "end": 15.946,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "of",
+    "start": 15.959,
+    "end": 16.076,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "the",
+    "start": 16.089,
+    "end": 16.193,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "Slain",
+    "start": 16.206,
+    "end": 16.764,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "I",
+    "start": 17.125,
+    "end": 17.185,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "guide",
+    "start": 17.198,
+    "end": 17.572,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "the",
+    "start": 17.585,
+    "end": 17.688,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "worthy",
+    "start": 17.701,
+    "end": 18.216,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "to",
+    "start": 18.229,
+    "end": 18.371,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "Valhalla",
+    "start": 18.384,
+    "end": 19.092,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "No",
+    "start": 19.446,
+    "end": 19.65,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "tyrant",
+    "start": 19.662,
+    "end": 20.24,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "escapes",
+    "start": 20.253,
+    "end": 20.741,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "my",
+    "start": 20.754,
+    "end": 20.908,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "spear",
+    "start": 20.921,
+    "end": 21.46,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "A",
+    "start": 23.76,
+    "end": 23.81,
+    "spk": "narrator"
+  },
+  {
+    "word": "black",
+    "start": 23.821,
+    "end": 24.136,
+    "spk": "narrator"
+  },
+  {
+    "word": "blizzard",
+    "start": 24.147,
+    "end": 24.496,
+    "spk": "narrator"
+  },
+  {
+    "word": "tore",
+    "start": 24.508,
+    "end": 24.766,
+    "spk": "narrator"
+  },
+  {
+    "word": "through",
+    "start": 24.778,
+    "end": 24.924,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 24.935,
+    "end": 25.025,
+    "spk": "narrator"
+  },
+  {
+    "word": "sleeping",
+    "start": 25.037,
+    "end": 25.408,
+    "spk": "narrator"
+  },
+  {
+    "word": "village",
+    "start": 25.419,
+    "end": 25.802,
+    "spk": "narrator"
+  },
+  {
+    "word": "dragging",
+    "start": 26.016,
+    "end": 26.399,
+    "spk": "narrator"
+  },
+  {
+    "word": "terrified",
+    "start": 26.41,
+    "end": 26.928,
+    "spk": "narrator"
+  },
+  {
+    "word": "villagers",
+    "start": 26.939,
+    "end": 27.401,
+    "spk": "narrator"
+  },
+  {
+    "word": "toward",
+    "start": 27.412,
+    "end": 27.626,
+    "spk": "narrator"
+  },
+  {
+    "word": "a",
+    "start": 27.637,
+    "end": 27.694,
+    "spk": "narrator"
+  },
+  {
+    "word": "cursed",
+    "start": 27.705,
+    "end": 28.065,
+    "spk": "narrator"
+  },
+  {
+    "word": "fortress",
+    "start": 28.076,
+    "end": 28.673,
+    "spk": "narrator"
+  },
+  {
+    "word": "One",
+    "start": 29.278,
+    "end": 29.492,
+    "spk": "narrator"
+  },
+  {
+    "word": "kid",
+    "start": 29.503,
+    "end": 29.74,
+    "spk": "narrator"
+  },
+  {
+    "word": "broke",
+    "start": 29.751,
+    "end": 30.01,
+    "spk": "narrator"
+  },
+  {
+    "word": "free",
+    "start": 30.022,
+    "end": 30.315,
+    "spk": "narrator"
+  },
+  {
+    "word": "into",
+    "start": 30.326,
+    "end": 30.484,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 30.495,
+    "end": 30.619,
+    "spk": "narrator"
+  },
+  {
+    "word": "dark",
+    "start": 30.631,
+    "end": 30.856,
+    "spk": "narrator"
+  },
+  {
+    "word": "courtyard",
+    "start": 30.867,
+    "end": 31.363,
+    "spk": "narrator"
+  },
+  {
+    "word": "stumbling",
+    "start": 31.589,
+    "end": 32.062,
+    "spk": "narrator"
+  },
+  {
+    "word": "past",
+    "start": 32.074,
+    "end": 32.367,
+    "spk": "narrator"
+  },
+  {
+    "word": "a",
+    "start": 32.378,
+    "end": 32.423,
+    "spk": "narrator"
+  },
+  {
+    "word": "chained",
+    "start": 32.435,
+    "end": 32.795,
+    "spk": "narrator"
+  },
+  {
+    "word": "iron",
+    "start": 32.807,
+    "end": 33.111,
+    "spk": "narrator"
+  },
+  {
+    "word": "chest",
+    "start": 33.122,
+    "end": 33.438,
+    "spk": "narrator"
+  },
+  {
+    "word": "beneath",
+    "start": 33.449,
+    "end": 33.72,
+    "spk": "narrator"
+  },
+  {
+    "word": "a",
+    "start": 33.731,
+    "end": 33.81,
+    "spk": "narrator"
+  },
+  {
+    "word": "dead",
+    "start": 33.821,
+    "end": 34.024,
+    "spk": "narrator"
+  },
+  {
+    "word": "oak",
+    "start": 34.036,
+    "end": 34.374,
+    "spk": "narrator"
+  },
+  {
+    "word": "Then",
+    "start": 34.988,
+    "end": 35.196,
+    "spk": "narrator"
+  },
+  {
+    "word": "Koschei",
+    "start": 35.207,
+    "end": 35.657,
+    "spk": "narrator"
+  },
+  {
+    "word": "descended",
+    "start": 35.669,
+    "end": 36.198,
+    "spk": "narrator"
+  },
+  {
+    "word": "towering",
+    "start": 36.4,
+    "end": 36.805,
+    "spk": "narrator"
+  },
+  {
+    "word": "like",
+    "start": 36.817,
+    "end": 36.974,
+    "spk": "narrator"
+  },
+  {
+    "word": "a",
+    "start": 36.985,
+    "end": 37.042,
+    "spk": "narrator"
+  },
+  {
+    "word": "skeletal",
+    "start": 37.053,
+    "end": 37.503,
+    "spk": "narrator"
+  },
+  {
+    "word": "god",
+    "start": 37.514,
+    "end": 37.841,
+    "spk": "narrator"
+  },
+  {
+    "word": "raising",
+    "start": 38.088,
+    "end": 38.415,
+    "spk": "narrator"
+  },
+  {
+    "word": "necrotic",
+    "start": 38.426,
+    "end": 38.865,
+    "spk": "narrator"
+  },
+  {
+    "word": "fire",
+    "start": 38.876,
+    "end": 39.202,
+    "spk": "narrator"
+  },
+  {
+    "word": "to",
+    "start": 39.214,
+    "end": 39.337,
+    "spk": "narrator"
+  },
+  {
+    "word": "erase",
+    "start": 39.349,
+    "end": 39.743,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 39.754,
+    "end": 39.844,
+    "spk": "narrator"
+  },
+  {
+    "word": "last",
+    "start": 39.855,
+    "end": 40.137,
+    "spk": "narrator"
+  },
+  {
+    "word": "witness",
+    "start": 40.148,
+    "end": 40.677,
+    "spk": "narrator"
+  },
+  {
+    "word": "Suddenly",
+    "start": 41.275,
+    "end": 41.758,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 41.87,
+    "end": 41.971,
+    "spk": "narrator"
+  },
+  {
+    "word": "Aurora",
+    "start": 41.982,
+    "end": 42.396,
+    "spk": "narrator"
+  },
+  {
+    "word": "split",
+    "start": 42.408,
+    "end": 42.688,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 42.699,
+    "end": 42.788,
+    "spk": "narrator"
+  },
+  {
+    "word": "sky",
+    "start": 42.8,
+    "end": 43.214,
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 43.427,
+    "end": 43.561,
+    "spk": "narrator"
+  },
+  {
+    "word": "a",
+    "start": 43.572,
+    "end": 43.617,
+    "spk": "narrator"
+  },
+  {
+    "word": "silver",
+    "start": 43.628,
+    "end": 43.987,
+    "spk": "narrator"
+  },
+  {
+    "word": "Valkyrie",
+    "start": 43.998,
+    "end": 44.547,
+    "spk": "narrator"
+  },
+  {
+    "word": "crashed",
+    "start": 44.558,
+    "end": 44.961,
+    "spk": "narrator"
+  },
+  {
+    "word": "down",
+    "start": 44.972,
+    "end": 45.23,
+    "spk": "narrator"
+  },
+  {
+    "word": "to",
+    "start": 45.241,
+    "end": 45.319,
+    "spk": "narrator"
+  },
+  {
+    "word": "shield",
+    "start": 45.33,
+    "end": 45.644,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 45.655,
+    "end": 45.711,
+    "spk": "narrator"
+  },
+  {
+    "word": "child",
+    "start": 45.722,
+    "end": 46.249,
+    "spk": "narrator"
+  },
+  {
+    "word": "The",
+    "start": 46.865,
+    "end": 46.923,
+    "spk": "narrator"
+  },
+  {
+    "word": "kid",
+    "start": 46.935,
+    "end": 47.206,
+    "spk": "narrator"
+  },
+  {
+    "word": "bolted",
+    "start": 47.218,
+    "end": 47.546,
+    "spk": "narrator"
+  },
+  {
+    "word": "into",
+    "start": 47.557,
+    "end": 47.727,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 47.738,
+    "end": 47.818,
+    "spk": "narrator"
+  },
+  {
+    "word": "shadows",
+    "start": 47.829,
+    "end": 48.35,
+    "spk": "narrator"
+  },
+  {
+    "word": "leaving",
+    "start": 48.576,
+    "end": 48.848,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 48.859,
+    "end": 48.949,
+    "spk": "narrator"
+  },
+  {
+    "word": "deathless",
+    "start": 48.961,
+    "end": 49.368,
+    "spk": "narrator"
+  },
+  {
+    "word": "king",
+    "start": 49.38,
+    "end": 49.606,
+    "spk": "narrator"
+  },
+  {
+    "word": "face",
+    "start": 49.617,
+    "end": 49.923,
+    "spk": "narrator"
+  },
+  {
+    "word": "to",
+    "start": 49.934,
+    "end": 50.036,
+    "spk": "narrator"
+  },
+  {
+    "word": "face",
+    "start": 50.047,
+    "end": 50.364,
+    "spk": "narrator"
+  },
+  {
+    "word": "with",
+    "start": 50.376,
+    "end": 50.511,
+    "spk": "narrator"
+  },
+  {
+    "word": "Odin's",
+    "start": 50.523,
+    "end": 50.84,
+    "spk": "narrator"
+  },
+  {
+    "word": "warrior",
+    "start": 50.851,
+    "end": 51.372,
+    "spk": "narrator"
+  },
+  {
+    "word": "Valkyrie",
+    "start": 52.727,
+    "end": 53.239,
+    "spk": "narrator"
+  },
+  {
+    "word": "charged",
+    "start": 53.25,
+    "end": 53.666,
+    "spk": "narrator"
+  },
+  {
+    "word": "like",
+    "start": 53.677,
+    "end": 53.834,
+    "spk": "narrator"
+  },
+  {
+    "word": "living",
+    "start": 53.845,
+    "end": 54.115,
+    "spk": "narrator"
+  },
+  {
+    "word": "lightning",
+    "start": 54.126,
+    "end": 54.519,
+    "spk": "narrator"
+  },
+  {
+    "word": "driving",
+    "start": 54.755,
+    "end": 55.103,
+    "spk": "narrator"
+  },
+  {
+    "word": "her",
+    "start": 55.114,
+    "end": 55.227,
+    "spk": "narrator"
+  },
+  {
+    "word": "silver",
+    "start": 55.238,
+    "end": 55.586,
+    "spk": "narrator"
+  },
+  {
+    "word": "spear",
+    "start": 55.597,
+    "end": 55.923,
+    "spk": "narrator"
+  },
+  {
+    "word": "straight",
+    "start": 55.934,
+    "end": 56.226,
+    "spk": "narrator"
+  },
+  {
+    "word": "through",
+    "start": 56.237,
+    "end": 56.394,
+    "spk": "narrator"
+  },
+  {
+    "word": "Koschei's",
+    "start": 56.406,
+    "end": 56.967,
+    "spk": "narrator"
+  },
+  {
+    "word": "hollow",
+    "start": 56.978,
+    "end": 57.259,
+    "spk": "narrator"
+  },
+  {
+    "word": "chest",
+    "start": 57.27,
+    "end": 57.765,
+    "spk": "narrator"
+  },
+  {
+    "word": "Fool",
+    "start": 58.389,
+    "end": 58.939,
+    "spk": "koschei"
+  },
+  {
+    "word": "My",
+    "start": 59.295,
+    "end": 59.39,
+    "spk": "koschei"
+  },
+  {
+    "word": "soul",
+    "start": 59.419,
+    "end": 59.874,
+    "spk": "koschei"
+  },
+  {
+    "word": "isn't",
+    "start": 59.889,
+    "end": 60.159,
+    "spk": "koschei"
+  },
+  {
+    "word": "here",
+    "start": 60.188,
+    "end": 60.615,
+    "spk": "koschei"
+  },
+  {
+    "word": "Yet",
+    "start": 61.238,
+    "end": 61.39,
+    "spk": "narrator"
+  },
+  {
+    "word": "Koschei",
+    "start": 61.401,
+    "end": 61.997,
+    "spk": "narrator"
+  },
+  {
+    "word": "only",
+    "start": 62.008,
+    "end": 62.278,
+    "spk": "narrator"
+  },
+  {
+    "word": "laughed",
+    "start": 62.289,
+    "end": 62.738,
+    "spk": "narrator"
+  },
+  {
+    "word": "because",
+    "start": 62.929,
+    "end": 63.21,
+    "spk": "narrator"
+  },
+  {
+    "word": "a",
+    "start": 63.221,
+    "end": 63.289,
+    "spk": "narrator"
+  },
+  {
+    "word": "king",
+    "start": 63.3,
+    "end": 63.592,
+    "spk": "narrator"
+  },
+  {
+    "word": "without",
+    "start": 63.603,
+    "end": 63.895,
+    "spk": "narrator"
+  },
+  {
+    "word": "a",
+    "start": 63.907,
+    "end": 63.952,
+    "spk": "narrator"
+  },
+  {
+    "word": "soul",
+    "start": 63.963,
+    "end": 64.311,
+    "spk": "narrator"
+  },
+  {
+    "word": "inside",
+    "start": 64.322,
+    "end": 64.727,
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 64.738,
+    "end": 64.862,
+    "spk": "narrator"
+  },
+  {
+    "word": "body",
+    "start": 64.873,
+    "end": 65.176,
+    "spk": "narrator"
+  },
+  {
+    "word": "cannot",
+    "start": 65.188,
+    "end": 65.502,
+    "spk": "narrator"
+  },
+  {
+    "word": "be",
+    "start": 65.513,
+    "end": 65.614,
+    "spk": "narrator"
+  },
+  {
+    "word": "slain",
+    "start": 65.626,
+    "end": 65.985,
+    "spk": "narrator"
+  },
+  {
+    "word": "by",
+    "start": 65.996,
+    "end": 66.12,
+    "spk": "narrator"
+  },
+  {
+    "word": "steel",
+    "start": 66.131,
+    "end": 66.614,
+    "spk": "narrator"
+  },
+  {
+    "word": "So",
+    "start": 68.012,
+    "end": 68.23,
+    "spk": "narrator"
+  },
+  {
+    "word": "Koschei",
+    "start": 68.242,
+    "end": 68.714,
+    "spk": "narrator"
+  },
+  {
+    "word": "shattered",
+    "start": 68.725,
+    "end": 69.096,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 69.107,
+    "end": 69.174,
+    "spk": "narrator"
+  },
+  {
+    "word": "courtyard",
+    "start": 69.186,
+    "end": 69.68,
+    "spk": "narrator"
+  },
+  {
+    "word": "summoning",
+    "start": 69.916,
+    "end": 70.332,
+    "spk": "narrator"
+  },
+  {
+    "word": "twelve",
+    "start": 70.343,
+    "end": 70.681,
+    "spk": "narrator"
+  },
+  {
+    "word": "iron",
+    "start": 70.692,
+    "end": 71.007,
+    "spk": "narrator"
+  },
+  {
+    "word": "chains",
+    "start": 71.018,
+    "end": 71.366,
+    "spk": "narrator"
+  },
+  {
+    "word": "from",
+    "start": 71.378,
+    "end": 71.49,
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 71.501,
+    "end": 71.625,
+    "spk": "narrator"
+  },
+  {
+    "word": "dungeon",
+    "start": 71.636,
+    "end": 72.029,
+    "spk": "narrator"
+  },
+  {
+    "word": "to",
+    "start": 72.041,
+    "end": 72.131,
+    "spk": "narrator"
+  },
+  {
+    "word": "drag",
+    "start": 72.142,
+    "end": 72.445,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 72.457,
+    "end": 72.547,
+    "spk": "narrator"
+  },
+  {
+    "word": "angel",
+    "start": 72.558,
+    "end": 72.884,
+    "spk": "narrator"
+  },
+  {
+    "word": "down",
+    "start": 72.895,
+    "end": 73.288,
+    "spk": "narrator"
+  },
+  {
+    "word": "Valkyrie",
+    "start": 73.891,
+    "end": 74.392,
+    "spk": "narrator"
+  },
+  {
+    "word": "flared",
+    "start": 74.403,
+    "end": 74.695,
+    "spk": "narrator"
+  },
+  {
+    "word": "her",
+    "start": 74.706,
+    "end": 74.807,
+    "spk": "narrator"
+  },
+  {
+    "word": "Valhalla",
+    "start": 74.819,
+    "end": 75.268,
+    "spk": "narrator"
+  },
+  {
+    "word": "aura",
+    "start": 75.279,
+    "end": 75.571,
+    "spk": "narrator"
+  },
+  {
+    "word": "calling",
+    "start": 75.795,
+    "end": 76.099,
+    "spk": "narrator"
+  },
+  {
+    "word": "down",
+    "start": 76.11,
+    "end": 76.323,
+    "spk": "narrator"
+  },
+  {
+    "word": "a",
+    "start": 76.334,
+    "end": 76.379,
+    "spk": "narrator"
+  },
+  {
+    "word": "storm",
+    "start": 76.39,
+    "end": 76.739,
+    "spk": "narrator"
+  },
+  {
+    "word": "of",
+    "start": 76.75,
+    "end": 76.851,
+    "spk": "narrator"
+  },
+  {
+    "word": "radiant",
+    "start": 76.862,
+    "end": 77.188,
+    "spk": "narrator"
+  },
+  {
+    "word": "spears",
+    "start": 77.199,
+    "end": 77.603,
+    "spk": "narrator"
+  },
+  {
+    "word": "that",
+    "start": 77.614,
+    "end": 77.727,
+    "spk": "narrator"
+  },
+  {
+    "word": "shattered",
+    "start": 77.738,
+    "end": 78.142,
+    "spk": "narrator"
+  },
+  {
+    "word": "every",
+    "start": 78.153,
+    "end": 78.389,
+    "spk": "narrator"
+  },
+  {
+    "word": "chain",
+    "start": 78.4,
+    "end": 78.838,
+    "spk": "narrator"
+  },
+  {
+    "word": "But",
+    "start": 80.281,
+    "end": 80.385,
+    "spk": "narrator"
+  },
+  {
+    "word": "Koschei",
+    "start": 80.396,
+    "end": 80.946,
+    "spk": "narrator"
+  },
+  {
+    "word": "unleashed",
+    "start": 80.957,
+    "end": 81.384,
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 81.395,
+    "end": 81.496,
+    "spk": "narrator"
+  },
+  {
+    "word": "necrotic",
+    "start": 81.508,
+    "end": 81.946,
+    "spk": "narrator"
+  },
+  {
+    "word": "beam",
+    "start": 81.957,
+    "end": 82.226,
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 82.462,
+    "end": 82.563,
+    "spk": "narrator"
+  },
+  {
+    "word": "Valkyrie's",
+    "start": 82.574,
+    "end": 83.169,
+    "spk": "narrator"
+  },
+  {
+    "word": "runic",
+    "start": 83.181,
+    "end": 83.461,
+    "spk": "narrator"
+  },
+  {
+    "word": "shield",
+    "start": 83.473,
+    "end": 83.832,
+    "spk": "narrator"
+  },
+  {
+    "word": "cracked",
+    "start": 83.843,
+    "end": 84.202,
+    "spk": "narrator"
+  },
+  {
+    "word": "under",
+    "start": 84.214,
+    "end": 84.461,
+    "spk": "narrator"
+  },
+  {
+    "word": "endless",
+    "start": 84.472,
+    "end": 84.786,
+    "spk": "narrator"
+  },
+  {
+    "word": "deathless",
+    "start": 84.797,
+    "end": 85.168,
+    "spk": "narrator"
+  },
+  {
+    "word": "power",
+    "start": 85.179,
+    "end": 85.606,
+    "spk": "narrator"
+  },
+  {
+    "word": "Pinned",
+    "start": 86.183,
+    "end": 86.393,
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 86.404,
+    "end": 86.517,
+    "spk": "narrator"
+  },
+  {
+    "word": "bleeding",
+    "start": 86.528,
+    "end": 86.844,
+    "spk": "narrator"
+  },
+  {
+    "word": "light",
+    "start": 86.855,
+    "end": 87.115,
+    "spk": "narrator"
+  },
+  {
+    "word": "Valkyrie",
+    "start": 87.317,
+    "end": 87.836,
+    "spk": "narrator"
+  },
+  {
+    "word": "heard",
+    "start": 87.847,
+    "end": 88.039,
+    "spk": "narrator"
+  },
+  {
+    "word": "a",
+    "start": 88.05,
+    "end": 88.084,
+    "spk": "narrator"
+  },
+  {
+    "word": "shout",
+    "start": 88.095,
+    "end": 88.467,
+    "spk": "narrator"
+  },
+  {
+    "word": "as",
+    "start": 88.478,
+    "end": 88.569,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 88.58,
+    "end": 88.67,
+    "spk": "narrator"
+  },
+  {
+    "word": "kid",
+    "start": 88.681,
+    "end": 88.963,
+    "spk": "narrator"
+  },
+  {
+    "word": "kicked",
+    "start": 88.974,
+    "end": 89.222,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 89.234,
+    "end": 89.324,
+    "spk": "narrator"
+  },
+  {
+    "word": "cursed",
+    "start": 89.335,
+    "end": 89.662,
+    "spk": "narrator"
+  },
+  {
+    "word": "egg",
+    "start": 89.673,
+    "end": 89.876,
+    "spk": "narrator"
+  },
+  {
+    "word": "into",
+    "start": 89.887,
+    "end": 90.056,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 90.068,
+    "end": 90.158,
+    "spk": "narrator"
+  },
+  {
+    "word": "open",
+    "start": 90.169,
+    "end": 90.575,
+    "spk": "narrator"
+  },
+  {
+    "word": "Your",
+    "start": 91.174,
+    "end": 91.263,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "judgment",
+    "start": 91.276,
+    "end": 91.875,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "is",
+    "start": 91.888,
+    "end": 92.053,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "here",
+    "start": 92.066,
+    "end": 92.448,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "Koschei",
+    "start": 93.917,
+    "end": 94.346,
+    "spk": "narrator"
+  },
+  {
+    "word": "screamed",
+    "start": 94.357,
+    "end": 94.75,
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 94.761,
+    "end": 94.851,
+    "spk": "narrator"
+  },
+  {
+    "word": "fired",
+    "start": 94.862,
+    "end": 95.232,
+    "spk": "narrator"
+  },
+  {
+    "word": "everything",
+    "start": 95.243,
+    "end": 95.702,
+    "spk": "narrator"
+  },
+  {
+    "word": "clashing",
+    "start": 95.926,
+    "end": 96.364,
+    "spk": "narrator"
+  },
+  {
+    "word": "dead",
+    "start": 96.375,
+    "end": 96.588,
+    "spk": "narrator"
+  },
+  {
+    "word": "green",
+    "start": 96.599,
+    "end": 96.868,
+    "spk": "narrator"
+  },
+  {
+    "word": "fire",
+    "start": 96.879,
+    "end": 97.249,
+    "spk": "narrator"
+  },
+  {
+    "word": "against",
+    "start": 97.26,
+    "end": 97.552,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 97.563,
+    "end": 97.63,
+    "spk": "narrator"
+  },
+  {
+    "word": "blinding",
+    "start": 97.641,
+    "end": 98.056,
+    "spk": "narrator"
+  },
+  {
+    "word": "judgment",
+    "start": 98.067,
+    "end": 98.46,
+    "spk": "narrator"
+  },
+  {
+    "word": "of",
+    "start": 98.471,
+    "end": 98.56,
+    "spk": "narrator"
+  },
+  {
+    "word": "Valhalla",
+    "start": 98.572,
+    "end": 99.132,
+    "spk": "narrator"
+  },
+  {
+    "word": "Valkyrie's",
+    "start": 101.773,
+    "end": 102.332,
+    "spk": "narrator"
+  },
+  {
+    "word": "spear",
+    "start": 102.343,
+    "end": 102.67,
+    "spk": "narrator"
+  },
+  {
+    "word": "pierced",
+    "start": 102.681,
+    "end": 102.997,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 103.008,
+    "end": 103.076,
+    "spk": "narrator"
+  },
+  {
+    "word": "egg",
+    "start": 103.087,
+    "end": 103.369,
+    "spk": "narrator"
+  },
+  {
+    "word": "snapping",
+    "start": 103.606,
+    "end": 104.045,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 104.057,
+    "end": 104.113,
+    "spk": "narrator"
+  },
+  {
+    "word": "hidden",
+    "start": 104.124,
+    "end": 104.395,
+    "spk": "narrator"
+  },
+  {
+    "word": "needle",
+    "start": 104.406,
+    "end": 104.665,
+    "spk": "narrator"
+  },
+  {
+    "word": "in",
+    "start": 104.677,
+    "end": 104.789,
+    "spk": "narrator"
+  },
+  {
+    "word": "two",
+    "start": 104.801,
+    "end": 105.116,
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 105.409,
+    "end": 105.522,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 105.533,
+    "end": 105.623,
+    "spk": "narrator"
+  },
+  {
+    "word": "deathless",
+    "start": 105.635,
+    "end": 106.063,
+    "spk": "narrator"
+  },
+  {
+    "word": "king",
+    "start": 106.074,
+    "end": 106.311,
+    "spk": "narrator"
+  },
+  {
+    "word": "shattered",
+    "start": 106.322,
+    "end": 106.717,
+    "spk": "narrator"
+  },
+  {
+    "word": "into",
+    "start": 106.728,
+    "end": 106.942,
+    "spk": "narrator"
+  },
+  {
+    "word": "ash",
+    "start": 106.954,
+    "end": 107.416,
+    "spk": "narrator"
+  },
+  {
+    "word": "As",
+    "start": 108.835,
+    "end": 108.97,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 108.982,
+    "end": 109.084,
+    "spk": "narrator"
+  },
+  {
+    "word": "blizzard",
+    "start": 109.095,
+    "end": 109.445,
+    "spk": "narrator"
+  },
+  {
+    "word": "faded",
+    "start": 109.456,
+    "end": 109.818,
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 109.829,
+    "end": 109.943,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 109.954,
+    "end": 110.01,
+    "spk": "narrator"
+  },
+  {
+    "word": "villagers",
+    "start": 110.022,
+    "end": 110.485,
+    "spk": "narrator"
+  },
+  {
+    "word": "walked",
+    "start": 110.496,
+    "end": 110.79,
+    "spk": "narrator"
+  },
+  {
+    "word": "free",
+    "start": 110.802,
+    "end": 111.152,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 111.401,
+    "end": 111.502,
+    "spk": "narrator"
+  },
+  {
+    "word": "wounded",
+    "start": 111.514,
+    "end": 111.841,
+    "spk": "narrator"
+  },
+  {
+    "word": "Valkyrie",
+    "start": 111.853,
+    "end": 112.373,
+    "spk": "narrator"
+  },
+  {
+    "word": "knelt",
+    "start": 112.384,
+    "end": 112.621,
+    "spk": "narrator"
+  },
+  {
+    "word": "beside",
+    "start": 112.633,
+    "end": 112.983,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 112.994,
+    "end": 113.051,
+    "spk": "narrator"
+  },
+  {
+    "word": "trembling",
+    "start": 113.062,
+    "end": 113.469,
+    "spk": "narrator"
+  },
+  {
+    "word": "child",
+    "start": 113.48,
+    "end": 114.0,
+    "spk": "narrator"
+  },
+  {
+    "word": "Go",
+    "start": 114.594,
+    "end": 114.735,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "home",
+    "start": 114.748,
+    "end": 115.205,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "little",
+    "start": 115.519,
+    "end": 115.845,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "warrior",
+    "start": 115.858,
+    "end": 116.446,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "Never",
+    "start": 116.795,
+    "end": 117.092,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "touch",
+    "start": 117.105,
+    "end": 117.485,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "what",
+    "start": 117.499,
+    "end": 117.722,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "falls",
+    "start": 117.735,
+    "end": 118.194,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "from",
+    "start": 118.207,
+    "end": 118.391,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "a",
+    "start": 118.404,
+    "end": 118.483,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "deathless",
+    "start": 118.496,
+    "end": 118.995,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "king",
+    "start": 119.008,
+    "end": 119.441,
+    "spk": "valkyrie"
+  },
+  {
+    "word": "Okay",
+    "start": 120.082,
+    "end": 120.571,
+    "spk": "kid"
+  },
+  {
+    "word": "The",
+    "start": 122.42,
+    "end": 122.451,
+    "spk": "narrator"
+  },
+  {
+    "word": "next",
+    "start": 122.462,
+    "end": 122.722,
+    "spk": "narrator"
+  },
+  {
+    "word": "morning",
+    "start": 122.733,
+    "end": 123.083,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 123.32,
+    "end": 123.399,
+    "spk": "narrator"
+  },
+  {
+    "word": "village",
+    "start": 123.41,
+    "end": 123.738,
+    "spk": "narrator"
+  },
+  {
+    "word": "was",
+    "start": 123.749,
+    "end": 123.896,
+    "spk": "narrator"
+  },
+  {
+    "word": "quiet",
+    "start": 123.907,
+    "end": 124.246,
+    "spk": "narrator"
+  },
+  {
+    "word": "again",
+    "start": 124.257,
+    "end": 124.619,
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 124.833,
+    "end": 124.924,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 124.935,
+    "end": 125.025,
+    "spk": "narrator"
+  },
+  {
+    "word": "snow",
+    "start": 125.036,
+    "end": 125.364,
+    "spk": "narrator"
+  },
+  {
+    "word": "looked",
+    "start": 125.375,
+    "end": 125.635,
+    "spk": "narrator"
+  },
+  {
+    "word": "clean",
+    "start": 125.646,
+    "end": 126.053,
+    "spk": "narrator"
+  },
+  {
+    "word": "My",
+    "start": 131.316,
+    "end": 131.419,
+    "spk": "koschei_whisper"
+  },
+  {
+    "word": "soul",
+    "start": 131.451,
+    "end": 131.884,
+    "spk": "koschei_whisper"
+  },
+  {
+    "word": "needs",
+    "start": 131.916,
+    "end": 132.189,
+    "spk": "koschei_whisper"
+  },
+  {
+    "word": "a",
+    "start": 132.205,
+    "end": 132.285,
+    "spk": "koschei_whisper"
+  },
+  {
+    "word": "vessel",
+    "start": 132.317,
+    "end": 132.926,
+    "spk": "koschei_whisper"
+  }
+]

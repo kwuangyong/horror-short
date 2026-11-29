@@ -1,0 +1,478 @@
+{
+ "duration": 131.58925,
+ "sections": [
+  {
+   "section": 0,
+   "name": "hook",
+   "start": 0.0
+  },
+  {
+   "section": 1,
+   "name": "split_roll",
+   "start": 3.0
+  },
+  {
+   "name": "intro_krampus",
+   "start": 4.4,
+   "end": 10.76
+  },
+  {
+   "name": "intro_ammit",
+   "start": 11.9,
+   "end": 19.74
+  },
+  {
+   "section": 2,
+   "name": "story",
+   "start": 7.2
+  },
+  {
+   "name": "window",
+   "start": 25.7
+  },
+  {
+   "name": "ammit_rises",
+   "start": 33.09
+  },
+  {
+   "name": "kid_runs",
+   "start": 48.23
+  },
+  {
+   "name": "chain",
+   "start": 51.53
+  },
+  {
+   "name": "beams",
+   "start": 67.89
+  },
+  {
+   "name": "bind",
+   "start": 75.71
+  },
+  {
+   "name": "scale",
+   "start": 84.49
+  },
+  {
+   "name": "verdict",
+   "start": 98.02
+  },
+  {
+   "name": "aftermath",
+   "start": 105.07
+  },
+  {
+   "name": "cliffhanger",
+   "start": 120.24
+  },
+  {
+   "name": "whisper",
+   "start": 126.2
+  }
+ ],
+ "dialogue": [
+  {
+   "section": 1,
+   "speaker": "krampus",
+   "text": "I am Krampus, who walks with Saint Nicholas.",
+   "start": 4.4,
+   "end": 6.88,
+   "late": 0.0
+  },
+  {
+   "section": 1,
+   "speaker": "krampus",
+   "text": "On December fifth, I take wicked children.",
+   "start": 7.2,
+   "end": 9.59,
+   "late": null
+  },
+  {
+   "section": 1,
+   "speaker": "krampus",
+   "text": "Were you good?",
+   "start": 9.91,
+   "end": 10.76,
+   "late": null
+  },
+  {
+   "section": 1,
+   "speaker": "ammit",
+   "text": "I am Ammit, Devourer of Hearts.",
+   "start": 11.9,
+   "end": 14.5,
+   "late": 0.0
+  },
+  {
+   "section": 1,
+   "speaker": "ammit",
+   "text": "I wait beside Ma'at's scale.",
+   "start": 14.82,
+   "end": 17.1,
+   "late": null
+  },
+  {
+   "section": 1,
+   "speaker": "ammit",
+   "text": "Your heart is heavy, demon.",
+   "start": 17.42,
+   "end": 19.74,
+   "late": null
+  },
+  {
+   "section": 2,
+   "speaker": "krampus",
+   "text": "Into the sack.",
+   "start": 79.41,
+   "end": 80.46,
+   "late": 3.41
+  },
+  {
+   "section": 2,
+   "speaker": "ammit",
+   "text": "Weigh the heart.",
+   "start": 88.66,
+   "end": 90.23,
+   "late": 3.16
+  },
+  {
+   "section": 2,
+   "speaker": "ammit_tired",
+   "text": "Go home, child.",
+   "start": 109.06,
+   "end": 111.33,
+   "late": 3.06
+  },
+  {
+   "section": 2,
+   "speaker": "ammit_tired",
+   "text": "Keep your heart light...",
+   "start": 111.65,
+   "end": 113.71,
+   "late": null
+  },
+  {
+   "section": 2,
+   "speaker": "ammit_tired",
+   "text": "they are many.",
+   "start": 114.03,
+   "end": 115.87,
+   "late": null
+  },
+  {
+   "section": 2,
+   "speaker": "kid",
+   "text": "...Many?",
+   "start": 116.17,
+   "end": 116.79,
+   "late": 5.97
+  },
+  {
+   "section": 2,
+   "speaker": "krampus_whisper",
+   "text": "We are many.",
+   "start": 126.2,
+   "end": 128.09,
+   "late": 0.0
+  }
+ ],
+ "sentences": [
+  {
+   "section": 1,
+   "speaker": "krampus",
+   "text": "I am Krampus, who walks with Saint Nicholas.",
+   "start": 4.4,
+   "end": 6.88,
+   "late": 0.0
+  },
+  {
+   "section": 1,
+   "speaker": "krampus",
+   "text": "On December fifth, I take wicked children.",
+   "start": 7.2,
+   "end": 9.59,
+   "late": null
+  },
+  {
+   "section": 1,
+   "speaker": "krampus",
+   "text": "Were you good?",
+   "start": 9.91,
+   "end": 10.76,
+   "late": null
+  },
+  {
+   "section": 1,
+   "speaker": "ammit",
+   "text": "I am Ammit, Devourer of Hearts.",
+   "start": 11.9,
+   "end": 14.5,
+   "late": 0.0
+  },
+  {
+   "section": 1,
+   "speaker": "ammit",
+   "text": "I wait beside Ma'at's scale.",
+   "start": 14.82,
+   "end": 17.1,
+   "late": null
+  },
+  {
+   "section": 1,
+   "speaker": "ammit",
+   "text": "Your heart is heavy, demon.",
+   "start": 17.42,
+   "end": 19.74,
+   "late": null
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "On December fifth, a kid lay sleeping, until bells rang outside.",
+   "start": 21.4,
+   "end": 25.4,
+   "late": 0.0
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "But the window burst, and Krampus dragged them into the snow.",
+   "start": 25.7,
+   "end": 28.92,
+   "late": 3.0
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "His list called the kid wicked, so the lanterns died one by one.",
+   "start": 29.22,
+   "end": 32.79,
+   "late": 3.52
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "Then the frozen fountain split, and a beast rose from beneath.",
+   "start": 33.09,
+   "end": 36.42,
+   "late": 5.59
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "The villagers screamed, sure a second monster had come to feast.",
+   "start": 36.72,
+   "end": 40.2,
+   "late": 6.12
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "But Ammit devours only hearts heavier than a feather, and only after weighing.",
+   "start": 40.5,
+   "end": 44.58,
+   "late": 8.3
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "Krampus lashed his chain at the kid, but Ammit caught it.",
+   "start": 44.88,
+   "end": 47.93,
+   "late": 10.98
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "So the kid ran, and hid behind an overturned sled.",
+   "start": 48.23,
+   "end": 51.23,
+   "late": 11.33
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "So Krampus whirled his bells, and the iron chain shot across the square.",
+   "start": 51.53,
+   "end": 55.6,
+   "late": 11.53
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "But Ammit pounced like a lion, and her jaws crushed the links.",
+   "start": 55.9,
+   "end": 59.51,
+   "late": 11.4
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "He answered with the birch rod, and thorns tore up through the snow.",
+   "start": 59.81,
+   "end": 63.24,
+   "late": 10.91
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "Still Ammit stamped like a hippo, and the shockwave shattered every thorn.",
+   "start": 63.54,
+   "end": 67.59,
+   "late": 8.44
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "He lowered his goat horns, charged, then breathed a red coal beam.",
+   "start": 67.89,
+   "end": 71.8,
+   "late": 8.39
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "Ammit answered with Duat fire, but the coal beam pushed harder.",
+   "start": 72.1,
+   "end": 75.41,
+   "late": 6.6
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "His chain snapped around her jaws, and she could not devour.",
+   "start": 75.71,
+   "end": 79.11,
+   "late": 4.21
+  },
+  {
+   "section": 2,
+   "speaker": "krampus",
+   "text": "Into the sack.",
+   "start": 79.41,
+   "end": 80.46,
+   "late": 3.41
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "He snatched the kid into the sack, and dragged it toward the mountain.",
+   "start": 80.76,
+   "end": 84.19,
+   "late": 3.16
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "But Ammit's eyes blazed gold, and the scale of Ma'at rose overhead.",
+   "start": 84.49,
+   "end": 88.36,
+   "late": 2.19
+  },
+  {
+   "section": 2,
+   "speaker": "ammit",
+   "text": "Weigh the heart.",
+   "start": 88.66,
+   "end": 90.23,
+   "late": 3.16
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "The kid's heart was light, so golden light tore the sack open.",
+   "start": 90.53,
+   "end": 93.82,
+   "late": 3.73
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "He called it custom, but every frightened child had made his heart heavier.",
+   "start": 94.12,
+   "end": 97.72,
+   "late": 2.82
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "The verdict snapped the chain, and Ammit devoured his heart.",
+   "start": 98.02,
+   "end": 101.25,
+   "late": 2.12
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "Krampus crumbled into ash, and every bell fell silent.",
+   "start": 101.55,
+   "end": 104.77,
+   "late": 1.25
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "The kid stood shaking, a faint golden feather glowing on their palm.",
+   "start": 105.07,
+   "end": 108.76,
+   "late": 2.77
+  },
+  {
+   "section": 2,
+   "speaker": "ammit_tired",
+   "text": "Go home, child.",
+   "start": 109.06,
+   "end": 111.33,
+   "late": 3.06
+  },
+  {
+   "section": 2,
+   "speaker": "ammit_tired",
+   "text": "Keep your heart light...",
+   "start": 111.65,
+   "end": 113.71,
+   "late": null
+  },
+  {
+   "section": 2,
+   "speaker": "ammit_tired",
+   "text": "they are many.",
+   "start": 114.03,
+   "end": 115.87,
+   "late": null
+  },
+  {
+   "section": 2,
+   "speaker": "kid",
+   "text": "...Many?",
+   "start": 116.17,
+   "end": 116.79,
+   "late": 5.97
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "The lanterns relit, and the village finally breathed.",
+   "start": 117.09,
+   "end": 119.94,
+   "late": 4.09
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "But then the church bell tolled midnight.",
+   "start": 120.24,
+   "end": 122.24,
+   "late": 5.24
+  },
+  {
+   "section": 2,
+   "speaker": "krampus_whisper",
+   "text": "We are many.",
+   "start": 126.2,
+   "end": 128.09,
+   "late": 0.0
+  }
+ ]
+}

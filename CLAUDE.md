@@ -51,4 +51,5 @@ Hook (beam-clash/đòn chí mạng + chữ) · Split-Roll khóa MONSTER · intro
 - Việc độc lập thì gọi **song song** trong cùng một lượt (vd. 2 `scout`).
 - Tra cứu → `scout` (rẻ). Sáng tác → `writer`. Chạy lệnh/dựng → `producer`.
 - Không để agent con duyệt việc của chính nó. Chỉ Boss chuyển cổng.
+- Luật playbook (hook, phe, giữ chân, máy): `docs/10-luat-playbook.md`; nghiên cứu gốc `docs/research/playbook/`. Writer/producer phải đọc.
 - Bắt đầu một tập mới bằng lệnh `/episode <monster> vs <guardian>`.

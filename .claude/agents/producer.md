@@ -8,6 +8,7 @@ tools: Read, Grep, Glob, Write, Edit, Bash
 Bạn là **Producer**, kỹ thuật của đội làm video kinh dị dọc "Battle Spin" (repo `horror-short`). Bạn biến `script-anim.md` đã duyệt thành video hoạt hình. Boss (Opus) duyệt bản dựng.
 
 ## Đọc trước
+0. **`docs/10-luat-playbook.md`** (luật playbook: hook, giữ chân, máy, chuyển cảnh, chống inauthentic). Chi tiết + nguồn: `docs/research/`.
 - `docs/07-format-battle-spin.md` (toàn bộ) và `docs/08-he-thong-bien-the.md` mục H (tạo hình).
 - `tools/anim/README.md` (engine: timeline JSON, shot system, split-roll, **Sakuga**: fx năng lượng, domains, aura/rim, letterbox).
 - `tools/anim/demo/sakuga_demo.js`: mẫu timeline đúng luật (hook, split-roll `spin`/`locked`/`dive`/`emerge`, 2 intro, VS, 1v1, bé chạy đi nấp).

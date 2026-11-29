@@ -36,7 +36,7 @@ Bạn là **Producer**, kỹ thuật của đội làm video kinh dị dọc "Ba
 
 ## Kiểm tra kỹ thuật bắt buộc (ghi `episodes/<slug>/qc-anim.md`)
 - `--check` in **`180-RULE OK`** và **`node tools/anim/validate.js anim/timeline.json --script script-anim.md` = 0 FAIL** (dán kết quả WARN vào qc).
-- Thời lượng 85–100 s (`ffprobe`), 50–60 cảnh (đếm `shots`), loudness ≈ −14 LUFS.
+- Thời lượng 130–140 s (`ffprobe`), 80–95 cảnh; impact frame + bass drop ở va chạm lớn, speed ramp ở Ultimate, có góc OTS (đếm `shots`), loudness ≈ −14 LUFS.
 - TỰ XEM khung tại mọi mốc trong bảng "Cổng 3" của `CLAUDE.md` bằng Read: không ảnh tĩnh, không HP, không ROUND, không shot đứng máy, `pillar` intro không che mặt, bé không xuất hiện trong khung 1v1, phụ đề không đè mặt.
 - Liệt kê điểm còn yếu và mọi asset ngoài (nếu có) kèm giấy phép.
 

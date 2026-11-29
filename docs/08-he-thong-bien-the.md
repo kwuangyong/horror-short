@@ -82,8 +82,21 @@ Nửa đêm trăng tròn · mưa bão sấm chớp · tuyết rơi · sương m�
 - Ngoại lệ an toàn: monster hình trẻ con → kinh dị bằng mắt, da, tư thế, không máu. THE KID không bao giờ có máu.
 - Mỗi nhân vật mới: turnaround + bảng màu + 3 pose khoe sức mạnh, Boss duyệt trước khi dựng.
 
+## J. Bối cảnh / người cần cứu (xoay vòng, không trùng 2 tập liền)
+| # | Bối cảnh |
+|---|---|
+| J1 | Đứa bé lạc vào rừng / nơi cấm |
+| J2 | Ngôi làng bị monster đe dọa, dân làng cầu cứu |
+| J3 | Lữ khách / nhóm cắm trại lạc đường |
+| J4 | Nghi lễ / phong ấn bị phá (kẻ trộm cổ vật, người tò mò) |
+| J5 | Thủy thủ / ngư dân giữa biển đêm |
+| J6 | Người canh đền / người giữ mộ làm sai điều cấm |
+| J7 | Người lớn đi tìm đứa trẻ mất tích |
+
+Luật: bối cảnh phải hợp lore cặp đấu; người cần cứu tuân luật an toàn của THE KID (docs/07 mục 5: chạy nấp, ẩn suốt 1v1, không máu). Ô B áp dụng cho "người cần cứu".
+
 ## I. Quy trình áp dụng (Boss)
-1. Mở `episodes/_registry.md`, chọn tổ hợp A·B·C·D·E·F không vi phạm luật chống lặp; ghi lý do khớp lore cặp đấu.
+1. Mở `episodes/_registry.md`, chọn tổ hợp A·B·C·D·E·F·J không vi phạm luật chống lặp; ghi lý do khớp lore cặp đấu.
 2. Brief ghi tổ hợp + danh sách sức mạnh cần research.
 3. Scout viết `01-research.md` (lore) + `01-research-powers.md` (bảng sức mạnh có link). Cổng 1 không đạt nếu thiếu nguồn cho sức mạnh dùng trong tập.
 4. Writer viết theo tổ hợp; Producer dựng theo docs/07 + mục H; Boss duyệt 3 cổng.

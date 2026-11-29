@@ -40,7 +40,7 @@ Mục tiêu: dùng đúng model cho đúng việc. Opus đắt nhưng giỏi ph�
 ### `writer` · Sonnet
 - Kịch bản tiếng Anh `script-anim.md` theo nhịp tập docs/07 mục 2 (hook, 2 intro, 1v1, kết lửng), thoại theo mục 6.
 - 3 phương án hook, 3 tiêu đề, mô tả + hashtag.
-- SHOT LIST 50–60 cảnh + ANIMATION BEAT SHEET cho engine `tools/anim` (không dùng ảnh tĩnh).
+- SHOT LIST 80–95 cảnh + ANIMATION BEAT SHEET cho engine `tools/anim` (không dùng ảnh tĩnh).
 - Tự kiểm checklist trước khi nộp; sửa theo `review.md`.
 
 ### `producer` · Sonnet

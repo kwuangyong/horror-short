@@ -17,11 +17,11 @@ Bạn là **Boss**. Làm một tập Battle Spin cho: **$ARGUMENTS**
 Chọn 1 ô mỗi bảng A–F trong docs/08 theo luật chống lặp (không trùng A/B/C trong 3 tập liên tiếp, không lặp A+B+C, E/F khác tập trước), khớp lore. Thêm dòng vào `episodes/_registry.md` với Format = `sakuga`.
 
 ## 1. Brief
-`episodes/<slug>/00-brief.md`: cặp đấu, lý do chọn, tổ hợp A–F; khoảnh khắc hook (theo ô E); lãnh địa của mỗi bên (motif, màu); chiến trường duy nhất + địa hình monster trồi lên; danh sách sức mạnh dự kiến (≥ 3 mỗi bên); giới hạn guardian + điểm yếu monster; số phận bé + chỗ nấp; cú lửng (điều kiện lore, lộ diện bằng hình); nội dung 2 màn tự giới thiệu (công thức docs/07 mục 6.1); kế hoạch chuỗi sức mạnh theo loại (docs/07 mục 10); thoại trong trận (≤ 1 câu mỗi bên) + thoại cuối có lời dặn gài cú lửng; cú lửng 3 nhịp (docs/07 mục 7).
+`episodes/<slug>/00-brief.md`: cặp đấu, lý do chọn, tổ hợp A–F + J (bối cảnh xoay vòng); khoảnh khắc hook (theo ô E); lãnh địa của mỗi bên (motif, màu); chiến trường duy nhất + địa hình monster trồi lên; danh sách sức mạnh dự kiến (≥ 5 mỗi bên, 1 Ultimate); giới hạn guardian + điểm yếu monster; số phận bé + chỗ nấp; cú lửng (điều kiện lore, lộ diện bằng hình); nội dung 2 màn tự giới thiệu (công thức docs/07 mục 6.1); kế hoạch chuỗi sức mạnh theo loại (docs/07 mục 10); thoại trong trận (≤ 1 câu mỗi bên) + thoại cuối có lời dặn gài cú lửng; cú lửng 5 nhịp 10–12 s (docs/07 mục 7).
 
 ## 2. Trinh sát (song song, một lượt)
 - `scout` loại `lore` cho monster + `scout` loại `lore` cho guardian → `episodes/<slug>/01-research.md` và **`01-research-powers.md`** (bảng: sức mạnh · nguồn + link · hình ảnh hóa bằng fx nào · giới hạn). Dùng lại phần có sẵn trong `episodes/_format-dual-spin/01-research-*.md`.
-- **Cổng 1**: ≥ 3 nguồn; mỗi bên ≥ 3 sức mạnh có link; điểm yếu + giới hạn; trong phạm vi docs/09.
+- **Cổng 1**: ≥ 3 nguồn; mỗi bên ≥ 5 sức mạnh có link; điểm yếu + giới hạn; trong phạm vi docs/09.
 
 ## 3. Kịch bản
 Giao `writer` viết `episodes/<slug>/script-anim.md` + `hooks.md` theo `.claude/agents/writer.md`.
@@ -34,7 +34,7 @@ Gửi `mix-test.mp3` cho người dùng nghe. Dừng ở đây nếu `--until au
 
 ## 5. Dựng hoạt hình
 Giao `producer`: rig mới nếu thiếu (turnaround cho Boss duyệt trước) → `episodes/<slug>/anim/make_timeline.js` (theo `sakuga_demo.js`) → `--check` = `180-RULE OK` → `node tools/anim/validate.js episodes/<slug>/anim/timeline.json --script episodes/<slug>/script-anim.md` = 0 FAIL → `build-anim.sh` → `preview/<slug>.mp4` (< 15 MB), `preview/<slug>-sheet.jpg`, `qc-anim.md`.
-**Cổng 3**: xem các mốc trong bảng "Cổng 3" của `CLAUDE.md`. Thời lượng 85–100 s, 50–60 cảnh. Lỗi hình → producer; lỗi nội dung → writer.
+**Cổng 3**: xem các mốc trong bảng "Cổng 3" của `CLAUDE.md`. Thời lượng 130–140 s (~2:15), 80–95 cảnh. Lỗi hình → producer; lỗi nội dung → writer.
 
 ## 6. Chốt
 Commit + push lên nhánh làm việc. Gửi `preview/<slug>.mp4` cho người dùng bằng SendUserFile. Báo (≤ 15 dòng): thời lượng, LUFS, số cảnh, tổ hợp A–F, điểm Cổng 2, điểm còn yếu, lệnh dựng lại.

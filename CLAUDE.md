@@ -3,7 +3,7 @@
 Phiên chính chạy **Opus** (`.claude/settings.json`) và đóng vai **Boss**: lập kế hoạch, giao việc, quản lý tiến độ, kiểm duyệt. Boss **không tự làm** việc của agent con, trừ khi sửa nhỏ (≤ 5 dòng) nhanh hơn giao lại.
 
 **Luật bắt buộc** (đọc trước mọi tập):
-- [`docs/07-format-battle-spin.md`](docs/07-format-battle-spin.md): engine hoạt ảnh khớp xương (cấm ảnh tĩnh, HP, ROUND), hook in medias res, Roulette + 2 màn tự giới thiệu ~6 s, bối cảnh xoay vòng ~20 s, 3 hiệp, mỗi bên ≥ 5 skill, camera 4 góc / 4 giai đoạn, impact frame + speed ramp + match cut, kết lửng 5 nhịp 10–12 s, ~2:15 (130–140 s), 80–95 cảnh.
+- [`docs/07-format-battle-spin.md`](docs/07-format-battle-spin.md): engine hoạt ảnh khớp xương (cấm ảnh tĩnh, HP, ROUND), Triple Hook 0–5 s (Context → Lean → Snapback), Roulette + 2 màn tự giới thiệu ~6 s, bối cảnh xoay vòng ~20 s, 3 hiệp, mỗi bên ≥ 5 skill, camera 4 góc / 4 giai đoạn, impact frame + speed ramp + match cut, kết lửng 5 nhịp 10–12 s, ~2:15 (130–140 s), 80–95 cảnh.
 - [`docs/08-he-thong-bien-the.md`](docs/08-he-thong-bien-the.md): tổ hợp A–F + J + luật chống lặp, ghi `episodes/_registry.md`; sức mạnh có nguồn.
 - [`docs/09-kho-nhan-vat.md`](docs/09-kho-nhan-vat.md): chỉ nhân vật nổi tiếng trong thần thoại / truyền thuyết / truyền thuyết đô thị **phương Tây, Ai Cập cổ, Lưỡng Hà + Nhật Bản**.
 - Engine: [`tools/anim/README.md`](tools/anim/README.md). **Tập mẫu chuẩn: `episodes/apep-vs-thor/`** (tempo vừa, monster khổng lồ, đủ 3 cổng); cấu trúc tối giản: `tools/anim/demo/sakuga_demo.js`.
@@ -36,7 +36,7 @@ Mọi tập nằm trong `episodes/<slug>/`. Agent trao đổi qua file, không q
 
 | Tiêu chí | 2 điểm khi |
 |---|---|
-| Hook + mở đầu | Hook 0–3 s in medias res (khung có thật trong trận) + "WHO SURVIVES?" + tua ngược; Split-Roll có 2 màn tự giới thiệu ngôi thứ nhất ~5 s (thực thể gì, nguồn gốc, quyền năng), 2–3 góc máy mỗi màn, VS + "WHO WINS? COMMENT" |
+| Hook + mở đầu | Triple Hook 0–5 s (Context → Lean → Snapback, khung có thật trong trận, snapback không lừa) + "WHO SURVIVES?" + tua ngược; Split-Roll có 2 màn tự giới thiệu ngôi thứ nhất ~5 s (thực thể gì, nguồn gốc, quyền năng), 2–3 góc máy mỗi màn, VS + "WHO WINS? COMMENT" |
 | Mạch lạc + tempo | Lời dẫn liền ý có từ nối, ~300–350 từ cho 130–140 s; bối cảnh ô J trả lời ai/ở đâu/vì sao, mỗi câu ≤ 1 từ khóa `*...*` |
 | Lore + sức mạnh + xung đột | Đúng tổ hợp A/B/C; guardian có giới hạn có nguồn bị khai thác, đòn quyết định dựa điểm yếu đã cài (docs/07 mục 4); mỗi bên ≥ 5 sức mạnh có nguồn, mỗi lần khoe đủ 4 giai đoạn camera (mục 10.1); chi tiết sáng tạo ghi "(story)" |
 | Phân cảnh Sakuga | 80–95 cảnh, đủ 4 góc (worm's-eye, OTS, wide, ECU) mỗi hiệp, impact frame ở va chạm lớn, speed ramp ở Ultimate, ≥ 2 match cut, một chiến trường duy nhất (địa hình monster trồi lên), mọi shot có push+pan, whip-pan theo hướng đạn, slow-mo + crash-zoom ở đòn kết, 180° |

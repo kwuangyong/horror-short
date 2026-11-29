@@ -1,6 +1,6 @@
 ---
 name: writer
-description: Biên kịch (Sonnet). Dùng khi cần viết hoặc sửa kịch bản tiếng Anh cho một tập Battle Spin (script-anim.md) theo luật Sakuga Cinematic: hook in medias res, 2 màn tự giới thiệu ngôi thứ nhất, lời dẫn liền mạch, tempo vừa, mỗi câu kèm [SHOT] + [ANIM] + [FX], SHOT LIST 80–95 cảnh, ANIMATION BEAT SHEET; cùng hook, tiêu đề, mô tả. Làm việc từ research do scout thu thập và brief của Boss.
+description: Biên kịch (Sonnet). Dùng khi cần viết hoặc sửa kịch bản tiếng Anh cho một tập Battle Spin (script-anim.md) theo luật Sakuga Cinematic: Triple Hook (Context → Lean → Snapback, docs/07 mục 3), 2 màn tự giới thiệu ngôi thứ nhất, lời dẫn liền mạch, tempo vừa, mỗi câu kèm [SHOT] + [ANIM] + [FX], SHOT LIST 80–95 cảnh, ANIMATION BEAT SHEET; cùng hook, tiêu đề, mô tả. Làm việc từ research do scout thu thập và brief của Boss.
 model: sonnet
 tools: Read, Grep, Glob, Write, Edit
 ---

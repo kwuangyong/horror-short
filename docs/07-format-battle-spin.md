@@ -14,7 +14,7 @@ Mục lục: 1 Engine · 2 Nhịp tập theo giây · 3 Mở đầu & intro · 4
 ## 2. Nhịp tập theo giây (~2:15 = 130–140 s, 80–95 cảnh)
 | Đoạn | Thời điểm (mẫu 135 s) | Nội dung | Cảnh |
 |---|---|---|---|
-| **Hook** | 0 – 3 | Khoảnh khắc cao trào có thật (hiệp 3) + "WHO SURVIVES?" + tua ngược glitch. Không lời dẫn | 3 |
+| **Triple Hook** | 0 – 5 | Context → Lean → Snapback (mục 3), khung có thật trong trận + "WHO SURVIVES?" + tua ngược glitch | 3–4 |
 | **Roulette + intro Monster** | 3 – ~11 | Quay → khóa MONSTER → zoom xuyên thẻ → lãnh địa, tự giới thiệu ~6 s | 4–5 |
 | **Intro Guardian** | ~11 – ~19 | Quay → khóa GUARDIAN → lãnh địa, tự giới thiệu ~6 s | 4–5 |
 | **VS** | ~19 – 20 | VS + "WHO WINS? COMMENT" → nổ tung vào truyện | 1 |
@@ -31,7 +31,7 @@ Mục lục: 1 Engine · 2 Nhịp tập theo giây · 3 Mở đầu & intro · 4
 ## 3. Mở đầu & 2 màn tự giới thiệu (dựng bằng `episode_kit.opening()`)
 | # | Đoạn | Luật |
 |---|---|---|
-| 1 | **Hook 0–3 s** | *In medias res*: lấy khung có thật trong trận (`beam-clash` đụng độ, đòn siết chí mạng, lưỡi chém xuyên màn…), 2–3 cảnh động (cu → ecu → low), letterbox + tàn lửa. Chữ **"WHO SURVIVES?"** slam ~1 s trước khi hết hook, rồi **tua ngược glitch** + flash. |
+| 1 | **Triple Hook 0–5 s** | 3 lớp nối liền, có lời dẫn ngắn (≤ 18 từ tổng) + chữ lớn trên màn: **(1) Context ~0–1.5 s**: ai, ở đâu, cái gì đang bị đe dọa, bằng khung có thật trong trận (cu → low), vd. *"A kid wandered into the desert of the dead."* **(2) Lean ~1.5–3 s**: kéo người xem nghiêng vào, mở khoảng trống tò mò, vd. *"The thing that lives there swallows the sun."* (cận mắt monster, `ecu`). **(3) Snapback ~3–5 s**: bẻ ngược kỳ vọng bằng cú đảo bất ngờ / trái chiều, vd. *"But tonight, a god came to hunt it."* + `beam-clash` + impact frame, chữ **"WHO SURVIVES?"** slam, rồi **tua ngược glitch** + flash. Snapback phải là sự thật trong truyện, không lừa người xem. |
 | 2 | **Split-Roll** | Hai cột `MONSTER` (TRÁI, máu nhỏ giọt) \| `GUARDIAN` (PHẢI, hào quang vàng) quay nhanh (`spin`). Khóa trái: văng máu + rung. Khóa phải: lóe sáng + rung. |
 | 3 | **Intro Monster ~5–6.5 s** | `dive` xuyên thẻ trái → **lãnh địa riêng** (`domain-<key>`, motif + màu theo lore) → `pillar` chớp ≤ 0.75 s lúc cắt vào (đặt lệch, không che mặt) → **2–4 góc máy động `low` → `cu` → `ecu` (+ `wide`)** → bảng danh hiệu (TÊN + dòng nguồn gốc) → monster tự giới thiệu (mục 6.1). Monster khổng lồ: lãnh địa phải cho thấy quy mô. |
 | 4 | **Intro Guardian ~5–6.5 s** | `emerge` ra khỏi thẻ trái (trái giữ `locked`) → cột phải quay, khóa → `dive` xuyên thẻ phải → lãnh địa guardian, cùng cấu trúc, hào quang sáng, mắt `glint`. |

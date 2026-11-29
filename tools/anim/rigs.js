@@ -4380,40 +4380,78 @@
   const T = (el, x, y, r) => el.setAttribute('transform', `translate(${x} ${y}) rotate(${r || 0})`);
   function buildKoschei() {
     const root = $('g'), body = $('g', {}, root);
-    const cloak = $('path', { d: 'M-52,-130 Q-108,20 -86,188 L86,188 Q108,20 52,-130 Z', fill: '#12181c' }, body);
-    const legL = $('g', { transform: 'translate(-20 0)' }, body);
-    $('polygon', { points: '-9,0 9,0 6,110 -8,110', fill: '#222c2a' }, legL);
-    const shinL = $('g', { transform: 'translate(0 105)' }, legL);
-    $('polygon', { points: '-7,0 7,0 10,96 -10,96', fill: '#192220' }, shinL);
-    const legR = $('g', { transform: 'translate(20 0)' }, body);
-    $('polygon', { points: '-9,0 9,0 8,110 -6,110', fill: '#222c2a' }, legR);
-    const shinR = $('g', { transform: 'translate(0 105)' }, legR);
-    $('polygon', { points: '-7,0 7,0 10,96 -10,96', fill: '#192220' }, shinR);
+    // Layered tattered Slavic royal mantle (Vasnetsov/Bilibin inspired: obsidian + dark crimson + tarnished gold trim)
+    $('path', { d: 'M-58,-132 Q-128,-10 -116,196 L-64,174 L-26,204 L0,182 L28,204 L68,174 L116,196 Q128,-10 58,-132 Z', fill: '#0d1114' }, body);
+    $('path', { d: 'M-50,-128 Q-96,10 -86,184 L86,184 Q96,10 50,-128 Z', fill: '#2a0e16' }, body);
+    $('path', { d: 'M-48,-126 Q-88,8 -78,178', stroke: '#8a6d3b', 'stroke-width': 4, fill: 'none', opacity: 0.75 }, body);
+    $('path', { d: 'M48,-126 Q88,8 78,178', stroke: '#8a6d3b', 'stroke-width': 4, fill: 'none', opacity: 0.75 }, body);
+    // Gaunt legs with iron greaves
+    const legL = $('g', { transform: 'translate(-22 4)' }, body);
+    $('polygon', { points: '-10,0 10,0 7,104 -8,104', fill: '#1a2024' }, legL);
+    const shinL = $('g', { transform: 'translate(0 100)' }, legL);
+    $('polygon', { points: '-8,0 8,0 11,96 -11,96', fill: '#2c3538' }, shinL);
+    $('polygon', { points: '-9,18 9,18 8,26 -8,26', fill: '#8a6d3b' }, shinL);
+    const legR = $('g', { transform: 'translate(22 4)' }, body);
+    $('polygon', { points: '-10,0 10,0 8,104 -7,104', fill: '#1a2024' }, legR);
+    const shinR = $('g', { transform: 'translate(0 100)' }, legR);
+    $('polygon', { points: '-8,0 8,0 11,96 -11,96', fill: '#2c3538' }, shinR);
+    $('polygon', { points: '-9,18 9,18 8,26 -8,26', fill: '#8a6d3b' }, shinR);
+    // Emaciated skeletal torso + torn royal kaftan + glowing necrotic core + detailed ribcage
     const torso = $('g', {}, body);
-    $('polygon', { points: '-46,-132 46,-132 30,8 -30,8', fill: '#1b2422' }, torso);
-    for (const ry of [-108, -86, -64, -42]) $('path', { d: `M-32,${ry} Q0,${ry + 12} 32,${ry}`, stroke: '#8ea89a', 'stroke-width': 6, fill: 'none', 'stroke-linecap': 'round' }, torso);
-    $('ellipse', { cx: 0, cy: -74, rx: 14, ry: 22, fill: '#2aff7a', opacity: 0.35 }, torso);
-    const armL = $('g', { transform: 'translate(-44 -122)' }, torso);
-    $('polygon', { points: '-10,0 10,0 6,86 -8,86', fill: '#263430' }, armL);
+    $('polygon', { points: '-54,-134 54,-134 34,14 -34,14', fill: '#1b1418' }, torso);
+    $('path', { d: 'M-58,-134 Q-32,-150 0,-138 Q32,-150 58,-134 L48,-108 L-48,-108 Z', fill: '#2b2420' }, torso); // tattered fur collar
+    $('ellipse', { cx: 0, cy: -72, rx: 18, ry: 28, fill: '#2aff7a', opacity: 0.28 }, torso);
+    $('rect', { x: -3, y: -116, width: 6, height: 112, rx: 2, fill: '#9fb0a4' }, torso); // sternum/spine
+    for (const [ry, w] of [[-106, 36], [-88, 34], [-70, 30], [-52, 24], [-34, 18]]) {
+      $('path', { d: `M-${w},${ry} Q0,${ry + 11} ${w},${ry}`, stroke: '#b8c9bc', 'stroke-width': 5.5, fill: 'none', 'stroke-linecap': 'round' }, torso);
+      $('path', { d: `M-${w},${ry - 1.5} Q0,${ry + 8} ${w},${ry - 1.5}`, stroke: '#e2efe5', 'stroke-width': 1.8, fill: 'none', opacity: 0.7 }, torso);
+    }
+    // Ornate Slavic belt with emerald clasp
+    $('rect', { x: -36, y: -6, width: 72, height: 14, rx: 3, fill: '#3a2a18', stroke: '#b89448', 'stroke-width': 2.5 }, torso);
+    $('polygon', { points: '0,-10 10,1 0,12 -10,1', fill: '#38ff88', stroke: '#d4b460', 'stroke-width': 2 }, torso);
+    // Bony arms with tattered sleeves & clawed hands
+    const armL = $('g', { transform: 'translate(-48 -122)' }, torso);
+    $('polygon', { points: '-12,0 12,0 8,86 -10,86', fill: '#24141a' }, armL);
+    $('polygon', { points: '-14,-4 14,-4 10,22 -12,22', fill: '#3c302a' }, armL); // shoulder pauldron
     const foreL = $('g', { transform: 'translate(0 82)' }, armL);
-    $('polygon', { points: '-8,0 8,0 4,84 -6,84', fill: '#94afa0' }, foreL);
-    const armR = $('g', { transform: 'translate(44 -122)' }, torso);
-    $('polygon', { points: '-10,0 10,0 8,86 -6,86', fill: '#263430' }, armR);
+    $('polygon', { points: '-6,0 6,0 4,84 -5,84', fill: '#aebfb2' }, foreL);
+    for (const cx of [-8, -2, 4, 9]) $('path', { d: `M${cx},82 L${cx * 1.4},104`, stroke: '#d8e6dc', 'stroke-width': 3, 'stroke-linecap': 'round' }, foreL);
+    const armR = $('g', { transform: 'translate(48 -122)' }, torso);
+    $('polygon', { points: '-12,0 12,0 10,86 -8,86', fill: '#24141a' }, armR);
+    $('polygon', { points: '-14,-4 14,-4 12,22 -10,22', fill: '#3c302a' }, armR);
     const foreR = $('g', { transform: 'translate(0 82)' }, armR);
-    $('polygon', { points: '-8,0 8,0 6,84 -4,84', fill: '#94afa0' }, foreR);
+    $('polygon', { points: '-6,0 6,0 5,84 -4,84', fill: '#aebfb2' }, foreR);
+    // Ornate curved Slavic Bone-Cleaver / Sorcerer Sabre
     const weapon = $('g', { transform: 'translate(6 78)' }, foreR);
-    $('polygon', { points: '-6,-210 6,-210 10,60 -10,60', fill: '#3a4a44' }, weapon);
-    $('polygon', { points: '4,-210 44,-148 24,-96 6,-110', fill: '#9ef5b8', opacity: 0.9 }, weapon);
-    const hand = $('circle', { cx: 14, cy: -140, r: 2, fill: 'none' }, weapon);
+    $('rect', { x: -5, y: -220, width: 10, height: 290, rx: 3, fill: '#2c3834', stroke: '#8a6d3b', 'stroke-width': 2 }, weapon);
+    $('path', { d: 'M5,-222 Q56,-178 38,-102 L6,-116 Z', fill: '#c6f7d6', stroke: '#38ff88', 'stroke-width': 3 }, weapon);
+    $('path', { d: 'M12,-206 Q36,-170 26,-122', stroke: '#ffffff', 'stroke-width': 2.5, fill: 'none', opacity: 0.8 }, weapon);
+    $('polygon', { points: '-24,-80 28,-80 18,-66 -18,-66', fill: '#b89448' }, weapon); // gold crossguard
+    const hand = $('circle', { cx: 18, cy: -160, r: 2, fill: 'none' }, weapon);
+    // Detailed Gaunt Skull/Face (Vasnetsov style: gaunt cheekbones, sunken sockets, scraggly white hair, tall Byzantine tsar crown)
     const head = $('g', { transform: 'translate(0 -142)' }, torso);
-    $('ellipse', { cx: 0, cy: -34, rx: 32, ry: 40, fill: '#cfd8ce' }, head);
-    $('polygon', { points: '-36,-62 -40,-108 -20,-80 0,-118 20,-80 40,-108 36,-62', fill: '#485952' }, head);
-    $('polygon', { points: '-18,-10 18,-10 14,14 -14,14', fill: '#b0bdb2' }, head);
+    $('path', { d: 'M-38,-56 Q-56,-14 -44,24 L-26,6 Q-32,-20 -28,-48 Z', fill: '#aeb8b2', opacity: 0.7 }, head); // wispy hair L
+    $('path', { d: 'M38,-56 Q56,-14 44,24 L26,6 Q32,-20 28,-48 Z', fill: '#aeb8b2', opacity: 0.7 }, head);  // wispy hair R
+    $('path', { d: 'M-30,-68 Q0,-82 30,-68 Q38,-36 28,-12 Q16,10 0,14 Q-16,10 -28,-12 Q-38,-36 -30,-68 Z', fill: '#cad6cb', stroke: '#6c7c70', 'stroke-width': 2 }, head);
+    // Sunken dark eye sockets + brow ridge
+    $('ellipse', { cx: -13, cy: -38, rx: 11, ry: 9, fill: '#121816' }, head);
+    $('ellipse', { cx: 13, cy: -38, rx: 11, ry: 9, fill: '#121816' }, head);
+    $('path', { d: 'M-26,-50 Q-12,-44 0,-48 Q12,-44 26,-50', stroke: '#58685c', 'stroke-width': 3.5, fill: 'none' }, head);
+    // Nasal cavity + gaunt cheek lines
+    $('polygon', { points: '0,-32 5,-18 -5,-18', fill: '#222b26' }, head);
+    $('path', { d: 'M-26,-24 Q-18,-10 -14,2 M26,-24 Q18,-10 14,2', stroke: '#7b8c7f', 'stroke-width': 2, fill: 'none' }, head);
+    // Hinged jaw with teeth
     const jaw = $('g', { transform: 'translate(0 2)' }, head);
-    $('polygon', { points: '-15,-6 15,-6 12,14 -12,14', fill: '#121a16' }, jaw);
-    const eyeL = $('circle', { cx: -12, cy: -38, r: 6.5, fill: '#38ff88' }, head);
-    const eyeR = $('circle', { cx: 12, cy: -38, r: 6.5, fill: '#38ff88' }, head);
-    const eye = $('circle', { cx: 12, cy: -38, r: 2, fill: 'none' }, head);
+    $('polygon', { points: '-17,-8 17,-8 13,18 -13,18', fill: '#101614' }, jaw);
+    for (const tx of [-12, -6, 0, 6, 12]) $('rect', { x: tx - 2, y: -7, width: 4, height: 7, rx: 1, fill: '#e6eadc' }, jaw);
+    for (const tx of [-9, -3, 3, 9]) $('rect', { x: tx - 2, y: 6, width: 4, height: 7, rx: 1, fill: '#d4d8c8' }, jaw);
+    // Tall ornate Slavic Gold & Iron Tsar Crown with emeralds
+    $('polygon', { points: '-36,-62 -44,-118 -24,-84 -10,-128 0,-94 10,-128 24,-84 44,-118 36,-62', fill: '#b89448', stroke: '#5c461e', 'stroke-width': 2.5 }, head);
+    $('rect', { x: -36, y: -70, width: 72, height: 12, rx: 2, fill: '#8a6d3b' }, head);
+    for (const gx of [-22, 0, 22]) $('circle', { cx: gx, cy: -64, r: 4, fill: '#38ff88' }, head);
+    const eyeL = $('circle', { cx: -13, cy: -38, r: 5.5, fill: '#38ff88' }, head);
+    const eyeR = $('circle', { cx: 13, cy: -38, r: 5.5, fill: '#38ff88' }, head);
+    const eye = $('circle', { cx: 13, cy: -38, r: 2, fill: 'none' }, head);
     const mouth = $('circle', { cx: 0, cy: 2, r: 2, fill: 'none' }, jaw);
     return {
       root, fills: [], markers: { eye, mouth, hand }, N: { bodyY: 0, bodyRot: 0, head: 0, mouth: 0.1, aL: [16, -24], aR: [-22, -38], lL: [-6, 8], lR: [8, -6], eyeGlow: 1 },
@@ -4422,12 +4460,12 @@
         T(head, 0, -142, p.head || 0);
         T(jaw, 0, 2 + (p.mouth || 0) * 14, 0);
         const aL = p.aL || [16, -24], aR = p.aR || [-22, -38], lL = p.lL || [-8, 12], lR = p.lR || [10, -8];
-        T(armL, -44, -122, aL[0]); T(foreL, 0, 82, aL[1]);
-        T(armR, 44, -122, aR[0]); T(foreR, 0, 82, aR[1]);
-        T(legL, -20, 0, lL[0]); T(shinL, 0, 105, lL[1]);
-        T(legR, 20, 0, lR[0]); T(shinR, 0, 105, lR[1]);
+        T(armL, -48, -122, aL[0]); T(foreL, 0, 82, aL[1]);
+        T(armR, 48, -122, aR[0]); T(foreR, 0, 82, aR[1]);
+        T(legL, -22, 4, lL[0]); T(shinL, 0, 100, lL[1]);
+        T(legR, 22, 4, lR[0]); T(shinR, 0, 100, lR[1]);
         const eg = p.eyeGlow === undefined ? 1 : p.eyeGlow;
-        eyeL.setAttribute('r', 5.5 + 3.5 * eg); eyeR.setAttribute('r', 5.5 + 3.5 * eg);
+        eyeL.setAttribute('r', 4.5 + 3.2 * eg); eyeR.setAttribute('r', 4.5 + 3.2 * eg);
       },
     };
   }
@@ -4442,63 +4480,85 @@
   };
   KOSCHEI.rise = KOSCHEI.special; KOSCHEI.appear = KOSCHEI.idle; KOSCHEI.recoil = KOSCHEI.hurt;
 
-  // ---- VALKYRIE (Norse Chooser of the Slain, silver-ice wings, winged helm, Runic shield, Spear of Valhalla) ----
+  // ---- VALKYRIE (Peter Nicolai Arbo 1869 & Poetic Edda inspired: layered feathered wings, gilded winged helm, flowing golden hair, lamellar silver-gold armor, Runic shield, Spear of Valhalla) ----
   function buildValkyrie() {
     const root = $('g'), body = $('g', {}, root);
-    const wingL = $('g', { transform: 'translate(-22 -118)' }, body);
-    $('polygon', { points: '0,0 -170,-92 -192,16 -110,64 -16,24', fill: '#d6f4ff', opacity: 0.92 }, wingL);
-    $('polygon', { points: '-20,12 -140,-44 -154,28 -86,58', fill: '#7ce4ff', opacity: 0.65 }, wingL);
-    const wingR = $('g', { transform: 'translate(22 -118)' }, body);
-    $('polygon', { points: '0,0 170,-92 192,16 110,64 16,24', fill: '#d6f4ff', opacity: 0.92 }, wingR);
-    $('polygon', { points: '20,12 140,-44 154,28 86,58', fill: '#7ce4ff', opacity: 0.65 }, wingR);
-    const legL = $('g', { transform: 'translate(-18 16)' }, body);
-    $('polygon', { points: '-10,0 10,0 8,96 -10,96', fill: '#2b3d4f' }, legL);
-    const shinL = $('g', { transform: 'translate(0 92)' }, legL);
-    $('polygon', { points: '-8,0 8,0 11,92 -11,92', fill: '#9ebad0' }, shinL);
-    const legR = $('g', { transform: 'translate(18 16)' }, body);
-    $('polygon', { points: '-10,0 10,0 10,96 -8,96', fill: '#2b3d4f' }, legR);
-    const shinR = $('g', { transform: 'translate(0 92)' }, legR);
-    $('polygon', { points: '-8,0 8,0 11,92 -11,92', fill: '#9ebad0' }, shinR);
+    // Flowing crimson-navy Norse war cloak behind body
+    $('path', { d: 'M-44,-126 Q-92,16 -78,186 L78,186 Q92,16 44,-126 Z', fill: '#5a1624' }, body);
+    $('path', { d: 'M-38,-122 Q-78,12 -66,180', stroke: '#d8b460', 'stroke-width': 3.5, fill: 'none', opacity: 0.8 }, body);
+    // Multi-layered feathered swan/angel wings (7 sculpted primary feathers each side!)
+    const wingL = $('g', { transform: 'translate(-24 -120)' }, body);
+    for (let i = 0; i < 7; i++) {
+      const ang = -36 + i * 11, len = 210 - i * 16;
+      $('path', { d: `M0,0 Q${-len * 0.55},${-24 + i * 8} ${-len},${-10 + i * 14} Q${-len * 0.6},${18 + i * 10} 0,20 Z`, fill: i % 2 === 0 ? '#eef9ff' : '#bceaff', stroke: '#6bcce8', 'stroke-width': 1.5, transform: `rotate(${ang * 0.25})` }, wingL);
+    }
+    const wingR = $('g', { transform: 'translate(24 -120)' }, body);
+    for (let i = 0; i < 7; i++) {
+      const ang = 36 - i * 11, len = 210 - i * 16;
+      $('path', { d: `M0,0 Q${len * 0.55},${-24 + i * 8} ${len},${-10 + i * 14} Q${len * 0.6},${18 + i * 10} 0,20 Z`, fill: i % 2 === 0 ? '#eef9ff' : '#bceaff', stroke: '#6bcce8', 'stroke-width': 1.5, transform: `rotate(${ang * 0.25})` }, wingR);
+    }
+    // Armored legs + gold-trimmed greaves
+    const legL = $('g', { transform: 'translate(-18 18)' }, body);
+    $('polygon', { points: '-11,0 11,0 9,94 -11,94', fill: '#223446' }, legL);
+    const shinL = $('g', { transform: 'translate(0 90)' }, legL);
+    $('polygon', { points: '-9,0 9,0 12,92 -12,92', fill: '#b8d0e2', stroke: '#d8b460', 'stroke-width': 2 }, shinL);
+    const legR = $('g', { transform: 'translate(18 18)' }, body);
+    $('polygon', { points: '-11,0 11,0 11,94 -9,94', fill: '#223446' }, legR);
+    const shinR = $('g', { transform: 'translate(0 90)' }, legR);
+    $('polygon', { points: '-9,0 9,0 12,92 -12,92', fill: '#b8d0e2', stroke: '#d8b460', 'stroke-width': 2 }, shinR);
+    // Silver-and-gold Viking lamellar breastplate + battle skirt
     const torso = $('g', {}, body);
-    $('polygon', { points: '-38,-126 38,-126 30,22 -30,22', fill: '#c8dce8' }, torso);
-    $('polygon', { points: '-24,-108 24,-108 14,-24 -14,-24', fill: '#35506b' }, torso);
-    $('polygon', { points: '-34,18 34,18 46,84 -46,84', fill: '#1f3246' }, torso);
-    const armL = $('g', { transform: 'translate(-40 -116)' }, torso);
-    $('polygon', { points: '-9,0 9,0 7,78 -7,78', fill: '#b8d0e0' }, armL);
+    $('polygon', { points: '-42,-128 42,-128 32,22 -32,22', fill: '#c8dce8', stroke: '#d8b460', 'stroke-width': 2.5 }, torso);
+    $('polygon', { points: '-28,-112 28,-112 18,-18 -18,-18', fill: '#2c4a66', stroke: '#7cf4ff', 'stroke-width': 2 }, torso);
+    $('polygon', { points: '0,-104 14,-72 0,-38 -14,-72', fill: '#e8fbff', opacity: 0.85 }, torso); // Valknut/aurora emblem
+    $('rect', { x: -34, y: 10, width: 68, height: 14, rx: 3, fill: '#4a2c1c', stroke: '#e2c068', 'stroke-width': 2.5 }, torso);
+    $('polygon', { points: '-36,24 36,24 52,96 -52,96', fill: '#1f364d', stroke: '#d8b460', 'stroke-width': 2 }, torso);
+    // Pauldrons + arms + ornate Round Runic Shield
+    const armL = $('g', { transform: 'translate(-42 -118)' }, torso);
+    $('ellipse', { cx: -4, cy: 6, rx: 18, ry: 14, fill: '#d6e8f2', stroke: '#d8b460', 'stroke-width': 2.5 }, armL);
+    $('polygon', { points: '-9,10 9,10 7,78 -7,78', fill: '#9ebad0' }, armL);
     const foreL = $('g', { transform: 'translate(0 74)' }, armL);
-    $('polygon', { points: '-7,0 7,0 6,72 -6,72', fill: '#d8ebf5' }, foreL);
-    const shield = $('g', { transform: 'translate(-10 56)' }, foreL);
-    $('ellipse', { cx: 0, cy: 0, rx: 38, ry: 48, fill: '#2a4660', stroke: '#9ef2ff', 'stroke-width': 5 }, shield);
-    $('circle', { cx: 0, cy: 0, r: 16, fill: '#7ce8ff', opacity: 0.7 }, shield);
-    const armR = $('g', { transform: 'translate(40 -116)' }, torso);
-    $('polygon', { points: '-9,0 9,0 7,78 -7,78', fill: '#b8d0e0' }, armR);
+    $('polygon', { points: '-7,0 7,0 6,72 -6,72', fill: '#d8ebf5', stroke: '#d8b460', 'stroke-width': 1.5 }, foreL);
+    const shield = $('g', { transform: 'translate(-12 56)' }, foreL);
+    $('circle', { cx: 0, cy: 0, r: 48, fill: '#1e3a56', stroke: '#e2c068', 'stroke-width': 6 }, shield);
+    $('circle', { cx: 0, cy: 0, r: 36, fill: 'none', stroke: '#7cf4ff', 'stroke-width': 2.5, 'stroke-dasharray': '8 6' }, shield);
+    $('circle', { cx: 0, cy: 0, r: 15, fill: '#e2c068', stroke: '#ffffff', 'stroke-width': 2 }, shield);
+    // Right arm + Gilded Spear of Valhalla
+    const armR = $('g', { transform: 'translate(42 -118)' }, torso);
+    $('ellipse', { cx: 4, cy: 6, rx: 18, ry: 14, fill: '#d6e8f2', stroke: '#d8b460', 'stroke-width': 2.5 }, armR);
+    $('polygon', { points: '-9,10 9,10 7,78 -7,78', fill: '#9ebad0' }, armR);
     const foreR = $('g', { transform: 'translate(0 74)' }, armR);
-    $('polygon', { points: '-7,0 7,0 6,72 -6,72', fill: '#d8ebf5' }, foreR);
+    $('polygon', { points: '-7,0 7,0 6,72 -6,72', fill: '#d8ebf5', stroke: '#d8b460', 'stroke-width': 1.5 }, foreR);
     const spear = $('g', { transform: 'translate(6 64)' }, foreR);
-    $('rect', { x: -4, y: -230, width: 8, height: 340, rx: 3, fill: '#dff7ff' }, spear);
-    $('polygon', { points: '0,-276 16,-222 -16,-222', fill: '#ffffff' }, spear);
-    const hand = $('circle', { cx: 0, cy: -250, r: 2, fill: 'none' }, spear);
-    const head = $('g', { transform: 'translate(0 -138)' }, torso);
-    $('ellipse', { cx: 0, cy: -30, rx: 26, ry: 32, fill: '#f2d8c4' }, head);
-    $('path', { d: 'M-28,-38 Q0,-72 28,-38 L24,-18 L-24,-18 Z', fill: '#c8dce8' }, head);
-    $('polygon', { points: '-26,-42 -58,-86 -16,-54', fill: '#e8fbff' }, head);
-    $('polygon', { points: '26,-42 58,-86 16,-54', fill: '#e8fbff' }, head);
-    const eyeL = $('circle', { cx: -9, cy: -30, r: 4.5, fill: '#7cf4ff' }, head);
-    const eyeR = $('circle', { cx: 9, cy: -30, r: 4.5, fill: '#7cf4ff' }, head);
-    const eye = $('circle', { cx: -9, cy: -30, r: 2, fill: 'none' }, head);
-    const mouth = $('ellipse', { cx: 0, cy: -10, rx: 7, ry: 2, fill: '#8a4a4a' }, head);
+    $('rect', { x: -4.5, y: -230, width: 9, height: 344, rx: 3, fill: '#c8a654', stroke: '#fff2cc', 'stroke-width': 1.2 }, spear);
+    $('polygon', { points: '-18,-216 18,-216 10,-204 -10,-204', fill: '#e2c068' }, spear);
+    $('polygon', { points: '0,-292 18,-218 0,-206 -18,-218', fill: '#e8fbff', stroke: '#7cf4ff', 'stroke-width': 2.5 }, spear);
+    const hand = $('circle', { cx: 0, cy: -260, r: 2, fill: 'none' }, spear);
+    // Classical Norse Head: flowing golden hair, gilded winged helm with nasal guard, bright aurora eyes
+    const head = $('g', { transform: 'translate(0 -140)' }, torso);
+    $('path', { d: 'M-30,-42 Q-56,4 -42,68 L-18,44 Q-26,0 -20,-34 Z', fill: '#e8be58', stroke: '#b88a28', 'stroke-width': 1.5 }, head);
+    $('path', { d: 'M30,-42 Q56,4 42,68 L18,44 Q26,0 20,-34 Z', fill: '#e8be58', stroke: '#b88a28', 'stroke-width': 1.5 }, head);
+    $('ellipse', { cx: 0, cy: -30, rx: 25, ry: 31, fill: '#f5dcc8' }, head);
+    $('path', { d: 'M-29,-36 Q0,-76 29,-36 L26,-20 L4,-20 L0,-8 L-4,-20 L-26,-20 Z', fill: '#c8dce8', stroke: '#e2c068', 'stroke-width': 2.5 }, head); // nasal guard helm
+    // Sculpted winged helm plumes
+    $('path', { d: 'M-26,-44 Q-64,-78 -68,-104 Q-40,-84 -16,-56 Z', fill: '#f0fbff', stroke: '#d8b460', 'stroke-width': 2 }, head);
+    $('path', { d: 'M26,-44 Q64,-78 68,-104 Q40,-84 16,-56 Z', fill: '#f0fbff', stroke: '#d8b460', 'stroke-width': 2 }, head);
+    const eyeL = $('circle', { cx: -10, cy: -28, r: 4.5, fill: '#7cf4ff' }, head);
+    const eyeR = $('circle', { cx: 10, cy: -28, r: 4.5, fill: '#7cf4ff' }, head);
+    const eye = $('circle', { cx: -10, cy: -28, r: 2, fill: 'none' }, head);
+    const mouth = $('ellipse', { cx: 0, cy: -9, rx: 7, ry: 2, fill: '#a65858' }, head);
     return {
       root, fills: [], markers: { eye, mouth, hand }, N: { bodyY: 0, bodyRot: 0, head: 0, wing: 0, mouth: 0.05, aL: [18, -32], aR: [-22, -36], lL: [-6, 8], lR: [8, -6], eyeGlow: 1 },
       apply(p) {
         T(body, 0, p.bodyY || 0, p.bodyRot || 0);
-        T(head, 0, -138, p.head || 0);
+        T(head, 0, -140, p.head || 0);
         const w = p.wing || 0;
-        T(wingL, -22, -118, w); T(wingR, 22, -118, -w);
+        T(wingL, -24, -120, w); T(wingR, 24, -120, -w);
         const aL = p.aL || [12, -28], aR = p.aR || [-18, -32], lL = p.lL || [-6, 8], lR = p.lR || [8, -6];
-        T(armL, -40, -116, aL[0]); T(foreL, 0, 74, aL[1]);
-        T(armR, 40, -116, aR[0]); T(foreR, 0, 74, aR[1]);
-        T(legL, -18, 16, lL[0]); T(shinL, 0, 92, lL[1]);
-        T(legR, 18, 16, lR[0]); T(shinR, 0, 92, lR[1]);
+        T(armL, -42, -118, aL[0]); T(foreL, 0, 74, aL[1]);
+        T(armR, 42, -118, aR[0]); T(foreR, 0, 74, aR[1]);
+        T(legL, -18, 18, lL[0]); T(shinL, 0, 90, lL[1]);
+        T(legR, 18, 18, lR[0]); T(shinR, 0, 90, lR[1]);
         mouth.setAttribute('ry', 2 + (p.mouth || 0) * 6);
         const eg = p.eyeGlow === undefined ? 1 : p.eyeGlow;
         eyeL.setAttribute('r', 4 + 2.5 * eg); eyeR.setAttribute('r', 4 + 2.5 * eg);

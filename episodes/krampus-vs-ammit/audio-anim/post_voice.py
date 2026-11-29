@@ -30,7 +30,7 @@ def first(p): return [s for s in sents if s["text"].startswith(p)][0]
 secs = [{"section": 0, "name": "hook", "start": 0.0}, {"section": 1, "name": "split_roll", "start": 3.0},
         {"name": "intro_krampus", "start": first("I am Krampus")["start"], "end": first("Were you")["end"]},
         {"name": "intro_ammit", "start": first("I am Ammit")["start"], "end": first("Your heart")["end"]},
-        {"section": 2, "name": "story", "start": first("On December")["start"]},
+        {"section": 2, "name": "story", "start": first("On December fifth, a kid")["start"]},
         {"name": "window", "start": first("But the window")["start"]}, {"name": "ammit_rises", "start": first("Then the frozen")["start"]},
         {"name": "kid_runs", "start": first("So the kid")["start"]}, {"name": "chain", "start": first("So Krampus")["start"]},
         {"name": "beams", "start": first("He lowered")["start"]}, {"name": "bind", "start": first("His chain")["start"]},

@@ -19,12 +19,12 @@
   {
    "name": "intro_ammit",
    "start": 11.9,
-   "end": 19.74
+   "end": 17.34
   },
   {
    "section": 2,
    "name": "story",
-   "start": 7.2
+   "start": 21.4
   },
   {
    "name": "window",
@@ -56,15 +56,15 @@
   },
   {
    "name": "verdict",
-   "start": 98.02
+   "start": 97.22
   },
   {
    "name": "aftermath",
-   "start": 105.07
+   "start": 104.27
   },
   {
    "name": "cliffhanger",
-   "start": 120.24
+   "start": 116.74
   },
   {
    "name": "whisper",
@@ -101,23 +101,23 @@
    "speaker": "ammit",
    "text": "I am Ammit, Devourer of Hearts.",
    "start": 11.9,
-   "end": 14.5,
+   "end": 13.7,
    "late": 0.0
   },
   {
    "section": 1,
    "speaker": "ammit",
    "text": "I wait beside Ma'at's scale.",
-   "start": 14.82,
-   "end": 17.1,
+   "start": 14.02,
+   "end": 15.5,
    "late": null
   },
   {
    "section": 1,
    "speaker": "ammit",
    "text": "Your heart is heavy, demon.",
-   "start": 17.42,
-   "end": 19.74,
+   "start": 15.82,
+   "end": 17.34,
    "late": null
   },
   {
@@ -133,40 +133,40 @@
    "speaker": "ammit",
    "text": "Weigh the heart.",
    "start": 88.66,
-   "end": 90.23,
+   "end": 89.43,
    "late": 3.16
   },
   {
    "section": 2,
    "speaker": "ammit_tired",
    "text": "Go home, child.",
-   "start": 109.06,
-   "end": 111.33,
-   "late": 3.06
+   "start": 108.26,
+   "end": 109.63,
+   "late": 2.26
   },
   {
    "section": 2,
    "speaker": "ammit_tired",
    "text": "Keep your heart light...",
-   "start": 111.65,
-   "end": 113.71,
+   "start": 109.95,
+   "end": 111.11,
    "late": null
   },
   {
    "section": 2,
    "speaker": "ammit_tired",
    "text": "they are many.",
-   "start": 114.03,
-   "end": 115.87,
+   "start": 111.43,
+   "end": 112.37,
    "late": null
   },
   {
    "section": 2,
    "speaker": "kid",
    "text": "...Many?",
-   "start": 116.17,
-   "end": 116.79,
-   "late": 5.97
+   "start": 112.67,
+   "end": 113.29,
+   "late": 2.47
   },
   {
    "section": 2,
@@ -207,23 +207,23 @@
    "speaker": "ammit",
    "text": "I am Ammit, Devourer of Hearts.",
    "start": 11.9,
-   "end": 14.5,
+   "end": 13.7,
    "late": 0.0
   },
   {
    "section": 1,
    "speaker": "ammit",
    "text": "I wait beside Ma'at's scale.",
-   "start": 14.82,
-   "end": 17.1,
+   "start": 14.02,
+   "end": 15.5,
    "late": null
   },
   {
    "section": 1,
    "speaker": "ammit",
    "text": "Your heart is heavy, demon.",
-   "start": 17.42,
-   "end": 19.74,
+   "start": 15.82,
+   "end": 17.34,
    "late": null
   },
   {
@@ -375,96 +375,96 @@
    "speaker": "ammit",
    "text": "Weigh the heart.",
    "start": 88.66,
-   "end": 90.23,
+   "end": 89.43,
    "late": 3.16
   },
   {
    "section": 2,
    "speaker": "narrator",
    "text": "The kid's heart was light, so golden light tore the sack open.",
-   "start": 90.53,
-   "end": 93.82,
-   "late": 3.73
+   "start": 89.73,
+   "end": 93.02,
+   "late": 2.93
   },
   {
    "section": 2,
    "speaker": "narrator",
    "text": "He called it custom, but every frightened child had made his heart heavier.",
-   "start": 94.12,
-   "end": 97.72,
-   "late": 2.82
+   "start": 93.32,
+   "end": 96.92,
+   "late": 2.02
   },
   {
    "section": 2,
    "speaker": "narrator",
    "text": "The verdict snapped the chain, and Ammit devoured his heart.",
-   "start": 98.02,
-   "end": 101.25,
-   "late": 2.12
+   "start": 97.22,
+   "end": 100.45,
+   "late": 1.32
   },
   {
    "section": 2,
    "speaker": "narrator",
    "text": "Krampus crumbled into ash, and every bell fell silent.",
-   "start": 101.55,
-   "end": 104.77,
-   "late": 1.25
+   "start": 100.75,
+   "end": 103.97,
+   "late": 0.45
   },
   {
    "section": 2,
    "speaker": "narrator",
    "text": "The kid stood shaking, a faint golden feather glowing on their palm.",
-   "start": 105.07,
-   "end": 108.76,
-   "late": 2.77
+   "start": 104.27,
+   "end": 107.96,
+   "late": 1.97
   },
   {
    "section": 2,
    "speaker": "ammit_tired",
    "text": "Go home, child.",
-   "start": 109.06,
-   "end": 111.33,
-   "late": 3.06
+   "start": 108.26,
+   "end": 109.63,
+   "late": 2.26
   },
   {
    "section": 2,
    "speaker": "ammit_tired",
    "text": "Keep your heart light...",
-   "start": 111.65,
-   "end": 113.71,
+   "start": 109.95,
+   "end": 111.11,
    "late": null
   },
   {
    "section": 2,
    "speaker": "ammit_tired",
    "text": "they are many.",
-   "start": 114.03,
-   "end": 115.87,
+   "start": 111.43,
+   "end": 112.37,
    "late": null
   },
   {
    "section": 2,
    "speaker": "kid",
    "text": "...Many?",
-   "start": 116.17,
-   "end": 116.79,
-   "late": 5.97
+   "start": 112.67,
+   "end": 113.29,
+   "late": 2.47
   },
   {
    "section": 2,
    "speaker": "narrator",
    "text": "The lanterns relit, and the village finally breathed.",
-   "start": 117.09,
-   "end": 119.94,
-   "late": 4.09
+   "start": 113.59,
+   "end": 116.44,
+   "late": 0.59
   },
   {
    "section": 2,
    "speaker": "narrator",
    "text": "But then the church bell tolled midnight.",
-   "start": 120.24,
-   "end": 122.24,
-   "late": 5.24
+   "start": 116.74,
+   "end": 118.74,
+   "late": 1.74
   },
   {
    "section": 2,

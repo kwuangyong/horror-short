@@ -1,0 +1,20 @@
+#!/usr/bin/env node
+// Turnaround / pose sheets for the new rigs: preview/krampus-turnaround.png, preview/ammit-turnaround.png
+// usage: node episodes/krampus-vs-ammit/anim/make_rigs_sheet.js
+const fs = require('fs'), path = require('path'), { spawnSync } = require('child_process');
+const ROOT = path.resolve(__dirname, '../../..'), OUT = path.join(ROOT, 'episodes/krampus-vs-ammit/preview'), TMP = fs.mkdtempSync(path.join(require('os').tmpdir(), 'rigs9-'));
+const base = () => ({ fps: 30, duration: 4, holeX: 130, camInit: { cx: 540, cy: 960, zoom: 1 }, tracks: {}, domains: { pose: { sky: ['#1a1a26', '#34304a'], glow: '#8a78b8', floor: ['#2a2a3a', '#14141e'], motif: 'none', horizon: 1900 } }, scenes: [{ t0: 0, s: 'domain-pose' }], actors: {}, cues: [], shots: [{ t: 0, type: 'wide', cx: 540, cy: 960, zoom: 1 }], text: [] });
+function grid(kind, items, sc, cell) { const tl = base(); const cols = 2, cw = 1080 / cols, ch = cell;
+  items.forEach((it, i) => { const c = i % cols, r = Math.floor(i / cols), a = 'a' + i, x = cw * c + cw / 2 + (it.dx || 0), y = 120 + ch * r + ch - 70;
+    tl.actors[a] = { kind, x, y, scale: it.scale || sc, flip: it.flip || 1, z: 1 };
+    tl.cues.push({ actor: a, action: it.a, t0: 1 - (it.at || 0), t1: 1 - (it.at || 0) + (it.dur || 2), params: Object.assign({ voice: 'v' }, it.p || {}) });
+    tl.text.push({ t0: 0, t1: 4, text: it.label, x: cw * c + cw / 2, y: y - ch + 110, size: 30, color: '#ffe9a0', anim: 'fade' }); });
+  return tl; }
+const K = [{ a: 'idle', at: 1, label: 'KRAMPUS idle (facing right)' }, { a: 'idle', at: 1, flip: -1, label: 'idle (mirrored, faces left)' }, { a: 'roar-tongue', at: 0.8, dur: 1.4, label: 'roar-tongue' }, { a: 'chain-throw', at: 0.55, dur: 1.2, label: 'chain-throw (overhead)' },
+  { a: 'whip', at: 0.46, dur: 1.0, label: 'whip (birch rod wind-up)' }, { a: 'sack-grab', at: 0.9, dur: 1.2, label: 'sack-grab / drag' }, { a: 'hold-list', at: 1.2, dur: 2, label: 'hold-list (story)' }, { a: 'heart-ripped', at: 0.9, dur: 1.6, label: 'heart-ripped (light only)' }, { a: 'charge', at: 0.5, dur: 1.4, label: 'charge (horns)' }, { a: 'defeat', at: 0.8, dur: 1.5, label: 'defeat (ash crumble u=.55)' }];
+const A = [{ a: 'idle', at: 1, label: 'AMMIT idle (facing right)' }, { a: 'idle', at: 1, flip: -1, label: 'idle (mirrored, faces left)' }, { a: 'sit-guard', at: 1, dur: 2, label: 'sit-guard' }, { a: 'roar', at: 0.8, dur: 1.4, label: 'roar' }, { a: 'pounce', at: 0.55, dur: 1.2, label: 'pounce (in the air)' }, { a: 'summon-scale', at: 1, dur: 2, label: 'summon-scale (collar glyph blazes)' },
+  { a: 'chain-bound', at: 1, dur: 2, label: 'chain-bound (jaws clamped)' }, { a: 'devour', at: 0.25, dur: 0.7, label: 'devour (jaws wide)' }, { a: 'rear', at: 0.9, dur: 1.4, label: 'rear (hippo hindquarters)' }, { a: 'crouch', at: 1, dur: 1.5, label: 'crouch' }];
+const tls = [[grid('krampus', K.slice(0, 6), 0.62, 640), 'krampus-turnaround-a'], [grid('krampus', K.slice(6), 0.62, 640), 'krampus-turnaround-b'], [grid('ammit', A.slice(0, 6), 0.46, 640), 'ammit-turnaround-a'], [grid('ammit', A.slice(6), 0.46, 640), 'ammit-turnaround-b']];
+const imgs = []; tls.forEach(([tl, n], i) => { const f = path.join(TMP, n + '.json'); fs.writeFileSync(f, JSON.stringify(tl)); const d = path.join(TMP, 'd' + i); const r = spawnSync('node', [path.join(ROOT, 'tools/anim/render.js'), '--timeline', f, '--dump', '1.0', '--dump-dir', d, '--scale', '1'], { encoding: 'utf8' }); if (r.status) console.error(r.stderr, r.stdout); imgs.push(path.join(d, fs.readdirSync(d)[0])); });
+const py = `from PIL import Image\nimgs=${JSON.stringify(imgs)}\nout='${OUT}'\ndef mk(a,b,name):\n    A=Image.open(a).convert('RGB').resize((540,960));B=Image.open(b).convert('RGB').resize((540,960));S=Image.new('RGB',(1080,960));S.paste(A,(0,0));S.paste(B,(540,0));S.save(out+'/'+name)\nmk(imgs[0],imgs[1],'krampus-turnaround.png');mk(imgs[2],imgs[3],'ammit-turnaround.png')\n`;
+const r2 = spawnSync('python3', ['-c', py], { encoding: 'utf8' }); console.log(r2.stdout, r2.stderr);

@@ -16,3 +16,8 @@
 | Bé + thoại + kết | 1.5 | Bé chạy khỏi khung #26, ẩn suốt 1v1, chỉ cắt về chỗ nấp #54 và #69; không máu; thoại đúng mục 6. Trừ 0.5: kết lửng ~17 s (#74→130 s), hơi dài hơn 10–15 s → producer được phép nén #74/#76 khi dựng |
 
 Ghi chú cho producer: 2 rig mới (krampus, ammit), fx mới: chain-bind, scale Ma'at, lights-out sweep, frost creep, spire xích + gai.
+
+## Cổng 3 · Bản dựng v1: ĐẠT (có ghi chú)
+133.6 s · 85 cảnh · −14.2 LUFS · 180-RULE OK · validate 0 FAIL (WARN 2 cảnh giữ > 3.2 s ở kết lửng: chấp nhận, có chủ đích).
+Đã xem sheet + 25 khung mốc: hook + chữ, split-roll, 2 intro, VS, chắn đòn, bé chạy, địa hình #36, beam/clash/orbs/slash/pillar, cân Ma'at, nuốt tim slow-mo, chỗ nấp #54/#69, cú lửng #78/#79. Không HP/ROUND/ảnh tĩnh, không máu.
+Điểm yếu để v2 (nếu cần): mắt đỏ ở #78 quá nhỏ (#79 bù lại tốt); hook cận chain hơi rối; thân Krampus mảnh; thân trước sư tử của Ammit bị bờm che; mp4 14.2 MB sát giới hạn.

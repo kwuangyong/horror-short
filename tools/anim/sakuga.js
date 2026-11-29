@@ -511,6 +511,73 @@
     C.bars.setAttribute('display', k > 0 ? 'inline' : 'none'); if (k > 0) { const hh = 150 * EASE.outCubic(k); C.barT.setAttribute('height', f2(hh)); C.barB.setAttribute('y', f2(H - hh)); C.barB.setAttribute('height', f2(hh)); }
   }
 
+
+  // ================================================================ episode #009 additions (krampus-vs-ammit)
+  // ---- motifs: 'icecave' (alpine ice cave, hanging iron chains, coal braziers), 'alpine' (stars, crescent moon, mountains + pines)
+  MOTIF.icecave = function (g, d, r) {
+    const hz = d.horizon, rock = d.rock || '#16283a';
+    $('polygon', { points: P([[-400, -300], [1500, -300], [1500, hz - 300], [1200, hz - 120], [900, hz - 260], [540, hz - 160], [200, hz - 280], [-100, hz - 120], [-400, hz - 300]]), fill: rock, opacity: 0.9 }, g);
+    for (let i = 0; i < 15; i++) { const x = -360 + i * 134 + r() * 60, len = 260 + r() * 520, w = 50 + r() * 80; $('polygon', { points: P([[x - w, -300], [x + w, -300], [x + w * 0.2, -300 + len * 0.7], [x + r() * 20, -300 + len]]), fill: i % 2 ? rock : '#0e1c2c' }, g); $('polygon', { points: P([[x - w, -300], [x - w * 0.5, -300], [x - w * 0.05, -300 + len * 0.8], [x + w * 0.1, -300 + len]]), fill: '#8ec8e8', opacity: 0.12 }, g); }
+    for (let i = 0; i < 9; i++) { const x = -300 + i * 190 + r() * 80, h = 160 + r() * 380, w = 50 + r() * 70, b = hz + 50; $('polygon', { points: P([[x - w, b], [x - w * 0.3, b - h * 0.7], [x + r() * 16, b - h], [x + w * 0.4, b - h * 0.5], [x + w, b]]), fill: '#0f1e2e' }, g); $('polygon', { points: P([[x - w * 0.6, b], [x - w * 0.2, b - h * 0.7], [x + r() * 10, b - h], [x - w * 0.1, b - h * 0.4]]), fill: '#9fd8f0', opacity: 0.1 }, g); }
+    for (let i = 0; i < 6; i++) { const x = -60 + i * 230 + r() * 50, top = -300, n = 10 + Math.floor(r() * 8); for (let k = 0; k < n; k++) { $('ellipse', { cx: x + (k % 2 ? 2 : -2), cy: top + k * 26 + 60, rx: k % 2 ? 9 : 5, ry: 13, fill: 'none', stroke: '#3a4254', 'stroke-width': 6 }, g); $('ellipse', { cx: x + (k % 2 ? 2 : -2), cy: top + k * 26 + 60, rx: k % 2 ? 9 : 5, ry: 13, fill: 'none', stroke: '#8a92a6', 'stroke-width': 2.5 }, g); } $('circle', { cx: x, cy: top + n * 26 + 70, r: 14, fill: '#d4a840' }, g); }
+    for (const x of [140, 560, 960, 1300]) { const y = hz + 90; $('ellipse', { cx: x, cy: y, rx: 140, ry: 90, fill: radial(d.glow || '#ff3a2a', [[0, 0.7], [0.5, 0.25], [1, 0]]), 'data-pulse': x }, g); $('polygon', { points: P([[x - 30, y + 18], [x + 30, y + 18], [x + 24, y - 10], [x - 24, y - 10]]), fill: '#1a1214' }, g); $('polygon', { points: P([[x - 22, y - 8], [x - 4, y - 44], [x + 6, y - 20], [x + 14, y - 40], [x + 22, y - 8]]), fill: '#ff7a2a', 'data-pulse': x * 0.7 }, g); $('ellipse', { cx: x, cy: y - 6, rx: 20, ry: 7, fill: '#ffd070', 'data-pulse': x * 1.3 }, g); }
+    for (let i = 0; i < 5; i++) { const x = 60 + i * 260; for (let k = 0; k < 6; k++) $('line', { x1: x + k * 5 - 12, y1: hz - 360, x2: x + k * 7 - 14 + (k % 2) * 6, y2: hz - 230 - (k % 3) * 16, stroke: k % 2 ? '#c8b48a' : '#7a6448', 'stroke-width': 4, 'stroke-linecap': 'round' }, g); $('polygon', { points: P([[x - 16, hz - 360], [x + 14, hz - 360], [x + 12, hz - 346], [x - 14, hz - 346]]), fill: '#a02834' }, g); }
+  };
+  MOTIF.alpine = function (g, d, r) {
+    const hz = d.horizon;
+    for (let i = 0; i < 70; i++) $('circle', { cx: -200 + r() * 1500, cy: -200 + r() * 800, r: 1.2 + r() * 2.2, fill: '#fff', opacity: 0.4 + r() * 0.5, 'data-pulse': i * 1.7 }, g);
+    $('circle', { cx: 860, cy: 300, r: 190, fill: radial('#cfe0ff', [[0, 0.35], [1, 0]]) }, g); $('circle', { cx: 860, cy: 300, r: 62, fill: '#f4f0dc' }, g); $('circle', { cx: 886, cy: 286, r: 56, fill: d.sky ? d.sky[0] : '#0a0f24' }, g);
+    for (const [off, col, hh, snow, sp] of [[0, '#1a2448', 560, 0.5, 340], [140, '#121a38', 420, 0.35, 280]]) { const pts = [[-500, hz + 30]]; for (let x = -500; x <= 1700; x += sp / 2) pts.push([x, hz - hh * (0.35 + 0.65 * Math.abs(Math.sin((x + off) * 0.0061 + off))) - r() * 40]); pts.push([1700, hz + 30]); $('polygon', { points: P(pts), fill: col }, g);
+      for (let k = 1; k < pts.length - 1; k++) if (pts[k][1] < hz - hh * 0.55) $('polygon', { points: P([[pts[k][0] - 70, pts[k][1] + 90], [pts[k][0], pts[k][1]], [pts[k][0] + 60, pts[k][1] + 80], [pts[k][0] + 10, pts[k][1] + 56]]), fill: '#c8d8f0', opacity: snow }, g); }
+    for (let row = 0; row < 2; row++) for (let x = -300 + row * 40; x < 1500; x += 70 + r() * 40) { const h = 130 + r() * 130 - row * 40, b = hz + 20 - row * 14; $('polygon', { points: P([[x - 40, b], [x, b - h], [x + 40, b]]), fill: row ? '#0c1630' : '#0a1226' }, g); $('polygon', { points: P([[x - 30, b - h * 0.4], [x, b - h], [x + 6, b - h * 0.7]]), fill: '#b8c8e8', opacity: 0.25 }, g); }
+  };
+  // ---- fx 'chain': iron chain with bells.  {t0, dur, from:{actor,marker}|{x,y}, to:{actor,marker}|{x,y} (or x,y,x2,y2), mode:'throw'|'whirl'|'bind'|'taut', fly=0.35, sag=120, loops=3, rx=16, ry=38, pitch=34, R=230}
+  const IRONC = '#9aa2b8', IRONK = '#3a3e52';
+  FX.chain = {
+    build(it) { const g = it.grp, N = 72; it.N = N; it.lk = Array.from({ length: N }, (_, i) => ({ a: $('ellipse', { rx: 13, ry: 6.5, fill: 'none', stroke: IRONK, 'stroke-width': 7.5 }, g), b: $('ellipse', { rx: 13, ry: 6.5, fill: 'none', stroke: IRONC, 'stroke-width': 3.6 }, g) }));
+      it.glow = $('circle', { r: 50, fill: radial('#ff7a3a') }, g); it.bell = $('circle', { r: 13, fill: '#e0b046' }, g); it.bell2 = $('circle', { r: 4, fill: '#fff0b0' }, g); it.hook = $('polygon', { fill: '#6a6e84' }, g); },
+    update(it, t) { const f = it.f, lt = t - f.t0, dur = f.dur || 1.2, fly = f.fly || 0.35, mode = f.mode || 'throw';
+      const pt = (o, x, y) => (o && o.actor ? C.markerWorld(o.actor, o.marker || 'hand') : (o ? { x: o.x, y: o.y } : { x, y }));
+      const A = pt(f.from, f.x, f.y), B = pt(f.to, f.x2, f.y2); if (!A || !B) { it.grp.setAttribute('display', 'none'); return; }
+      let path = [], head = null, ang = 0; const q = EASE.outCubic(clamp(lt / fly));
+      const sagLine = (P0, P1, k, amp) => { const pts = []; for (let i = 0; i <= 30; i++) { const s = i / 30, nx = -(P1.y - P0.y), ny = (P1.x - P0.x), L = Math.hypot(nx, ny) || 1, o = amp * k * Math.sin(Math.PI * s) + 6 * k * Math.sin(t * 40 + s * 14) * Math.sin(Math.PI * s); pts.push([lerp(P0.x, P1.x, s) + nx / L * o, lerp(P0.y, P1.y, s) + ny / L * o]); } return pts; };
+      if (mode === 'whirl') { const a = lt * (f.spin || 22), c = { x: A.x + (f.cx || 0), y: A.y - (f.up || 160) }, R = (f.R || 230) * Math.min(1, lt / 0.2 + 0.2), tip = { x: c.x + R * Math.cos(a), y: c.y + R * 0.5 * Math.sin(a) }; path = sagLine(A, tip, 0.5, 60 * Math.sin(a)); head = tip; ang = Math.atan2(tip.y - c.y, tip.x - c.x) + Math.PI / 2; }
+      else if (mode === 'bind') { const loops = f.loops || 3, rx = f.rx || 16, ry = f.ry || 38, pitch = f.pitch || 34;
+        const T0 = { x: B.x - pitch * 0.5, y: B.y - ry }, appr = sagLine(A, T0, 1 - q * 0.8, 90), pts = appr.slice(); const n = loops * 16; for (let i = 1; i <= n; i++) { const a = i / 16 * 2 * Math.PI - Math.PI / 2; pts.push([B.x - pitch * 0.5 + pitch * (i / n) * (loops - 1) * 0.5 + rx * Math.cos(a) * 0.3, B.y + ry * Math.sin(a)]); }
+        const cum = [0]; for (let i = 1; i < pts.length; i++) cum.push(cum[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1])); const tot = cum[cum.length - 1], u = EASE.inOut(clamp(lt / (fly * 2.2))), want = tot * u; let k = 1; while (k < cum.length - 1 && cum[k] < want) k++;
+        path = pts.slice(0, k + 1); head = { x: pts[k][0], y: pts[k][1] }; const pp = pts[Math.max(0, k - 1)]; ang = Math.atan2(head.y - pp[1], head.x - pp[0]); }
+      else if (mode === 'taut') { const k = Math.exp(-lt * 3) + 0.15; path = sagLine(A, B, k * 0.35, 40); head = null; }
+      else { const H = { x: lerp(A.x, B.x, q), y: lerp(A.y, B.y, q) }; path = sagLine(A, H, 1 - q * 0.85, f.sag || 120); head = H; ang = Math.atan2(B.y - A.y, B.x - A.x); }
+      const cum = [0]; for (let i = 1; i < path.length; i++) cum.push(cum[i - 1] + Math.hypot(path[i][0] - path[i - 1][0], path[i][1] - path[i - 1][1])); const L = cum[cum.length - 1], n = Math.min(it.N, Math.max(2, Math.floor(L / 21)));
+      const at = (s) => { let k = 1; while (k < cum.length - 1 && cum[k] < s) k++; const w = (s - cum[k - 1]) / Math.max(1e-6, cum[k] - cum[k - 1]); return [lerp(path[k - 1][0], path[k][0], w), lerp(path[k - 1][1], path[k][1], w), Math.atan2(path[k][1] - path[k - 1][1], path[k][0] - path[k - 1][0])]; };
+      const fadeOut = clamp((dur - lt) / 0.2);
+      it.lk.forEach((l, i) => { if (i >= n) { l.a.setAttribute('display', 'none'); l.b.setAttribute('display', 'none'); return; } const [x, y, a] = at(L * (i + 0.5) / n), sx = i % 2 ? 1 : 0.5, tr = `translate(${f2(x)} ${f2(y)}) rotate(${f2(a * 57.3)}) scale(${sx} 1)`; for (const e of [l.a, l.b]) { e.setAttribute('display', 'inline'); e.setAttribute('transform', tr); e.setAttribute('opacity', f2(fadeOut)); } });
+      if (head) { for (const e of [it.bell, it.bell2, it.hook, it.glow]) e.setAttribute('display', 'inline'); const hx = head.x, hy = head.y, c = Math.cos(ang), sn = Math.sin(ang); it.bell.setAttribute('cx', f2(hx)); it.bell.setAttribute('cy', f2(hy)); it.bell2.setAttribute('cx', f2(hx - 4)); it.bell2.setAttribute('cy', f2(hy - 4)); it.glow.setAttribute('cx', f2(hx)); it.glow.setAttribute('cy', f2(hy)); it.glow.setAttribute('opacity', f2(0.6 * fadeOut));
+        it.hook.setAttribute('points', P([[hx + c * 12 - sn * 12, hy + sn * 12 + c * 12], [hx + c * 52, hy + sn * 52], [hx + c * 12 + sn * 12, hy + sn * 12 - c * 12]])); it.bell.setAttribute('opacity', fadeOut); it.hook.setAttribute('opacity', fadeOut); }
+      else { for (const e of [it.bell, it.bell2, it.hook, it.glow]) e.setAttribute('display', 'none'); }
+    },
+  };
+  // ---- prop 'maat-scale': golden scale of Ma'at (balance + two pans + feather + hearts).  tracks: scale (0..1 unfold), scaleTilt (-1 right pan up .. +1 right pan down), heartKid, heartKr (opacity)
+  PROPS['maat-scale'] = {
+    build(o) { const p = o.p, g = o.g, GOLD = '#f0c458', GOLDD = '#a8761e', TURQ = '#2cc4b4'; o.inner = $('g', {}, g);
+      o.halo = $('circle', { cx: 0, cy: 260, r: 520, fill: radial('#ffd878', [[0, 0.55], [0.5, 0.18], [1, 0]]) }, o.inner);
+      o.ring = $('circle', { cx: 0, cy: 260, r: 400, fill: 'none', stroke: '#ffe39a', 'stroke-width': 3, 'stroke-dasharray': '24 14', opacity: 0.55 }, o.inner);
+      if (p.stand) $('polygon', { points: P([[-26, 0], [26, 0], [34, p.stand], [-34, p.stand]]), fill: GOLDD }, o.inner);
+      $('polygon', { points: P([[-16, 40], [16, 40], [24, -40], [0, -80], [-24, -40]]), fill: GOLD }, o.inner); $('circle', { cx: 0, cy: -60, r: 20, fill: 'none', stroke: GOLD, 'stroke-width': 9 }, o.inner); $('polygon', { points: P([[-8, -40], [8, -40], [8, 40], [-8, 40]]), fill: GOLD }, o.inner);
+      o.beam = $('g', {}, o.inner); const bm = o.beam; $('polygon', { points: P([[-270, -12], [270, -12], [282, 6], [270, 24], [-270, 24], [-282, 6]]), fill: GOLD }, bm); $('polygon', { points: P([[-270, -12], [270, -12], [262, -2], [-262, -2]]), fill: '#fff2b0', opacity: 0.6 }, bm); for (let i = -3; i <= 3; i++) $('circle', { cx: i * 70, cy: 6, r: 6, fill: i % 2 ? TURQ : '#2a48b0' }, bm); $('circle', { cx: 0, cy: 6, r: 14, fill: GOLDD }, bm);
+      o.pans = [-1, 1].map((sd) => { const gp = $('g', {}, o.inner); const ch = [-1, 0, 1].map((k) => $('line', { stroke: GOLD, 'stroke-width': 4, opacity: 0.9 }, gp)); const pan = $('g', {}, gp); $('polygon', { points: P([[-120, 0], [120, 0], [96, 30], [40, 44], [-40, 44], [-96, 30]]), fill: GOLD }, pan); $('polygon', { points: P([[-120, 0], [120, 0], [108, 10], [-108, 10]]), fill: '#fff2b0', opacity: 0.6 }, pan); $('ellipse', { cx: 0, cy: 0, rx: 120, ry: 10, fill: GOLDD }, pan); return { gp, ch, pan, sd }; });
+      const L = o.pans[0].pan, R = o.pans[1].pan;
+      o.feather = $('g', {}, L); $('circle', { cx: 0, cy: -80, r: 90, fill: radial('#fff6d0') }, o.feather); $('polygon', { points: P([[0, 0], [24, -40], [34, -110], [18, -170], [0, -190], [-18, -170], [-34, -110], [-24, -40]]), fill: '#fffaf0' }, o.feather); $('polygon', { points: P([[0, 0], [24, -40], [34, -110], [18, -170], [0, -190]]), fill: '#ffe9a0', opacity: 0.7 }, o.feather); $('line', { x1: 0, y1: 4, x2: 0, y2: -186, stroke: GOLDD, 'stroke-width': 4 }, o.feather);
+      o.hKid = $('g', {}, R); $('circle', { cx: 0, cy: -30, r: 100, fill: radial('#fff2c8') }, o.hKid); $('ellipse', { cx: 0, cy: -30, rx: 30, ry: 36, fill: '#fff6dc' }, o.hKid); $('ellipse', { cx: 0, cy: -34, rx: 17, ry: 21, fill: '#ffffff' }, o.hKid);
+      o.hKr = $('g', {}, R); $('circle', { cx: 0, cy: -30, r: 100, fill: radial('#ff4a2a') }, o.hKr); $('ellipse', { cx: 0, cy: -30, rx: 34, ry: 40, fill: '#1a0608' }, o.hKr); $('ellipse', { cx: 0, cy: -34, rx: 20, ry: 24, fill: '#ff5a2e' }, o.hKr); $('ellipse', { cx: 0, cy: -30, rx: 44, ry: 50, fill: 'none', stroke: '#8a90a4', 'stroke-width': 7, 'stroke-dasharray': '16 8' }, o.hKr);
+    },
+    update(o, t) { const p = o.p, k = clamp(C.trk(p.track || 'scale', t, 1)), tilt = C.trk(p.tiltTrack || 'scaleTilt', t, 0), a = tilt * 13 * (Math.PI / 180), sc = EASE.outBack(k);
+      o.g.setAttribute('display', k <= 0.01 ? 'none' : 'inline'); o.inner.setAttribute('transform', `translate(0 ${f2((1 - k) * -200)}) scale(${f2(0.2 + 0.8 * sc)})`); o.inner.setAttribute('opacity', f2(clamp(k * 1.5)));
+      o.beam.setAttribute('transform', `translate(0 6) rotate(${f2(tilt * 13)}) translate(0 -6)`); o.halo.setAttribute('opacity', f2(0.8 + 0.2 * Math.sin(t * 3))); o.ring.setAttribute('transform', `rotate(${f2(t * 8)} 0 260)`);
+      o.pans.forEach(({ gp, ch, pan, sd }) => { const ex = sd * 270 * Math.cos(a), ey = 6 + sd * 270 * Math.sin(a), len = 250, sw = 4 * Math.sin(t * 1.6 + sd), py = ey + len; ch.forEach((l, i) => { const dx = (i - 1) * 100; l.setAttribute('x1', f2(ex)); l.setAttribute('y1', f2(ey)); l.setAttribute('x2', f2(ex + dx + sw)); l.setAttribute('y2', f2(py)); }); pan.setAttribute('transform', `translate(${f2(ex + sw)} ${f2(py)})`); });
+      o.feather.setAttribute('opacity', f2(p.feather === false ? 0 : 1)); o.hKid.setAttribute('opacity', f2(clamp(C.trk(p.kidTrack || 'heartKid', t, 0)) * (0.85 + 0.15 * Math.sin(t * 9)))); o.hKr.setAttribute('opacity', f2(clamp(C.trk(p.krTrack || 'heartKr', t, 0)) * (0.85 + 0.15 * Math.sin(t * 12)))); },
+  };
+
   G.SAKUGA = {
     init(ctx) { C = ctx; },
     hasFx: (type) => !!FX[type], buildFx: (it) => FX[it.f.type].build(it), updateFx: (it, t) => FX[it.f.type].update(it, t),

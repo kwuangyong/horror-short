@@ -121,7 +121,7 @@
   "speaker": "ammit",
   "line_first": true,
   "file": "u_03.wav",
-  "dur": 2.599417,
+  "dur": 1.799417,
   "k": 1.4445887093039411,
   "words": [
    {
@@ -163,7 +163,7 @@
   "speaker": "ammit",
   "line_first": false,
   "file": "u_04.wav",
-  "dur": 2.276667,
+  "dur": 1.476667,
   "k": 1.5417609480812644,
   "words": [
    {
@@ -200,7 +200,7 @@
   "speaker": "ammit",
   "line_first": false,
   "file": "u_05.wav",
-  "dur": 2.322708,
+  "dur": 1.522708,
   "k": 1.5253794499931592,
   "words": [
    {
@@ -1468,7 +1468,7 @@
   "speaker": "ammit",
   "line_first": true,
   "file": "u_24.wav",
-  "dur": 1.565708,
+  "dur": 0.765708,
   "k": 2.0447838058442622,
   "words": [
    {
@@ -1835,7 +1835,7 @@
   "speaker": "ammit_tired",
   "line_first": true,
   "file": "u_30.wav",
-  "dur": 2.265708,
+  "dur": 1.365708,
   "k": 1.6589984440308754,
   "words": [
    {
@@ -1862,7 +1862,7 @@
   "speaker": "ammit_tired",
   "line_first": false,
   "file": "u_31.wav",
-  "dur": 2.062625,
+  "dur": 1.162625,
   "k": 1.7741103107192775,
   "words": [
    {
@@ -1894,7 +1894,7 @@
   "speaker": "ammit_tired",
   "line_first": false,
   "file": "u_32.wav",
-  "dur": 1.844292,
+  "dur": 0.944292,
   "k": 1.9530957066584302,
   "words": [
    {

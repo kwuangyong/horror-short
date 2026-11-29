@@ -4,7 +4,7 @@ Narrator Christopher -10Hz +12% -> tools/voice_fx.sh deep; Krampus deep rasp + b
 kid whisper; Krampus final whisper = many layered voices. Usage: python3 make_voice.py [--rate +12%]"""
 import asyncio, json, os, re, subprocess, argparse
 import numpy as np, edge_tts
-ap = argparse.ArgumentParser(); ap.add_argument("--rate", default="+12%"); ap.add_argument("--pitch", default="-10Hz")
+ap = argparse.ArgumentParser(); ap.add_argument("--rate", default="+12%"); ap.add_argument("--pitch", default="-10Hz"); ap.add_argument("--refx-ammit", action="store_true", help="re-run only the Ammit fx on existing raw clips (no TTS)")
 a = ap.parse_args()
 HERE = os.path.dirname(os.path.abspath(__file__)); SCRIPT = os.path.join(HERE, "..", "script-anim.md")
 ROOT = os.path.abspath(os.path.join(HERE, "..", "..", "..")); CL = f"{HERE}/clips"
@@ -80,7 +80,7 @@ def char_fx(spk, raw, out):
            "[e]rubberband=pitch=0.5946,lowpass=f=700,volume=0.7[l3];"
            "[l0][l1][l2][l3]amix=inputs=4:normalize=0:duration=first,aecho=0.8:0.5:45|90:0.2|0.12,alimiter=limit=0.89", "-ar", "48000", tmp)
         jingle(tmp, out, int(d*1000), 3); os.remove(tmp)
-    elif spk in ("ammit", "ammit_tired"):   # wet growl: main -5 st, -11 st growl (tremolo+crush), breathy hiss layer, temple echo
+    elif spk in ("ammit", "ammit_tired"):   # wet growl: main -5 st, -11 st growl (tremolo+crush), breathy hiss layer; DRY (no echo/reverb, user request)
         tired = spk == "ammit_tired"
         ff("-i", raw, "-filter_complex",
            "[0:a]aresample=48000,asplit=4[a][b][c][e];"
@@ -89,8 +89,7 @@ def char_fx(spk, raw, out):
            "[c]highpass=f=3500,acrusher=bits=7:mix=0.3,adelay=30:all=1,volume=0.9[l2];"
            "[e]rubberband=pitch=0.9,highpass=f=300,lowpass=f=3000,adelay=55:all=1,volume=0.5[l3];"
            "[l0][l1][l2][l3]amix=inputs=4:normalize=0:duration=first,"
-           + ("aecho=0.8:0.85:140|300|520|800:0.45|0.35|0.25|0.15" if not tired else "aecho=0.8:0.9:160|340|600|900:0.5|0.4|0.3|0.2")
-           + ",alimiter=limit=0.89", "-ar", "48000", out)
+           + "alimiter=limit=0.89", "-ar", "48000", out)
     elif spk == "krampus_whisper":   # MANY voices: 7 copies, different pitch / delay / pan-free spread, long cold reverb
         ff("-i", raw, "-filter_complex",
            "[0:a]aresample=48000,asplit=7[a][b][c][e][f][g][h];"
@@ -106,7 +105,14 @@ def char_fx(spk, raw, out):
     else:  # kid whisper
         ff("-i", raw, "-af", "aresample=48000,rubberband=pitch=1.12,highpass=f=170,equalizer=f=5500:t=q:w=1:g=4,"
            "acompressor=threshold=-24dB:ratio=3:makeup=5,aecho=0.8:0.5:55:0.12,volume=2.2,alimiter=limit=0.8", "-ar", "48000", out)
+async def refx_ammit():
+    U = json.load(open(f"{HERE}/units.json"))
+    for i, u in enumerate(U):
+        if u["speaker"].startswith("ammit"):
+            fx = f"{CL}/u_{i:02d}.wav"; char_fx(u["speaker"], f"{CL}/u_{i:02d}_raw.mp3", fx); u["dur"] = dur(fx); print("refx", i, u["text"][:30], round(u["dur"], 2))
+    json.dump(U, open(f"{HERE}/units.json", "w"), indent=1, ensure_ascii=False)
 async def main():
+    if a.refx_ammit: return await refx_ammit()
     for i, u in enumerate(units):
         raw = f"{CL}/u_{i:02d}_raw.mp3"; fx = f"{CL}/u_{i:02d}.wav"
         audio, wb = await synth(u["text"], u["speaker"])

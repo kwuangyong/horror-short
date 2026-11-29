@@ -18,11 +18,11 @@ Dialogue: 0,0:00:07.20,0:00:08.28,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,
 Dialogue: 0,0:00:08.28,0:00:09.91,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}I TAKE WICKED CHILDREN
 Dialogue: 0,0:00:09.91,0:00:11.25,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}WERE YOU GOOD
 Dialogue: 0,0:00:11.90,0:00:12.87,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}I AM AMMIT
-Dialogue: 0,0:00:12.87,0:00:14.82,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}DEVOURER OF HEARTS
-Dialogue: 0,0:00:14.82,0:00:15.31,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}I WAIT
-Dialogue: 0,0:00:15.31,0:00:17.42,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}BESIDE MA'AT'S SCALE
-Dialogue: 0,0:00:17.42,0:00:18.03,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}YOUR HEART
-Dialogue: 0,0:00:18.03,0:00:20.19,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}IS HEAVY DEMON
+Dialogue: 0,0:00:12.87,0:00:14.02,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}DEVOURER OF HEARTS
+Dialogue: 0,0:00:14.02,0:00:14.51,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}I WAIT
+Dialogue: 0,0:00:14.51,0:00:15.82,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}BESIDE MA'AT'S SCALE
+Dialogue: 0,0:00:15.82,0:00:16.43,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}YOUR HEART
+Dialogue: 0,0:00:16.43,0:00:18.59,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}IS HEAVY DEMON
 Dialogue: 0,0:00:21.40,0:00:22.51,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}ON DECEMBER FIFTH
 Dialogue: 0,0:00:22.51,0:00:23.82,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}A KID LAY SLEEPING
 Dialogue: 0,0:00:23.82,0:00:24.46,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H002F26E3&}UNTIL{\c&H00EBF2F5&} BELLS
@@ -89,31 +89,31 @@ Dialogue: 0,0:01:24.49,0:01:25.30,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,
 Dialogue: 0,0:01:25.30,0:01:26.28,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BLAZED GOLD
 Dialogue: 0,0:01:26.28,0:01:26.91,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND THE {\c&H002F26E3&}SCALE{\c&H00EBF2F5&}
 Dialogue: 0,0:01:26.91,0:01:28.66,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}OF MA'AT ROSE OVERHEAD
-Dialogue: 0,0:01:28.66,0:01:30.53,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}WEIGH THE HEART
-Dialogue: 0,0:01:30.53,0:01:31.17,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE KID'S HEART
-Dialogue: 0,0:01:31.17,0:01:31.83,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}WAS LIGHT
-Dialogue: 0,0:01:31.83,0:01:32.68,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}SO GOLDEN LIGHT
-Dialogue: 0,0:01:32.68,0:01:34.12,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}TORE THE {\c&H002F26E3&}SACK{\c&H00EBF2F5&} OPEN
-Dialogue: 0,0:01:34.12,0:01:35.29,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HE CALLED IT CUSTOM
-Dialogue: 0,0:01:35.29,0:01:36.10,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BUT EVERY FRIGHTENED
-Dialogue: 0,0:01:36.10,0:01:36.80,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}CHILD HAD MADE
-Dialogue: 0,0:01:36.80,0:01:38.02,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HIS HEART {\c&H002F26E3&}HEAVIER{\c&H00EBF2F5&}
-Dialogue: 0,0:01:38.02,0:01:38.86,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE VERDICT SNAPPED
-Dialogue: 0,0:01:38.86,0:01:40.11,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE CHAIN AND AMMIT
-Dialogue: 0,0:01:40.11,0:01:41.55,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H002F26E3&}DEVOURED{\c&H00EBF2F5&} HIS HEART
-Dialogue: 0,0:01:41.55,0:01:42.31,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}KRAMPUS CRUMBLED
-Dialogue: 0,0:01:42.31,0:01:43.60,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}INTO {\c&H002F26E3&}ASH{\c&H00EBF2F5&} AND EVERY
-Dialogue: 0,0:01:43.60,0:01:45.07,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BELL FELL SILENT
-Dialogue: 0,0:01:45.07,0:01:46.49,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE KID STOOD SHAKING
-Dialogue: 0,0:01:46.49,0:01:47.60,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}A FAINT GOLDEN {\c&H002F26E3&}FEATHER{\c&H00EBF2F5&}
-Dialogue: 0,0:01:47.60,0:01:49.06,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}GLOWING ON THEIR PALM
-Dialogue: 0,0:01:49.06,0:01:51.65,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}GO HOME CHILD
-Dialogue: 0,0:01:51.65,0:01:54.03,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}KEEP YOUR HEART LIGHT
-Dialogue: 0,0:01:54.03,0:01:56.17,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}THEY ARE MANY
-Dialogue: 0,0:01:56.17,0:01:57.09,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}{\i1}MANY
-Dialogue: 0,0:01:57.09,0:01:58.34,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE LANTERNS RELIT
-Dialogue: 0,0:01:58.34,0:01:58.88,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND THE VILLAGE
-Dialogue: 0,0:01:58.88,0:02:00.24,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}FINALLY {\c&H002F26E3&}BREATHED{\c&H00EBF2F5&}
-Dialogue: 0,0:02:00.24,0:02:01.01,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BUT THEN THE CHURCH
-Dialogue: 0,0:02:01.01,0:02:02.77,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BELL TOLLED {\c&H002F26E3&}MIDNIGHT{\c&H00EBF2F5&}
+Dialogue: 0,0:01:28.66,0:01:29.73,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}WEIGH THE HEART
+Dialogue: 0,0:01:29.73,0:01:30.37,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE KID'S HEART
+Dialogue: 0,0:01:30.37,0:01:31.03,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}WAS LIGHT
+Dialogue: 0,0:01:31.03,0:01:31.88,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}SO GOLDEN LIGHT
+Dialogue: 0,0:01:31.88,0:01:33.32,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}TORE THE {\c&H002F26E3&}SACK{\c&H00EBF2F5&} OPEN
+Dialogue: 0,0:01:33.32,0:01:34.49,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HE CALLED IT CUSTOM
+Dialogue: 0,0:01:34.49,0:01:35.30,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BUT EVERY FRIGHTENED
+Dialogue: 0,0:01:35.30,0:01:36.00,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}CHILD HAD MADE
+Dialogue: 0,0:01:36.00,0:01:37.22,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HIS HEART {\c&H002F26E3&}HEAVIER{\c&H00EBF2F5&}
+Dialogue: 0,0:01:37.22,0:01:38.06,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE VERDICT SNAPPED
+Dialogue: 0,0:01:38.06,0:01:39.31,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE CHAIN AND AMMIT
+Dialogue: 0,0:01:39.31,0:01:40.75,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H002F26E3&}DEVOURED{\c&H00EBF2F5&} HIS HEART
+Dialogue: 0,0:01:40.75,0:01:41.50,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}KRAMPUS CRUMBLED
+Dialogue: 0,0:01:41.50,0:01:42.80,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}INTO {\c&H002F26E3&}ASH{\c&H00EBF2F5&} AND EVERY
+Dialogue: 0,0:01:42.80,0:01:44.27,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BELL FELL SILENT
+Dialogue: 0,0:01:44.27,0:01:45.69,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE KID STOOD SHAKING
+Dialogue: 0,0:01:45.69,0:01:46.80,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}A FAINT GOLDEN {\c&H002F26E3&}FEATHER{\c&H00EBF2F5&}
+Dialogue: 0,0:01:46.80,0:01:48.26,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}GLOWING ON THEIR PALM
+Dialogue: 0,0:01:48.26,0:01:49.95,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}GO HOME CHILD
+Dialogue: 0,0:01:49.95,0:01:51.43,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}KEEP YOUR HEART LIGHT
+Dialogue: 0,0:01:51.43,0:01:52.67,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}THEY ARE MANY
+Dialogue: 0,0:01:52.67,0:01:53.59,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}{\i1}MANY
+Dialogue: 0,0:01:53.59,0:01:54.84,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE LANTERNS RELIT
+Dialogue: 0,0:01:54.84,0:01:55.38,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND THE VILLAGE
+Dialogue: 0,0:01:55.38,0:01:56.74,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}FINALLY {\c&H002F26E3&}BREATHED{\c&H00EBF2F5&}
+Dialogue: 0,0:01:56.74,0:01:57.51,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BUT THEN THE CHURCH
+Dialogue: 0,0:01:57.51,0:01:59.27,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BELL TOLLED {\c&H002F26E3&}MIDNIGHT{\c&H00EBF2F5&}
 Dialogue: 0,0:02:06.20,0:02:08.48,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}WE ARE MANY

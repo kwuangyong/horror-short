@@ -32,3 +32,35 @@ Phần Ilya do scout viết lượt này. Lore và nguồn đầy đủ: `01-res
 - Sức mạnh có nguồn PD đọc được: **4** (I1–I4). Thêm 1 pointer (I5). **Thiếu 1 so với yêu cầu ≥ 5 có nguồn PD** — cần cho phép host PD hoặc giao lại scout mở toàn văn Magnus/Wratislaw/Russian Story Book để bổ sung.
 - Điểm yếu/giới hạn: có (mục trên).
 - Phạm vi: Slav/Nga nằm trong "Thần thoại và truyền thuyết phương Tây" của docs/09 (dòng 4; mục Slav – Nga – Romania). Đạt phạm vi; Ilya chưa có dòng riêng trong bảng docs/09.
+
+## Jörmungandr (MONSTER, TRÁI)
+
+Lore và danh sách nguồn: `01-research-jormungandr.md`. Trạng thái: mọi nguồn chỉ đọc được qua **✔ SNIPPET** (sacred-texts, gutenberg, wikipedia, mythopedia, mimisbrunnr không phân giải DNS). Chương/stanza đánh dấu rõ khi chưa khớp bản gốc.
+
+| # | Sức mạnh | Nguồn + link (chương / stanza) | Hình ảnh hóa (fx / rig) | Giới hạn |
+|---|---|---|---|---|
+| J1 | **Thân cuộn quanh thế giới, ngậm đuôi** (kích thước khổng lồ) | ✔ SNIPPET Snorri, *Prose Edda* Brodeur 1916, Gylfaginning 34: https://mythopedia.com/library/prose-edda-brodeur-1916/gylfaginning/ ; bản PG: https://www.gutenberg.org/ebooks/18947 (Anderson 1880, chương tương ứng CHƯA XÁC MINH) | `spire` vòng thân nhô khỏi biển như núi; rig action `coil-squeeze`; cảnh máy quét ngang qua vòng thân (Epic Wide) | Bị Óðinn ném xuống biển sâu (Gylfaginning 34 ✔ SNIPPET); chỉ buông đuôi khi Ragnarök (Gylfaginning 51 ✔ SNIPPET). Không tự rời vị trí trước đó |
+| J2 | **Nọc độc** phun từ miệng; Thor gục vì nọc sau khi hạ nó | ✔ SNIPPET *Völuspá* st. 56, Bellows 1936: https://www.mimisbrunnr.info/voluspa-bellows (đối chiếu https://mythopedia.com/library/poetic-edda-bellows-1936/hymiskvitha/); ✔ SNIPPET Gylfaginning 51: https://voluspa.org/gylfaginning51-54.htm | `beam` xanh-đen phun nọc; `orbs` bọt độc vỡ trên mặt nước; action `spit-venom`; whip-pan theo luồng nọc | Nọc chậm: Thor đi **chín bước** rồi gục (Gylfaginning 51 ✔ SNIPPET; st. 56 "nine steps" ✔ SNIPPET). Chi tiết "chín bước" là từ snippet, câu trích nguyên văn CHƯA XÁC MINH |
+| J3 | **Há miệng đớp mồi đầu bò** trên lưỡi câu, bị kéo lên | ✔ SNIPPET *Hymiskviða* (Bellows, "Lay of Hymir"): https://mythopedia.com/library/poetic-edda-bellows-1936/hymiskvitha/ (số st. 22–23 theo bản dịch wevikings, **CHƯA XÁC MINH** với Bellows); ✔ SNIPPET Gylfaginning 48 (Brodeur): https://mythopedia.com/library/prose-edda-brodeur-1916/gylfaginning/ | action `bite-bait` (miệng đớp, dây căng); whip-pan; `spire` đầu rắn trồi khỏi nước | Dây đứt (Hymiskviða, rắn thoát) hoặc Hymir cắt dây (Gylfaginning 48, rắn chìm). Hai dị bản khác nhau: chọn một và ghi "(story)" nếu trộn |
+| J4 | **Ngụy trang thành mèo** (ảo ảnh); thân nặng đến mức Thor chỉ nhấc được một chân | ✔ SNIPPET Gylfaginning 46–47 (Útgarða-Loki, chương CHƯA XÁC MINH): https://www.gutenberg.org/ebooks/18947 ; https://mythopedia.com/library/prose-edda-brodeur-1916/gylfaginning/ | `glint` ảo ảnh mèo xám; `orbs` khói đen bung khi lộ; rig `coil-squeeze`; cảnh Thor kéo, mèo cong lưng | Ảo ảnh lộ khi bị nhận ra (Útgarða-Loki tiết lộ sau đó ✔ SNIPPET). Không dùng làm đòn chính; dùng làm nhịp "đánh giá sức" |
+| J5 | **Quẫy nước** làm thuyền nghiêng, sóng xoáy dưới thuyền | ✔ SNIPPET Gylfaginning 48 (thuyền gần lật khi rắn kéo): https://mythopedia.com/library/prose-edda-brodeur-1916/gylfaginning/ | `pillar` sóng nước; rig action `thrash` (thân quật); `beam-clash` khi búa va | Thuyền thoát khi dây bị cắt (Hymir); không có nguồn về sóng thần tràn bờ |
+| J6 | (story) **Sóng dâng khi nhả đuôi**, biển tràn bờ | Không có nguồn đã đọc. Ghi "(story)" | `pillar` sóng lớn ở cảnh cuối; biển dâng chạm bờ đá | Chỉ dùng cho cảnh Ragnarök ở cú lửng, không gán là sức mạnh có nguồn |
+
+**Số sức mạnh có nguồn (SNIPPET, có link): 5** (J1–J5). J6 là (story), không tính. Đủ tối thiểu ≥ 5.
+
+## Điểm yếu / điều kiện chết của Jörmungandr (có nguồn)
+- **Đòn búa Mjölnir của Thor**: Thor đánh và giết rắn ở Ragnarök (Gylfaginning 51 ✔ SNIPPET). Đòn vào **đầu**: CHƯA XÁC MINH.
+- **Điều kiện chết hẳn**: bị Thor giết (ở Ragnarök) theo Gylfaginning 51. Trước đó nó không chết và có thể thoát (Hymiskviða, dây đứt).
+- **Không có điểm yếu tuyệt đối khác** trong nguồn đã đọc được. Nọc giết kẻ hạ nó → Thor gục (điểm yếu của người thắng, dùng cho nhịp "lật kèo").
+
+## Chưa xác minh (Jörmungandr)
+- Đòn búa vào đầu rắn: CHƯA XÁC MINH.
+- Số st. 22–23 (Hymiskviða) và st. 55–57 (Völuspá) theo Bellows: CHƯA XÁC MINH (số liệu từ trang tổng hợp).
+- Chương 46–47 cho chuyện mèo: CHƯA XÁC MINH.
+- Mùi nọc, màu vảy, cảnh nhả đuôi gây sóng thần: story / CHƯA XÁC MINH.
+- Hình ảnh phim/game (Marvel, God of War): không dùng.
+
+## Đếm để Cổng 1 (Jörmungandr)
+- Sức mạnh có nguồn (SNIPPET, có link): **5** (J1–J5), đạt ngưỡng ≥ 5.
+- Nguồn: ≥ 3 độc lập (Brodeur qua Mythopedia; Anderson PG #18947; Bellows qua Mythopedia và mimisbrunnr; voluspa.org Gylfaginning 51–54). **Chưa mở toàn văn** cái nào.
+- Yêu cầu Boss: cho phép mở một host PD (sacred-texts.com hoặc gutenberg.org) để xác minh J1–J4 trước khi viết cảnh trích nguyên văn.

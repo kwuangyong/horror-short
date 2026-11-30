@@ -1,0 +1,417 @@
+{
+ "duration": 134.08754166666668,
+ "sections": [
+  {
+   "section": 0,
+   "name": "hook",
+   "start": 0.0
+  },
+  {
+   "section": 1,
+   "name": "split_roll",
+   "start": 3.0
+  },
+  {
+   "name": "intro_jormungandr",
+   "start": 4.4,
+   "end": 10.15
+  },
+  {
+   "name": "intro_ilya",
+   "start": 10.6,
+   "end": 16.54
+  },
+  {
+   "section": 2,
+   "name": "story",
+   "start": 17.4
+  },
+  {
+   "name": "ilya_powers",
+   "start": 36.08
+  },
+  {
+   "name": "sea_answers",
+   "start": 56.5
+  },
+  {
+   "name": "venom",
+   "start": 68.2
+  },
+  {
+   "name": "tsunami",
+   "start": 77.43
+  },
+  {
+   "name": "arrows",
+   "start": 81.6
+  },
+  {
+   "name": "beam_clash",
+   "start": 93.3
+  },
+  {
+   "name": "eye_shot",
+   "start": 96.8
+  },
+  {
+   "name": "aftermath",
+   "start": 109.4
+  },
+  {
+   "name": "cliffhanger",
+   "start": 125.0
+  },
+  {
+   "name": "whisper",
+   "start": 132.0
+  }
+ ],
+ "dialogue": [
+  {
+   "section": 1,
+   "speaker": "jorm",
+   "text": "I am J\u00f6rmungandr, the serpent circling the world.",
+   "start": 4.4,
+   "end": 7.27
+  },
+  {
+   "section": 1,
+   "speaker": "jorm",
+   "text": "Let go my tail, and Ragnar\u00f6k begins.",
+   "start": 7.61,
+   "end": 10.15
+  },
+  {
+   "section": 1,
+   "speaker": "ilya",
+   "text": "I am Ilya of Murom.",
+   "start": 10.6,
+   "end": 12.03
+  },
+  {
+   "section": 1,
+   "speaker": "ilya",
+   "text": "Thirty years I could not stand.",
+   "start": 12.35,
+   "end": 14.33
+  },
+  {
+   "section": 1,
+   "speaker": "ilya",
+   "text": "Then I shot the Nightingale's eye.",
+   "start": 14.65,
+   "end": 16.54
+  },
+  {
+   "section": 2,
+   "speaker": "jorm",
+   "text": "Thor died the same way.",
+   "start": 75.56,
+   "end": 77.11
+  },
+  {
+   "section": 2,
+   "speaker": "ilya",
+   "text": "One arrow.",
+   "start": 100.3,
+   "end": 101.31
+  },
+  {
+   "section": 2,
+   "speaker": "ilya",
+   "text": "Right eye.",
+   "start": 101.63,
+   "end": 102.55
+  },
+  {
+   "section": 2,
+   "speaker": "ilya_hoarse",
+   "text": "Go home, little one.",
+   "start": 118.4,
+   "end": 120.58
+  },
+  {
+   "section": 2,
+   "speaker": "ilya_hoarse",
+   "text": "Never answer the sea at night.",
+   "start": 120.9,
+   "end": 123.46
+  },
+  {
+   "section": 2,
+   "speaker": "kid",
+   "text": "...Okay.",
+   "start": 123.78,
+   "end": 124.44
+  },
+  {
+   "section": 2,
+   "speaker": "kid",
+   "text": "...It's still moving.",
+   "start": 125.0,
+   "end": 126.55
+  },
+  {
+   "section": 2,
+   "speaker": "jorm_whisper",
+   "text": "I have not let go.",
+   "start": 132.0,
+   "end": 133.69
+  }
+ ],
+ "sentences": [
+  {
+   "section": 1,
+   "speaker": "jorm",
+   "text": "I am J\u00f6rmungandr, the serpent circling the world.",
+   "start": 4.4,
+   "end": 7.27
+  },
+  {
+   "section": 1,
+   "speaker": "jorm",
+   "text": "Let go my tail, and Ragnar\u00f6k begins.",
+   "start": 7.61,
+   "end": 10.15
+  },
+  {
+   "section": 1,
+   "speaker": "ilya",
+   "text": "I am Ilya of Murom.",
+   "start": 10.6,
+   "end": 12.03
+  },
+  {
+   "section": 1,
+   "speaker": "ilya",
+   "text": "Thirty years I could not stand.",
+   "start": 12.35,
+   "end": 14.33
+  },
+  {
+   "section": 1,
+   "speaker": "ilya",
+   "text": "Then I shot the Nightingale's eye.",
+   "start": 14.65,
+   "end": 16.54
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "A fishing village slept beside the frozen sea, until the water whispered a child's name.",
+   "start": 17.4,
+   "end": 22.08
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "So the child walked barefoot to the shore, and the ice began to crack.",
+   "start": 22.4,
+   "end": 26.16
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "Then J\u00f6rmungandr rose, and the whole sea lifted with him.",
+   "start": 26.48,
+   "end": 29.69
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "But Ilya thundered down the cliff and caught the fangs on his lance.",
+   "start": 30.4,
+   "end": 33.69
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "The child ran for the old boat.",
+   "start": 34.01,
+   "end": 35.76
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "Ilya lay helpless for thirty years, until two beggars gave him a drink.",
+   "start": 36.08,
+   "end": 39.99
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "Now he could turn the whole earth round.",
+   "start": 40.31,
+   "end": 42.26
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "He drew Svyatog\u00f3r's sword, and iron hoops rose wherever it cut.",
+   "start": 42.58,
+   "end": 46.46
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "He seized the bound coil and hurled the serpent skyward.",
+   "start": 46.8,
+   "end": 49.82
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "One light tap of his cap shattered the ice wall.",
+   "start": 51.8,
+   "end": 54.39
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "But the sea answered, and coils rose like mountains around him.",
+   "start": 56.5,
+   "end": 59.98
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "A gray cat slipped through the fog, so Ilya hesitated.",
+   "start": 60.3,
+   "end": 63.69
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "It was the serpent, and the coils crushed him.",
+   "start": 64.8,
+   "end": 67.23
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "Then it stared up and blew venom into his veins.",
+   "start": 68.2,
+   "end": 70.76
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "His horse fell to its knees at the shriek.",
+   "start": 73.1,
+   "end": 75.22
+  },
+  {
+   "section": 2,
+   "speaker": "jorm",
+   "text": "Thor died the same way.",
+   "start": 75.56,
+   "end": 77.11
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "Then the serpent thrashed, and the sea rushed over the shore.",
+   "start": 77.43,
+   "end": 80.56
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "So Ilya shot one arrow into the rock, and stone split the wave.",
+   "start": 81.6,
+   "end": 85.44
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "The serpent raised a spire of ice, but an arrow broke it in four.",
+   "start": 88.3,
+   "end": 92.06
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "Venom met fire, and the whole coast shook.",
+   "start": 93.3,
+   "end": 95.79
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "So Ilya climbed the stone and waited for the eye.",
+   "start": 96.8,
+   "end": 99.45
+  },
+  {
+   "section": 2,
+   "speaker": "ilya",
+   "text": "One arrow.",
+   "start": 100.3,
+   "end": 101.31
+  },
+  {
+   "section": 2,
+   "speaker": "ilya",
+   "text": "Right eye.",
+   "start": 101.63,
+   "end": 102.55
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "He loosed it just as he had at the Nightingale.",
+   "start": 102.87,
+   "end": 105.09
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "The arrow burst through, and the serpent let go.",
+   "start": 105.41,
+   "end": 108.05
+  },
+  {
+   "section": 2,
+   "speaker": "narrator",
+   "text": "The sea went quiet, but the venom had reached him.",
+   "start": 109.4,
+   "end": 112.01
+  },
+  {
+   "section": 2,
+   "speaker": "ilya_hoarse",
+   "text": "Go home, little one.",
+   "start": 118.4,
+   "end": 120.58
+  },
+  {
+   "section": 2,
+   "speaker": "ilya_hoarse",
+   "text": "Never answer the sea at night.",
+   "start": 120.9,
+   "end": 123.46
+  },
+  {
+   "section": 2,
+   "speaker": "kid",
+   "text": "...Okay.",
+   "start": 123.78,
+   "end": 124.44
+  },
+  {
+   "section": 2,
+   "speaker": "kid",
+   "text": "...It's still moving.",
+   "start": 125.0,
+   "end": 126.55
+  },
+  {
+   "section": 2,
+   "speaker": "jorm_whisper",
+   "text": "I have not let go.",
+   "start": 132.0,
+   "end": 133.69
+  }
+ ]
+}

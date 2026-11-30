@@ -1,0 +1,114 @@
+
+
+.mw-parser-output .wst-header .wst-header-mainblock{border:1px solid var(--border-color-success,#ACA);background-color:var(--background-color-success-subtle,#E6F2E6);color:var(--color-base,#202122)}.mw-parser-output .wst-header .wst-header-notes{border-bottom:1px solid var(--border-color-notice,#A0A0A0);background-color:var(--background-color-neutral,#FAFAFF);color:var(--color-base,#202122)}.mw-parser-output .wst-header .contributor-text{font-style:italic}.mw-parser-output .wst-header #header-title-text,.mw-parser-output .wst-header .wst-header-title-text{font-weight:bold}.mw-parser-output .wst-header #ws-data{display:none}.mw-parser-output .wst-header #ws-data.ws-data-show{display:block}.mw-parser-output .wst-header-mainblock{margin:4px auto 4px auto;padding:0 3px;display:flex;align-items:center}.mw-parser-output .wst-header-back,.mw-parser-output .wst-header-forward{display:flex;flex:1 4 100%;min-width:min-content;align-items:center;font-size:.9em}.mw-parser-output .wst-header-nav-empty{visibility:hidden}.mw-parser-output .wst-header-back{justify-content:flex-start;text-align:left}.mw-parser-output .wst-header-central-cell{flex:4 1 100%;max-width:max-content;text-align:center}.mw-parser-output .wst-header-forward{justify-content:flex-end;text-align:right}@media(max-width:768px){.mw-parser-output .wst-header-mainblock{flex-wrap:wrap}.mw-parser-output .wst-header-central-cell{flex:0 0 100%;order:-2;width:auto}.mw-parser-output .wst-header-back,.mw-parser-output .wst-header-forward{width:auto}}.mw-parser-output .wst-header-notes{display:inline-block;border-collapse:collapse;border-spacing:0;empty-cells:hide;font-size:.9em;line-height:1.4;margin:0 auto 4px auto;width:100%}.mw-parser-output .wst-header-left{float:left}
+
+
+
+←
+The Poor Widow
+Russian Folk-Tales (Magnus 1916)
+by Alexander Nikolaevich Afanasyev, translated by Leonard Arthur Magnus
+Ilyá Múromets and Svyatogór the Knight
+
+The Smith and the Devil
+→
+.mw-parser-output .plainSister{display:block;font-size:93%;line-height:normal;list-style-type:none;list-style-image:none;list-style-position:outside;border:1px solid var(--border-color-interactive--hover,#AAA);float:right;clear:right;margin:0.5ex 0 0.5ex 0.5ex;padding:0;background:var(--background-color-base,#FFFFFF);color:var(--color-base,#202122)}.mw-parser-output .sisicon,.mw-parser-output .dabicon{padding-right:1ex}
+related portals: Russia, Folklore
+2042033Russian Folk-Tales (Magnus 1916) — Ilyá Múromets and Svyatogór the KnightLeonard Arthur MagnusAlexander Nikolaevich Afanasyev
+
+
+​
+ 
+.mw-parser-output .wst-center{text-align:center;margin:0 auto}.mw-parser-output .wst-center.wst-center-nomargin>p{margin-top:0;margin-bottom:0}
+
+
+ILYÁ MÚROMETS [1] AND SVYATOGÓR THE KNIGHT
+
+
+
+
+ 
+From the famous city of Múrom, out of the village of Karachárovo, the valiant, doughty youth Ilyá Múromets, the son of Iván, set out far into the open fields. The valiant champion met on his way the mighty knight Svyatogór; and the good youth was afraid of him; the old Cossack,  Ilyá Múromets, was afraid of Svyatogór the knight. So he set his horse to browse and himself mounted a thick grey oak to avoid Svyatogór the knight. Svyatogór the knight arrived under that same stout oak, put up his white linen tent, and took his wife out of his pocket. She spread out the chequered table-cloths and put sugary food and honeyed drink for him to eat. Svyatogór ate until he was sated, and drank until he was satisfied, and lay down to repose. 
+
+Then the wife of the knight observed Ilyá up in the grey oak, and spoke to him in this wise: "Hail, valiant and brave youth; climb down from the grey oak. If you do not climb down from the grey oak, you will arouse Svyatogór the knight, and he will give you to a speedy death." 
+
+So  Ilyá Múromets was afraid of Svyatogór, and slid down from the grey oak. 
+
+And again she spoke in this wise: "Come and do ​fornication with me, good youth. If you do not, I will arouse Svyatogór the knight, and he will give you to a speedy death." 
+
+So he did as he was bidden and went with her into the pocket of Svyatogór. Svyatogór arose from a sound sleep, saddled his horse, and went to the Holy Mountains. Then his horse began to sink fast into the earth, until the knight dug his spurs into his horse's fat haunches. 
+
+Then the horse spoke with a human voice: "I have carried you Svyatogór the knight and your young wife, but I cannot carry two knights and your young wife as well." 
+
+So then Svyatogór put his hand into the depths of his pocket, took his young wife out, and discovered Ilyá Múromets. 
+
+"How did you get into the depths of my pocket?" 
+
+"Your young wife forced me in there; she threatened my life." And Ilyá Múromets told Svyatogór the knight how he had fallen into the depths of the pocket. 
+
+So Svyatogór took his young wife, cut off her unruly head, broke up her white body into four parts, and scattered them on the bare fields. 
+
+Then Ilyá and Svyatogór made themselves sworn brothers, and they set out to the Holy Mountains. They came to a deep tomb, and the tomb was decked with red-gold. Svyatogór the knight lay down in that tomb as if it had been built for him. 
+
+"Cover me over with boards, my sworn brother," he said. And, as Ilyá covered him over with boards, the boards by Divine grace grew as they were required. "Uncover me, my sworn brother!" 
+
+But Ilyá Múromets had not the strength to uncover him; so he began to break the boards with his sword, and wherever he brandished his sword, hoops arose in his way. 
+
+"Take my sword, my sworn brother!" 
+
+
+
+
+ ​And Ilyá took the sword, but had not the strength to lift it up. 
+
+"Come, my sworn brother, I will give you strength." 
+
+Ilyá then went into the pit and Svyatogór breathed on him with his knightly breath. Then Ilyá took that sword, and wherever he made a stroke, iron hoops arose around. 
+
+"Come to me a second time, my sworn brother; I will give you more strength." 
+
+Ilyá Múromets said at once: "If I come down to you again, then our mother the grey earth will not be able to bear it: I have enough strength." 
+
+But Svyatogór  answered: "If you had come down again I should have breathed on you with a fatal breath, and you would have lain down to sleep beside me." 
+
+So there Svyatogór the knight remains to this day. 
+
+
+.mw-parser-output .licenseContainer{box-sizing:border-box;margin-top:1em;margin-bottom:0.25em;clear:both;width:auto;page-break-before:always;break-before:page}.mw-parser-output .licenseContainer>div:first-child{display:table;border:2px solid var(--border-color-subtle,#88A);border-collapse:collapse;border-spacing:0 0;empty-cells:hide;box-sizing:border-box;margin:0 auto 0 auto;width:100%;background-color:var(--background-color-neutral-subtle,#F7F8FF);color:var(--color-base,#202122)}.mw-parser-output .licenseContainer>div:first-child>div:first-child{display:table-row-group}.mw-parser-output .licenseContainer>div:first-child>div:first-child>div:first-child{display:table-row}.mw-parser-output .licenseContainer>div:first-child>div:first-child>div:first-child>div{display:table-cell;padding:5px;vertical-align:middle;width:auto}.mw-parser-output .licenseContainer>div:first-child>div:first-child>div:first-child>div:first-child{text-align:left}.mw-parser-output .licenseContainer>div:first-child>div:first-child>div:first-child>div:nth-child(2){text-align:center}.mw-parser-output .licenseContainer>div:first-child>div:first-child>div:first-child>div:nth-child(2)>div{width:100%}.mw-parser-output .licenseContainer>div:first-child>div:first-child>div:first-child>div:nth-child(2)>div:first-child{display:block;margin:0 auto 0 auto;text-align:left}.mw-parser-output .licenseContainer>div:first-child>div:first-child>div:first-child>div:nth-child(2)>div:nth-child(2){display:table;border-top:1px solid #88A}.mw-parser-output .licenseContainer>div:first-child>div:first-child>div:first-child>div:nth-child(2)>div:nth-child(2)>div{display:table-cell;vertical-align:middle}.mw-parser-output .licenseContainer>div:first-child>div:first-child>div:first-child>div:nth-child(2)>div:nth-child(2)>div:first-child{text-align:center;padding:5px 0;width:40px}.mw-parser-output .licenseContainer>div:first-child>div:first-child>div:first-child>div:nth-child(2)>div:nth-child(2)>div:nth-child(2){text-align:left;padding:5px;font-size:92%}.mw-parser-output .licenseContainer>div:first-child>div:first-child>div:first-child>div:nth-child(3){text-align:right}.mw-parser-output .licensetpl{display:none}.mw-parser-output .licenseContainer.wst-collapsible-box{clear:both;margin:0.25em 0 0.25em 0;font-size:95%;background-color:var(--background-color-progressive-subtle,#f7f8ff);color:var(--color-base,#202122);border:2px solid var(--border-color-progressive,#88A);text-align:left;line-height:1.6}.mw-parser-output .wst-license-container-title{display:inline-block;padding:0.5em}.mw-parser-output .wst-license-container-content{background-color:transparent;color:inherit;margin:0;padding:3px;text-align:left}.mw-parser-output .licenseContainer.warningLicenseContainer>div:first-child{border-color:#b22222;background-color:#ffeeee;color:#202122}.mw-parser-output .licenseContainer.warningLicenseContainer>div:first-child>div:first-child>div:first-child>div:nth-child(2)>div:nth-child(2){border-color:#b22222;color:#202122}
+
+
+
+
+
+
+
+
+
+
+
+
+This work was published before January 1, 1931, and is in the public domain worldwide because the author died at least 100 years ago.
+
+
+
+
+
+
+
+
+
+Public domainPublic domainfalsefalse
+
+ 
+
+
+↑  Ilyá Múromets is one of the heroes of the Byliny: his great feat is the slaying of the Nightingale Robber. This tale may be eponymous of geography; Svyatogór (Svyáty Góry, Sacred Mountains) Múrom is on the river Oka, in the Province of Vladímir, one of the oldest cities in Russia; the village of Karachárovo is not far off.
+
+
+
+
+
+
+
+
+

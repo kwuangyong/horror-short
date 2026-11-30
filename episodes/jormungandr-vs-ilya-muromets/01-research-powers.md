@@ -2,7 +2,7 @@
 
 Phần Ilya do scout viết lượt này. Lore và nguồn đầy đủ: `01-research-ilya.md` (cùng thư mục). Phần `## Jörmungandr` do scout khác viết; file này không ghi đè.
 
-**Trạng thái xác minh:** các host PD (standardebooks, sacred-texts, gutenberg, archive.org, en.wikisource) không phân giải được DNS; chỉ có đoạn trích WebSearch (✔ SNIPPET). Dòng nào không có nguồn PD đọc được → ghi rõ `pointer` hoặc `CHƯA XÁC MINH`, chỉ dùng như **"(story)"** trong kịch bản.
+**Trạng thái xác minh:** các host PD (standardebooks, sacred-texts.com, www.sacred-texts.com, gutenberg.org, www.gutenberg.org, en.wikisource.org, en.wikipedia.org, archive.org) vẫn **không phân giải được DNS** sau lần thử lại (đã kiểm tra lại theo thông báo mạng). Chỉ có đoạn trích WebSearch (✔ SNIPPET). **Chưa có câu trích nguyên văn nào được xác minh trên bản PD toàn văn.** Dòng nào không có nguồn PD đọc được → ghi rõ `pointer` hoặc `CHƯA XÁC MINH`, chỉ dùng như **"(story)"** trong kịch bản.
 
 ## Ilya Muromets (GUARDIAN, PHẢI)
 
@@ -11,10 +11,13 @@ Phần Ilya do scout viết lượt này. Lore và nguồn đầy đủ: `01-res
 | I1 | **Sức mạnh bùng lên sau khi uống đồ uống** của khách hành hương sau ba mươi năm nằm liệt | ✔ SNIPPET [S4] *The Russian Story Book*, Gutenberg #48605: https://gutenberg.org/cache/epub/48605/pg48605-images.html · pointer: Wikipedia "Ilya Muromets" https://en.wikipedia.org/wiki/Ilya_Muromets | `pillar` ánh sáng từ ngực khi uống (cảnh "drink-power"); rig action: ngửa cổ uống, đứng bật dậy | Khách hành hương có thể **kiềm chế**: uống nửa bình, bắt uống phần còn lại → sức giảm (✔ SNIPPET [S4], chương CHƯA XÁC MINH) |
 | I2 | **Bắn tên xuyên mắt** Solovei (cung + tên) | ✔ SNIPPET [S1] Magnus/Afanasyev, *Nightingale Robber*: https://standardebooks.org/ebooks/a-n-afanasyev/russian-folktales/leonard-a-magnus/text/the-story-of-the-brave-and-doughty-knight-ilya-muromets-and-the-nightingale-robber ; ✔ SNIPPET [S3] Wratislaw, Sacred Texts: https://sacred-texts.com/neu/sfs/sfs46.htm | `beam` mũi tên sáng; `beam-clash` khi tên va tiếng rít; `glint` vào đồng tử Solovei; whip-pan theo tên | Một phát; phải ngắm được khi bị tiếng rít làm chựng (ngựa chựng — [S1] snippet). Đích mắt phải; bản khác có cánh phải (pointer, Yuyukin 2024: https://acad.ro/ief/rev/REF2024/DOI/02.pdf, không PD) |
 | I3 | **Đứng vững trước tiếng huýt** làm đổ rừng; sống sót qua tiếng rít | ✔ SNIPPET [S1] (Magnus): https://standardebooks.org/ebooks/a-n-afanasyev/russian-folktales/leonard-a-magnus/text/the-story-of-the-brave-and-doughty-knight-ilya-muromets-and-the-nightingale-robber | `orbs` sóng âm bị chặn (vòng sáng đẩy lùi), `pillar` nhỏ dưới chân; ngựa rung khi bị rít | Ngựa bị chựng; tiếng rít còn đổ rừng quanh (story: mức độ CHƯA XÁC MINH) |
-| I4 | **Truyền sức từ Svyatogor** qua hơi thở khi hòm đá đóng nắp: *"Come, my sworn brother, I will give you strength."* | ✔ SNIPPET [S2] Magnus, *Ilyá Múromets and Svyatogór the Knight*: https://standardebooks.org/ebooks/a-n-afanasyev/russian-folktales/leonard-a-magnus/text/ilya-muromets-and-svyatogor-the-knight | `orbs` ánh sáng từ hòm vào ngực Ilya; rig action: hít thở sâu, mắt mở; `pillar` ngắn khi hít | Chỉ một lần, do người khác cho. Vẫn không nhấc nổi **kiếm của Svyatogor** (✔ SNIPPET [S2]: *"had not the strength to lift it up"*) |
-| I5 | **Kéo Solovei về trước Vladimir** và chém đầu (story từ pointer) | pointer: Wikipedia "Nightingale the Robber" https://en.wikipedia.org/wiki/Nightingale_the_Robber (không PD, không mở được) | `slash` chém ngang khi kết; whip-pan; xác Solovei kéo trên đất (prop) | Kết thúc gần cảnh chém; **không dùng làm sức mạnh chính** tới khi xác minh trên bản PD |
+| I4 | **Truyền sức từ Svyatogor** qua hơi thở khi hòm đá đóng nắp: *"Come, my sworn brother, I will give you strength."* | ✔ SNIPPET [S2] Magnus, *Ilyá Múromets and Svyatogór the Knight*: https://standardebooks.org/ebooks/a-n-afanasyev/russian-folktales/leonard-a-magnus/text/ilya-muromets-and-svyatogor-the-knight ; ✔ SNIPPET Wikipedia "Svyatogor" (truyền sức qua hơi thở, pointer): https://en.wikipedia.org/wiki/Svyatogor | `orbs` ánh sáng từ hòm vào ngực Ilya; rig action: hít thở sâu, mắt mở; `pillar` ngắn khi hít | Chỉ một lần, do người khác cho. Vẫn không nhấc nổi **kiếm của Svyatogor** (✔ SNIPPET [S2]: *"had not the strength to lift it up"*) |
+| I5 | **Chùy/булава như chớp, bay về tay** (story; hình ảnh từ từ điển folklore Nga) | pointer: Russian folklore dictionary, mục "Ilya Muromets" https://varvar.ru/en/slovo/ilya-muromets.html (✔ SNIPPET, không PD, không mở được; chủ yếu là mô tả biểu tượng, không phải câu chuyện trong bản PD) | `slash` vệt chùy cong; `orbs` sét ở đầu chùy; action `throw-club` / `catch-club`, whip-pan | **CHƯA XÁC MINH** trên bản PD: chùy là vũ khí chính của Ilya? Chỉ dùng như "(story)" |
+| I6 | **Kéo Solovei về trước Vladimir** và chém đầu (story từ pointer) | pointer: Wikipedia "Nightingale the Robber" https://en.wikipedia.org/wiki/Nightingale_the_Robber (✔ SNIPPET, không PD, không mở được) | `slash` chém ngang khi kết; whip-pan; xác Solovei kéo trên đất (prop) | Kết thúc gần cảnh chém; **không dùng làm sức mạnh chính** tới khi xác minh trên bản PD |
 
-**Ghi chú nguồn:** I1–I4 có đoạn trích PD đọc được (4 đoạn từ 3 nguồn PD: S1, S2, S3/S4). I5 chỉ pointer. Không có dòng nào lấy từ phim 1956 hay game.
+**Ghi chú nguồn:** I1–I4 có đoạn trích đọc được (✔ SNIPPET) từ nguồn PD (S1, S2, S3, S4) và một pointer (Wikipedia Svyatogor) cho I4. I5, I6 chỉ pointer / không PD. Không có dòng nào lấy từ phim 1956 hay game.
+
+**Đếm:** sức mạnh có nguồn PD (snippet): **4** (I1–I4). Yêu cầu ≥ 5 **chưa đạt**; I5 và I6 không đủ điều kiện PD.
 
 ## Giới hạn / điểm yếu của Ilya (có nguồn — cho nhịp "guardian kiệt sức")
 - **Sức có thể bị kiềm** bằng nửa bình đồ uống (I1; [S4] snippet).
@@ -22,16 +25,20 @@ Phần Ilya do scout viết lượt này. Lore và nguồn đầy đủ: `01-res
 - **Bị tiếng rít Solovei chựng ngựa** (✔ SNIPPET [S1]). Dùng cho nhịp: ngựa lùi trước rắn — tránh lặp.
 
 ## Chưa xác minh (không đưa vào kịch bản nếu chưa đối chiếu)
-- Câu kaliki *"death in battle is not written for you"* — không tìm thấy trong nguồn.
-- Ngựa **Burushka/Kosmatushka** nhảy qua rừng — chỉ có tên trong danh sách phim (không PD); không có nguồn cho cú nhảy.
-- **Chùy/gậy sắt** — không có nguồn PD.
+- Câu kaliki *"death in battle is not written for you"* — không tìm thấy trong nguồn đã đọc được (kể cả tìm theo cụm từ).
+- Ngựa **Burushka/Kosmatushka** nhảy qua rừng/núi — không có nguồn PD. Có snippet "flying horse" (bài báo không rõ, pointer yếu).
+- **Chùy/gậy sắt** — không có nguồn PD (xem I5).
 - **Túi đất** — là của **Svyatogor** (Mikula đưa), không phải thử thách của Ilya.
-- Hóa đá (bogatyr khoe khoang, kẻ thù nhân lên) — không đọc được nguồn; coi là **(story)**.
+- **Hóa đá — hai dị bản khác nhau, cả hai pointer/diễn đàn, chưa có PD:**
+  - Ilya hóa đá sau hơi thở cuối (Discovery UK, snippet).
+  - Ilya về tu viện và hóa đá (r/slavic_mythology, diễn đàn — không dùng làm nguồn).
+- **Legend "bogatyr khoe khoang → kẻ thù nhân lên → hóa đá"**: KHÔNG tìm được ở bất kỳ nguồn nào đã đọc. Coi là **(story)**.
 
 ## Đếm để Cổng 1
-- Sức mạnh có nguồn PD đọc được: **4** (I1–I4). Thêm 1 pointer (I5). **Thiếu 1 so với yêu cầu ≥ 5 có nguồn PD** — cần cho phép host PD hoặc giao lại scout mở toàn văn Magnus/Wratislaw/Russian Story Book để bổ sung.
+- Sức mạnh có nguồn PD đọc được (snippet): **4** (I1–I4). **Thiếu 1 so với ≥ 5.**
+- Trích nguyên văn đã xác minh trên bản PD toàn văn: **0**. Cần mở sacred-texts / gutenberg / wikisource để kiểm tra I1–I4 và tìm legend hóa đá.
 - Điểm yếu/giới hạn: có (mục trên).
-- Phạm vi: Slav/Nga nằm trong "Thần thoại và truyền thuyết phương Tây" của docs/09 (dòng 4; mục Slav – Nga – Romania). Đạt phạm vi; Ilya chưa có dòng riêng trong bảng docs/09.
+- Phạm vi: Slav/Nga nằm trong "Thần thoại và truyền thuyết phương Tây" của docs/09 (dòng 4). Đạt phạm vi.
 
 ## Jörmungandr (MONSTER, TRÁI)
 

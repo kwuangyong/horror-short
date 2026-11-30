@@ -1,0 +1,20 @@
+{{header
+ | title    = [[../|The Poetic Edda]]
+ | author   = | override_author = {{anon}}
+ | translator = Henry Adams Bellows
+ | year     = 1923
+ | section  = Hymiskvitha
+ | previous = [[../Harbarthsljoth/]]
+ | next     = [[../Lokasenna/]] 
+ | notes    = 
+}}
+
+
+<pages index="Poeticedda00belluoft.djvu" from=172 to=184 />
+
+
+{{smallrefs}}
+[[de:Edda/Ältere Edda/Hŷmiskvidha]]
+[[nl:Edda/Hymirs Ketel]]
+[[no:Hymeskvæde]]
+[[sv:Kvädet om Hymer]]

@@ -16,3 +16,7 @@ Sửa vòng 2: thêm ≥4 cảnh OTS (đổi loại cảnh có sẵn, giữ 180�
 
 ## Cổng 2 · Vòng 2 · 10/10 · ĐẠT
 Đã kiểm: OTS #26/#47/#61/#65; 43 nhãn pha Charge/Dash/Impact/Climax; Match Cut #12→#67, #7→#81, #43; Ilya còn 1 câu giữa trận; lance ghi (story). Sakuga 2, Bé + thoại + kết 2. Chuyển sang dựng.
+
+## Cổng 3 · ĐẠT (có điểm yếu ghi lại)
+Đã xem sheet + turnaround: hook, split-roll khóa 2 bên, VS, bé ra bờ, Ilya chắn đòn, địa hình vòng thân trồi lên, iron hoops, cap, sóng thần + cắt về thuyền, mũi tên xuyên mắt, kết lửng mắt dưới băng. Không ảnh tĩnh/HP/ROUND, phụ đề không đè mặt. `180-RULE OK`, validate 0 FAIL (1 WARN: giữ khung #81 4 s — chấp nhận).
+Điểm yếu (để vòng sau): bé ngủ ngoài trời trước nhà; #6 thiếu đuôi ngậm miệng; ngựa khó thấy ở #49; cat reveal chỉ là bóng; chữ "WHO WINS? COMMENT" chạm đáy chữ VS.

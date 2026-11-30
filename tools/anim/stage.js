@@ -68,6 +68,7 @@
     rg('gGold', [[0, '#ffe39a', 0.95], [0.5, '#ffd070', 0.35], [1, '#ffd070', 0]]);
     rg('gBlue', [[0, '#d8f0ff', 0.95], [0.4, '#6ab8ff', 0.4], [1, '#6ab8ff', 0]]);
     rg('gAcid', [[0, '#d4ff4a', 0.8], [0.35, '#9a5cff', 0.4], [1, '#9a5cff', 0]]);
+    rg('gVenom', [[0, '#e6ffb0', 0.9], [0.4, '#3cff6a', 0.5], [1, '#3cff6a', 0]]);
     rg('gViolet', [[0, '#c48cff', 0.9], [0.5, '#7a2cc8', 0.4], [1, '#7a2cc8', 0]]);
     rg('gMoon', [[0, '#c8d2ff', 0.55], [0.4, '#c8d2ff', 0.18], [1, '#c8d2ff', 0]]);
     rg('gFog', [[0, '#8e98c8', 0.34], [1, '#8e98c8', 0]]);
@@ -514,6 +515,8 @@
     blackeyed: (m) => { m.P('-62,-124 0,-196 62,-124 62,-60 -62,-60'); m.P('-50,-60 50,-60 70,170 -70,170'); m.P('-50,-52 -84,70 -64,76 -36,-30'); m.P('50,-52 84,70 64,76 36,-30'); m.E(0, -112, 38, 44, '#aab0c2'); m.E(-15, -112, 12, 17, '#000'); m.E(15, -112, 12, 17, '#000'); },
     strigoi: (m) => { m.P('-30,-110 30,-110 160,180 -160,180'); m.P('-30,-100 -176,40 -156,196 -20,60'); m.P('30,-100 176,40 156,196 20,60'); m.E(0, -150, 32, 40); m.P('-30,-162 -54,-196 -26,-140'); m.P('30,-162 54,-196 26,-140'); m.P('-9,-124 -4,-108 1,-124', '#f2f0ea'); m.P('4,-124 9,-108 14,-124', '#f2f0ea'); m.eyes([[-12, -152], [12, -152]], 5); },
     apep: (m) => { m.E(-60, 196, 150, 34); m.E(50, 160, 110, 30); m.S('M-70 196 Q-190 90 -70 0 Q40 -80 -30 -170', 74); m.P('-70,-230 -20,-216 40,-170 60,-120 -4,-92 -80,-120 -120,-180'); m.P('-30,-188 50,-212 150,-190 192,-166 150,-148 40,-150'); m.P('150,-148 160,-100 170,-148'); m.P('-60,-226 -80,-262 -40,-228'); m.eyes([[56, -184]], 7); },
+    jorm: (m) => { m.E(-60, 196, 150, 34); m.E(50, 160, 110, 30); m.S('M-70 196 Q-190 90 -70 0 Q40 -80 -30 -170', 74); m.P('-60,-196 -10,-212 40,-170 60,-120 -4,-92 -70,-120'); m.P('-30,-188 50,-212 150,-190 192,-166 150,-148 40,-150'); m.P('150,-148 160,-100 170,-148'); m.P('-50,-200 -62,-246 -26,-206'); m.P('10,-206 14,-250 36,-200'); m.eyes([[56, -184]], 7); },
+    ilya: (m) => { m.P('-70,-150 70,-150 56,0 -56,0'); m.P('-70,-150 -140,16 -98,46 -56,0'); m.P('-34,0 -4,0 -10,200 -40,200'); m.P('6,0 36,0 42,200 12,200'); m.E(0, -196, 38, 42); m.P('-42,-218 -8,-300 38,-218'); m.P('-40,-184 40,-184 44,-120 0,-60 -44,-120'); m.P('62,-142 100,-210 118,-196 82,-122'); m.P('96,-210 106,-210 106,60 96,60'); m.P('80,-150 124,-150 124,-142 80,-142'); m.P('-60,-84 60,-84 62,-64 -60,-64', '#2b2f40'); m.eyes([[-14, -200], [16, -200]], 5); },
     thor: (m) => { m.P('-74,-150 74,-150 58,0 -58,0'); m.P('-74,-150 -150,20 -104,52 -58,0'); m.P('-34,0 -4,0 -10,200 -40,200'); m.P('6,0 36,0 42,200 12,200'); m.E(0, -196, 38, 42); m.P('-46,-206 -36,-262 -10,-236 14,-270 40,-236 52,-206'); m.P('-40,-184 40,-184 46,-140 0,-96 -46,-140'); m.P('62,-142 104,-214 126,-198 84,-122'); m.P('84,-262 176,-240 168,-200 76,-224'); m.P('-60,-84 60,-84 62,-64 -60,-64', '#2b2f40'); m.eyes([[-14, -200], [16, -200]], 5); },
     typhon: (m) => { m.P('-84,-140 84,-140 68,20 -68,20'); m.P('-84,-130 -210,-240 -170,-40 -70,-20'); m.P('84,-130 210,-240 170,-40 70,-20'); m.S('M-90 40 Q0 110 100 50 Q-20 170 120 180', 54); m.E(0, -186, 42, 46); m.P('-36,-210 -76,-266 -18,-224'); m.P('36,-210 76,-266 18,-224'); for (const dx of [-88, -54, 54, 88]) { m.S(`M${dx * 0.6} -136 Q${dx} -190 ${dx * 1.1} -230`, 16); m.eyes([[dx * 1.1, -234]], 4); } m.eyes([[-16, -190], [16, -190]], 6); },
     cthulhu: (m) => { m.P('-74,-130 74,-130 58,40 -58,40'); m.P('-74,-120 -195,-250 -160,-60 -62,-30'); m.P('74,-120 195,-250 160,-60 62,-30'); m.P('-44,40 -10,40 -14,205 -52,205'); m.P('10,40 44,40 52,205 14,205'); m.E(0, -188, 46, 54); for (const dx of [-26, -10, 10, 26]) m.S(`M${dx} -156 Q${dx * 1.3} -106 ${dx * 1.1} -68`, 11); m.eyes([[-16, -184], [16, -184]], 6, '#38ff9a'); },
@@ -532,9 +535,9 @@
     medusa: (m) => { m.Pa('M-34,-142 Q-26,-92 -20,-42 Q-28,6 -42,40 L42,40 Q28,6 20,-42 Q26,-92 34,-142 Z'); m.P('-34,-138 -74,-40 -62,-32 -26,-110'); m.P('34,-138 74,-40 62,-32 26,-110'); m.S('M0,26 C56,64 84,126 16,154 C-58,182 -106,144 -64,114 C-32,90 48,118 96,174', 32); m.E(0, -184, 27, 34); for (const [cx, cy, tx, ty] of [[-24, -192, -52, -96], [-16, -206, -42, -138], [-6, -214, -28, -168], [6, -214, 28, -168], [16, -206, 42, -138], [24, -192, 52, -96]]) m.S(`M${cx} ${cy} Q${tx * 1.15} ${(cy + ty) * 0.5} ${tx} ${ty}`, 9); m.eyes([[-10, -186], [10, -186]], 4.5, '#4cff88'); },
     valkyrie: (m) => { m.P('-34,-136 34,-136 46,36 -46,36'); m.P('-34,-130 -186,-218 -196,-88 -124,-18 -40,-46'); m.P('34,-130 186,-218 196,-88 124,-18 40,-46'); m.P('-24,36 -4,36 -10,204 -32,204'); m.P('4,36 24,36 32,204 10,204'); m.E(0, -180, 28, 34); m.P('-28,-192 -56,-238 -18,-204'); m.P('28,-192 56,-238 18,-204'); m.E(-64, -56, 36, 44); m.P('64,-248 74,-248 74,140 64,140', '#b8f0ff'); m.P('69,-274 82,-234 56,-234', '#e8fbff'); m.eyes([[-10, -182], [10, -182]], 4.5, '#7cf4ff'); },
   };
-  const MON_NAMES = ['koschei', 'chupacabra', 'jersey', 'draugr', 'babayaga', 'kelpie', 'horseman', 'blackeyed', 'strigoi', 'apep', 'typhon', 'scp682', 'scp096'];
-  const GUA_NAMES = ['cerberus', 'talos', 'griffin', 'garmr', 'domovoi', 'brownie', 'matagot', 'tomte', 'thor', 'cthulhu', 'pegasus', 'zeus', 'medusa', 'valkyrie'];
-  const LABELS = { koschei: 'KOSCHEI', chupacabra: 'CHUPACABRA', jersey: 'JERSEY DEVIL', draugr: 'DRAUGR', babayaga: 'BABA YAGA', kelpie: 'KELPIE', horseman: 'HEADLESS HORSEMAN', blackeyed: 'BLACK-EYED CHILD', strigoi: 'STRIGOI', apep: 'APEP', thor: 'THOR', typhon: 'TYPHON', cthulhu: 'CTHULHU', scp682: 'SCP-682', pegasus: 'PEGASUS', zeus: 'ZEUS', scp096: 'SCP-096', medusa: 'MEDUSA', valkyrie: 'VALKYRIE', cerberus: 'CERBERUS', talos: 'TALOS', griffin: 'GRIFFIN', garmr: 'GARMR', domovoi: 'DOMOVOI', brownie: 'BROWNIE', matagot: 'MATAGOT', tomte: 'TOMTE' };
+  const MON_NAMES = ['koschei', 'chupacabra', 'jersey', 'draugr', 'babayaga', 'kelpie', 'horseman', 'blackeyed', 'strigoi', 'apep', 'typhon', 'scp682', 'scp096', 'jorm'];
+  const GUA_NAMES = ['cerberus', 'talos', 'griffin', 'garmr', 'domovoi', 'brownie', 'matagot', 'tomte', 'thor', 'cthulhu', 'pegasus', 'zeus', 'medusa', 'valkyrie', 'ilya'];
+  const LABELS = { jorm: 'JORMUNGANDR', ilya: 'ILYA MUROMETS', koschei: 'KOSCHEI', chupacabra: 'CHUPACABRA', jersey: 'JERSEY DEVIL', draugr: 'DRAUGR', babayaga: 'BABA YAGA', kelpie: 'KELPIE', horseman: 'HEADLESS HORSEMAN', blackeyed: 'BLACK-EYED CHILD', strigoi: 'STRIGOI', apep: 'APEP', thor: 'THOR', typhon: 'TYPHON', cthulhu: 'CTHULHU', scp682: 'SCP-682', pegasus: 'PEGASUS', zeus: 'ZEUS', scp096: 'SCP-096', medusa: 'MEDUSA', valkyrie: 'VALKYRIE', cerberus: 'CERBERUS', talos: 'TALOS', griffin: 'GRIFFIN', garmr: 'GARMR', domovoi: 'DOMOVOI', brownie: 'BROWNIE', matagot: 'MATAGOT', tomte: 'TOMTE' };
   function drawDecoy(g, name, eyeCol) {
     const m = {
       P: (pts, fill) => $('polygon', { points: pts, fill: fill || SIL }, g), E: (cx, cy, rx, ry, fill) => $('ellipse', { cx, cy, rx, ry, fill: fill || SIL }, g), Pa: (d) => $('path', { d, fill: SIL }, g),
@@ -668,6 +671,8 @@
     const tc = TL.tints || []; let ta = 0, tcol = '#c4121f'; for (const tt of tc) { if (t >= tt.t0 && t <= tt.t1) { const k = Math.min(clamp((t - tt.t0) / (tt.fadeIn || 0.3)), clamp((tt.t1 - t) / (tt.fadeOut || 0.3))); ta = Math.max(ta, tt.a * k); tcol = tt.color || tcol; } }
     tintEl.setAttribute('opacity', ta); tintEl.setAttribute('fill', tcol);
     let bl = 0; for (const b of (TL.black || [])) if (t >= b[0] && t < b[1]) bl = b[2] === undefined ? 1 : b[2]; blackEl.setAttribute('opacity', Math.max(bl, dip));
+    // impact-frame windows (B&W, inverted, crushed contrast): timeline `invert:[[t0,t1],...]`
+    { let iv = 0; for (const w of (TL.invert || [])) if (t >= w[0] && t < w[1]) iv = 1; svg.style.filter = iv ? 'grayscale(1) contrast(3.2) invert(1)' : ''; }
     // glitch (rewind) windows
     let gl = 0; for (const w of (TL.glitch || [])) if (t >= w[0] && t < w[1]) gl = 1;
     glitchG.setAttribute('display', gl ? 'inline' : 'none');
@@ -682,7 +687,7 @@
 
   // ------------------------------------------------------------------ SHOT SYSTEM (hard cuts between camera set-ups)
   let povLamp = null, povFogL = [], povRev = null, povBeamG = null, povGrp = [], povG = null, povW = null, povHand = null, povTrees = [], povFlies = [], povBeam = null, povCone = [], povDark = null, povFog = [], otsG = null, crashG = null, curShot = null;
-  const HEADSZ = { vry: 150, grim: 250, kid: 150, fisherman: 165, bec: 120, cerberus: 340, apep: 400, thor: 230, typhon: 280, cthulhu: 250, scp682: 260, pegasus: 220, zeus: 230, scp096: 185, medusa: 210, soldier: 148, koschei: 210, valkyrie: 200 }, HEADOFF = { vry: [0, -425], grim: [222, -288], kid: [0, -262], fisherman: [0, -295], bec: [0, -262], cerberus: [424, -405], apep: [330, -250], thor: [8, -500], typhon: [12, -524], cthulhu: [8, -520], scp682: [238, -278], pegasus: [174, -394], zeus: [8, -485], scp096: [10, -520], medusa: [6, -460], soldier: [4, -348], koschei: [0, -176], valkyrie: [0, -168] };
+  const HEADSZ = { vry: 150, grim: 250, kid: 150, fisherman: 165, bec: 120, cerberus: 340, apep: 400, jorm: 400, ilya: 240, thor: 230, typhon: 280, cthulhu: 250, scp682: 260, pegasus: 220, zeus: 230, scp096: 185, medusa: 210, soldier: 148, koschei: 210, valkyrie: 200 }, HEADOFF = { vry: [0, -425], grim: [222, -288], kid: [0, -262], fisherman: [0, -295], bec: [0, -262], cerberus: [424, -405], apep: [330, -250], jorm: [330, -250], ilya: [8, -540], thor: [8, -500], typhon: [12, -524], cthulhu: [8, -520], scp682: [238, -278], pegasus: [174, -394], zeus: [8, -485], scp096: [10, -520], medusa: [6, -460], soldier: [4, -348], koschei: [0, -176], valkyrie: [0, -168] };
   function markerWorld(actor, name) {
     const d = TL.actors[actor]; if (!d || !d.rig || !d.rig.mk || !d.rig.mk[name]) return null;
     const m = d.rig.mk[name], c1 = m.getCTM(), c2 = layers.actors.getCTM(); if (!c1 || !c2) return null;
@@ -813,6 +818,7 @@
   // ---- OTS-KID foreground: the kid's hooded back, big and blurred at the bottom corner
   function buildOts() {
     otsG = $('g', { display: 'none' }, svg); const g = $('g', {}, otsG); otsG.__in = g;
+    otsG.__sh = $('g', { display: 'none' }, otsG); $('ellipse', { cx: 150, cy: 1760, rx: 330, ry: 300, fill: '#12090a' }, otsG.__sh); $('ellipse', { cx: 210, cy: 1500, rx: 150, ry: 190, fill: '#1a0e0e' }, otsG.__sh); $('polygon', { points: '40,1560 330,1380 400,1500 120,1700', fill: '#2a1a14', opacity: 0.8 }, otsG.__sh);   // fg:'shoulder' = a dark guardian/monster shoulder instead of the kid
     $('polygon', { points: '560,1480 1400,1000 1400,1700', fill: '#fff0b8', opacity: 0.07 }, g); $('polygon', { points: '560,1480 1400,1180 1400,1560', fill: '#fff0b8', opacity: 0.08 }, g);
     otsG.__scarf = $('path', { fill: '#c4121f' }, g); otsG.__scarf2 = $('path', { fill: '#8a0d18' }, g);
     const cp = $('clipPath', { id: 'clipCoat' }, defs); $('path', { d: 'M-160 2000 Q-100 1700 110 1640 L440 1640 Q660 1700 740 2000Z' }, cp);
@@ -841,6 +847,7 @@
   function updateOts(t, info) {
     const s = info.s, show = s.type === 'ots'; otsG.setAttribute('display', show ? 'inline' : 'none'); if (!show) return;
     const side = s.side === 'right' ? -1 : 1, br = 5 * Math.sin(2 * Math.PI * 0.3 * t);
+    const shd = s.fg === 'shoulder'; otsG.__sh.setAttribute('display', shd ? 'inline' : 'none'); otsG.__in.setAttribute('visibility', shd ? 'hidden' : 'visible'); otsG.__sh.setAttribute('transform', `translate(${side < 0 ? 1080 : 0} ${f2(br)}) scale(${side} 1)`);
     otsG.__in.setAttribute('transform', `translate(${side < 0 ? 1080 : 0} ${f2(br)}) scale(${side} 1) translate(${s.fgX || 0} ${s.fgY || 0})`);
     const w1 = Math.sin(t * 5.2), w2 = Math.sin(t * 6.4 + 1.3), tail = (a, b) => `M110 1740 C60 1760 ${-20 + 20 * w1} ${1700 + 40 * w2 + a} ${-140 + 40 * w2} ${1640 + 60 * w1 + a} L${-160 + 30 * w1} ${1700 + 40 * w2 + a + b} C${-20 + 20 * w2} ${1790 + 30 * w1} 60 1820 150 1800Z`;
     otsG.__scarf.setAttribute('d', tail(0, 40)); otsG.__scarf2.setAttribute('d', tail(18, 26));

@@ -125,3 +125,8 @@ Fx are simple (no real particles beyond dust/soil/impact/speed lines). Silhouett
 - Timeline tip (`episodes/apep-vs-thor/anim/make_timeline.js`): the helper `M(t)` remaps v1 seconds to v2 audio; times taken from `sections.json` / `words.json` are already current, so wrap those shots in `RAW = true … RAW = false`.
 - Scale guide for colossal monsters: apep scale ~2.8 with thor scale 0.8 (Thor ≈ 1/4.5 of Apep's reared height); establishing shots zoom ~0.55–0.62, low angles `ground 0.84`.
 
+
+## Episode #009 additions (jormungandr-vs-ilya-muromets)
+- **jorm** rig (`kind:'jorm'`): the apep serpent rig recoloured (black + venom green, ice-blue belly, no hood); shares APEP actions + `rise stare stare-up venom-spit thrown thrash`. **ilya** rig (`kind:'ilya'`, faces +x, flip -1 on the right): grey beard, iron cap, chain mail, fur cloak, Svyatogor's sword (`hammer` 0..1 = sword visible), bow (`bow` on back, `bowHand`, `draw`, `arrow`), `flask`, `capOff`. Actions: stand-hero drink power-up draw-sword slash grab throw cap-prep cap-strike hesitate draw-bow shoot + inherited thor poses (land-hero walk run block strangled stagger-venom kneel recoil talk). Markers eye head mouth hand hammer(=sword) body.
+- Timeline `invert:[[t0,t1]]`: Impact Frame (B&W inverted high contrast) window.
+- Sheet: `node episodes/jormungandr-vs-ilya-muromets/anim/make_rigs_sheet.js`.

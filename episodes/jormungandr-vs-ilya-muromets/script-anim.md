@@ -58,12 +58,12 @@ Real frame from the fight (the crush of #44-45). No narration.
 [SHOT #25 33.8 follow] OWN SHOT: kid runs away from camera, out of frame to the right, toward the upturned boat on the stones. whip-pan RIGHT. After this the kid is `vis` false for the whole 1v1 (only #53, #57 and the ending).
 [ANIM] kid `run`.
 > Ilya lay helpless for *thirty years*, until two beggars gave him a drink.
-[SHOT #26 35.5 wide] Face-off: serpent LEFT, Ilya RIGHT on the ice, boat far right, horse behind. Ilya's hand pulls a flask from his belt (drink chain 1/3: preparation). push + pan.
-[SHOT #27 37.2 cu] Ilya tips the flask back, throat moving (chain 2/3). [ANIM] Ilya `drink`. [FX] gold glint.
+[SHOT #26 35.5 ots · Charge] Over Ilya's right shoulder (camera behind him, serpent LEFT beyond): face-off on the ice, boat far right, horse behind. Ilya's hand pulls a flask from his belt (drink chain 1/3: preparation). push + pan.
+[SHOT #27 37.2 cu · Charge] Ilya tips the flask back, throat moving (chain 2/3). [ANIM] Ilya `drink`. [FX] gold glint.
 > Now he could turn the whole earth round.
-[SHOT #28 38.9 cu] Light blasts from his chest, ice blown outward, he stands taller, fire aura ignites (chain 3/3: impact). [ANIM] Ilya `power-up`. [FX] `pillar` gold (I4), shake.
+[SHOT #28 38.9 cu · Impact] Light blasts from his chest, ice blown outward, he stands taller, fire aura ignites (chain 3/3: impact). [ANIM] Ilya `power-up`. [FX] `pillar` gold (I4), shake.
 > He drew Svyatogór's sword, and iron hoops rose wherever it cut.
-[SHOT #29 40.6 cu] Ilya heaves the huge sword up, arms shaking at first (once he could not lift it). [ANIM] Ilya `draw-sword`. [FX] glint.
+[SHOT #29 40.6 cu · Charge] Ilya heaves the huge sword up, arms shaking at first (once he could not lift it). [ANIM] Ilya `draw-sword`. [FX] glint.
 [SHOT #30 42.2 versus] He swings; whip-pan LEFT following the blade. [ANIM] Ilya `slash`. [FX] `slash` gold trail (I7).
 [SHOT #31 43.8 cu] Iron hoops burst from the cut and clamp around the serpent's coil. [FX] `spire`/`orbs` iron rings, flash.
 [SHOT #32 45.4 cu] The serpent recoils, hissing, hoops biting scales. [ANIM] Jormungandr `recoil`.
@@ -89,7 +89,7 @@ Real frame from the fight (the crush of #44-45). No narration.
 [SHOT #45 66.7 cu] Ilya strangled, fire aura sputtering, sword arm shaking (the hook frame). [ANIM] Ilya `strangled`.
 > Then it stared up and blew venom into his veins.
 [SHOT #46 68.4 ecu] The serpent's head under him, eye wide open, stares up, glowing (J2 seed). [ANIM] Jormungandr `stare-up`. [FX] `glint` green.
-[SHOT #47 70.0 versus] Venom beam from its mouth hits Ilya's chest; whip-pan RIGHT. [FX] `beam` green, shake.
+[SHOT #47 70.0 ots · Dash] Over the serpent's shoulder (serpent LEFT foreground, Ilya RIGHT ahead): venom beam from its mouth hits Ilya's chest; whip-pan RIGHT. [FX] `beam` green, shake.
 [SHOT #48 71.6 cu] Green veins crawl across Ilya's face, the fire aura dims. [ANIM] Ilya `stagger-venom`. (venom drains strength, J2 + Gylfaginning LI)
 > His horse fell to its knees at the shriek.
 [SHOT #49 73.3 wide] The serpent's shriek rolls across the ice; the horse folds to its knees and bolts. [ANIM] horse `kneel` (L1). [FX] shake.
@@ -109,12 +109,12 @@ Real frame from the fight (the crush of #44-45). No narration.
 [SHOT #59 90.2 versus] Ilya looses; whip-pan LEFT following the arrow. [FX] `beam` gold.
 [SHOT #60 91.8 cu crash] Crash-zoom: the spire splits into four quarters (I3 oak-breaking echo), ice crashes down. [FX] flash, shake.
 > Venom met fire, and the whole coast shook.
-[SHOT #61 93.5 versus] Both gather: green venom beam LEFT, gold arrow beam RIGHT. [FX] `beam` charge both.
+[SHOT #61 93.5 ots · Charge] Over Ilya's shoulder, serpent LEFT beyond: both gather: green venom beam LEFT, gold arrow beam RIGHT. [FX] `beam` charge both.
 [SHOT #62 95.2 versus] `beam-clash` at centre; stalemate, ice cracks in a star; Ilya's boots slide back. [FX] `beam-clash` tie, shake.
 > So Ilya climbed the stone and waited for the *eye*.
 [SHOT #63 97.0 wide] Ilya climbs the stone pillar from his own arrow, coils circle below, moon behind him. push + pan.
 [SHOT #64 98.8 ecu] The serpent's head rises from below, eye wide, stares up, mouth swelling with venom (J2 callback). [FX] `glint` green.
-[SHOT #65 100.5 cu] Ilya's eyes ringed in green veins, flame flares around the arrow. [ANIM] Ilya `draw-bow`.
+[SHOT #65 100.5 ots · Charge] Over Ilya's shoulder, the serpent's raised head LEFT below; Ilya's eyes ringed in green veins, flame flares around the arrow. [ANIM] Ilya `draw-bow`.
 > (ilya's voice) One arrow. Right eye.
 > He loosed it just as he had at the Nightingale.
 [SHOT #66 102.3 versus slow-mo] Venom beam surges up, arrow beam down; slow-mo 0.3 then speed up. [FX] `beam-clash` win R, shake.

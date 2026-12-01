@@ -1,0 +1,199 @@
+{
+  "duration": 130.131,
+  "sections": {
+    "1": [
+      {
+        "id": 0,
+        "spk": "dullahan",
+        "t0": 5.2,
+        "t1": 8.135,
+        "text": "I am the Dullahan, headless herald of Celtic death."
+      },
+      {
+        "id": 1,
+        "spk": "dullahan",
+        "t0": 8.415,
+        "t1": 10.241,
+        "text": "No gate can bar my ride."
+      },
+      {
+        "id": 2,
+        "spk": "dullahan",
+        "t0": 10.521,
+        "t1": 13.115,
+        "text": "When I speak your name, your soul is mine."
+      },
+      {
+        "id": 3,
+        "spk": "grim",
+        "t0": 15.315,
+        "t1": 18.472,
+        "text": "I am the Church Grim, bound beneath these sacred stones."
+      },
+      {
+        "id": 4,
+        "spk": "grim",
+        "t0": 18.752,
+        "t1": 20.714,
+        "text": "No demon treads my churchyard."
+      },
+      {
+        "id": 5,
+        "spk": "grim",
+        "t0": 20.994,
+        "t1": 23.127,
+        "text": "Step past the gate, and meet the bell."
+      }
+    ],
+    "2": [
+      {
+        "id": 6,
+        "spk": "narrator",
+        "t0": 25.327,
+        "t1": 30.37,
+        "text": "On Christmas Eve, silent snow fell over the church while a headless rider galloped toward Midnight Mass."
+      },
+      {
+        "id": 7,
+        "spk": "narrator",
+        "t0": 31.02,
+        "t1": 35.808,
+        "text": "Outside the glowing chapel, a child clutching a gold coin froze as a severed head lit the snow."
+      },
+      {
+        "id": 8,
+        "spk": "narrator",
+        "t0": 36.458,
+        "t1": 40.734,
+        "text": "The Dullahan raised his grinning head to call the child's name, lashing his bone whip downward."
+      }
+    ],
+    "3": [
+      {
+        "id": 9,
+        "spk": "narrator",
+        "t0": 41.384,
+        "t1": 46.257,
+        "text": "Suddenly, a silver pillar shattered the darkness, and the Church Grim deflected the deadly spine whip."
+      },
+      {
+        "id": 10,
+        "spk": "narrator",
+        "t0": 46.907,
+        "t1": 51.609,
+        "text": "The kid bolted behind the Christmas tree, leaving the death omen face to face with the sacred hound."
+      }
+    ],
+    "4": [
+      {
+        "id": 11,
+        "spk": "narrator",
+        "t0": 52.959,
+        "t1": 57.661,
+        "text": "No iron gate could hold the Dullahan, who phased straight through and lashed the Grim across the steps."
+      },
+      {
+        "id": 12,
+        "spk": "dullahan",
+        "t0": 58.311,
+        "t1": 59.54,
+        "text": "Just a stray ghost!"
+      },
+      {
+        "id": 13,
+        "spk": "narrator",
+        "t0": 60.19,
+        "t1": 65.234,
+        "text": "Yet the sacrificial hound rose unbroken, bound by ancient blood to defend the churchyard until dawn."
+      },
+      {
+        "id": 14,
+        "spk": "narrator",
+        "t0": 65.884,
+        "t1": 70.415,
+        "text": "Dark coffin spires erupted from the snow as spectral orbs swarmed toward the Christmas doors."
+      },
+      {
+        "id": 15,
+        "spk": "narrator",
+        "t0": 71.765,
+        "t1": 76.98,
+        "text": "Then the Grim tolled the midnight Christmas bell, unleashing silver shockwaves that shattered every phantom flame."
+      },
+      {
+        "id": 16,
+        "spk": "narrator",
+        "t0": 77.63,
+        "t1": 82.503,
+        "text": "Towering beneath the moonlight, the Church Grim tore through the bone spires and shredded the rider's cloak."
+      },
+      {
+        "id": 17,
+        "spk": "narrator",
+        "t0": 83.853,
+        "t1": 89.238,
+        "text": "Cornered, the severed head gasped to speak the name\u2014until the child hurled their family's gold coin into the snow."
+      },
+      {
+        "id": 18,
+        "spk": "narrator",
+        "t0": 89.888,
+        "t1": 94.931,
+        "text": "Burned by pure gold, the Dullahan fired his death beam straight into the Grim's radiant moonlight blast."
+      },
+      {
+        "id": 19,
+        "spk": "narrator",
+        "t0": 97.331,
+        "t1": 102.119,
+        "text": "Driven by the gold, the Grim pierced the curse, shattering the headless rider into frozen ash."
+      }
+    ],
+    "5": [
+      {
+        "id": 20,
+        "spk": "narrator",
+        "t0": 102.769,
+        "t1": 107.642,
+        "text": "As the Christmas carols echoed from inside, the wounded Grim walked gently toward the trembling child."
+      },
+      {
+        "id": 21,
+        "spk": "grim",
+        "t0": 108.292,
+        "t1": 110.169,
+        "text": "Keep your gold close, little one."
+      },
+      {
+        "id": 22,
+        "spk": "grim",
+        "t0": 110.449,
+        "t1": 111.984,
+        "text": "The dead never ride alone."
+      },
+      {
+        "id": 23,
+        "spk": "kid",
+        "t0": 112.634,
+        "t1": 113.351,
+        "text": "...Thank you."
+      }
+    ],
+    "6": [
+      {
+        "id": 24,
+        "spk": "narrator",
+        "t0": 114.001,
+        "t1": 118.703,
+        "text": "Inside the warm church, Midnight Mass began, and the winter night seemed peaceful at last."
+      },
+      {
+        "id": 25,
+        "spk": "dullahan_whisper",
+        "t0": 123.703,
+        "t1": 125.631,
+        "text": "Midnight Mass is not over."
+      }
+    ]
+  }
+}

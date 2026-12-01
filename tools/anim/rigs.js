@@ -277,6 +277,10 @@
       [0.6, { bodyY: 8, bodyRot: 2, head: 6, jaw: 0.3, sy: 1, sx: 1 }], [1, { bodyY: 0, bodyRot: 0, head: 4, jaw: 0.1, FN: [4, -4], FF: [4, -4], RN: [8, -10], RF: [8, -10] }]], 'out'),
     bite: (c) => { const f = c.lt * 7 * Math.PI; const j = 0.5 + 0.45 * Math.sin(f - Math.PI / 2) * -1;
       return { bodyRot: 10, head: 18 + 8 * Math.abs(Math.sin(f)), jaw: clamp(0.5 + 0.45 * Math.cos(f), 0, 1), hackle: 1.4, glow: 1.5, brow: 1, bodyY: 6, FN: [52, 70], FF: [48, 66], RN: [-38, -60], RF: [-34, -56], shakeX: 2 * Math.sin(c.lt * 50) }; },
+    maul: (c) => { const f = c.lt * 8 * Math.PI;
+      return { bodyRot: 14 + 4 * Math.sin(f * 0.5), bodyY: 8 + 4 * Math.sin(f), head: 22 + 10 * Math.sin(f), jaw: clamp(0.55 + 0.45 * Math.cos(f), 0.1, 1), hackle: 1.6, glow: 1.7, brow: 1, ear: 32, tail1: -30, tail2: -18,
+        FN: [78 + 26 * Math.sin(f), 64 + 22 * Math.cos(f)], FF: [68 - 26 * Math.sin(f), 54 - 22 * Math.cos(f)],
+        RN: [-46, -54], RF: [-42, -50], shakeX: 5 * Math.sin(c.lt * 58) }; },
     blocked: (c) => { const e = env(c.lt, 0.2), f = c.lt * 2 * Math.PI * 2.2;
       return { bodyRot: -26 * e, bodyY: -10 * e, head: -4 * e, jaw: 0.7 * e, hackle: 1.5, glow: 1.5, brow: 1, ear: 30, shakeX: 2 * Math.sin(c.lt * 45) * e,
         FN: [4 + (121 + 18 * Math.sin(f)) * e, -4 + (116 + 12 * Math.sin(f)) * e], FF: [4 + (121 - 18 * Math.sin(f)) * e, -4 + (116 - 12 * Math.sin(f)) * e], RN: [8 + 10 * e, -10 + 4 * e], RF: [8 + 10 * e, -10 + 4 * e] }; },
@@ -5109,40 +5113,49 @@
       head: 4 * Math.sin(c.t * 2.0), jaw: 0.15, eyeGlow: 1.1, whipGlow: 0.55, cloakTrail: 18,
     }),
     walk: (c) => {
-      const sp = c.p.speed || 1.1, f = 2 * Math.PI * sp * c.lt;
+      const sp = c.p.speed || 0.85, f = 2 * Math.PI * sp * c.lt;
       return {
-        bodyY: 4 * Math.sin(2 * f), bodyRot: 2 * Math.sin(f), horseHead: 5 + 4 * Math.sin(f),
-        lB: legPh(f, 8, 24, 20), aL: legPh(f + Math.PI / 2, 6, 24, 20),
-        lF: legPh(f + Math.PI, 8, 24, 20), aR: legPh(f + 1.5 * Math.PI, 6, 24, 20),
-        armL: [-104, -160], armR: [110, 160], whip: 4 * Math.sin(f), head: 5 * Math.sin(f),
-        cloakTrail: 28, eyeGlow: 1.15, whipGlow: 0.6,
+        bodyY: 3 * Math.sin(2 * f), bodyRot: 1.5 * Math.sin(f), horseHead: 4 + 3 * Math.sin(f),
+        lB: legPh(f, 4, 16, 14), aL: legPh(f + Math.PI * 0.5, 4, 16, 14),
+        lF: legPh(f + Math.PI, 4, 16, 14), aR: legPh(f + Math.PI * 1.5, 4, 16, 14),
+        armL: [-104, -158], armR: [110, 158], whip: 3 * Math.sin(f), head: 3 * Math.sin(f),
+        cloakTrail: 24, eyeGlow: 1.15, whipGlow: 0.6,
       };
     },
     run: (c) => {
-      const sp = c.p.speed || 2.4, f = 2 * Math.PI * sp * c.lt;
+      // Smooth, heavy 4-beat warhorse gallop (1.55 Hz, grounded stride, front tuck + hind drive)
+      const sp = c.p.speed || 1.55, f = 2 * Math.PI * sp * c.lt;
+      const front = (ph) => {
+        const s = Math.sin(ph), fold = Math.max(0, Math.cos(ph));
+        return [8 + 32 * s, 8 + 32 * s - 46 * fold];
+      };
+      const hind = (ph) => {
+        const s = Math.sin(ph), fold = Math.max(0, -Math.cos(ph));
+        return [-8 + 30 * s, -8 + 30 * s + 34 * fold];
+      };
       return {
-        bodyY: 10 * Math.sin(2 * f + 1) - 8, bodyRot: 6 + 5 * Math.sin(f),
-        horseHead: 10 + 5 * Math.sin(f + 0.8), hJaw: 0.25, tail: -24,
-        aR: legPh(f, 18, 52, 54), aL: legPh(f + 0.5, 18, 52, 54),
-        lF: legPh(f + Math.PI, -10, 50, 50), lB: legPh(f + Math.PI + 0.5, -10, 50, 50),
-        riderRot: 5, cloakTrail: 76,
-        armL: [-112, -168], armR: [116, 166], whip: -8 + 6 * Math.sin(f),
-        head: -8 + 6 * Math.sin(f), jaw: 0.35, eyeGlow: 1.45, whipGlow: 0.9,
+        bodyY: -10 + 11 * Math.sin(f - 0.4), bodyRot: -3 + 6 * Math.sin(f),
+        horseHead: 6 + 4 * Math.sin(f + 0.5), hJaw: 0.18, tail: -18 + 6 * Math.sin(f),
+        aR: front(f), aL: front(f + 0.65),
+        lF: hind(f + Math.PI), lB: hind(f + Math.PI + 0.65),
+        riderRot: 4 - 2 * Math.sin(f), cloakTrail: 64 + 12 * Math.sin(f),
+        armL: [-110, -164], armR: [114, 162], whip: -6 + 5 * Math.sin(f),
+        head: -4 + 4 * Math.sin(f), jaw: 0.3, eyeGlow: 1.4, whipGlow: 0.9,
       };
     },
     talk: (c) => {
       const a = c.amp || Math.abs(Math.sin(c.lt * 11));
       return {
-        bodyY: 3 * Math.sin(c.lt * 2.5), horseHead: 2 * Math.sin(c.lt * 1.9),
+        bodyY: 3 * Math.sin(c.lt * 2.2), horseHead: 2 * Math.sin(c.lt * 1.7),
         armL: [-96, -152], armR: [110, 160],
-        head: 5 * Math.sin(c.lt * 4.2) - 4 * a, jaw: 0.12 + 0.88 * a,
+        head: 4 * Math.sin(c.lt * 3.8) - 4 * a, jaw: 0.12 + 0.88 * a,
         eyeGlow: 1.3 + 0.65 * a, whipGlow: 0.6, cloakTrail: 20,
       };
     },
     attack: (c) => KO(c.u, [
-      [0, { bodyRot: -12, lift: 18, horseHead: -10, aR: [48, -16], aL: [36, -14], armL: [-114, -170], armR: [128, 178], whip: -28, whipGlow: 1.2, jaw: 0.4, eyeGlow: 1.6, cloakTrail: 44 }],
-      [0.45, { bodyRot: 14, lift: 8, horseHead: 14, aR: [62, 54], aL: [48, 42], lF: [-38, -46], lB: [-44, -52], riderRot: 14, armL: [-102, -158], armR: [44, 72], whip: 82, whipGlow: 1.9, jaw: 0.95, eyeGlow: 2.1, shakeX: 4, cloakTrail: 84 }],
-      [1, { bodyRot: 2, lift: 0, horseHead: 4, armL: [-106, -162], armR: [106, 156], whip: 12, whipGlow: 0.9, jaw: 0.3, eyeGlow: 1.3, cloakTrail: 30 }],
+      [0, { bodyRot: -16, lift: 24, horseHead: -12, aR: [42, -28], aL: [30, -24], lF: [-14, -18], lB: [-18, -22], armL: [-114, -168], armR: [134, 182], whip: -36, whipGlow: 1.4, jaw: 0.4, eyeGlow: 1.6, cloakTrail: 44 }],
+      [0.42, { bodyRot: 10, lift: 6, horseHead: 12, aR: [36, 12], aL: [24, 4], lF: [-28, -32], lB: [-34, -36], riderRot: 16, armL: [-102, -156], armR: [32, 54], whip: 96, whipGlow: 2.0, jaw: 0.95, eyeGlow: 2.1, shakeX: 3, cloakTrail: 82 }],
+      [1, { bodyRot: 0, lift: 0, horseHead: 3, armL: [-106, -162], armR: [108, 158], whip: 8, whipGlow: 0.9, jaw: 0.25, eyeGlow: 1.3, cloakTrail: 28 }],
     ], 'inOut'),
     strike: (c) => DULLAHAN.attack(c),
     special: (c) => {

@@ -1,14 +1,14 @@
 # SCRIPT-ANIM · Tập #009: Dullahan vs Church Grim (Christmas Midnight Mass)
 - **Format**: Battle Spin Sakuga v3 (> 2 phút)
 - **Thời lượng ước tính**: ~136 s (2m16s) · **Số cảnh**: 74 · **Số từ**: ~320 từ (rate +12%)
-- **Tổ hợp**: A2 (Guardian áp đảo) · B6 (Bé hy sinh đồng xu vàng Giáng Sinh gia truyền) · C3 (Có nhiều hơn một — cỗ xe tang xương Cóiste Bodhar & hàng loạt kỵ sĩ không đầu ngoài bìa rừng) · E5 (Hook crash-zoom + Dullahan phi ngựa qua làng tuyết đêm Giáng Sinh) · F (Đêm lễ nửa đêm Giáng Sinh tuyết rơi nhẹ dưới trăng bạc & ánh kính màu ấm)
+- **Tổ hợp**: A2 (Guardian áp đảo) · B6 (Bé hy sinh đồng xu vàng Giáng Sinh gia truyền) · C3 (Có nhiều hơn một — cỗ xe tang xương *Cóiste Bodhar* & hàng loạt kỵ sĩ không đầu ngoài bìa rừng) · E5 (Triple Hook: Context nhà thờ Giáng Sinh → Lean Dullahan phi ngựa → Snapback Church Grim chắn cổng) · F (Đêm lễ nửa đêm Giáng Sinh tuyết rơi nhẹ dưới trăng bạc & ánh nến vàng)
 
 ---
 
-## HOOK (0–3 s)
-- **[SHOT 01 | 0.0–1.0s]** `ecu` (crash-zoom, speed ramp 1.5x) · `[ANIM]` Dullahan (TRÁI) lao thẳng vào ống kính, giơ đầu lìa cổ cười gằn và quất roi xương sống rực đỏ; Church Grim (PHẢI) phóng tới tung vuốt bạc đón đầu trước cây thông Noel. · `[FX]` `slash` đỏ-xương đụng `slash` bạc-trăng, `cinema`, `embers`.
-- **[SHOT 02 | 1.0–2.0s]** `wide` (Impact Frame 2 khung đen trắng đảo màu + violent shake + Bass drop) · `[ANIM]` Sóng xung kích thổi tung tuyết trắng và làm rung chuyển tháp chuông nhà thờ đá đêm Giáng Sinh. · `[FX]` `impact`, `flash`. · `[UI]` **"WHO SURVIVES?"** slam.
-- **[SHOT 03 | 2.0–3.0s]** `cu` (rewind glitch) · `[ANIM]` Khung hình tua ngược cực nhanh về vòng quay. · `[FX]` `glitch`, `flash`.
+## HOOK — TRIPLE HOOK (0–3 s)
+- **[SHOT 01 | 0.0–1.0s | Beat 1 · Context]** `ecu` (push in, letterbox) · `[ANIM]` Cận cảnh chuông đồng tháp nhà thờ đá phủ tuyết ngân vang; cổng sắt trang trí vòng nguyệt quế Giáng Sinh rực ánh nến vàng. · `[FX]` `cinema`, `embers` tuyết rơi. · `[UI]` **"CHRISTMAS MIDNIGHT MASS"** slam.
+- **[SHOT 02 | 1.0–2.0s | Beat 2 · Lean]** `low` (crash-zoom, speed ramp 1.5x) · `[ANIM]` Dullahan (TRÁI) thúc ngựa đen phi nước đại xé toạc màn tuyết lao thẳng về phía nhà thờ để đoạt hồn, tay giơ cao chiếc đầu lìa cổ phát sáng. · `[FX]` `embers`, `glint` mắt đỏ.
+- **[SHOT 03 | 2.0–3.0s | Beat 3 · Snapback]** `cu` (Impact Frame + `flash` 0.1s + violent shake → rewind `glitch`) · `[ANIM]` Roi xương sống rực đỏ quất tới bị Church Grim (PHẢI) lao ra chắn ngay ngưỡng cổng sắt trong chớp sáng 0.1s; khung hình tua ngược cực nhanh về vòng quay. · `[FX]` `slash` đỏ đụng `slash` bạc, `flash` (0.1s), `impact`, `glitch`. · `[UI]` **"WHO OWNS THE THRESHOLD?"** slam.
 
 ---
 
@@ -18,7 +18,7 @@
   - `low` (Extreme Low-Angle / Worm's-eye, slow dolly in): Dullahan không đầu đứng trên con đường xương Unseelie đỏ máu (`pillar` đỏ ≤ 0.7s đặt lệch). · `[UI]` **THE DULLAHAN** / *Irish Headless Harbinger of Death*.
   - `cu` (orbiting camera): Tay trái giơ cao chiếc đầu lìa cổ cười ngoác miệng, tay phải siết roi xương sống người.
   - `ecu` (push in): Đôi mắt đỏ rực trên chiếc đầu lìa cổ phát sáng lờ mờ như đèn lồng ma.
-> (dullahan's voice, layered hollow echo & whip snap) I am the *Dullahan*, headless herald of Celtic death. No gate can bar my ride. When I speak your name, your soul is mine.
+> (dullahan's voice, layered hollow echo & whip snap) I am the *Dullahan*, headless herald of Celtic death. No gate bars my ride. When I speak your name, your soul is mine.
 - **[SHOT 10–11 | 11.0–13.0s]** `split-roll` (`emerge L` → `spin R` → `lock R` lóe sáng bạc trăng + rung → `dive R`).
 - **[SHOT 12–15 | 13.0–19.5s | INTRO GUARDIAN — `domain-churchyard`]**
   - `low` (Extreme Low-Angle, slow dolly in): Church Grim khổng lồ đứng trên bậc đá nghĩa địa tuyết dưới trăng bạc, chuông đồng thánh đường phát sáng (`pillar` bạc ≤ 0.7s đặt lệch). · `[UI]` **CHURCH GRIM** / *Spectral Guardian of Hallowed Ground*.
@@ -31,25 +31,25 @@
 
 ## STORY · MỞ TRUYỆN & BỐI CẢNH GIÁNG SINH (21–36 s)
 - **[SHOT 17–19 | 21.0–25.5s | `domain-christmas-church` — Đêm lễ nửa đêm Giáng Sinh]**
-  - `wide` (Epic Wide, slow pan): Đêm Giáng Sinh tuyết rơi nhẹ trên ngôi làng cổ; nhà thờ đá sáng rực ánh kính màu vàng, vòng nguyệt quế và cây thông Noel ngoài cổng sắt *(story)*. · `[FX]` `embers` tuyết rơi.
-  - `low` (Worm's-eye): Tiếng vó ngựa đen rầm rập xé toạc màn tuyết, bóng Dullahan lao về phía tháp chuông.
-> On Christmas *Eve*, silent snow fell over the church while a headless rider galloped toward Midnight Mass.
+  - `wide` (Epic Wide, slow pan): Nhà thờ đá cổ phủ đầy tuyết trắng giữa đêm lễ nửa đêm Giáng Sinh; nến vàng rực sáng và vòng nguyệt quế Giáng Sinh treo khắp cổng sắt *(story)*. · `[FX]` `embers` tuyết rơi.
+  - `low` (Worm's-eye): Tiếng vó ngựa đen rầm rập xé toạc màn tuyết, Dullahan phóng thẳng qua cổng sắt tiến vào sân nhà thờ.
+> On Christmas Midnight *Mass*, golden candles and wreaths lined the snow-covered stone gate—until a black horse thundered into the courtyard.
 - **[SHOT 20–22 | 25.5–30.5s]**
-  - `follow` (fast tracking): Một đứa bé (áo khoác đỏ Giáng Sinh, cầm nến nhỏ & **đồng xu vàng gia truyền** trong túi) bước ra hiên nhà thờ ngắm cây thông Noel *(cài điểm yếu Vàng)*.
-  - `cu` (dolly in): Đứa bé sững người khi thấy ánh sáng bệnh hoạn từ chiếc đầu lìa cổ lơ lửng ngoài hàng rào sắt.
-> Outside the glowing *chapel*, a child clutching a gold coin froze as a severed head lit the snow.
+  - `follow` (fast tracking): Một đứa bé (áo khoác đỏ Giáng Sinh, cầm nến nhỏ & **đồng xu vàng Giáng Sinh gia truyền** trong túi) đang hát thánh ca Giáng Sinh trên bậc thềm trước cây thông Noel *(cài điểm yếu Vàng)*.
+  - `cu` (dolly in): Đứa bé sững người khi thấy ánh sáng bệnh hoạn từ chiếc đầu lìa cổ lơ lửng ngay giữa sân tuyết.
+> Singing Christmas *carols* beside the tree, a child clutching a gold coin froze as the severed head lit the snow.
 - **[SHOT 23–25 | 30.5–36.0s]**
-  - `ots` (Over-the-Shoulder từ phía đứa bé nhìn lên): Dullahan khổng lồ giơ chiếc đầu lên cao, mở miệng chuẩn bị gọi tên đứa bé; roi xương sống vung lên rít gió!
+  - `ots` (Over-the-Shoulder từ phía đứa bé nhìn lên): Kỵ sĩ không đầu ghìm ngựa đen giữa sân, giơ chiếc đầu lên cao chuẩn bị gọi đúng tên đứa bé; roi xương sống vung lên rít gió!
   - `ecu` (push in): Miệng chiếc đầu lìa cổ há rộng đầy răng nanh; ngọn roi đỏ bổ thẳng xuống!
-> The Dullahan raised his *grinning* head to call the child's name, lashing his bone whip downward.
+> The Dullahan raised his *lantern* head to call the child's name, therefore lashing his human-spine whip straight down.
 
 ---
 
 ## GUARDIAN CHẮN ĐÒN + GIẢI PHÓNG SÂN (36–43 s)
 - **[SHOT 26–28 | 36.0–39.5s]**
-  - `wide` (Epic Wide, violent shake): Một cột sáng bạc–trăng (`pillar`) giáng xuống ngay trước cổng cây thông Noel — **Church Grim xuất hiện**!
+  - `wide` (Epic Wide, violent shake): Từ nghĩa địa phủ tuyết bên hông nhà thờ, một cột sáng bạc–trăng (`pillar`) bùng nổ — **Church Grim bước ra chắn ngay trước cây thông Noel**!
   - `cu` (whip pan R→L, `impact` + `sparks`): Church Grim vung vuốt bạc **chém văng** ngọn roi xương sống của Dullahan!
-> Suddenly, a *silver* pillar shattered the darkness, and the Church Grim deflected the deadly spine whip.
+> Suddenly, the Church *Grim* stepped out from the snowy graveyard, blocking the whip right in front of the Christmas tree.
 - **[SHOT 29–30 | 39.5–43.0s]**
   - `follow` (`kidFlee`): **Cảnh riêng bé quay lưng chạy vút ra khỏi khung**, nấp sau gốc cây thông Noel cạnh cửa gỗ nhà thờ *(sau cảnh này bé ẩn hoàn toàn khỏi khung 1v1)*.
   - `wide` (Epic Wide, slow pan): Định vị 1v1 trục 180° — Dullahan (TRÁI) vs Church Grim (PHẢI), chiến trường sân nhà thờ đêm Giáng Sinh.
@@ -65,24 +65,24 @@
   - `follow` (Dash — fast FPV tracking): Dullahan lướt qua làn tuyết như bóng ma, roi xương sống quất liên hoàn!
   - `versus` (Whip Pan L→R): `slash` xương trắng chém trúng sườn Church Grim!
   - `cu` (Impact — violent shake + sudden zoom out): Con chó ma bị hất lùi va vào bậc đá thánh đường.
-> No iron *gate* could hold the Dullahan, who phased straight through and lashed the Grim across the steps.
+> No iron *gate* could stop the Dullahan, so he phased straight through and lashed the Grim across the stone steps.
 - **[SHOT 35–38 | 50.5–58.0s | Church Grim — *Sacrificial Soul Resilience*]**
   - `ecu` (slow dolly in): Vết thương trên thân Church Grim tan thành khói bạc; linh hồn hy sinh gượng dậy không khuất phục!
   - `low` (Extreme Low-Angle): Church Grim gầm vang, mắt bạc bùng sáng (`glint`).
 > (dullahan's voice, cold sneer) Just a *stray* ghost!
-> Yet the sacrificial *hound* rose unbroken, bound by ancient blood to defend the churchyard until dawn.
+> Yet the sacrificial *hound* rose unbroken, bound by ancient blood to guard the churchyard until dawn.
 
 ### Nhịp 2 · Địa hình xương trồi lên & Chuông nửa đêm (58–75 s)
 - **[SHOT 39–42 | 58.0–66.0s | Dullahan — *Cóiste Bodhar Bone Spires* + *All-Seeing Head*]**
   - `low` (dutch, orbiting camera): Dullahan nện gót giày sắt xuống nền tuyết.
   - `wide` (Epic Wide): `rise` — Hàng loạt cột xương quan tài *Cóiste Bodhar* và gai đỏ trồi lên xé toác sân nhà thờ; những đốm lửa ma trơi đỏ bủa vây!
   - `cu` (Whip Pan L→R): Dullahan tung chùm `orbs` ma trơi phóng thẳng về phía bậc thềm nhà thờ.
-> Dark *coffin* spires erupted from the snow as spectral orbs swarmed toward the Christmas doors.
+> Dark *coffin* spires erupted from the snow as phantom orbs swarmed toward the chapel doors.
 - **[SHOT 43–47 | 66.0–75.0s | Church Grim — *Midnight Bell Toll* + Match Cut]**
   - `ecu` (Charge — slow dolly in): Church Grim ngửa cổ hú lên tháp chuông Giáng Sinh.
   - `ecu` → `wide` (**Match Cut**: tiếng hú bạc cắt đồng dạng sang quả chuông đồng trên tháp ngân vang **đúng 12 giờ đêm**).
   - `versus` (Whip Pan R→L): Sóng âm `orbs` chuông bạc tỏa ra nghiền nát đốm lửa ma trơi và hất văng Dullahan!
-> Then the Grim tolled the *midnight* Christmas bell, unleashing silver shockwaves that shattered every phantom flame.
+> Then the Grim tolled the *midnight* bell, unleashing silver shockwaves that shattered every phantom flame.
 
 ### Nhịp 3 · Áp đảo & Hy sinh đồng xu vàng (75–92 s) — Ô A2 + Ô B6
 - **[SHOT 48–52 | 75.0–83.5s | Church Grim — *Spectral Hound Claws*]**
@@ -137,8 +137,9 @@
 ---
 
 ## POWERS USED (5 + 5 có nguồn)
-- **Dullahan**: (1) Human-Spine Whip · Wikipedia · shots 01, 25, 32–34 | (2) Unbroken Gate Passage · *The Irish Horizon* · shots 31–32 | (3) All-Seeing Severed Head · Wikipedia · shots 22, 41–42 | (4) *Cóiste Bodhar* Bone Spires & Coach · Croker 1834 / Wikipedia · shots 39–40, 73–74 | (5) Fatal Name Call · *The Irish Horizon* · shots 23–24, 53, 57–59.
-- **Church Grim**: (1) Sacred Churchyard Ward · Wikipedia · shots 26–28 | (2) Midnight Bell Toll · Wikipedia (*Black dog*) · shots 43–47 | (3) Spectral Hound Claws & Fangs · Wikipedia · shots 27, 48–52 | (4) Sacrificial Soul Resilience · *Mythoi* · shots 35–38 | (5) Moonlight Judgment Beam · folklore + Gold catalyst · shots 58–64.
+- **Dullahan**: (1) Human-Spine Whip · Wikipedia · shots 03, 25, 32–34 | (2) Unbroken Gate Passage · *The Irish Horizon* · shots 18, 31–32 | (3) All-Seeing Severed Head · Wikipedia · shots 22, 41–42 | (4) *Cóiste Bodhar* Bone Spires & Coach · Croker 1834 / Wikipedia · shots 39–40, 73–74 | (5) Fatal Name Call · *The Irish Horizon* · shots 23–24, 53, 57–59.
+- **Church Grim**: (1) Sacred Churchyard Ward · Wikipedia · shots 03, 26–28 | (2) Midnight Bell Toll · Wikipedia (*Black dog*) · shots 43–47 | (3) Spectral Hound Claws & Fangs · Wikipedia · shots 27, 48–52 | (4) Sacrificial Soul Resilience · *Mythoi* · shots 35–38 | (5) Moonlight Judgment Beam · folklore + Gold catalyst · shots 58–64.
 
 ## Changelog
+- v2 (2026-12-01): Viết lại theo Triple Hook (0–3 s: Context → Lean → Snapback) & khớp 100% cốt truyện Giáng Sinh Midnight Mass (nhà thờ đá phủ tuyết, nến vàng & vòng nguyệt quế, bé hát thánh ca, Dullahan phi ngựa vào sân gọi tên, Church Grim bước ra từ nghĩa địa tuyết chắn trước cây thông Noel, B6 đồng xu vàng, C3 *Cóiste Bodhar*).
 - v1 (2026-12-01): Kịch bản tập #009 Dullahan vs Church Grim (Christmas Midnight Mass) theo format Sakuga v3 (> 2 phút, ~136 s, 74 cảnh, ~320 từ, 5+5 skill nguyên tác, tổ hợp A2 + B6 + C3 + E5 + F).

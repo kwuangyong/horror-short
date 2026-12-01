@@ -4738,72 +4738,347 @@
   };
   TOMTE.stagger = TOMTE.hurt; TOMTE.run = TOMTE.attack; TOMTE.walk = TOMTE.idle;
 
-  // --- DULLAHAN (Irish Headless Horseman: headless iron-armored body, grinning severed head held aloft, human-spine whip) ---
+  // --- DULLAHAN (Headless Horseman on muscular black warhorse: empty black cowl void, severed olive-grey head held by hair, serrated human-spine whip) ---
   function buildDullahan() {
-    const root = $('g'), body = $('g', {}, root);
-    // Tattered black-crimson riding cloak
-    $('path', { d: 'M-48,-126 Q-96,18 -82,196 L82,196 Q96,18 48,-126 Z', fill: '#18141c', stroke: '#5c141c', 'stroke-width': 2.5 }, body);
-    const legL = $('g', { transform: 'translate(-20 18)' }, body);
-    $('polygon', { points: '-13,0 13,0 10,94 -12,94', fill: '#1e1c24' }, legL);
-    const shinL = $('g', { transform: 'translate(0 90)' }, legL);
-    $('polygon', { points: '-11,0 11,0 14,96 -14,96', fill: '#2a2834', stroke: '#4c4658', 'stroke-width': 2 }, shinL);
-    const legR = $('g', { transform: 'translate(20 18)' }, body);
-    $('polygon', { points: '-13,0 13,0 12,94 -10,94', fill: '#1e1c24' }, legR);
-    const shinR = $('g', { transform: 'translate(0 90)' }, legR);
-    $('polygon', { points: '-11,0 11,0 14,96 -14,96', fill: '#2a2834', stroke: '#4c4658', 'stroke-width': 2 }, shinR);
-    // Headless armored torso + severed neck collar
-    const torso = $('g', {}, body);
-    $('polygon', { points: '-46,-132 46,-132 34,24 -34,24', fill: '#24222c', stroke: '#5a1822', 'stroke-width': 2.5 }, torso);
-    $('polygon', { points: '-26,-136 26,-136 18,-116 -18,-116', fill: '#380c14', stroke: '#9e2432', 'stroke-width': 2 }, torso);
-    $('ellipse', { cx: 0, cy: -136, rx: 18, ry: 7, fill: '#6e101c' }, torso); // headless neck ring
-    // Left arm holding grinning severed head aloft
-    const armL = $('g', { transform: 'translate(-46 -120)' }, torso);
-    $('polygon', { points: '-12,0 12,0 9,82 -9,82', fill: '#2a2834' }, armL);
-    const foreL = $('g', { transform: 'translate(0 78)' }, armL);
-    $('polygon', { points: '-10,0 10,0 8,74 -8,74', fill: '#201e28' }, foreL);
-    const head = $('g', { transform: 'translate(-8 76)' }, foreL);
-    $('ellipse', { cx: 0, cy: -22, rx: 28, ry: 34, fill: '#9ca894', stroke: '#3a4236', 'stroke-width': 2.5 }, head);
-    const eyeL = $('circle', { cx: -11, cy: -26, r: 5, fill: '#ff2c3c' }, head);
-    const eyeR = $('circle', { cx: 11, cy: -26, r: 5, fill: '#ff2c3c' }, head);
-    const eye = $('circle', { cx: 11, cy: -26, r: 2, fill: 'none' }, head);
-    const mouth = $('ellipse', { cx: 0, cy: -6, rx: 15, ry: 5, fill: '#2e080e' }, head);
-    $('path', { d: 'M-14,-8 L14,-8', stroke: '#e8e4d8', 'stroke-width': 3, 'stroke-dasharray': '4 3' }, head);
-    // Right arm + glowing Human-Spine Whip
-    const armR = $('g', { transform: 'translate(46 -120)' }, torso);
-    $('polygon', { points: '-12,0 12,0 9,82 -9,82', fill: '#2a2834' }, armR);
-    const foreR = $('g', { transform: 'translate(0 78)' }, armR);
-    $('polygon', { points: '-10,0 10,0 8,74 -8,74', fill: '#201e28' }, foreR);
-    const whip = $('g', { transform: 'translate(4 68)' }, foreR);
-    $('path', { d: 'M0,0 Q56,48 34,128 Q-12,186 42,230', stroke: '#d8ceb8', 'stroke-width': 7, fill: 'none', 'stroke-dasharray': '9 5' }, whip);
-    $('path', { d: 'M0,0 Q56,48 34,128 Q-12,186 42,230', stroke: '#ff3848', 'stroke-width': 2.5, fill: 'none', opacity: 0.7 }, whip);
-    const hand = $('circle', { cx: 34, cy: 128, r: 2, fill: 'none' }, whip);
-    return {
-      root, fills: [], markers: { eye, mouth, hand }, N: { bodyY: 0, bodyRot: 0, head: 0, mouth: 0.25, aL: [84, -98], aR: [-24, -28], lL: [-6, 8], lR: [10, -8], eyeGlow: 1 },
-      apply(p) {
-        T(body, 0, p.bodyY || 0, p.bodyRot || 0);
-        T(head, -8, 76, p.head || 0);
-        const aL = p.aL || [84, -98], aR = p.aR || [-24, -28], lL = p.lL || [-6, 8], lR = p.lR || [10, -8];
-        T(armL, -46, -120, aL[0]); T(foreL, 0, 78, aL[1]);
-        T(armR, 46, -120, aR[0]); T(foreR, 0, 78, aR[1]);
-        T(legL, -20, 18, lL[0]); T(shinL, 0, 90, lL[1]);
-        T(legR, 20, 18, lR[0]); T(shinR, 0, 90, lR[1]);
-        mouth.setAttribute('ry', 3 + (p.mouth || 0.25) * 8);
-        const eg = p.eyeGlow === undefined ? 1 : p.eyeGlow;
-        eyeL.setAttribute('r', 4 + 2.5 * eg); eyeR.setAttribute('r', 4 + 2.5 * eg);
-      },
+    const uid = ++_rigUid;
+    const rig = newRig();
+    const root = $('g'); rig.root = root; rig.mk = {};
+    const defs = $('defs', {}, root);
+    const mkRad = (id, stops) => { const g = $('radialGradient', { id: `${id}_${uid}` }, defs); stops.forEach(([o, c, a]) => $('stop', { offset: o, 'stop-color': c, 'stop-opacity': a }, g)); return `url(#${id}_${uid})`; };
+    const mkLin = (id, stops, x1 = 0, y1 = 0, x2 = 1, y2 = 1) => { const g = $('linearGradient', { id: `${id}_${uid}`, x1, y1, x2, y2 }, defs); stops.forEach(([o, c, a]) => $('stop', { offset: o, 'stop-color': c, 'stop-opacity': a === undefined ? 1 : a }, g)); return `url(#${id}_${uid})`; };
+
+    const gAmber = mkRad('dlAmb', [[0, '#ffffff', 1], [0.28, '#ffe066', 0.95], [0.65, '#d98218', 0.45], [1, '#d98218', 0]]);
+    const gCrim = mkRad('dlCrm', [[0, '#ff3848', 0.9], [0.55, '#a81220', 0.45], [1, '#ff3848', 0]]);
+    const gWhip = mkLin('dlWhp', [[0, '#ff3848', 0.9], [0.5, '#ff5c6a', 0.7], [1, '#ff3848', 0.25]], 1, 1, 0, 0);
+
+    const H_BASE = '#121418', H_RIM = '#1e222a', H_DEEP = '#08090c', H_MID = '#171a20';
+    const C_BASE = '#0c0e13', C_RIM = '#151820', C_VOID = '#040507', C_DEEP = '#07080b';
+    const LEA = '#241c19', LEA_L = '#382c28', IRON = '#2a303a', IRON_L = '#464f5e';
+    const SEV_BASE = '#7e8c68', SEV_DARK = '#4a543c', SEV_HI = '#96a67e', HAIR = '#0b0d10';
+    const BONE = '#d8ceb8', BONE_HI = '#ece4d2', BONE_D = '#6e6252', CRIM = '#ff3848', AMBER = '#ffe066';
+    const pathR = (p, d, fill, extra) => G.reg($('path', Object.assign({ d, fill }, extra || {}), p), fill);
+
+    const body = joint(root, 0, -210); rig.body = body; const B = body.c;
+
+    // ---- 1. WIND-TOSSED MULTI-STRAND BLACK HORSE TAIL
+    const tail = joint(B, -118, -238); rig.tail = tail;
+    rig.tailStrands = [
+      pathR(tail.c, 'M-114 -244 C-170 -272 -232 -252 -276 -196 C-230 -204 -188 -216 -150 -190 C-188 -166 -226 -136 -246 -102 C-188 -124 -144 -166 -110 -216 Z', H_DEEP),
+      pathR(tail.c, 'M-114 -240 C-162 -258 -216 -236 -252 -186 C-212 -192 -174 -204 -144 -182 C-172 -162 -198 -138 -214 -112 C-168 -130 -136 -168 -112 -220 Z', H_BASE),
+      pathR(tail.c, 'M-116 -242 C-156 -260 -208 -244 -244 -204 C-204 -216 -164 -226 -126 -222 Z', H_RIM, { opacity: 0.72 }),
+    ];
+
+    // ---- 2. ARTICULATED MUSCULAR WARHORSE LEGS (mkHorseLeg)
+    const mkHorseLeg = (sx, sy, dark, isFront) => {
+      const c1 = dark ? H_DEEP : H_BASE, c2 = dark ? '#050608' : H_DEEP;
+      const th = joint(B, sx, sy);
+      pathR(th.c, `M${sx - 25} ${sy - 14} C${sx - 31} ${sy + 26} ${sx - 21} ${sy + 68} ${sx - 14} ${sy + 96} L${sx + 16} ${sy + 96} C${sx + 27} ${sy + 60} ${sx + 29} ${sy + 20} ${sx + 23} ${sy - 14} Z`, c1);
+      pathR(th.c, `M${sx - 25} ${sy - 12} C${sx - 29} ${sy + 26} ${sx - 19} ${sy + 68} ${sx - 13} ${sy + 96} L${sx - 3} ${sy + 96} C${sx - 9} ${sy + 62} ${sx - 11} ${sy + 24} ${sx - 9} ${sy - 12} Z`, c2, { opacity: 0.75 });
+      if (!dark) {
+        pathR(th.c, `M${sx + 10} ${sy - 8} C${sx + 24} ${sy + 20} ${sx + 22} ${sy + 58} ${sx + 13} ${sy + 92} L${sx + 18} ${sy + 92} C${sx + 28} ${sy + 58} ${sx + 30} ${sy + 20} ${sx + 22} ${sy - 12} Z`, H_RIM, { opacity: 0.85 });
+      }
+      const sh = joint(th.c, sx + 2, sy + 92);
+      pathR(sh.c, `M${sx - 12} ${sy + 86} L${sx + 14} ${sy + 86} L${sx + 10} ${sy + 174} L${sx - 10} ${sy + 174} Z`, c1);
+      if (!dark) pathR(sh.c, `M${sx + 6} ${sy + 86} L${sx + 14} ${sy + 86} L${sx + 10} ${sy + 174} L${sx + 4} ${sy + 174} Z`, H_RIM, { opacity: 0.7 });
+      // Dark fetlock tuft
+      pathR(sh.c, `M${sx - 10} ${sy + 154} L${sx - 28} ${sy + 174} L${sx - 12} ${sy + 172} L${sx - 22} ${sy + 188} L${sx - 4} ${sy + 176} Z`, H_DEEP);
+      // Heavy warhorse hoof
+      pathR(sh.c, `M${sx - 10} ${sy + 172} L${sx + 12} ${sy + 172} L${sx + 19} ${sy + 194} L${sx - 11} ${sy + 194} Z`, H_DEEP);
+      pathR(sh.c, `M${sx - 6} ${sy + 174} L${sx + 12} ${sy + 174} L${sx + 18} ${sy + 184} L${sx - 6} ${sy + 184} Z`, H_RIM, { opacity: 0.75 });
+      return { th, sh };
     };
+    rig.lB = mkHorseLeg(-86, -192, true, false);
+    rig.aL = mkHorseLeg(64, -196, true, true);
+
+    // ---- 3. MUSCULAR BLACK WARHORSE TORSO & SADDLE
+    pathR(B, 'M-128 -236 C-114 -286 -48 -298 18 -294 C78 -290 120 -266 124 -224 C126 -184 98 -154 54 -152 C-4 -150 -64 -152 -108 -170 C-130 -180 -138 -208 -128 -236 Z', H_BASE);
+    // Deep belly & underside shadow (#08090c)
+    pathR(B, 'M-118 -202 C-82 -182 -16 -176 54 -178 C92 -180 116 -196 122 -224 C124 -184 96 -154 54 -152 C-4 -150 -64 -152 -108 -170 C-122 -176 -126 -190 -118 -202 Z', H_DEEP, { opacity: 0.95 });
+    // Rim highlights along muscular chest, shoulder & back (#1e222a)
+    pathR(B, 'M-98 -266 C-48 -290 26 -290 86 -268 C106 -260 116 -242 112 -228 C86 -254 28 -270 -44 -268 C-74 -266 -90 -262 -98 -266 Z', H_RIM, { opacity: 0.9 });
+    pathR(B, 'M58 -262 C92 -256 116 -234 114 -204 C106 -222 86 -240 58 -248 Z', H_RIM, { opacity: 0.65 });
+    // Saddle blanket & leather warhorse saddle
+    pathR(B, 'M-56 -292 L36 -290 L44 -244 L-58 -248 Z', '#171316');
+    pathR(B, 'M-56 -292 L36 -290 L38 -282 L-56 -284 Z', IRON, { opacity: 0.85 });
+    pathR(B, 'M-48 -304 C-32 -290 8 -288 30 -302 L38 -284 C12 -274 -28 -276 -48 -286 Z', LEA, { stroke: LEA_L, 'stroke-width': 2 });
+    pathR(B, 'M-14 -282 L-4 -282 L-6 -184 L-16 -184 Z', LEA); // girth & stirrup strap
+
+    // ---- 4. NEAR HORSE LEGS
+    rig.lF = mkHorseLeg(-74, -188, false, false);
+    rig.aR = mkHorseLeg(78, -192, false, true);
+
+    // ---- 5. ARCHED WARHORSE NECK, WIND-TOSSED MANE, BRIDLE & HEAD
+    const horseHead = joint(B, 78, -274); rig.horseHead = horseHead; const HH = horseHead.c;
+    // Wind-tossed black mane streaming -x behind neck
+    rig.maneStrands = [
+      pathR(HH, 'M74 -304 C50 -350 62 -406 114 -444 C80 -438 38 -420 12 -380 C40 -390 56 -380 30 -346 C8 -314 -2 -292 18 -264 C42 -284 56 -286 74 -304 Z', H_DEEP),
+      pathR(HH, 'M84 -308 C64 -350 76 -402 124 -438 C94 -432 58 -414 38 -380 C60 -386 72 -376 50 -346 C34 -320 26 -300 42 -276 C60 -290 70 -292 84 -308 Z', H_BASE),
+      pathR(HH, 'M94 -312 C80 -348 90 -392 130 -426 C106 -420 82 -406 66 -378 C84 -382 90 -372 74 -348 Z', H_RIM, { opacity: 0.72 }),
+    ];
+    // Sculpted arched black neck
+    pathR(HH, 'M52 -264 C66 -324 88 -384 128 -426 L176 -394 C150 -354 134 -304 122 -248 Z', H_BASE);
+    pathR(HH, 'M52 -264 C66 -324 88 -384 128 -426 L144 -414 C108 -370 88 -316 78 -254 Z', H_RIM, { opacity: 0.65 });
+    pathR(HH, 'M110 -254 C122 -306 138 -354 166 -396 L176 -394 C150 -354 134 -304 122 -248 Z', H_DEEP, { opacity: 0.85 });
+    // Pointed equine ears
+    const ear1 = joint(HH, 134, -424); rig.ear1 = ear1;
+    poly(ear1.c, [[124, -420], [142, -424], [128, -464]], H_DEEP);
+    const ear2 = joint(HH, 152, -422); rig.ear2 = ear2;
+    poly(ear2.c, [[142, -418], [160, -420], [154, -462]], H_BASE);
+    poly(ear2.c, [[148, -422], [158, -422], [154, -456]], H_RIM, { opacity: 0.6 });
+    // Articulated horse lower jaw
+    const hJaw = joint(HH, 178, -372); rig.hJaw = hJaw;
+    pathR(hJaw.c, 'M174 -376 L232 -356 L224 -344 L170 -358 Z', H_DEEP);
+    // Equine head & muzzle
+    pathR(HH, 'M122 -426 C146 -438 176 -430 198 -406 L242 -368 C246 -358 238 -348 226 -350 L176 -362 C152 -366 132 -382 124 -404 Z', H_BASE);
+    pathR(HH, 'M128 -424 C150 -434 176 -426 196 -404 L238 -368 L228 -364 L190 -398 C172 -418 148 -424 128 -424 Z', H_RIM, { opacity: 0.85 });
+    ell(HH, 226, -366, 5.5, 3.2, H_DEEP); // nostril
+    // Horse eye (pale amber glint in dark socket)
+    ell(HH, 176, -396, 10, 6.5, H_DEEP);
+    ell(HH, 177, -396, 5.5, 3.8, '#d9a441', { opacity: 0.85 });
+    ell(HH, 175, -397, 2.2, 1.8, '#fff4b8');
+    // Bridle & reins
+    $('path', { d: 'M144 -420 L166 -372 M152 -410 L214 -372 M206 -386 L222 -352', stroke: LEA_L, 'stroke-width': 4, fill: 'none', 'stroke-linecap': 'round' }, HH);
+    $('circle', { cx: 212, cy: -358, r: 5, fill: 'none', stroke: IRON_L, 'stroke-width': 2.5 }, HH);
+    $('path', { d: 'M210 -356 Q128 -296 28 -298', stroke: LEA, 'stroke-width': 3.5, fill: 'none' }, HH);
+
+    // ---- 6. RIDER ATTACHED TO HORSE BODY (B)
+    const rider = joint(B, -10, -292); rig.rider = rider; const R = rider.c;
+
+    // Tattered dark cloak trailing -x behind rider
+    rig.cloakBack = pathR(R, 'M-36 -404 C-96 -394 -158 -362 -218 -314 L-178 -304 L-224 -270 L-162 -268 L-198 -226 L-126 -246 L-134 -206 L-56 -262 L-24 -292 Z', C_DEEP);
+    rig.cloakMain = pathR(R, 'M-32 -404 C-88 -396 -144 -368 -196 -324 L-158 -314 L-204 -282 L-144 -280 L-174 -244 L-110 -258 L-44 -292 Z', C_BASE, { stroke: C_RIM, 'stroke-width': 2 });
+
+    // Rear arm (armL -> foreL -> sevHead) holding severed head aloft behind/above shoulder
+    const armL = joint(R, -40, -396); rig.armL = armL;
+    pathR(armL.c, 'M-52 -402 L-28 -402 L-30 -324 L-50 -324 Z', C_BASE, { stroke: C_RIM, 'stroke-width': 2 });
+    const foreL = joint(armL.c, -40, -326); rig.foreL = foreL;
+    pathR(foreL.c, 'M-49 -330 L-31 -330 L-32 -264 L-48 -264 Z', H_MID, { stroke: IRON_L, 'stroke-width': 1.8 });
+    // Armored gauntlet gripping hair
+    pathR(foreL.c, 'M-52 -270 L-28 -270 L-29 -252 L-51 -252 Z', IRON, { stroke: IRON_L, 'stroke-width': 1.8 });
+
+    // Severed decaying olive-grey head (sevHead) hanging from gauntlet by dark hair strands
+    const sevHead = joint(foreL.c, -40, -262); rig.sevHead = sevHead; const SH = sevHead.c;
+    // Gripped dark hair strands above & trailing down sides of severed head
+    pathR(SH, 'M-48 -272 C-52 -288 -42 -294 -34 -282 C-28 -292 -20 -282 -28 -266 L-48 -266 Z', HAIR);
+    pathR(SH, 'M-64 -248 C-74 -226 -72 -192 -82 -166 C-68 -178 -62 -198 -58 -220 Z', HAIR);
+    pathR(SH, 'M-18 -246 C-10 -224 -12 -196 -4 -174 C-16 -188 -20 -206 -22 -224 Z', HAIR);
+    // Ragged severed neck stump
+    pathR(SH, 'M-52 -184 L-28 -184 L-32 -168 L-48 -170 Z', '#46181e', { stroke: '#2a1014', 'stroke-width': 1.8 });
+    // Decaying olive-grey cranium & cheekbones (#7e8c68 / #4a543c)
+    pathR(SH, 'M-64 -226 C-64 -256 -20 -258 -16 -226 C-14 -204 -20 -184 -40 -180 C-60 -184 -66 -204 -64 -226 Z', SEV_BASE, { stroke: SEV_DARK, 'stroke-width': 2.2 });
+    pathR(SH, 'M-62 -222 C-62 -202 -54 -188 -40 -184 C-46 -196 -52 -208 -52 -224 Z', SEV_DARK, { opacity: 0.78 });
+    pathR(SH, 'M-50 -244 C-38 -250 -26 -246 -22 -232 C-30 -238 -42 -240 -52 -236 Z', SEV_HI, { opacity: 0.75 });
+    // Sunken eye sockets & glowing yellow-amber eyes (#ffe066)
+    ell(SH, -48, -222, 8.5, 7, '#161a12'); ell(SH, -30, -222, 8.5, 7, '#161a12');
+    rig.sevEyeGlowL = $('circle', { cx: -48, cy: -222, r: 18, fill: gAmber, opacity: 0.85 }, SH);
+    rig.sevEyeGlowR = $('circle', { cx: -30, cy: -222, r: 18, fill: gAmber, opacity: 0.85 }, SH);
+    rig.sevEyeL = ell(SH, -48, -222, 4.2, 4.2, AMBER);
+    rig.sevEyeR = ell(SH, -30, -222, 4.2, 4.2, AMBER);
+    ell(SH, -48, -222, 1.8, 1.8, '#ffffff'); ell(SH, -30, -222, 1.8, 1.8, '#ffffff');
+    // Gaunt nasal cavity
+    poly(SH, [[-42, -214], [-36, -214], [-39, -203]], '#1e2418');
+    // Mouth cavity + articulated lower jaw for talk/roar
+    rig.sevCav = $('ellipse', { cx: -39, cy: -195, rx: 11, ry: 4, fill: '#1a0a0e' }, SH);
+    const jaw = joint(SH, -39, -196); rig.jaw = jaw;
+    pathR(jaw.c, 'M-52 -196 L-26 -196 L-30 -178 L-48 -178 Z', SEV_DARK, { stroke: '#2c3424', 'stroke-width': 1.5 });
+    $('path', { d: 'M-48 -195 L-30 -195', stroke: '#cfc8a8', 'stroke-width': 2.5, 'stroke-dasharray': '3 2.5' }, jaw.c);
+
+    // Armored rider torso (#121418 / #1e222a rim)
+    pathR(R, 'M-42 -404 L34 -404 L26 -292 L-32 -292 Z', H_BASE, { stroke: C_RIM, 'stroke-width': 2.2 });
+    pathR(R, 'M-28 -398 L20 -398 L14 -322 L-22 -322 Z', H_MID, { stroke: IRON_L, 'stroke-width': 1.5, opacity: 0.85 });
+    // Belt & iron buckle
+    pathR(R, 'M-30 -312 L24 -310 L23 -298 L-31 -300 Z', LEA, { stroke: LEA_L, 'stroke-width': 1.5 });
+    $('rect', { x: -6, y: -313, width: 14, height: 14, rx: 2, fill: IRON, stroke: IRON_L, 'stroke-width': 1.8 }, R);
+    // Shoulder pauldrons
+    pathR(R, 'M-52 -406 C-48 -422 -24 -420 -18 -400 L-44 -388 Z', IRON, { stroke: IRON_L, 'stroke-width': 2 });
+    pathR(R, 'M10 -400 C18 -420 42 -420 44 -402 L34 -388 Z', IRON, { stroke: IRON_L, 'stroke-width': 2 });
+
+    // Pointed dark cowl / hood (#151820 rim, #040507 empty black void — NO head inside!)
+    pathR(R, 'M-46 -398 C-48 -432 -44 -474 -30 -498 C-4 -488 26 -472 34 -436 C36 -418 28 -402 18 -394 L-38 -392 Z', C_BASE, { stroke: C_RIM, 'stroke-width': 2.5 });
+    // Empty black void inside hood opening
+    pathR(R, 'M-16 -466 C8 -466 28 -446 28 -422 C28 -406 16 -398 -12 -398 C-24 -416 -24 -448 -16 -466 Z', C_VOID, { stroke: C_RIM, 'stroke-width': 2.2 });
+
+    // Rider leg & dark riding boot straddling saddle
+    pathR(R, 'M-18 -298 C6 -296 28 -272 24 -238 L4 -236 C0 -260 -12 -272 -24 -278 Z', C_BASE, { stroke: C_RIM, 'stroke-width': 2 });
+    pathR(R, 'M4 -244 L24 -240 L14 -176 L-6 -180 Z', H_DEEP, { stroke: H_RIM, 'stroke-width': 2 });
+    // Boot foot & iron stirrup
+    pathR(R, 'M-8 -182 L16 -178 L32 -168 L28 -160 L-10 -164 Z', H_DEEP, { stroke: H_RIM, 'stroke-width': 1.8 });
+    $('path', { d: 'M-2 -180 L14 -176 L12 -160 L-4 -162 Z', fill: 'none', stroke: IRON_L, 'stroke-width': 2.5 }, R);
+
+    // Lead arm (armR -> foreR -> whip) raised holding curved serrated human-spine whip
+    const armR = joint(R, 24, -396); rig.armR = armR;
+    pathR(armR.c, 'M12 -402 L36 -402 L34 -324 L14 -324 Z', C_BASE, { stroke: C_RIM, 'stroke-width': 2 });
+    const foreR = joint(armR.c, 24, -326); rig.foreR = foreR;
+    pathR(foreR.c, 'M15 -330 L33 -330 L32 -264 L16 -264 Z', H_MID, { stroke: IRON_L, 'stroke-width': 1.8 });
+    pathR(foreR.c, 'M12 -270 L36 -270 L35 -252 L13 -252 Z', IRON, { stroke: IRON_L, 'stroke-width': 1.8 });
+
+    // Curved serrated human-spine whip arching over the hood
+    const whip = joint(foreR.c, 24, -264); rig.whip = whip; const W = whip.c;
+    const wD = 'M24 -264 C-10 -358 -140 -380 -256 -306';
+    rig.whipGlowOuter = $('path', { d: wD, stroke: CRIM, 'stroke-width': 15, fill: 'none', 'stroke-linecap': 'round', opacity: 0.45 }, W);
+    rig.whipGlowEdge = $('path', { d: wD, stroke: gWhip, 'stroke-width': 7, fill: 'none', 'stroke-linecap': 'round', opacity: 0.9 }, W);
+    $('path', { d: wD, stroke: BONE_D, 'stroke-width': 6, fill: 'none', 'stroke-linecap': 'round' }, W);
+    // Vertebrae segments & bone-notch teeth along the curve
+    const cPt = (t) => {
+      const mt = 1 - t;
+      return [
+        mt * mt * mt * 24 + 3 * mt * mt * t * -10 + 3 * mt * t * t * -140 + t * t * t * -256,
+        mt * mt * mt * -264 + 3 * mt * mt * t * -358 + 3 * mt * t * t * -380 + t * t * t * -306,
+      ];
+    };
+    for (let i = 0; i < 15; i++) {
+      const t = i / 14;
+      const [vx, vy] = cPt(t);
+      const [vx2, vy2] = cPt(Math.min(1, t + 0.04));
+      const ang = Math.atan2(vy2 - vy, vx2 - vx);
+      const nx = -Math.sin(ang), ny = Math.cos(ang);
+      const sz = 6.5 - t * 3.2;
+      // Vertebra body
+      ell(W, vx, vy, sz * 1.1, sz * 0.72, BONE);
+      // Bone-notch spinous tooth pointing outward
+      poly(W, [[vx - nx * sz * 0.3, vy - ny * sz * 0.3], [vx + Math.cos(ang) * sz * 0.6, vy + Math.sin(ang) * sz * 0.6], [vx + nx * sz * 1.9, vy + ny * sz * 1.9]], BONE_HI);
+    }
+    // Whip hilt
+    pathR(W, 'M18 -254 L30 -254 L28 -274 L20 -274 Z', LEA_L, { stroke: IRON_L, 'stroke-width': 1.5 });
+
+    // ---- 7. SHOT SYSTEM MARKERS & DYNHEAD
+    const mk = (n, p, x, y) => { rig.mk[n] = $('circle', { cx: x, cy: y, r: 1, fill: 'none' }, p); };
+    mk('eye', SH, -39, -222);
+    mk('mouth', SH, -39, -195);
+    mk('head', SH, -40, -214);
+    mk('hand', foreR.c, 24, -264);
+    mk('body', B, 0, -225);
+    mk('hoof', rig.aR.sh.c, 82, -4);
+    rig.dynHead = true;
+
+    rig.N = {
+      bodyY: 0, bodyRot: 0, sx: 1, sy: 1, shakeX: 0, shakeY: 0, lift: 0,
+      horseHead: 0, hJaw: 0, tail: 0,
+      lB: [-6, 6], lF: [6, -6], aL: [8, -10], aR: [12, -12],
+      riderRot: 0, cloakTrail: 18,
+      armL: [-106, -162], armR: [112, 162], whip: 0, whipGlow: 0.5,
+      head: 0, jaw: 0.15, eyeGlow: 1.1,
+    };
+
+    rig.apply = (P, t) => {
+      body.set(P.bodyRot, P.sx, P.sy, P.shakeX, P.bodyY + P.shakeY - P.lift);
+      for (const [L, a] of [[rig.lB, P.lB], [rig.lF, P.lF], [rig.aL, P.aL], [rig.aR, P.aR]]) {
+        L.th.set(-a[0]); L.sh.set(-(a[1] - a[0]));
+      }
+      tail.set(P.tail + 7 * Math.sin(t * 3.6));
+      horseHead.set(P.horseHead + 2 * Math.sin(t * 2.1));
+      ear1.set(3 * Math.sin(t * 2.5)); ear2.set(-2 * Math.sin(t * 2.1 + 1));
+      hJaw.set(clamp(P.hJaw, 0, 1) * 18);
+
+      rider.set(P.riderRot);
+      const ct = P.cloakTrail + 10 * Math.sin(t * 4.4);
+      rig.cloakMain.setAttribute('d', `M-32 -404 C-88 -396 ${f2(-144 - ct * 0.5)} -368 ${f2(-196 - ct)} ${f2(-324 + ct * 0.2)} L${f2(-158 - ct * 0.7)} -314 L${f2(-204 - ct)} ${f2(-282 + ct * 0.15)} L${f2(-144 - ct * 0.6)} -280 L${f2(-174 - ct * 0.8)} -244 L-110 -258 L-44 -292 Z`);
+      rig.cloakBack.setAttribute('d', `M-36 -404 C-96 -394 ${f2(-158 - ct * 0.6)} -362 ${f2(-218 - ct * 1.1)} ${f2(-314 + ct * 0.2)} L${f2(-178 - ct * 0.8)} -304 L${f2(-224 - ct * 1.1)} -270 L${f2(-162 - ct * 0.7)} -268 L${f2(-198 - ct * 0.9)} -226 L-126 -246 L-134 -206 L-56 -262 L-24 -292 Z`);
+
+      const aL = P.armL, aR = P.armR;
+      armL.set(-aL[0]); foreL.set(-(aL[1] - aL[0]));
+      sevHead.set(aL[1] + P.head + 2.5 * Math.sin(t * 2.7));
+      armR.set(-aR[0]); foreR.set(-(aR[1] - aR[0]));
+      whip.set(aR[1] + P.whip);
+
+      const wg = clamp(P.whipGlow, 0, 2);
+      rig.whipGlowOuter.setAttribute('opacity', f2(clamp(0.32 * wg * (0.88 + 0.12 * Math.sin(t * 14)))));
+      rig.whipGlowEdge.setAttribute('opacity', f2(clamp(0.65 * wg)));
+
+      const jw = clamp(P.jaw, 0, 1.2);
+      jaw.set(-jw * 24);
+      rig.sevCav.setAttribute('ry', f2(2.5 + jw * 7.5));
+
+      const eg = clamp(P.eyeGlow, 0.1, 2.5);
+      const er = f2(14 * eg * (1 + 0.08 * Math.sin(t * 10)));
+      const eo = f2(clamp(0.45 + 0.35 * eg));
+      rig.sevEyeGlowL.setAttribute('r', er); rig.sevEyeGlowL.setAttribute('opacity', eo);
+      rig.sevEyeGlowR.setAttribute('r', er); rig.sevEyeGlowR.setAttribute('opacity', eo);
+      const eyR = f2(3.4 + 1.2 * eg);
+      rig.sevEyeL.setAttribute('r', eyR); rig.sevEyeR.setAttribute('r', eyR);
+    };
+    return rig;
   }
+
   const DULLAHAN = {
-    idle: (c) => ({ bodyY: Math.sin(c.lt * 2.5) * 5, bodyRot: -3, head: Math.sin(c.lt * 2) * 5, mouth: 0.3, aL: [84, -98], aR: [-26, -32], lL: [-8, 10], lR: [10, -10], eyeGlow: 1.1 }),
-    talk: (c) => ({ bodyY: Math.sin(c.lt * 2.8) * 4, bodyRot: -4, head: Math.sin(c.lt * 5) * 6, mouth: 0.2 + 0.8 * (c.amp || Math.abs(Math.sin(c.lt * 11))), aL: [94, -108], aR: [-32, -24], lL: [-8, 10], lR: [10, -10], eyeGlow: 1.5 }),
-    attack: (c) => { const s = Math.sin(clamp(c.u) * Math.PI); return { bodyY: -14 * s, bodyRot: 18 * s, head: -12 * s, mouth: 0.85 * s, aL: [72, -88], aR: [116 * s, -10], lL: [-20 * s, 18 * s], lR: [24 * s, -14 * s], eyeGlow: 1.9 }; },
+    idle: (c) => ({
+      bodyY: 4 * Math.sin(c.t * 2.2), horseHead: 2.5 * Math.sin(c.t * 1.8),
+      armL: [-106, -162], armR: [112, 162], whip: 3 * Math.sin(c.t * 2.1),
+      head: 4 * Math.sin(c.t * 2.0), jaw: 0.15, eyeGlow: 1.1, whipGlow: 0.55, cloakTrail: 18,
+    }),
+    walk: (c) => {
+      const sp = c.p.speed || 1.1, f = 2 * Math.PI * sp * c.lt;
+      return {
+        bodyY: 4 * Math.sin(2 * f), bodyRot: 2 * Math.sin(f), horseHead: 5 + 4 * Math.sin(f),
+        lB: legPh(f, 8, 24, 20), aL: legPh(f + Math.PI / 2, 6, 24, 20),
+        lF: legPh(f + Math.PI, 8, 24, 20), aR: legPh(f + 1.5 * Math.PI, 6, 24, 20),
+        armL: [-104, -160], armR: [110, 160], whip: 4 * Math.sin(f), head: 5 * Math.sin(f),
+        cloakTrail: 28, eyeGlow: 1.15, whipGlow: 0.6,
+      };
+    },
+    run: (c) => {
+      const sp = c.p.speed || 2.4, f = 2 * Math.PI * sp * c.lt;
+      return {
+        bodyY: 10 * Math.sin(2 * f + 1) - 8, bodyRot: 6 + 5 * Math.sin(f),
+        horseHead: 10 + 5 * Math.sin(f + 0.8), hJaw: 0.25, tail: -24,
+        aR: legPh(f, 18, 52, 54), aL: legPh(f + 0.5, 18, 52, 54),
+        lF: legPh(f + Math.PI, -10, 50, 50), lB: legPh(f + Math.PI + 0.5, -10, 50, 50),
+        riderRot: 5, cloakTrail: 76,
+        armL: [-112, -168], armR: [116, 166], whip: -8 + 6 * Math.sin(f),
+        head: -8 + 6 * Math.sin(f), jaw: 0.35, eyeGlow: 1.45, whipGlow: 0.9,
+      };
+    },
+    talk: (c) => {
+      const a = c.amp || Math.abs(Math.sin(c.lt * 11));
+      return {
+        bodyY: 3 * Math.sin(c.lt * 2.5), horseHead: 2 * Math.sin(c.lt * 1.9),
+        armL: [-96, -152], armR: [110, 160],
+        head: 5 * Math.sin(c.lt * 4.2) - 4 * a, jaw: 0.12 + 0.88 * a,
+        eyeGlow: 1.3 + 0.65 * a, whipGlow: 0.6, cloakTrail: 20,
+      };
+    },
+    attack: (c) => KO(c.u, [
+      [0, { bodyRot: -12, lift: 18, horseHead: -10, aR: [48, -16], aL: [36, -14], armL: [-114, -170], armR: [128, 178], whip: -28, whipGlow: 1.2, jaw: 0.4, eyeGlow: 1.6, cloakTrail: 44 }],
+      [0.45, { bodyRot: 14, lift: 8, horseHead: 14, aR: [62, 54], aL: [48, 42], lF: [-38, -46], lB: [-44, -52], riderRot: 14, armL: [-102, -158], armR: [44, 72], whip: 82, whipGlow: 1.9, jaw: 0.95, eyeGlow: 2.1, shakeX: 4, cloakTrail: 84 }],
+      [1, { bodyRot: 2, lift: 0, horseHead: 4, armL: [-106, -162], armR: [106, 156], whip: 12, whipGlow: 0.9, jaw: 0.3, eyeGlow: 1.3, cloakTrail: 30 }],
+    ], 'inOut'),
     strike: (c) => DULLAHAN.attack(c),
-    special: (c) => ({ bodyY: -12 + Math.sin(c.lt * 7) * 5, bodyRot: -6, head: -10, mouth: 0.9, aL: [98, -110], aR: [90, -26], lL: [-14, 18], lR: [16, -12], eyeGlow: 2.1 }),
-    roar: (c) => ({ bodyY: -16, bodyRot: -10, head: -16, mouth: 1.0, aL: [104, -116], aR: [96, -18], lL: [-16, 20], lR: [18, -14], eyeGlow: 2.3 }),
-    hurt: (c) => ({ bodyY: 22, bodyRot: -22, head: 18, mouth: 0.8, aL: [54, -64], aR: [-36, 22], lL: [-22, 32], lR: [18, 22], eyeGlow: 0.5 }),
-    defeat: (c) => ({ bodyY: 46, bodyRot: -38, head: 28, mouth: 0.9, aL: [36, -40], aR: [-50, 32], lL: [-28, 42], lR: [22, 34], eyeGlow: 0.2 }),
+    special: (c) => {
+      const e = env(c.lt, 0.25);
+      return {
+        bodyRot: -24 * e, lift: 46 * e, horseHead: -18 * e, hJaw: 0.7 * e,
+        aR: [68 * e, -24], aL: [54 * e, -20], lF: [-22 * e, -28 * e], lB: [-28 * e, -34 * e],
+        riderRot: -8 * e, cloakTrail: 58 * e,
+        armL: [-118, -174], armR: [124, 172], whip: 12 * Math.sin(c.lt * 10), whipGlow: 1.95,
+        head: -10 * e, jaw: 0.95 * e, eyeGlow: 2.25, shakeX: 3 * e * Math.sin(c.lt * 48),
+      };
+    },
+    roar: (c) => {
+      const e = env(c.lt, 0.2), tr = Math.sin(c.lt * 52) * e;
+      return {
+        bodyRot: -16 * e, lift: 24 * e, horseHead: -14 * e, hJaw: 0.85 * e,
+        aR: [54 * e, -22], aL: [40 * e, -16],
+        armL: [-116, -172], armR: [120, 168], whip: -6, whipGlow: 1.85,
+        head: -14 * e + 2 * tr, jaw: 1.0, eyeGlow: 2.35, shakeX: 3.5 * tr, cloakTrail: 46,
+      };
+    },
+    hurt: (c) => {
+      const f = Math.sin(c.lt * 30) * Math.exp(-c.lt * 2.2);
+      return {
+        bodyY: 16, bodyRot: -18 + 6 * f, horseHead: -16 + 5 * f,
+        aR: [28, -34], lF: [-26, -38], riderRot: -14,
+        armL: [-82, -138], armR: [84, 134], whip: -24, whipGlow: 0.3,
+        head: 18, jaw: 0.75, eyeGlow: 0.5, shakeX: 6 * f, cloakTrail: 12,
+      };
+    },
+    stagger: (c) => DULLAHAN.hurt(c),
+    defeat: (c) => ({
+      bodyY: 88, bodyRot: 18, horseHead: 26,
+      aR: [-42, 78], aL: [-48, 82], lF: [-54, 86], lB: [-58, 90],
+      riderRot: 22, armL: [-60, -108], armR: [54, 96], whip: -40, whipGlow: 0.15,
+      head: 32, jaw: 0.85, eyeGlow: 0.2, cloakTrail: 6,
+    }),
   };
-  DULLAHAN.stagger = DULLAHAN.hurt; DULLAHAN.run = DULLAHAN.attack; DULLAHAN.walk = DULLAHAN.idle;
 
   const ACTIONS = { grim: GRIM, vry: VRY, kid: KID, fisherman: FISHERMAN, cerberus: CERB, bec: BEC, apep: APEP, thor: THOR, typhon: TYPHON, cthulhu: CTHULHU, scp682: SCP682, pegasus: PEGASUS, zeus: ZEUS, scp096: SCP096, medusa: MEDUSA, soldier: SOLDIER, koschei: KOSCHEI, valkyrie: VALKYRIE, krampus: KRAMPUS, tomte: TOMTE, dullahan: DULLAHAN };
   const RIGS = { grim: buildGrim, vry: buildVry, kid: buildKid, fisherman: buildFisherman, cerberus: buildCerberus, bec: buildBec, apep: APEP ? buildApep : buildApep, thor: buildThor, typhon: buildTyphon, cthulhu: buildCthulhu, scp682: buildScp682, pegasus: buildPegasus, zeus: buildZeus, scp096: buildScp096, medusa: buildMedusa, soldier: buildSoldier, koschei: buildKoschei, valkyrie: buildValkyrie, krampus: buildKrampus, tomte: buildTomte, dullahan: buildDullahan };

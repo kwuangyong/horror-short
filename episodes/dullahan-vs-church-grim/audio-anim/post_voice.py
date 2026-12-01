@@ -30,7 +30,7 @@ for idx, u in enumerate(units):
     elif u["speaker"] == "dullahan_whisper":
         # Extended silence + snow trembling + Death Coach Cóiste Bodhar reveal dread hold (~5.0s silence!)
         t0 = CURSOR + 5.0
-    elif u["section"] == 5 and u["line_first"] and u["speaker"] == "narrator" and "midnight mass began" in u["text"].lower():
+    elif u["section"] == 6 and u["line_first"] and u["speaker"] == "narrator" and "midnight mass began" in u["text"].lower():
         t0 = CURSOR + 1.8
     elif u["line_first"] and u["section"] in (3, 4) and idx in (11, 15, 17, 20, 22):
         t0 = CURSOR + 1.35

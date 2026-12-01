@@ -57,42 +57,37 @@
   },
   {
     "section": 1,
-    "text": "No gate can bar my ride.",
+    "text": "No gate bars my ride.",
     "speaker": "dullahan",
     "line_first": false,
     "id": 1,
     "file": "clips/u_01.wav",
-    "dur": 1.826,
+    "dur": 1.741,
     "words": [
       [
         "No",
         0.0,
-        0.173
+        0.171
       ],
       [
         "gate",
-        0.187,
-        0.474
+        0.184,
+        0.495
       ],
       [
-        "can",
-        0.488,
-        0.679
-      ],
-      [
-        "bar",
-        0.693,
-        0.925
+        "bars",
+        0.509,
+        0.86
       ],
       [
         "my",
-        0.939,
-        1.13
+        0.874,
+        1.05
       ],
       [
         "ride",
-        1.144,
-        1.76
+        1.063,
+        1.672
       ]
     ]
   },
@@ -220,32 +215,32 @@
     "line_first": false,
     "id": 4,
     "file": "clips/u_04.wav",
-    "dur": 1.962,
+    "dur": 2.047,
     "words": [
       [
         "No",
         0.0,
-        0.186
+        0.194
       ],
       [
         "demon",
-        0.198,
-        0.586
+        0.207,
+        0.611
       ],
       [
         "treads",
-        0.612,
-        0.947
+        0.638,
+        0.989
       ],
       [
         "my",
-        0.96,
-        1.128
+        1.002,
+        1.177
       ],
       [
         "churchyard",
-        1.154,
-        1.851
+        1.204,
+        1.932
       ]
     ]
   },
@@ -302,380 +297,440 @@
   },
   {
     "section": 2,
-    "text": "On Christmas Eve, silent snow fell over the church while a headless rider galloped toward Midnight Mass.",
+    "text": "On Christmas Midnight Mass, golden candles and wreaths lined the snow-covered stone gate\u2014until a black horse thundered into the courtyard.",
     "speaker": "narrator",
     "line_first": true,
     "id": 6,
     "file": "clips/u_06.wav",
-    "dur": 5.044,
+    "dur": 6.58,
     "words": [
       [
         "On",
         0.0,
-        0.111
+        0.115
       ],
       [
         "Christmas",
-        0.122,
-        0.518
-      ],
-      [
-        "Eve",
-        0.529,
-        0.805
-      ],
-      [
-        "silent",
-        1.058,
-        1.476
-      ],
-      [
-        "snow",
-        1.487,
-        1.795
-      ],
-      [
-        "fell",
-        1.806,
-        2.048
-      ],
-      [
-        "over",
-        2.059,
-        2.202
-      ],
-      [
-        "the",
-        2.213,
-        2.291
-      ],
-      [
-        "church",
-        2.302,
-        2.632
-      ],
-      [
-        "while",
-        2.643,
-        2.819
-      ],
-      [
-        "a",
-        2.83,
-        2.87
-      ],
-      [
-        "headless",
-        2.874,
-        3.259
-      ],
-      [
-        "rider",
-        3.27,
-        3.545
-      ],
-      [
-        "galloped",
-        3.556,
-        3.886
-      ],
-      [
-        "toward",
-        3.897,
-        4.151
+        0.126,
+        0.514
       ],
       [
         "Midnight",
-        4.162,
-        4.525
+        0.525,
+        0.913
       ],
       [
         "Mass",
-        4.536,
-        4.987
+        0.924,
+        1.313
+      ],
+      [
+        "golden",
+        1.512,
+        1.823
+      ],
+      [
+        "candles",
+        1.834,
+        2.278
+      ],
+      [
+        "and",
+        2.289,
+        2.411
+      ],
+      [
+        "wreaths",
+        2.422,
+        2.744
+      ],
+      [
+        "lined",
+        2.755,
+        2.988
+      ],
+      [
+        "the",
+        2.999,
+        3.054
+      ],
+      [
+        "snow-covered",
+        3.065,
+        3.609
+      ],
+      [
+        "stone",
+        3.62,
+        3.931
+      ],
+      [
+        "gate",
+        3.942,
+        4.23
+      ],
+      [
+        "until",
+        4.53,
+        4.763
+      ],
+      [
+        "a",
+        4.774,
+        4.829
+      ],
+      [
+        "black",
+        4.84,
+        5.118
+      ],
+      [
+        "horse",
+        5.129,
+        5.395
+      ],
+      [
+        "thundered",
+        5.406,
+        5.672
+      ],
+      [
+        "into",
+        5.684,
+        5.861
+      ],
+      [
+        "the",
+        5.872,
+        5.961
+      ],
+      [
+        "courtyard",
+        5.972,
+        6.527
       ]
     ]
   },
   {
     "section": 2,
-    "text": "Outside the glowing chapel, a child clutching a gold coin froze as a severed head lit the snow.",
+    "text": "Singing Christmas carols beside the tree, a child clutching a gold coin froze as the severed head lit the snow.",
     "speaker": "narrator",
     "line_first": true,
     "id": 7,
     "file": "clips/u_07.wav",
-    "dur": 4.788,
+    "dur": 5.556,
     "words": [
       [
-        "Outside",
+        "Singing",
         0.0,
-        0.4
+        0.335
+      ],
+      [
+        "Christmas",
+        0.346,
+        0.745
+      ],
+      [
+        "carols",
+        0.757,
+        1.134
+      ],
+      [
+        "beside",
+        1.145,
+        1.5
       ],
       [
         "the",
-        0.411,
-        0.477
+        1.511,
+        1.578
       ],
       [
-        "glowing",
-        0.488,
-        0.798
-      ],
-      [
-        "chapel",
-        0.809,
-        1.217
+        "tree",
+        1.589,
+        1.922
       ],
       [
         "a",
-        1.438,
-        1.478
+        2.155,
+        2.2
       ],
       [
         "child",
-        1.482,
-        1.869
+        2.211,
+        2.6
       ],
       [
         "clutching",
-        1.88,
-        2.222
+        2.611,
+        2.966
       ],
       [
         "a",
-        2.233,
-        2.3
+        2.977,
+        3.032
       ],
       [
         "gold",
-        2.311,
-        2.609
+        3.044,
+        3.343
       ],
       [
         "coin",
-        2.62,
-        2.896
+        3.354,
+        3.621
       ],
       [
         "froze",
-        2.907,
-        3.304
+        3.632,
+        4.032
       ],
       [
         "as",
-        3.316,
-        3.426
-      ],
-      [
-        "a",
-        3.437,
-        3.492
-      ],
-      [
-        "severed",
-        3.503,
-        3.824
-      ],
-      [
-        "head",
-        3.835,
-        4.044
-      ],
-      [
-        "lit",
-        4.055,
-        4.21
+        4.043,
+        4.165
       ],
       [
         "the",
-        4.221,
-        4.298
+        4.176,
+        4.265
+      ],
+      [
+        "severed",
+        4.276,
+        4.587
+      ],
+      [
+        "head",
+        4.598,
+        4.809
+      ],
+      [
+        "lit",
+        4.82,
+        4.975
+      ],
+      [
+        "the",
+        4.986,
+        5.064
       ],
       [
         "snow",
-        4.309,
-        4.74
+        5.075,
+        5.508
       ]
     ]
   },
   {
     "section": 2,
-    "text": "The Dullahan raised his grinning head to call the child's name, lashing his bone whip downward.",
+    "text": "The Dullahan raised his lantern head to call the child's name, therefore lashing his human-spine whip straight down.",
     "speaker": "narrator",
     "line_first": true,
     "id": 8,
     "file": "clips/u_08.wav",
-    "dur": 4.276,
+    "dur": 5.214,
     "words": [
       [
         "The",
         0.0,
-        0.071
+        0.062
       ],
       [
         "Dullahan",
-        0.082,
-        0.498
+        0.073,
+        0.49
       ],
       [
         "raised",
-        0.509,
-        0.783
+        0.501,
+        0.776
       ],
       [
         "his",
-        0.794,
-        0.903
+        0.787,
+        0.908
       ],
       [
-        "grinning",
-        0.914,
-        1.21
+        "lantern",
+        0.919,
+        1.248
       ],
       [
         "head",
-        1.221,
-        1.418
+        1.259,
+        1.457
       ],
       [
         "to",
-        1.429,
-        1.517
+        1.468,
+        1.556
       ],
       [
         "call",
-        1.528,
-        1.736
+        1.567,
+        1.776
       ],
       [
         "the",
-        1.747,
-        1.823
+        1.787,
+        1.864
       ],
       [
         "child's",
-        1.834,
-        2.228
+        1.875,
+        2.281
       ],
       [
         "name",
-        2.239,
-        2.535
+        2.292,
+        2.622
+      ],
+      [
+        "therefore",
+        2.864,
+        3.204
       ],
       [
         "lashing",
-        2.754,
-        3.127
+        3.215,
+        3.567
       ],
       [
         "his",
-        3.137,
-        3.269
+        3.578,
+        3.699
       ],
       [
-        "bone",
-        3.28,
-        3.521
+        "human-spine",
+        3.71,
+        4.292
       ],
       [
         "whip",
-        3.532,
-        3.718
+        4.303,
+        4.479
       ],
       [
-        "downward",
-        3.729,
-        4.222
+        "straight",
+        4.49,
+        4.786
+      ],
+      [
+        "down",
+        4.797,
+        5.16
       ]
     ]
   },
   {
     "section": 3,
-    "text": "Suddenly, a silver pillar shattered the darkness, and the Church Grim deflected the deadly spine whip.",
+    "text": "Suddenly, the Church Grim stepped out from the snowy graveyard, blocking the whip right in front of the Christmas tree.",
     "speaker": "narrator",
     "line_first": true,
     "id": 9,
     "file": "clips/u_09.wav",
-    "dur": 4.873,
+    "dur": 5.214,
     "words": [
       [
         "Suddenly",
         0.0,
-        0.444
-      ],
-      [
-        "a",
-        0.676,
-        0.72
-      ],
-      [
-        "silver",
-        0.731,
-        1.085
-      ],
-      [
-        "pillar",
-        1.096,
-        1.383
-      ],
-      [
-        "shattered",
-        1.395,
-        1.759
+        0.465
       ],
       [
         "the",
-        1.77,
-        1.848
-      ],
-      [
-        "darkness",
-        1.859,
-        2.356
-      ],
-      [
-        "and",
-        2.577,
-        2.677
-      ],
-      [
-        "the",
-        2.688,
-        2.765
+        0.586,
+        0.675
       ],
       [
         "Church",
-        2.776,
-        3.097
+        0.686,
+        0.995
       ],
       [
         "Grim",
-        3.108,
-        3.34
+        1.006,
+        1.271
       ],
       [
-        "deflected",
-        3.351,
-        3.816
+        "stepped",
+        1.282,
+        1.591
+      ],
+      [
+        "out",
+        1.602,
+        1.767
+      ],
+      [
+        "from",
+        1.778,
+        1.889
       ],
       [
         "the",
-        3.827,
-        3.915
+        1.9,
+        1.966
       ],
       [
-        "deadly",
-        3.926,
-        4.236
+        "snowy",
+        1.977,
+        2.341
       ],
       [
-        "spine",
-        4.247,
-        4.6
+        "graveyard",
+        2.352,
+        2.882
+      ],
+      [
+        "blocking",
+        3.114,
+        3.489
+      ],
+      [
+        "the",
+        3.5,
+        3.577
       ],
       [
         "whip",
-        4.612,
-        4.899
+        3.588,
+        3.798
+      ],
+      [
+        "right",
+        3.809,
+        4.018
+      ],
+      [
+        "in",
+        4.029,
+        4.118
+      ],
+      [
+        "front",
+        4.129,
+        4.316
+      ],
+      [
+        "of",
+        4.327,
+        4.372
+      ],
+      [
+        "the",
+        4.383,
+        4.449
+      ],
+      [
+        "Christmas",
+        4.46,
+        4.802
+      ],
+      [
+        "tree",
+        4.813,
+        5.177
       ]
     ]
   },
@@ -782,102 +837,112 @@
   },
   {
     "section": 4,
-    "text": "No iron gate could hold the Dullahan, who phased straight through and lashed the Grim across the steps.",
+    "text": "No iron gate could stop the Dullahan, so he phased straight through and lashed the Grim across the stone steps.",
     "speaker": "narrator",
     "line_first": true,
     "id": 11,
     "file": "clips/u_11.wav",
-    "dur": 4.702,
+    "dur": 5.214,
     "words": [
       [
         "No",
         0.0,
-        0.229
+        0.219
       ],
       [
         "iron",
-        0.24,
-        0.547
+        0.231,
+        0.528
       ],
       [
         "gate",
-        0.558,
-        0.81
+        0.539,
+        0.781
       ],
       [
         "could",
-        0.821,
-        0.931
+        0.792,
+        0.924
       ],
       [
-        "hold",
-        0.942,
-        1.161
+        "stop",
+        0.935,
+        1.221
       ],
       [
         "the",
-        1.172,
-        1.249
+        1.232,
+        1.32
       ],
       [
         "Dullahan",
-        1.26,
-        1.666
+        1.331,
+        1.749
       ],
       [
-        "who",
-        1.908,
-        2.017
+        "so",
+        1.97,
+        2.091
+      ],
+      [
+        "he",
+        2.102,
+        2.223
       ],
       [
         "phased",
-        2.028,
-        2.358
+        2.234,
+        2.564
       ],
       [
         "straight",
-        2.368,
-        2.676
+        2.575,
+        2.872
       ],
       [
         "through",
-        2.687,
-        2.917
+        2.883,
+        3.114
       ],
       [
         "and",
-        2.928,
-        3.049
+        3.125,
+        3.257
       ],
       [
         "lashed",
-        3.06,
-        3.367
+        3.268,
+        3.554
       ],
       [
         "the",
-        3.378,
-        3.444
+        3.565,
+        3.631
       ],
       [
         "Grim",
-        3.455,
-        3.685
+        3.642,
+        3.874
       ],
       [
         "across",
-        3.696,
-        4.025
+        3.885,
+        4.215
       ],
       [
         "the",
-        4.036,
-        4.113
+        4.226,
+        4.314
+      ],
+      [
+        "stone",
+        4.325,
+        4.622
       ],
       [
         "steps",
-        4.124,
-        4.629
+        4.633,
+        5.128
       ]
     ]
   },
@@ -914,12 +979,12 @@
   },
   {
     "section": 4,
-    "text": "Yet the sacrificial hound rose unbroken, bound by ancient blood to defend the churchyard until dawn.",
+    "text": "Yet the sacrificial hound rose unbroken, bound by ancient blood to guard the churchyard until dawn.",
     "speaker": "narrator",
     "line_first": true,
     "id": 13,
     "file": "clips/u_13.wav",
-    "dur": 5.044,
+    "dur": 4.958,
     "words": [
       [
         "Yet",
@@ -929,254 +994,249 @@
       [
         "the",
         0.137,
-        0.226
+        0.225
       ],
       [
         "sacrificial",
-        0.237,
-        0.858
+        0.236,
+        0.865
       ],
       [
         "hound",
-        0.869,
-        1.113
+        0.876,
+        1.119
       ],
       [
         "rose",
-        1.124,
-        1.39
+        1.13,
+        1.395
       ],
       [
         "unbroken",
-        1.401,
-        1.933
+        1.406,
+        1.936
       ],
       [
         "bound",
-        2.177,
-        2.465
+        2.179,
+        2.466
       ],
       [
         "by",
-        2.476,
-        2.609
+        2.477,
+        2.61
       ],
       [
         "ancient",
-        2.62,
-        2.986
+        2.621,
+        2.985
       ],
       [
         "blood",
-        2.997,
-        3.229
+        2.996,
+        3.217
       ],
       [
         "to",
-        3.241,
-        3.318
+        3.228,
+        3.327
       ],
       [
-        "defend",
-        3.329,
-        3.662
+        "guard",
+        3.338,
+        3.581
       ],
       [
         "the",
-        3.673,
-        3.728
+        3.592,
+        3.658
       ],
       [
         "churchyard",
-        3.739,
-        4.293
+        3.669,
+        4.221
       ],
       [
         "until",
-        4.304,
-        4.559
+        4.232,
+        4.486
       ],
       [
         "dawn",
-        4.57,
-        4.969
+        4.497,
+        4.906
       ]
     ]
   },
   {
     "section": 4,
-    "text": "Dark coffin spires erupted from the snow as spectral orbs swarmed toward the Christmas doors.",
+    "text": "Dark coffin spires erupted from the snow as phantom orbs swarmed toward the chapel doors.",
     "speaker": "narrator",
     "line_first": true,
     "id": 14,
     "file": "clips/u_14.wav",
-    "dur": 4.532,
+    "dur": 4.361,
     "words": [
       [
         "Dark",
         0.0,
-        0.177
+        0.175
       ],
       [
         "coffin",
-        0.189,
-        0.567
+        0.186,
+        0.559
       ],
       [
         "spires",
-        0.578,
-        0.979
+        0.57,
+        0.954
       ],
       [
         "erupted",
-        0.99,
-        1.401
+        0.965,
+        1.36
       ],
       [
         "from",
-        1.413,
-        1.524
+        1.371,
+        1.481
       ],
       [
         "the",
-        1.535,
-        1.602
+        1.492,
+        1.558
       ],
       [
         "snow",
-        1.613,
-        1.98
+        1.569,
+        1.909
       ],
       [
         "as",
-        1.991,
-        2.114
+        1.92,
+        2.062
       ],
       [
-        "spectral",
-        2.125,
-        2.57
+        "phantom",
+        2.073,
+        2.435
       ],
       [
         "orbs",
-        2.581,
-        2.826
+        2.446,
+        2.71
       ],
       [
         "swarmed",
-        2.837,
-        3.282
+        2.721,
+        3.16
       ],
       [
         "toward",
-        3.293,
-        3.515
+        3.171,
+        3.39
       ],
       [
         "the",
-        3.527,
-        3.582
+        3.401,
+        3.456
       ],
       [
-        "Christmas",
-        3.593,
-        3.961
+        "chapel",
+        3.467,
+        3.807
       ],
       [
         "doors",
-        3.972,
-        4.472
+        3.818,
+        4.29
       ]
     ]
   },
   {
     "section": 4,
-    "text": "Then the Grim tolled the midnight Christmas bell, unleashing silver shockwaves that shattered every phantom flame.",
+    "text": "Then the Grim tolled the midnight bell, unleashing silver shockwaves that shattered every phantom flame.",
     "speaker": "narrator",
     "line_first": true,
     "id": 15,
     "file": "clips/u_15.wav",
-    "dur": 5.214,
+    "dur": 4.788,
     "words": [
       [
         "Then",
         0.0,
-        0.188
+        0.165
       ],
       [
         "the",
-        0.199,
-        0.298
+        0.176,
+        0.276
       ],
       [
         "Grim",
-        0.309,
-        0.585
+        0.287,
+        0.563
       ],
       [
         "tolled",
-        0.596,
-        0.816
+        0.574,
+        0.796
       ],
       [
         "the",
-        0.827,
-        0.871
+        0.807,
+        0.851
       ],
       [
         "midnight",
-        0.882,
-        1.268
-      ],
-      [
-        "Christmas",
-        1.279,
-        1.654
+        0.862,
+        1.249
       ],
       [
         "bell",
-        1.665,
-        1.974
+        1.26,
+        1.548
       ],
       [
         "unleashing",
-        2.15,
-        2.602
+        1.736,
+        2.19
       ],
       [
         "silver",
-        2.613,
-        2.933
+        2.201,
+        2.532
       ],
       [
         "shockwaves",
-        2.944,
-        3.55
+        2.544,
+        3.119
       ],
       [
         "that",
-        3.561,
-        3.671
+        3.13,
+        3.24
       ],
       [
         "shattered",
-        3.682,
-        4.101
+        3.252,
+        3.661
       ],
       [
         "every",
-        4.112,
-        4.333
+        3.672,
+        3.893
       ],
       [
         "phantom",
-        4.344,
-        4.685
+        3.904,
+        4.269
       ],
       [
         "flame",
-        4.696,
-        5.137
+        4.28,
+        4.723
       ]
     ]
   },
@@ -1332,7 +1392,7 @@
       ],
       [
         "until",
-        2.606,
+        2.607,
         2.828
       ],
       [
@@ -1353,12 +1413,12 @@
       [
         "their",
         3.513,
-        3.634
+        3.635
       ],
       [
         "family's",
         3.646,
-        4.043
+        4.044
       ],
       [
         "gold",
@@ -1372,7 +1432,7 @@
       ],
       [
         "into",
-        4.64,
+        4.641,
         4.806
       ],
       [

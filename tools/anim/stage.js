@@ -89,6 +89,11 @@
     lg('gFloor', [[0, '#2c2030'], [1, '#120c18']]);
     lg('gRoomWall', [[0, '#1f2650'], [1, '#2c3566']]);
     lg('gEarth', [[0, '#1c1424'], [1, '#08060c']]);
+    lg('gXmasSky', [[0, '#060b16'], [0.55, '#121f38'], [1, '#1d3050']]);
+    lg('gXmasSnow', [[0, '#c8daf2'], [0.12, '#8da4c8'], [0.45, '#24324d'], [1, '#0a0f1c']]);
+    rg('gStainedGlass', [[0, '#fff4c2', 0.95], [0.45, '#ffc84a', 0.85], [0.85, '#d96b1c', 0.65], [1, '#5a2214', 0.9]]);
+    rg('gCandleGlow', [[0, '#ffe999', 0.85], [0.4, '#ffb838', 0.35], [1, '#ffb838', 0]]);
+    rg('gTreeGlow', [[0, '#ffe070', 0.55], [0.5, '#ff9e2c', 0.18], [1, '#ff9e2c', 0]]);
     $('clipPath', { id: 'clipRise', clipPathUnits: 'userSpaceOnUse' }, defs).appendChild($('rect', { id: 'clipRiseR', x: -3000, y: -3000, width: 9000, height: 4000 }));
     for (const s of ['L', 'R']) $('clipPath', { id: 'clip' + s }, defs).appendChild($('rect', { x: s === 'L' ? 0 : 540, y: 0, width: 540, height: H }));
   }
@@ -153,9 +158,9 @@
     g = L('fog'); const fr = mulberry(21);
     for (let i = 0; i < 12; i++) { const e = $('ellipse', { cx: 0, cy: 1020 + fr() * 330, rx: 260 + fr() * 220, ry: 40 + fr() * 36, fill: 'url(#gFog)', opacity: 0.8 }, g); e.__fog = { x0: fr() * 3200, sp: 8 + fr() * 14 }; }
     layers.flies = L('flies'); for (let i = 0; i < 22; i++) { const e = $('g', {}, layers.flies); $('circle', { r: 26, fill: 'url(#gFly)' }, e); $('circle', { r: 4, fill: '#fff2a8' }, e); e.__f = { x: -100 + fr() * 1700, y: 600 + fr() * 800, ph: fr() * 6 }; }
-    buildRoom(); buildCabin(); buildChurch(); arena.insertBefore(layers.cabin, layers.actors); arena.insertBefore(layers.cabinIn, arena.firstChild); arena.insertBefore(layers.winGlass, layers.mound); arena.insertBefore(layers.cabinGlassX, layers.mound); arena.insertBefore(layers.cabinGlassI, layers.mound); arena.insertBefore(layers.room, arena.firstChild); arena.insertBefore(layers.church, arena.firstChild);
+    buildRoom(); buildCabin(); buildChurch(); buildChristmasChurch(); arena.insertBefore(layers.cabin, layers.actors); arena.insertBefore(layers.cabinIn, arena.firstChild); arena.insertBefore(layers.winGlass, layers.mound); arena.insertBefore(layers.cabinGlassX, layers.mound); arena.insertBefore(layers.cabinGlassI, layers.mound); arena.insertBefore(layers.room, arena.firstChild); arena.insertBefore(layers.church, arena.firstChild); arena.insertBefore(layers.xmasSky, layers.actors); arena.insertBefore(layers.xmasChurch, layers.actors);
   }
-  const PAR = { cabinGlassX: 1, cabinGlassI: 1, cabin: 1, cabinIn: 1, winGlass: 1, sky: 0.1, moon: 0.12, tower: 0.45, far: 0.35, near: 0.6, ftrees: 0.9, ground: 1, props: 1, hole: 1, actors: 1, mound: 1, fx: 1, fog: 1.12, flies: 1.2, room: 1, church: 0 };
+  const PAR = { cabinGlassX: 1, cabinGlassI: 1, cabin: 1, cabinIn: 1, winGlass: 1, sky: 0.1, moon: 0.12, tower: 0.45, far: 0.35, near: 0.6, ftrees: 0.9, ground: 1, props: 1, hole: 1, actors: 1, mound: 1, fx: 1, fog: 1.12, flies: 1.2, room: 1, church: 0, xmasSky: 0.15, xmasChurch: 1, xmasFg: 1.15 };
 
 
   function buildCabin() {
@@ -311,7 +316,206 @@
     layers.dogEyeLid = $('rect', { x: 240, y: 12, width: 48, height: 34, fill: '#c6dcff' }, d);
     for (let i = 0; i < 18; i++) $('circle', { cx: 160 + (i * 61) % 420, cy: 1000 + (i * 89) % 420, r: 3, fill: '#e6f1ff', opacity: 0.55 }, g);   // drifting motes
   }
-  const SCN_VIS = { cabin: ['sky', 'moon', 'far', 'near', 'ground', 'cabin', 'actors', 'cabinGlassX', 'fx', 'fog', 'flies'], 'cabin-in': ['cabinIn', 'actors', 'cabinGlassI', 'fx'], forest: ['sky', 'moon', 'far', 'near', 'ground', 'ftrees', 'actors', 'fx', 'fog', 'flies'], grave: ['sky', 'moon', 'far', 'near', 'ground', 'props', 'hole', 'actors', 'mound', 'fx', 'fog', 'flies', 'tower'], room: ['room', 'actors', 'winGlass', 'fx'], church: ['church'], void: [] };
+  function buildChristmasChurch() {
+    const rr = mulberry(77);
+    // A. xmasSky (PAR = 0.15)
+    const sky = layers.xmasSky = $('g', {}, arena);
+    $('rect', { x: -600, y: -400, width: 2300, height: 1360, fill: 'url(#gXmasSky)' }, sky);
+    for (let i = 0; i < 90; i++) $('circle', { cx: f2(-400 + rr() * 1900), cy: f2(-100 + rr() * 780), r: f2(0.8 + rr() * 1.4), fill: '#e4eeff', opacity: f2(0.3 + rr() * 0.55), 'data-tw': i }, sky);
+    for (const [cx, cy, rx, ry] of [[-120, 140, 260, 48], [240, 90, 310, 56], [640, 180, 240, 42], [1160, 120, 290, 54]]) $('ellipse', { cx, cy, rx, ry, fill: '#162644', opacity: 0.48 }, sky);
+    $('circle', { cx: 860, cy: 240, r: 210, fill: 'url(#gMoon)' }, sky);
+    $('circle', { cx: 860, cy: 240, r: 76, fill: '#eef2e6' }, sky);
+    for (const [dx, dy, r] of [[-24, -18, 14], [22, 16, 18], [-8, 34, 10]]) $('circle', { cx: 860 + dx, cy: 240 + dy, r, fill: '#d8ddd0' }, sky);
+
+    // B. xmasChurch (PAR = 1.00)
+    const g = layers.xmasChurch = $('g', {}, arena);
+    // 1) Snow-covered ground & distant pines
+    $('rect', { x: -600, y: 880, width: 2300, height: 1200, fill: 'url(#gXmasSnow)' }, g);
+    $('path', { d: 'M-600 900 Q-250 875 100 895 Q480 878 850 902 Q1250 876 1700 896 L1700 940 L-600 940 Z', fill: '#9ab2d4' }, g);
+    $('path', { d: 'M-600 894 Q-250 872 100 890 Q480 874 850 896 Q1250 872 1700 890 L1700 912 Q1250 892 850 914 Q480 892 100 910 Q-250 890 -600 912 Z', fill: '#dbe8fa' }, g);
+    for (const xRange of [[-450, -40], [1120, 1580]]) {
+      for (let x = xRange[0]; x <= xRange[1]; x += 72 + rr() * 34) {
+        const h = 240 + rr() * 180, base = 900, w = h * 0.32, tiers = 4;
+        $('rect', { x: f2(x - 6), y: f2(base - h * 0.16), width: 12, height: f2(h * 0.18), fill: '#0e1a2b' }, g);
+        for (let i = 0; i < tiers; i++) {
+          const y1 = base - h * (i / tiers) * 0.78 - h * 0.12, hh = h * 0.44 * (1 - i * 0.12), ww = w * (1 - i * 0.18);
+          $('polygon', { points: `${f2(x - ww)},${f2(y1)} ${f2(x + ww)},${f2(y1)} ${f2(x)},${f2(y1 - hh)}`, fill: '#0e1a2b' }, g);
+          $('polygon', { points: `${f2(x - ww * 0.65)},${f2(y1 - hh * 0.35)} ${f2(x)},${f2(y1 - hh)} ${f2(x + ww * 0.65)},${f2(y1 - hh * 0.35)} ${f2(x)},${f2(y1 - hh * 0.58)}`, fill: '#d8e6f8', opacity: 0.8 }, g);
+        }
+      }
+    }
+
+    // 2) Ancient Gothic stone church
+    $('rect', { x: 210, y: 500, width: 540, height: 420, fill: '#252c42' }, g);
+    for (let row = 0; row < 9; row++) {
+      const y = 500 + row * 46, off = row % 2 ? 30 : 0;
+      for (let x = 210 + off; x < 740; x += 64) $('rect', { x, y, width: 60, height: 42, fill: 'none', stroke: '#181e30', 'stroke-width': 2.5, opacity: 0.55 }, g);
+    }
+    $('rect', { x: 210, y: 500, width: 10, height: 420, fill: '#52638a' }, g);
+    $('polygon', { points: '190,500 480,310 770,500', fill: '#2c344e' }, g);
+    $('polygon', { points: '180,500 480,298 780,500 760,514 480,322 200,514', fill: '#e2eeff' }, g);
+    // Bell tower & spire
+    $('rect', { x: 415, y: 210, width: 130, height: 290, fill: '#20263b' }, g);
+    $('path', { d: 'M450 320 L450 268 A30 28 0 0 1 510 268 L510 320 Z', fill: '#0d111d' }, g);
+    $('path', { d: 'M468 308 Q468 278 480 274 Q492 278 492 308 Z', fill: '#c99a38' }, g);
+    $('circle', { cx: 480, cy: 311, r: 4, fill: '#c99a38' }, g);
+    $('polygon', { points: '402,210 558,210 480,55', fill: '#171c2c' }, g);
+    $('polygon', { points: '480,55 558,210 542,210 480,82', fill: '#d8e6f8', opacity: 0.75 }, g);
+    $('polygon', { points: '480,55 402,210 416,210 480,82', fill: '#d8e6f8', opacity: 0.45 }, g);
+    $('rect', { x: 477, y: 32, width: 6, height: 28, fill: '#3a435e' }, g);
+    $('rect', { x: 468, y: 40, width: 24, height: 5, fill: '#3a435e' }, g);
+    // Side buttresses
+    for (const bx of [195, 735]) {
+      $('rect', { x: bx, y: 510, width: 30, height: 410, fill: '#1c2235' }, g);
+      $('rect', { x: bx - 4, y: 506, width: 38, height: 12, rx: 4, fill: '#dce9fb' }, g);
+      $('rect', { x: bx - 4, y: 690, width: 38, height: 10, rx: 3, fill: '#dce9fb', opacity: 0.8 }, g);
+    }
+    // Arched Gothic wooden portal + steps
+    $('path', { d: 'M420 920 L420 740 A60 75 0 0 1 540 740 L540 920 Z', fill: '#171c2b', stroke: '#465375', 'stroke-width': 4 }, g);
+    $('path', { d: 'M432 920 L432 746 A48 62 0 0 1 528 746 L528 920 Z', fill: '#2a1c18' }, g);
+    $('line', { x1: 480, y1: 686, x2: 480, y2: 920, stroke: '#17110e', 'stroke-width': 3 }, g);
+    $('ellipse', { cx: 480, cy: 924, rx: 110, ry: 18, fill: 'url(#gCandleGlow)', opacity: 0.65 }, g);
+    $('rect', { x: 390, y: 920, width: 180, height: 12, fill: '#3a435e' }, g);
+    $('rect', { x: 380, y: 932, width: 200, height: 12, fill: '#323a52' }, g);
+    $('ellipse', { cx: 402, cy: 922, rx: 14, ry: 5, fill: '#dce9fb' }, g);
+    $('ellipse', { cx: 558, cy: 922, rx: 14, ry: 5, fill: '#dce9fb' }, g);
+
+    // 3) Warm golden stained-glass windows
+    $('circle', { cx: 480, cy: 435, r: 135, fill: 'url(#gTreeGlow)', opacity: 0.7, 'data-pulse': 0 }, g);
+    $('circle', { cx: 480, cy: 435, r: 54, fill: 'url(#gStainedGlass)', stroke: '#171c2b', 'stroke-width': 8 }, g);
+    for (let i = 0; i < 8; i++) {
+      const a = (i / 8) * Math.PI * 2;
+      $('line', { x1: 480, y1: 435, x2: f2(480 + Math.cos(a) * 52), y2: f2(435 + Math.sin(a) * 52), stroke: '#171c2b', 'stroke-width': 3.5 }, g);
+    }
+    $('circle', { cx: 480, cy: 435, r: 22, fill: 'none', stroke: '#171c2b', 'stroke-width': 3.5 }, g);
+    for (const [cx, idx] of [[305, 1], [655, 3]]) {
+      $('polygon', { points: `${cx - 36},810 ${cx + 36},810 ${cx + 90},980 ${cx - 90},980`, fill: '#ffcf5c', opacity: 0.12 }, g);
+      $('path', { d: `M${cx - 36} 810 L${cx - 36} 635 Q${cx} 565 ${cx + 36} 635 L${cx + 36} 810 Z`, fill: 'url(#gStainedGlass)', stroke: '#181d2e', 'stroke-width': 5 }, g);
+      $('line', { x1: cx, y1: 590, x2: cx, y2: 810, stroke: '#181d2e', 'stroke-width': 4 }, g);
+      $('line', { x1: cx - 35, y1: 685, x2: cx + 35, y2: 685, stroke: '#181d2e', 'stroke-width': 4 }, g);
+      $('line', { x1: cx - 35, y1: 748, x2: cx + 35, y2: 748, stroke: '#181d2e', 'stroke-width': 4 }, g);
+      $('path', { d: `M${cx - 24} 635 Q${cx} 595 ${cx + 24} 635`, fill: 'none', stroke: '#181d2e', 'stroke-width': 3.5 }, g);
+    }
+
+    // 4) Wrought-iron perimeter gate & Christmas wreaths
+    for (const px of [365, 595]) {
+      $('rect', { x: px, y: 875, width: 36, height: 120, fill: '#2e364f' }, g);
+      $('rect', { x: px - 3, y: 872, width: 42, height: 12, rx: 4, fill: '#e6f0ff' }, g);
+    }
+    for (const [x0, x1] of [[-400, 365], [631, 1500]]) {
+      $('line', { x1: x0, y1: 915, x2: x1, y2: 915, stroke: '#111522', 'stroke-width': 5 }, g);
+      $('line', { x1: x0, y1: 980, x2: x1, y2: 980, stroke: '#111522', 'stroke-width': 5 }, g);
+      for (let x = x0; x <= x1; x += 28) {
+        $('line', { x1: x, y1: 895, x2: x, y2: 995, stroke: '#111522', 'stroke-width': 4 }, g);
+        $('polygon', { points: `${x - 4},895 ${x + 4},895 ${x},883`, fill: '#111522' }, g);
+      }
+    }
+    for (const wx of [120, 250, 383, 613, 750, 890]) {
+      const wg = $('g', { transform: `translate(${wx} 942)` }, g);
+      $('circle', { cx: 0, cy: 0, r: 22, fill: 'none', stroke: '#1a4d2e', 'stroke-width': 12 }, wg);
+      $('circle', { cx: 0, cy: 0, r: 22, fill: 'none', stroke: '#2b7546', 'stroke-width': 4, 'stroke-dasharray': '8 6' }, wg);
+      for (let b = 0; b < 6; b++) {
+        const a = (b / 6) * Math.PI * 2 + 0.3;
+        $('circle', { cx: f2(Math.cos(a) * 21), cy: f2(Math.sin(a) * 21), r: 3, fill: '#d91e2a' }, wg);
+      }
+      $('polygon', { points: '-10,18 0,24 -12,32', fill: '#c4121f' }, wg);
+      $('polygon', { points: '10,18 0,24 12,32', fill: '#c4121f' }, wg);
+      $('polygon', { points: '-2,24 -9,40 -3,38', fill: '#c4121f' }, wg);
+      $('polygon', { points: '2,24 9,40 3,38', fill: '#c4121f' }, wg);
+      $('circle', { cx: 0, cy: 24, r: 4, fill: '#e02430' }, wg);
+    }
+
+    // 5) Glowing decorated Christmas tree (cx = 645, base y = 985)
+    $('circle', { cx: 645, cy: 850, r: 190, fill: 'url(#gTreeGlow)', opacity: 0.65, 'data-pulse': 2 }, g);
+    $('rect', { x: 633, y: 950, width: 24, height: 38, fill: '#3a241c' }, g);
+    const tiers = [[960, 875, 88], [912, 825, 70], [860, 775, 52], [808, 740, 28]];
+    for (const [yb, yt, hw] of tiers) {
+      $('polygon', { points: `${645 - hw},${yb} ${645 + hw},${yb} 645,${yt}`, fill: '#123824' }, g);
+      $('polygon', { points: `${645 - hw * 0.78},${yb - 2} ${645 + hw * 0.78},${yb - 2} 645,${yt + 4}`, fill: '#1c5234' }, g);
+      $('polygon', { points: `${645 - hw * 0.85},${yb} ${645 - hw * 0.45},${yb - 10} ${645 + hw * 0.45},${yb - 10} ${645 + hw * 0.85},${yb} ${645 + hw * 0.65},${yb + 5} ${645 - hw * 0.65},${yb + 5}`, fill: '#dce9fb', opacity: 0.65 }, g);
+    }
+    $('circle', { cx: 645, cy: 724, r: 44, fill: 'url(#gCandleGlow)' }, g);
+    const starPts = [];
+    for (let i = 0; i < 10; i++) {
+      const a = -Math.PI / 2 + (i * Math.PI) / 5, rad = i % 2 === 0 ? 20 : 8;
+      starPts.push(`${f2(645 + Math.cos(a) * rad)},${f2(724 + Math.sin(a) * rad)}`);
+    }
+    $('polygon', { points: starPts.join(' '), fill: '#ffe066' }, g);
+    const baubles = [[645, 770], [625, 800], [665, 804], [612, 845], [648, 842], [682, 852], [595, 898], [634, 894], [672, 902], [614, 940]];
+    baubles.forEach(([bx, by], i) => $('circle', { cx: bx, cy: by, r: 5.5, fill: i % 2 === 0 ? '#e02430' : '#ffd24a' }, g));
+    const fairyLights = [[638, 760], [656, 778], [618, 818], [642, 814], [670, 822], [602, 868], [630, 866], [662, 872], [688, 878], [586, 922], [618, 918], [652, 924], [686, 926], [704, 942]];
+    fairyLights.forEach(([fx, fy], i) => $('circle', { cx: fx, cy: fy, r: 3.2, fill: '#fff2a8', 'data-twinkle': i }, g));
+
+    // 6) Snowy graveyard tombstones on the right
+    const tombs = [[850, 990, 68, 110, -5, 'arch'], [935, 1020, 58, 95, 4, 'celtic'], [1015, 975, 76, 130, -3, 'gothic'], [1095, 1030, 64, 100, 6, 'round'], [1175, 995, 70, 115, -4, 'arch']];
+    for (const [tx, ty, w, h, tilt, kind] of tombs) {
+      const tg = $('g', { transform: `translate(${tx} ${ty}) rotate(${tilt})` }, g);
+      $('ellipse', { cx: 0, cy: 4, rx: w * 0.75, ry: 10, fill: '#cfe0f5' }, tg);
+      if (kind === 'celtic') {
+        $('rect', { x: -w * 0.22, y: -h, width: w * 0.44, height: h, rx: 4, fill: '#343d58' }, tg);
+        $('rect', { x: -w * 0.5, y: -h * 0.74, width: w, height: 18, rx: 4, fill: '#4a5474' }, tg);
+        $('circle', { cx: 0, cy: -h * 0.65, r: w * 0.3, fill: 'none', stroke: '#4a5474', 'stroke-width': 6 }, tg);
+        $('path', { d: `M${-w * 0.24} ${-h} Q0 ${-h - 12} ${w * 0.24} ${-h} L${w * 0.24} ${-h + 11} Q0 ${-h + 4} ${-w * 0.24} ${-h + 11} Z`, fill: '#e4effe' }, tg);
+      } else if (kind === 'gothic') {
+        $('path', { d: `M${-w / 2} 0 L${-w / 2} ${-h * 0.72} L0 ${-h} L${w / 2} ${-h * 0.72} L${w / 2} 0 Z`, fill: '#343d58' }, tg);
+        $('path', { d: `M${-w / 2 + 6} 0 L${-w / 2 + 6} ${-h * 0.7} L0 ${-h + 8} L${w / 2 - 12} ${-h * 0.7} L${w / 2 - 12} 0 Z`, fill: '#4a5474' }, tg);
+        $('path', { d: `M${-w / 2 - 2} ${-h * 0.71} L0 ${-h - 8} L${w / 2 + 2} ${-h * 0.71} L${w / 2 - 4} ${-h * 0.63} L0 ${-h + 4} L${-w / 2 + 4} ${-h * 0.63} Z`, fill: '#e4effe' }, tg);
+      } else {
+        $('path', { d: `M${-w / 2} 0 L${-w / 2} ${-h + w / 2} A${w / 2} ${w / 2} 0 0 1 ${w / 2} ${-h + w / 2} L${w / 2} 0 Z`, fill: '#343d58' }, tg);
+        $('path', { d: `M${-w / 2 + 6} 0 L${-w / 2 + 6} ${-h + w / 2} A${w / 2 - 6} ${w / 2 - 6} 0 0 1 ${w / 2 - 12} ${-h + w / 2} L${w / 2 - 12} 0 Z`, fill: '#4a5474' }, tg);
+        $('path', { d: `M${-w / 2 - 2} ${-h + w / 2} A${w / 2 + 2} ${w / 2 + 2} 0 0 1 ${w / 2 + 2} ${-h + w / 2} Q0 ${-h + w * 0.34} ${-w / 2 - 2} ${-h + w / 2} Z`, fill: '#e4effe' }, tg);
+      }
+    }
+
+    // 7) Flickering golden candles (10 candles)
+    const candles = [[415, 938], [436, 942], [524, 942], [545, 938], [340, 1028], [575, 1018], [715, 1018], [745, 1032], [885, 1022], [972, 1038]];
+    candles.forEach(([cx, cy], i) => {
+      const cg = $('g', { transform: `translate(${cx} ${cy})` }, g);
+      $('circle', { cx: 0, cy: -24, r: 46, fill: 'url(#gCandleGlow)', 'data-cglow': i }, cg);
+      $('rect', { x: -4, y: -20, width: 8, height: 20, rx: 2, fill: '#f3ead2' }, cg);
+      $('polygon', { points: '-3.5,-21 0,-34 3.5,-21 0,-18', fill: '#ffe885', 'data-cflame': i }, cg);
+    });
+
+    // C. xmasFg (PAR = 1.15, above actors & fx)
+    const fg = layers.xmasFg = $('g', {}, arena);
+    fg.__snow = [];
+    for (let i = 0; i < 42; i++) {
+      const s = { x0: rr() * 1480, y0: rr() * 2100, vy: 55 + rr() * 65, vx: -18 + rr() * 36, ph: rr() * 6.283 };
+      const el = $('circle', { cx: f2(s.x0 - 200), cy: f2(s.y0 - 100), r: f2(2 + rr() * 3.5), fill: '#eef5ff', opacity: f2(0.4 + rr() * 0.45) }, fg);
+      s.el = el;
+      fg.__snow.push(s);
+    }
+    $('ellipse', { cx: 540, cy: 1890, rx: 950, ry: 120, fill: '#dbe8fa', opacity: 0.12 }, fg);
+  }
+  function updateChristmasChurch(t, sc) {
+    if (sc !== 'domain-christmas-church') return;
+    layers.xmasSky.querySelectorAll('[data-tw]').forEach((c, i) => {
+      c.setAttribute('opacity', f2(0.35 + 0.55 * Math.sin(t * 2.6 + i * 1.7)));
+    });
+    layers.xmasChurch.querySelectorAll('[data-twinkle]').forEach((c, i) => {
+      c.setAttribute('opacity', f2(0.35 + 0.55 * Math.sin(t * 2.6 + i * 1.7)));
+    });
+    layers.xmasChurch.querySelectorAll('[data-pulse]').forEach((c) => {
+      const idx = +c.getAttribute('data-pulse');
+      c.setAttribute('opacity', f2(0.55 + 0.25 * Math.sin(t * 2.1 + idx)));
+    });
+    const flames = layers.xmasChurch.querySelectorAll('[data-cflame]');
+    const glows = layers.xmasChurch.querySelectorAll('[data-cglow]');
+    flames.forEach((fl, i) => {
+      const flick = 0.85 + 0.15 * Math.sin(t * 19 + i * 3.1) * Math.sin(t * 7.3 + i);
+      fl.setAttribute('transform', `translate(0 -20) scale(${f2(0.9 + 0.15 * flick)} ${f2(flick)}) translate(0 20)`);
+      if (glows[i]) glows[i].setAttribute('opacity', f2(0.75 * flick));
+    });
+    if (layers.xmasFg && layers.xmasFg.__snow) {
+      for (const s of layers.xmasFg.__snow) {
+        const y = (((s.y0 + t * s.vy) % 2100) + 2100) % 2100 - 100;
+        const x = (((s.x0 + t * s.vx + 28 * Math.sin(t * 1.3 + s.ph)) % 1480) + 1480) % 1480 - 200;
+        s.el.setAttribute('cx', f2(x));
+        s.el.setAttribute('cy', f2(y));
+      }
+    }
+  }
+  const SCN_VIS = { cabin: ['sky', 'moon', 'far', 'near', 'ground', 'cabin', 'actors', 'cabinGlassX', 'fx', 'fog', 'flies'], 'cabin-in': ['cabinIn', 'actors', 'cabinGlassI', 'fx'], forest: ['sky', 'moon', 'far', 'near', 'ground', 'ftrees', 'actors', 'fx', 'fog', 'flies'], grave: ['sky', 'moon', 'far', 'near', 'ground', 'props', 'hole', 'actors', 'mound', 'fx', 'fog', 'flies', 'tower'], room: ['room', 'actors', 'winGlass', 'fx'], church: ['church'], void: [], 'domain-christmas-church': ['xmasSky', 'xmasChurch', 'actors', 'fx', 'xmasFg'] };
   const sceneAt = (t) => { if (TL.__sceneT !== undefined) t = TL.__sceneT; let sc = 'grave'; for (const s of (TL.scenes || [])) if (t >= s.t0) sc = s.s; return sc; };
   function sceneVis(t) { const sc = sceneAt(t), vis = SCN_VIS[sc]; for (const name in PAR) layers[name].setAttribute('display', vis.includes(name) ? 'inline' : 'none'); if (room.blanket) room.blanket.setAttribute('display', sc === 'room' ? 'inline' : 'none'); return sc; }
   function updateScene(t, cam, shk, ta = t) {
@@ -346,6 +550,7 @@
       room.blanket.setAttribute('transform', `translate(${f2(trk('blanket', t, 0))} ${f2(trk('blanketY', t, 0))}) rotate(${f2(trk('blanketR', t, 0))} 600 1000)`);
     }
     updateCabin(t, sc);
+    updateChristmasChurch(t, sc);
     if (G.SAKUGA) G.SAKUGA.updateDomains(t, sc);
     if (sc === 'church') { layers.spirit.setAttribute('opacity', f2(0.7 + 0.3 * Math.sin(t * 2.1))); const o = trk('dogEye', t, 0); layers.dogEyeLid.setAttribute('height', f2(32 * (1 - o))); layers.dogEye.setAttribute('opacity', clamp(o * 1.2)); }
     return sc;
@@ -532,7 +737,7 @@
     medusa: (m) => { m.Pa('M-34,-142 Q-26,-92 -20,-42 Q-28,6 -42,40 L42,40 Q28,6 20,-42 Q26,-92 34,-142 Z'); m.P('-34,-138 -74,-40 -62,-32 -26,-110'); m.P('34,-138 74,-40 62,-32 26,-110'); m.S('M0,26 C56,64 84,126 16,154 C-58,182 -106,144 -64,114 C-32,90 48,118 96,174', 32); m.E(0, -184, 27, 34); for (const [cx, cy, tx, ty] of [[-24, -192, -52, -96], [-16, -206, -42, -138], [-6, -214, -28, -168], [6, -214, 28, -168], [16, -206, 42, -138], [24, -192, 52, -96]]) m.S(`M${cx} ${cy} Q${tx * 1.15} ${(cy + ty) * 0.5} ${tx} ${ty}`, 9); m.eyes([[-10, -186], [10, -186]], 4.5, '#4cff88'); },
     valkyrie: (m) => { m.P('-34,-136 34,-136 46,36 -46,36'); m.P('-34,-130 -186,-218 -196,-88 -124,-18 -40,-46'); m.P('34,-130 186,-218 196,-88 124,-18 40,-46'); m.P('-24,36 -4,36 -10,204 -32,204'); m.P('4,36 24,36 32,204 10,204'); m.E(0, -180, 28, 34); m.P('-28,-192 -56,-238 -18,-204'); m.P('28,-192 56,-238 18,-204'); m.E(-64, -56, 36, 44); m.P('64,-248 74,-248 74,140 64,140', '#b8f0ff'); m.P('69,-274 82,-234 56,-234', '#e8fbff'); m.eyes([[-10, -182], [10, -182]], 4.5, '#7cf4ff'); },
     krampus: (m) => { m.S('M-22,-180 Q-74,-254 -102,-232', 14); m.S('M22,-180 Q74,-254 102,-232', 14); m.E(0, -158, 34, 40); m.P('-48,-116 48,-116 34,26 -34,26'); m.P('-24,26 -4,26 -10,200 -34,200'); m.P('4,26 24,26 34,200 10,200'); m.P('-48,-110 -98,-12 -86,-2 -38,-92'); m.P('48,-110 98,-12 86,-2 38,-92'); m.S('M-92,-6 L-124,-120', 8, '#7a5234'); m.S('M88,0 Q118,90 82,160', 8, '#6c5246'); m.eyes([[-13, -162], [13, -162]], 5.5, '#ff2838'); },
-    dullahan: (m) => { m.P('-44,-126 44,-126 34,26 -34,26'); m.P('-24,26 -4,26 -10,200 -34,200'); m.P('4,26 24,26 34,200 10,200'); m.P('-44,-120 -98,-40 -86,-28 -36,-98'); m.P('44,-120 96,-14 84,-4 36,-98'); m.E(-96, -64, 28, 32); m.S('M88,0 Q122,90 82,174', 8, '#d8ceb8'); m.eyes([[-106, -68], [-86, -68]], 5, '#ff2c3c'); },
+    dullahan: (m) => { m.E(-10, 108, 118, 52); m.P('78,76 138,-6 186,10 166,74 114,96'); m.P('134,-2 152,-48 166,4'); m.P('-124,96 -196,128 -174,162 -112,126'); m.P('-94,132 -148,202 -128,214 -72,146'); m.P('-64,138 -92,222 -70,224 -42,144'); m.P('48,132 108,196 90,210 30,144'); m.P('74,122 158,158 148,176 62,140'); m.P('-28,64 34,64 26,-62 -28,-62'); m.P('-28,-58 -126,18 -116,96 -28,58'); m.P('-26,-60 -36,-96 0,-116 32,-92 22,-60'); m.P('24,-54 88,-112 98,-98 34,-34'); m.P('-24,-52 -64,-138 -48,-146 -12,-58'); m.E(104, -124, 24, 28); m.S('M-56,-142 Q-116,-218 -176,-146 Q-204,-110 -168,-58', 7, '#d8ceb8'); m.eyes([[160, 18]], 5, '#ff2c3c'); m.eyes([[96, -126], [112, -126]], 4.5, '#ff2c3c'); },
   };
   const MON_NAMES = ['dullahan', 'krampus', 'koschei', 'chupacabra', 'jersey', 'draugr', 'babayaga', 'kelpie', 'horseman', 'blackeyed', 'strigoi', 'apep', 'typhon', 'scp682', 'scp096'];
   const GUA_NAMES = ['cerberus', 'talos', 'griffin', 'garmr', 'domovoi', 'brownie', 'matagot', 'tomte', 'thor', 'cthulhu', 'pegasus', 'zeus', 'medusa', 'valkyrie'];
@@ -684,7 +889,7 @@
 
   // ------------------------------------------------------------------ SHOT SYSTEM (hard cuts between camera set-ups)
   let povLamp = null, povFogL = [], povRev = null, povBeamG = null, povGrp = [], povG = null, povW = null, povHand = null, povTrees = [], povFlies = [], povBeam = null, povCone = [], povDark = null, povFog = [], otsG = null, crashG = null, curShot = null;
-  const HEADSZ = { vry: 150, grim: 250, kid: 150, fisherman: 165, bec: 120, cerberus: 340, apep: 400, thor: 230, typhon: 280, cthulhu: 250, scp682: 260, pegasus: 220, zeus: 230, scp096: 185, medusa: 210, soldier: 148, koschei: 210, valkyrie: 200, krampus: 220, tomte: 180, dullahan: 210 }, HEADOFF = { vry: [0, -425], grim: [222, -288], kid: [0, -262], fisherman: [0, -295], bec: [0, -262], cerberus: [424, -405], apep: [330, -250], thor: [8, -500], typhon: [12, -524], cthulhu: [8, -520], scp682: [238, -278], pegasus: [174, -394], zeus: [8, -485], scp096: [10, -520], medusa: [6, -460], soldier: [4, -348], koschei: [0, -176], valkyrie: [0, -168], krampus: [4, -176], tomte: [0, -124], dullahan: [-90, -100] };
+  const HEADSZ = { vry: 150, grim: 250, kid: 150, fisherman: 165, bec: 120, cerberus: 340, apep: 400, thor: 230, typhon: 280, cthulhu: 250, scp682: 260, pegasus: 220, zeus: 230, scp096: 185, medusa: 210, soldier: 148, koschei: 210, valkyrie: 200, krampus: 220, tomte: 180, dullahan: 220 }, HEADOFF = { vry: [0, -425], grim: [222, -288], kid: [0, -262], fisherman: [0, -295], bec: [0, -262], cerberus: [424, -405], apep: [330, -250], thor: [8, -500], typhon: [12, -524], cthulhu: [8, -520], scp682: [238, -278], pegasus: [174, -394], zeus: [8, -485], scp096: [10, -520], medusa: [6, -460], soldier: [4, -348], koschei: [0, -176], valkyrie: [0, -168], krampus: [4, -176], tomte: [0, -124], dullahan: [-65, -420] };
   function markerWorld(actor, name) {
     const d = TL.actors[actor]; if (!d || !d.rig || !d.rig.mk || !d.rig.mk[name]) return null;
     const m = d.rig.mk[name], c1 = m.getCTM(), c2 = layers.actors.getCTM(); if (!c1 || !c2) return null;
@@ -873,6 +1078,7 @@
     document.body.innerHTML = ''; svg = $('svg', { xmlns: G.NS, width: W, height: H, viewBox: `0 0 ${W} ${H}` }); document.body.appendChild(svg);
     buildDefs(); buildArena();
     if (G.SAKUGA) { G.SAKUGA.init({ TL, svg, defs, arena, layers, PAR, SCN_VIS, trk, track, markerWorld, sceneAt }); G.SAKUGA.buildDomains(); }
+    SCN_VIS['domain-christmas-church'] = ['xmasSky', 'xmasChurch', 'actors', 'fx', 'xmasFg'];
     setupActors(); buildProps(); buildFx();
     TL.shots = (TL.shots || []).slice().sort((a, b) => a.t - b.t); TL.scenes = TL.scenes || []; TL.slow = (TL.slow || []).slice();
     TL.shots.forEach((sh, i) => { if (sh.scene) TL.scenes.push({ t0: sh.t, s: sh.scene }); if (sh.slow) TL.slow.push({ t0: sh.t, t1: i + 1 < TL.shots.length ? TL.shots[i + 1].t : TL.duration, rate: sh.slow }); if (sh.type === 'pov' && !povG) buildPov(sh); if (sh.type === 'povgate' && !pgG) buildPovGate(); });

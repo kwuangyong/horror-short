@@ -1,7 +1,10 @@
 # Hooks, Titles & Description · Tập #009: Dullahan vs Church Grim
 
 ## 3 Hook mở đầu (0–3 s)
-1. *(Chọn dùng)* Crash-zoom Dullahan lao thẳng vào ống kính quất roi xương sống đụng vuốt bạc Church Grim trước cây thông Noel → Impact Frame + **"WHO SURVIVES?"** → tua ngược glitch.
+1. *(Chọn dùng — Triple Hook)*
+   - **Context (0.0–1.0 s):** Đêm lễ nửa đêm Giáng Sinh (*Christmas Midnight Mass*), tuyết rơi quanh nhà thờ đá rực ánh kính màu ấm.
+   - **Lean (1.0–2.0 s):** Tiếng vó ngựa xé màn tuyết — Kỵ sĩ không đầu **Dullahan** phi nước đại lao tới, giơ đầu lìa cổ và roi xương sống định đoạt mạng một đứa bé đang hát thánh ca (*caroling child*).
+   - **Snapback (2.0–3.0 s):** Từ nghĩa địa phủ tuyết trước cây thông Noel, **Church Grim** bước ra chắn ngang ngưỡng cửa, lóe mắt bạc đón đầu → Impact Frame + **"WHO OWNS THE THRESHOLD?"** → tua ngược glitch.
 2. Tiếng vó ngựa xé tan đêm lễ Giáng Sinh, chiếc đầu lìa cổ gọi tên nạn nhân → **"NEVER LOOK BACK."**
 3. Một đồng xu vàng Giáng Sinh khiến Kỵ sĩ không đầu hét lên tan biến → **"GOLD IS HIS ONLY WEAKNESS."**
 

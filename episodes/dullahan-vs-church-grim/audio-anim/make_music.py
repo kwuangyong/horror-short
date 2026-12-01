@@ -19,7 +19,7 @@ false_peace = [u for u in all_u if "midnight mass began" in u["text"].lower()]
 t_cut = (false_peace[0]["t1"] + 0.35) if false_peace else (DUR - 10.0)
 climax_u = [u for u in all_u if "driven by the gold" in u["text"].lower()]
 t_climax = (climax_u[0]["t0"] - 1.2) if climax_u else (t_cut - 18.0)
-story_u = [u for u in all_u if "christmas eve" in u["text"].lower()]
+story_u = [u for u in all_u if "christmas midnight mass" in u["text"].lower()]
 t_story = (story_u[0]["t0"] - 0.5) if story_u else 23.0
 
 mix = np.zeros(N, dtype=np.float32)

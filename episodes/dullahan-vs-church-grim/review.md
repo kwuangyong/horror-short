@@ -2,7 +2,7 @@
 
 | Tiêu chí | Điểm | Nhận xét |
 |---|---|---|
-| 1. Hook + mở đầu | 2/2 | Hook 0–3 s crash-zoom có thật trong trận + "WHO SURVIVES?" + tua ngược glitch; Split-Roll + 2 intro ngôi thứ nhất ~5 s (có nguồn gốc & quyền năng), `low → cu → ecu`, VS + "WHO WINS? COMMENT". |
+| 1. Hook + mở đầu | 2/2 | Triple Hook 0–3 s đúng playbook (`Context`: Christmas Midnight Mass → `Lean`: Dullahan phi ngựa lao tới đoạt mạng đứa bé hát thánh ca → `Snapback`: Church Grim bước ra từ nghĩa địa tuyết trước cây thông Noel + **"WHO OWNS THE THRESHOLD?"** → tua ngược glitch); Split-Roll + 2 intro ngôi thứ nhất ~5 s (có nguồn gốc & quyền năng), `low → cu → ecu`, VS + "WHO WINS? COMMENT". |
 | 2. Mạch lạc + tempo | 2/2 | ~320 từ (~136 s ở rate +12%), câu ngắn liền ý, mỗi câu ≤ 1 từ khóa `*...*`, bối cảnh đêm lễ nửa đêm Giáng Sinh xuyên suốt từ đầu đến kết. |
 | 3. Lore + sức mạnh + xung đột | 2/2 | Đúng tổ hợp A2 + B6 + C3 + E5 + F; 5+5 sức mạnh có nguồn trong `01-research-powers.md`; khả năng xuyên cổng khóa của Dullahan và điểm yếu Vàng (đồng xu vàng Giáng Sinh) được cài sớm và khai thác chuẩn xác. |
 | 4. Phân cảnh Sakuga | 2/2 | 74 cảnh (~1.8 s/cảnh), một chiến trường duy nhất (`domain-christmas-church`), đủ 4 góc máy, 4 chuyển động theo pha skill, Match Cut / Whip Pan / Impact Frame / Speed Ramp, trục 180°. |

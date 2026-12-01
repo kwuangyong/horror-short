@@ -1,0 +1,96 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Bebas Neue,86,&H00EBF2F5&,&H00EBF2F5&,&H00000000,&H96000000,-1,0,0,0,100,100,1,0,1,5,4,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.15,0:00:00.68,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}ON CHRISTMAS
+Dialogue: 0,0:00:00.68,0:00:01.64,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H002F26E3&}MIDNIGHT{\c&H00EBF2F5&} MASS
+Dialogue: 0,0:00:01.64,0:00:02.73,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}A CHILD SANG BENEATH
+Dialogue: 0,0:00:02.73,0:00:04.28,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE GOLDEN WREATHS
+Dialogue: 0,0:00:04.49,0:00:05.19,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}UNTIL THE {\c&H002F26E3&}HEADLESS{\c&H00EBF2F5&}
+Dialogue: 0,0:00:05.19,0:00:06.18,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}DULLAHAN RODE TO CLAIM
+Dialogue: 0,0:00:06.18,0:00:07.28,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}A SOUL
+Dialogue: 0,0:00:07.92,0:00:09.33,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}I AM THE {\c&H002F26E3&}DULLAHAN{\c&H00EBF2F5&}
+Dialogue: 0,0:00:09.33,0:00:10.02,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}NO GATE CAN
+Dialogue: 0,0:00:10.02,0:00:11.51,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BAR MY RIDE
+Dialogue: 0,0:00:11.51,0:00:11.73,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}WHEN I
+Dialogue: 0,0:00:11.73,0:00:12.83,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}SPEAK YOUR NAME
+Dialogue: 0,0:00:12.83,0:00:14.62,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}YOUR SOUL IS MINE
+Dialogue: 0,0:00:15.30,0:00:15.57,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}I AM
+Dialogue: 0,0:00:15.57,0:00:16.55,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE {\c&H002F26E3&}CHURCH{\c&H00EBF2F5&} GRIM
+Dialogue: 0,0:00:16.55,0:00:17.16,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BOUND TO THIS
+Dialogue: 0,0:00:17.16,0:00:18.38,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HALLOWED GROUND
+Dialogue: 0,0:00:18.38,0:00:19.54,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}STEP PAST THE GATE
+Dialogue: 0,0:00:19.54,0:00:19.85,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND MEET
+Dialogue: 0,0:00:19.85,0:00:21.36,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE MIDNIGHT BELL
+Dialogue: 0,0:00:22.25,0:00:23.57,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}ON THE {\c&H002F26E3&}CANDLELIT{\c&H00EBF2F5&} STEPS
+Dialogue: 0,0:00:23.57,0:00:25.02,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}A CHILD SANG CAROLS
+Dialogue: 0,0:00:25.02,0:00:25.50,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}CLUTCHING HER
+Dialogue: 0,0:00:25.50,0:00:27.16,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}MOTHER'S GOLD COIN
+Dialogue: 0,0:00:27.86,0:00:28.57,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THEN {\c&H002F26E3&}HOOFBEATS{\c&H00EBF2F5&}
+Dialogue: 0,0:00:28.57,0:00:29.71,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}SHATTERED THE SNOW
+Dialogue: 0,0:00:29.71,0:00:30.40,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND THE DULLAHAN
+Dialogue: 0,0:00:30.40,0:00:31.00,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}RAISED HIS HEAD
+Dialogue: 0,0:00:31.00,0:00:32.42,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}TO CALL HER NAME
+Dialogue: 0,0:00:33.13,0:00:34.17,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE {\c&H002F26E3&}CHURCH{\c&H00EBF2F5&} GRIM LUNGED
+Dialogue: 0,0:00:34.17,0:00:35.12,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}FROM THE GRAVEYARD
+Dialogue: 0,0:00:35.12,0:00:35.51,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}SHIELDING
+Dialogue: 0,0:00:35.51,0:00:36.42,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE CHRISTMAS TREE AS
+Dialogue: 0,0:00:36.42,0:00:38.30,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE CHILD FLED INSIDE
+Dialogue: 0,0:00:39.00,0:00:39.80,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}NO IRON {\c&H002F26E3&}GATE{\c&H00EBF2F5&}
+Dialogue: 0,0:00:39.80,0:00:40.89,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}COULD STOP THE RIDER
+Dialogue: 0,0:00:40.89,0:00:41.33,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}WHOSE BONE
+Dialogue: 0,0:00:41.33,0:00:41.95,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}WHIP TORE INTO
+Dialogue: 0,0:00:41.95,0:00:43.48,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE GUARDIAN'S SIDE
+Dialogue: 0,0:00:44.19,0:00:45.07,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}YET THE {\c&H002F26E3&}SACRIFICIAL{\c&H00EBF2F5&}
+Dialogue: 0,0:00:45.07,0:00:46.37,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HOUND ROSE UNBROKEN
+Dialogue: 0,0:00:46.37,0:00:47.46,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BOUND BY ANCIENT BLOOD
+Dialogue: 0,0:00:47.46,0:00:48.99,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}TO GUARD THE CHURCH
+Dialogue: 0,0:00:49.71,0:00:50.61,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}DARK {\c&H002F26E3&}BONE{\c&H00EBF2F5&} SPIRES
+Dialogue: 0,0:00:50.61,0:00:51.61,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}ERUPTED FROM THE SNOW
+Dialogue: 0,0:00:51.61,0:00:52.52,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AS PHANTOM FLAMES
+Dialogue: 0,0:00:52.52,0:00:54.09,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}SWARMED THE DOORS
+Dialogue: 0,0:00:54.81,0:00:55.94,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THEN THE GRIM {\c&H002F26E3&}HOWLED{\c&H00EBF2F5&}
+Dialogue: 0,0:00:55.94,0:00:56.74,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}TOLLING THE MIDNIGHT
+Dialogue: 0,0:00:56.74,0:00:57.20,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BELL WHOSE
+Dialogue: 0,0:00:57.20,0:00:57.84,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}SILVER WAVES
+Dialogue: 0,0:00:57.84,0:00:59.53,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}SHATTERED EVERY FLAME
+Dialogue: 0,0:01:00.25,0:01:01.32,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}CORNERED THE {\c&H002F26E3&}DULLAHAN{\c&H00EBF2F5&}
+Dialogue: 0,0:01:01.32,0:01:02.05,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}SCREAMED TO SPEAK
+Dialogue: 0,0:01:02.05,0:01:03.13,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE CHILD'S NAME
+Dialogue: 0,0:01:03.13,0:01:03.99,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}FIRING A CRIMSON
+Dialogue: 0,0:01:03.99,0:01:05.60,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}CURSE TOWARD THE DOOR
+Dialogue: 0,0:01:06.29,0:01:07.16,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}FROM THE {\c&H002F26E3&}SHADOWS{\c&H00EBF2F5&}
+Dialogue: 0,0:01:07.16,0:01:07.87,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE CHILD THREW
+Dialogue: 0,0:01:07.87,0:01:08.62,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HER LAST GOLD
+Dialogue: 0,0:01:08.62,0:01:10.26,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}COIN INTO THE SNOW
+Dialogue: 0,0:01:11.21,0:01:12.23,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BLINDED BY {\c&H002F26E3&}GOLD{\c&H00EBF2F5&}
+Dialogue: 0,0:01:12.23,0:01:12.73,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE HEADLESS
+Dialogue: 0,0:01:12.73,0:01:13.72,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}RIDER FALTERED
+Dialogue: 0,0:01:13.72,0:01:14.28,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND THE GRIM'S
+Dialogue: 0,0:01:14.28,0:01:15.02,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}MOONLIGHT BLAST
+Dialogue: 0,0:01:15.02,0:01:16.77,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}SHATTERED HIM INTO ASH
+Dialogue: 0,0:01:17.50,0:01:18.61,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}INSIDE CHRISTMAS
+Dialogue: 0,0:01:18.61,0:01:19.88,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H002F26E3&}CAROLS{\c&H00EBF2F5&} ECHOED SOFTLY
+Dialogue: 0,0:01:19.88,0:01:20.44,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AS THE WOUNDED
+Dialogue: 0,0:01:20.44,0:01:21.36,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}GRIM BOWED BESIDE
+Dialogue: 0,0:01:21.36,0:01:22.92,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE TREMBLING CHILD
+Dialogue: 0,0:01:23.63,0:01:24.79,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}KEEP YOUR {\c&H002F26E3&}FAITH{\c&H00EBF2F5&} CLOSE
+Dialogue: 0,0:01:24.79,0:01:25.85,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}LITTLE ONE
+Dialogue: 0,0:01:25.85,0:01:26.68,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}GOLD FADES
+Dialogue: 0,0:01:26.68,0:01:27.17,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BUT THE NIGHT
+Dialogue: 0,0:01:27.17,0:01:28.34,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}DOES NOT
+Dialogue: 0,0:01:29.06,0:01:30.28,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THANK YOU
+Dialogue: 0,0:01:31.38,0:01:32.13,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE CHURCH DOORS
+Dialogue: 0,0:01:32.13,0:01:33.51,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H002F26E3&}CLOSED{\c&H00EBF2F5&} IN PEACE HIDING
+Dialogue: 0,0:01:33.51,0:01:35.09,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE SNOW OUTSIDE
+Dialogue: 0,0:01:39.05,0:01:39.83,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}MIDNIGHT MASS
+Dialogue: 0,0:01:39.83,0:01:41.36,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}IS {\c&H002F26E3&}NOT{\c&H00EBF2F5&} OVER

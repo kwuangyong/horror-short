@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Assemble clips/u_NN.wav -> voice_dark.wav, words.json, sections.json for >2m (~135s) Dullahan vs Church Grim."""
+"""Assemble clips/u_NN.wav -> voice_dark.wav, words.json, sections.json for calm ~122s v3 Dullahan vs Church Grim."""
 import json, os, subprocess
 import numpy as np
 
@@ -22,22 +22,29 @@ sections = {}
 for idx, u in enumerate(units):
     i = u["id"]
     if i == 0:
-        t0 = 5.2
+        # Triple Hook Beat 1 (0.15s)
+        t0 = 0.15
+    elif u["speaker"] == "dullahan" and u["section"] == 1 and u["line_first"]:
+        # Dullahan Intro (~4.5s)
+        t0 = max(CURSOR + 1.2, 4.5)
     elif u["speaker"] == "grim" and u["section"] == 1 and u["line_first"]:
-        t0 = max(CURSOR + 2.2, 14.2)
+        # Church Grim Intro (~12.0s)
+        t0 = max(CURSOR + 1.2, 12.0)
     elif u["section"] >= 2 and i > 0 and units[i - 1]["section"] < 2:
-        t0 = max(CURSOR + 2.2, 23.4)
+        # Story Part 1 starts (~20.0s)
+        t0 = max(CURSOR + 1.4, 20.0)
     elif u["speaker"] == "dullahan_whisper":
-        # Extended silence + snow trembling + Death Coach Cóiste Bodhar reveal dread hold (~5.0s silence!)
-        t0 = CURSOR + 5.0
-    elif u["section"] == 6 and u["line_first"] and u["speaker"] == "narrator" and "midnight mass began" in u["text"].lower():
-        t0 = CURSOR + 1.8
-    elif u["line_first"] and u["section"] in (3, 4) and idx in (11, 15, 17, 20, 22):
-        t0 = CURSOR + 1.35
-    elif "driven by the gold" in u["text"].lower():
-        t0 = CURSOR + 2.4
+        # Hard-cut silence + Death Coach reveal (~4.5s silence)
+        t0 = CURSOR + 4.5
+    elif "church doors closed" in u["text"].lower():
+        t0 = CURSOR + 1.6
+    elif "blinded by gold" in u["text"].lower():
+        # Gold coin throw pause
+        t0 = CURSOR + 1.5
+    elif u["line_first"] and u["section"] in (2, 3, 4):
+        t0 = CURSOR + 1.25
     else:
-        t0 = CURSOR + (0.28 if not u["line_first"] else 0.65)
+        t0 = CURSOR + (0.35 if not u["line_first"] else 0.75)
 
     wav = load_wav(os.path.join(HERE, u["file"]))
     d = len(wav) / SR
@@ -48,7 +55,7 @@ for idx, u in enumerate(units):
     sections.setdefault(str(u["section"]), []).append({"id": i, "spk": u["speaker"], "t0": round(t0, 3), "t1": round(t1, 3), "text": u["text"]})
     CURSOR = t1
 
-TOTAL = max(130.0, CURSOR + 4.5)
+TOTAL = max(115.0, CURSOR + 4.2)
 buf = np.zeros(int(TOTAL * SR), dtype=np.float32)
 for t0, wav in placed:
     s0 = int(t0 * SR)

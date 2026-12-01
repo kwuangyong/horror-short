@@ -23,59 +23,100 @@
   }
 
   // =============================================================== CHURCH GRIM
-  function buildGrim() {
+  function buildGrim(variant) {
+    const v2 = variant === 'v2';
+    const fCol = v2 ? '#111622' : FUR, fHi = v2 ? '#232e44' : FUR_L, fDk = v2 ? '#07090f' : FUR_D, rCol = v2 ? '#a8d8ff' : RIM;
     const rig = newRig();
     const root = $('g'); const lift = $('g', { transform: 'translate(0 -36)' }, root);
     const body = joint(lift, -100, -140); rig.body = body;
     const B = body.c;
-    // tail (2 segments)
+    // tail (2 segments, bushy flowing wolf tail in v2)
     const tail = joint(B, -150, -230);
-    poly(tail.c, [[-150, -230], [-215, -300], [-235, -270], [-230, -230], [-170, -150]], FUR);
+    if (v2) {
+      $('path', { d: 'M-148,-228 Q-210,-288 -254,-256 Q-232,-204 -168,-168 Z', fill: fCol, stroke: rCol, 'stroke-width': 2.5 }, tail.c);
+      $('path', { d: 'M-158,-222 Q-204,-266 -236,-246', stroke: '#88c8ff', 'stroke-width': 4, fill: 'none', opacity: 0.45 }, tail.c);
+    } else {
+      poly(tail.c, [[-150, -230], [-215, -300], [-235, -270], [-230, -230], [-170, -150]], fCol);
+    }
     const tip = joint(tail.c, -215, -290);
-    poly(tip.c, [[-215, -300], [-290, -350], [-270, -270], [-232, -268]], FUR);
+    if (v2) {
+      $('path', { d: 'M-212,-280 Q-294,-336 -312,-268 Q-268,-242 -224,-254 Z', fill: fHi, stroke: rCol, 'stroke-width': 2 }, tip.c);
+    } else {
+      poly(tip.c, [[-215, -300], [-290, -350], [-270, -270], [-232, -268]], fCol);
+    }
     rig.tail = tail; rig.tip = tip;
     const leg = (hx, hy, col, w) => {
-      const th = joint(B, hx, hy); if (col === FUR) { limb(th.c, [hx - 4, hy - 3], [hx - 4, hy + 79], w, w * 0.75, RIM); }
-      limb(th.c, [hx, hy], [hx, hy + 82], w, w * 0.75, col);
-      const sh = joint(th.c, hx, hy + 82); if (col === FUR) { limb(sh.c, [hx - 3, hy + 80], [hx - 3, hy + 160], w * 0.75, w * 0.55, RIM); }
-      limb(sh.c, [hx, hy + 82], [hx, hy + 164], w * 0.75, w * 0.55, col);
+      const th = joint(B, hx, hy); if (col === fCol) { limb(th.c, [hx - 4, hy - 3], [hx - 4, hy + 79], w, w * 0.72, rCol); }
+      limb(th.c, [hx, hy], [hx, hy + 82], w, w * 0.72, col);
+      const sh = joint(th.c, hx, hy + 82); if (col === fCol) { limb(sh.c, [hx - 3, hy + 80], [hx - 3, hy + 160], w * 0.72, w * 0.5, rCol); }
+      limb(sh.c, [hx, hy + 82], [hx, hy + 164], w * 0.72, w * 0.5, col);
       ell(sh.c, hx + 14, hy + 170, 36, 15, col);
+      if (v2) {
+        // Sharp silver-white wolf claws
+        for (const cx of [32, 42, 50]) poly(sh.c, [[hx + cx - 6, hy + 170], [hx + cx + 6, hy + 178], [hx + cx - 2, hy + 180]], '#dceeff');
+      }
       return { th, sh };
     };
-    const far = G.mixc(FUR, '#000000', 0.3);
-    rig.FF = leg(110, -140, far, 60); rig.RF = leg(-105, -145, far, 60);
-    // torso
-    ell(B, 0, -198, 178, 98, RIM); ell(B, 0, -186, 175, 94, FUR);
-    ell(B, 120, -220, 88, 96, RIM); ell(B, 120, -207, 85, 92, FUR); ell(B, -112, -188, 88, 96, FUR);
-    rig.spikes = spikeRow(B, 0, -195, 178, 98, 196, 340, 11, 26, mixc2(FUR, RIM, 0.45), 1).concat(spikeRow(B, 0, -195, 178, 98, 200, 336, 11, 16, FUR_D, 9));
-    rig.RN = leg(-105, -145, FUR, 60); rig.FN = leg(110, -140, FUR, 60);
+    const far = G.mixc(fCol, '#000000', 0.35);
+    rig.FF = leg(110, -140, far, 58); rig.RF = leg(-105, -145, far, 58);
+    // torso (muscular wolf chest & ribcage)
+    ell(B, 0, -198, 178, 96, rCol); ell(B, 0, -186, 175, 92, fCol);
+    ell(B, 122, -222, 92, 96, rCol); ell(B, 122, -208, 88, 92, fCol); ell(B, -112, -188, 88, 94, fCol);
+    if (v2) {
+      // Muscular chest highlight + deep underbelly + flowing spectral silver-blue mane flames!
+      ell(B, 118, -214, 62, 64, fHi, { opacity: 0.75 });
+      ell(B, -10, -126, 130, 32, fDk, { opacity: 0.85 });
+      rig.spikes = [];
+      for (let i = 0; i < 8; i++) {
+        const sx = -130 + i * 38, sy = -274 - Math.sin(i * 0.6) * 18;
+        const j = joint(B, sx, sy);
+        $('path', { d: `M${sx},${sy + 18} Q${sx - 44},${sy - 36} ${sx - 82 - (i % 2) * 24},${sy - 56} Q${sx - 28},${sy - 6} ${sx + 24},${sy + 16} Z`, fill: i % 2 ? '#7ec8ff' : '#3a6a9c', opacity: i % 2 ? 0.65 : 0.82 }, j.c);
+        $('path', { d: `M${sx},${sy + 14} Q${sx - 30},${sy - 24} ${sx - 56},${sy - 38}`, stroke: '#e8f7ff', 'stroke-width': 3, fill: 'none', opacity: 0.75 }, j.c);
+        rig.spikes.push(j);
+      }
+    } else {
+      rig.spikes = spikeRow(B, 0, -195, 178, 98, 196, 340, 11, 26, mixc2(fCol, rCol, 0.45), 1).concat(spikeRow(B, 0, -195, 178, 98, 200, 336, 11, 16, fDk, 9));
+    }
+    rig.RN = leg(-105, -145, fCol, 58); rig.FN = leg(110, -140, fCol, 58);
     // head on neck joint
     const hd = joint(B, 90, -250); rig.head = hd; const Hc = hd.c;
     const Hx = 222, Hy = -288;
-    poly(Hc, [[70, -300], [190, -350], [270, -250], [170, -150], [60, -170]], FUR);
-    rig.nspikes = spikeRow(Hc, 150, -255, 90, 100, 200, 300, 6, 30, FUR, 5);
-    ell(Hc, Hx, Hy - 3, 80, 72, RIM); ell(Hc, Hx - 3, Hy + 4, 78, 68, FUR);
-    const ear1 = joint(Hc, Hx - 35, Hy - 52); poly(ear1.c, [[Hx - 52, Hy - 40], [Hx - 18, Hy - 64], [Hx - 40, Hy - 150]], FUR);
-    const ear2 = joint(Hc, Hx + 14, Hy - 54); poly(ear2.c, [[Hx - 4, Hy - 56], [Hx + 34, Hy - 52], [Hx + 20, Hy - 138]], FUR_L); poly(ear2.c, [[Hx - 4, Hy - 56], [Hx + 34, Hy - 52], [Hx + 22, Hy - 118]], FUR);
+    poly(Hc, [[70, -300], [190, -352], [270, -250], [170, -150], [60, -170]], fCol);
+    if (v2) {
+      // Flowing spectral neck ruff
+      rig.nspikes = [];
+      for (let i = 0; i < 5; i++) {
+        const nx = 96 + i * 26, ny = -318 - i * 8;
+        const j = joint(Hc, nx, ny);
+        $('path', { d: `M${nx},${ny + 14} Q${nx - 48},${ny - 34} ${nx - 88},${ny - 52} Q${nx - 32},${ny - 4} ${nx + 20},${ny + 14} Z`, fill: '#6ab8ff', opacity: 0.72 }, j.c);
+        rig.nspikes.push(j);
+      }
+    } else {
+      rig.nspikes = spikeRow(Hc, 150, -255, 90, 100, 200, 300, 6, 30, fCol, 5);
+    }
+    ell(Hc, Hx, Hy - 3, 80, 72, rCol); ell(Hc, Hx - 3, Hy + 4, 78, 68, fCol);
+    const ear1 = joint(Hc, Hx - 35, Hy - 52); poly(ear1.c, [[Hx - 52, Hy - 40], [Hx - 18, Hy - 64], [Hx - 40, Hy - 154]], fCol);
+    const ear2 = joint(Hc, Hx + 14, Hy - 54); poly(ear2.c, [[Hx - 4, Hy - 56], [Hx + 34, Hy - 52], [Hx + 20, Hy - 142]], fHi); poly(ear2.c, [[Hx - 4, Hy - 56], [Hx + 34, Hy - 52], [Hx + 22, Hy - 120]], fCol);
     rig.ear1 = ear1; rig.ear2 = ear2;
     // mouth: cavity (dynamic), jaw joint
-    rig.cav = $('polygon', { fill: rgb(120, 10, 28), points: '0,0' }, Hc);
+    rig.cav = $('polygon', { fill: rgb(90, 12, 28), points: '0,0' }, Hc);
     const hinge = [Hx + 30, Hy + 30]; rig.hinge = hinge; rig.Hx = Hx; rig.Hy = Hy;
     const jaw = joint(Hc, hinge[0], hinge[1]); rig.jaw = jaw;
-    poly(jaw.c, [[Hx + 20, Hy + 22], [Hx + 160, Hy + 22], [Hx + 150, Hy + 54], [Hx + 20, Hy + 62]], FUR);
+    poly(jaw.c, [[Hx + 20, Hy + 22], [Hx + 162, Hy + 22], [Hx + 150, Hy + 54], [Hx + 20, Hy + 62]], fCol);
     rig.lteeth = $('g', {}, jaw.c);
-    for (let i = 0; i < 4; i++) { const tx = Hx + 60 + i * 28; poly(rig.lteeth, [[tx, Hy + 22], [tx + 14, Hy + 22], [tx + 7, Hy + 2]], TOOTH); }
-    poly(Hc, [[Hx + 20, Hy - 36], [Hx + 160, Hy - 14], [Hx + 160, Hy + 22], [Hx + 20, Hy + 40]], FUR);
-    poly(Hc, [[Hx + 20, Hy - 36], [Hx + 160, Hy - 14], [Hx + 160, Hy - 4], [Hx + 20, Hy - 22]], FUR_L);
+    for (let i = 0; i < 4; i++) { const tx = Hx + 60 + i * 28; poly(rig.lteeth, [[tx, Hy + 22], [tx + 14, Hy + 22], [tx + 7, Hy]], TOOTH); }
+    poly(Hc, [[Hx + 20, Hy - 36], [Hx + 162, Hy - 14], [Hx + 162, Hy + 22], [Hx + 20, Hy + 40]], fCol);
+    poly(Hc, [[Hx + 20, Hy - 36], [Hx + 162, Hy - 14], [Hx + 162, Hy - 4], [Hx + 20, Hy - 22]], fHi);
     rig.uteeth = $('g', {}, Hc);
-    for (let i = 0; i < 4; i++) { const tx = Hx + 66 + i * 26; poly(rig.uteeth, [[tx, Hy + 24], [tx + 13, Hy + 22], [tx + 6, Hy + 44]], TOOTH); }
-    ell(Hc, Hx + 160, Hy - 4, 17, 14, rgb(8, 8, 16)); ell(Hc, Hx + 154, Hy - 9, 5, 4, FUR_L);
-    // eye
+    for (let i = 0; i < 4; i++) { const tx = Hx + 66 + i * 26; poly(rig.uteeth, [[tx, Hy + 24], [tx + 13, Hy + 22], [tx + 6, Hy + 46]], TOOTH); }
+    ell(Hc, Hx + 162, Hy - 4, 17, 14, rgb(8, 8, 16)); ell(Hc, Hx + 156, Hy - 9, 5, 4, fHi);
+    // eye (glowing silver-blue in v2!)
     const ex = Hx + 54, ey = Hy - 22;
-    rig.glow = $('circle', { cx: ex, cy: ey, r: 44, fill: 'url(#gRed)' }, Hc);
+    rig.glow = $('circle', { cx: ex, cy: ey, r: v2 ? 54 : 44, fill: v2 ? 'url(#gBlue)' : 'url(#gRed)' }, Hc);
     const eye = joint(Hc, ex, ey); rig.eye = eye;
-    rig.eyeEll = ell(eye.c, ex, ey, 16, 12, '#ff3838'); G.reg(rig.eyeEll, '#ff3838'); ell(eye.c, ex + 3, ey, 7, 9, rgb(255, 214, 200));
-    rig.brow = joint(Hc, ex, ey - 10); poly(rig.brow.c, [[ex - 26, ey - 22], [ex + 24, ey - 6], [ex + 24, ey - 16], [ex - 26, ey - 40]], FUR_D);
+    const eyeCol = v2 ? '#9ae8ff' : '#ff3838';
+    rig.eyeEll = ell(eye.c, ex, ey, 16, 12, eyeCol); G.reg(rig.eyeEll, eyeCol); ell(eye.c, ex + 3, ey, 7, 9, v2 ? '#ffffff' : rgb(255, 214, 200));
+    rig.brow = joint(Hc, ex, ey - 10); poly(rig.brow.c, [[ex - 26, ey - 22], [ex + 24, ey - 6], [ex + 24, ey - 16], [ex - 26, ey - 40]], fDk);
     // close-up detail: eye specular, iris ring, wet nose shine, gum line; markers for the shot system
     ell(eye.c, ex - 5, ey - 4, 3.2, 3.2, '#ffffff'); ell(eye.c, ex + 6, ey + 4, 1.8, 1.8, '#ffffff');
     $('ellipse', { cx: ex, cy: ey, rx: 16, ry: 12, fill: 'none', stroke: '#8a0d18', 'stroke-width': 2.5 }, eye.c);

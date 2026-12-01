@@ -18,9 +18,9 @@ PROXY = os.environ.get("HTTPS_PROXY")
 
 VOICES = {
     "narrator": ("en-US-ChristopherNeural", None, None),
-    "dullahan": ("en-GB-RyanNeural", "-8%", "-16Hz"),
-    "dullahan_whisper": ("en-GB-RyanNeural", "-22%", "-18Hz"),
-    "grim": ("en-US-GuyNeural", "-8%", "-12Hz"),
+    "dullahan": ("en-GB-RyanNeural", "-12%", "-20Hz"),
+    "dullahan_whisper": ("en-GB-RyanNeural", "-26%", "-22Hz"),
+    "grim": ("en-US-GuyNeural", "-14%", "-22Hz"),
     "kid": ("en-US-AnaNeural", "-10%", "+4Hz"),
 }
 
@@ -116,30 +116,36 @@ def char_fx(spk, raw, out):
             "-ar", "48000", out,
         )
     elif spk == "dullahan":
+        # Haunting ghostly hollow echo + dissonant spectral double + eerie cavern tail
         ff(
             "-i", raw, "-filter_complex",
             "[0:a]aresample=48000,asplit=4[a][b][c][d];"
-            "[a]equalizer=f=1800:t=q:w=1.2:g=4,acompressor=threshold=-20dB:ratio=4:makeup=4[l0];"
-            "[b]asetrate=48000*0.74,aresample=48000,atempo=1.3514,lowpass=f=500,volume=0.55[l1];"
-            "[c]adelay=36:all=1,highpass=f=2400,volume=0.30[l2];"
-            "[d]adelay=68:all=1,bandpass=f=900:w=500,volume=0.25[l3];"
-            "[l0][l1][l2][l3]amix=inputs=4:normalize=0:duration=first,aecho=0.8:0.6:55|120:0.22|0.12,alimiter=limit=0.89",
+            "[a]equalizer=f=1500:t=q:w=1.2:g=4.5,acompressor=threshold=-20dB:ratio=4:makeup=4[l0];"
+            "[b]asetrate=48000*0.72,aresample=48000,atempo=1.3889,lowpass=f=480,volume=0.65[l1];"
+            "[c]asetrate=48000*1.04,aresample=48000,atempo=0.9615,adelay=42:all=1,highpass=f=1800,volume=0.35[l2];"
+            "[d]adelay=85:all=1,bandpass=f=820:w=420,volume=0.32[l3];"
+            "[l0][l1][l2][l3]amix=inputs=4:normalize=0:duration=first,aecho=0.85:0.7:70|155|240:0.28|0.18|0.10,alimiter=limit=0.89",
             "-ar", "48000", out,
         )
     elif spk == "dullahan_whisper":
         ff(
             "-i", raw, "-filter_complex",
-            "[0:a]aresample=48000,highpass=f=380,equalizer=f=3400:t=q:w=1.5:g=5,acompressor=threshold=-24dB:ratio=3:makeup=4,alimiter=limit=0.85",
+            "[0:a]aresample=48000,asplit=2[a][b];"
+            "[a]highpass=f=320,equalizer=f=3200:t=q:w=1.5:g=6,acompressor=threshold=-24dB:ratio=3.5:makeup=4[l0];"
+            "[b]asetrate=48000*0.78,aresample=48000,atempo=1.2821,adelay=45:all=1,lowpass=f=600,volume=0.45[l1];"
+            "[l0][l1]amix=inputs=2:normalize=0:duration=first,aecho=0.8:0.65:65|140:0.25|0.14,alimiter=limit=0.86",
             "-ar", "48000", out,
         )
     elif spk == "grim":
+        # Ultra-deep booming guttural spectral hound growl (sub-octave 0.66x + chest rumble 95Hz + snarl)
         ff(
             "-i", raw, "-filter_complex",
-            "[0:a]aresample=48000,asplit=3[a][b][c];"
-            "[a]equalizer=f=160:t=q:w=1:g=4,equalizer=f=3200:t=q:w=1.2:g=2,acompressor=threshold=-22dB:ratio=3:makeup=3.5[l0];"
-            "[b]asetrate=48000*0.84,aresample=48000,atempo=1.1905,lowpass=f=650,volume=0.45[l1];"
-            "[c]adelay=24:all=1,aecho=0.8:0.7:60|130:0.22|0.14,volume=0.30[l2];"
-            "[l0][l1][l2]amix=inputs=3:normalize=0:duration=first,alimiter=limit=0.89",
+            "[0:a]aresample=48000,asplit=4[a][b][c][d];"
+            "[a]equalizer=f=95:t=q:w=1:g=7,equalizer=f=240:t=q:w=1.1:g=4,acompressor=threshold=-20dB:ratio=4.5:makeup=4[l0];"
+            "[b]asetrate=48000*0.66,aresample=48000,atempo=1.5152,lowpass=f=380,volume=0.82[l1];"
+            "[c]asetrate=48000*0.80,aresample=48000,atempo=1.25,adelay=18:all=1,bandpass=f=620:w=420,volume=0.52[l2];"
+            "[d]adelay=50:all=1,lowpass=f=520,aecho=0.85:0.72:75|160:0.30|0.18,volume=0.45[l3];"
+            "[l0][l1][l2][l3]amix=inputs=4:normalize=0:duration=first,equalizer=f=85:t=q:w=1:g=5,alimiter=limit=0.92",
             "-ar", "48000", out,
         )
     else:  # kid

@@ -2,1483 +2,1483 @@
   {
     "word": "On",
     "start": 0.15,
-    "end": 0.269,
+    "end": 0.272,
     "spk": "narrator"
   },
   {
     "word": "Christmas",
-    "start": 0.28,
-    "end": 0.672,
+    "start": 0.283,
+    "end": 0.684,
     "spk": "narrator"
   },
   {
     "word": "Midnight",
-    "start": 0.683,
-    "end": 1.086,
+    "start": 0.696,
+    "end": 1.108,
     "spk": "narrator"
   },
   {
     "word": "Mass",
-    "start": 1.097,
-    "end": 1.456,
+    "start": 1.119,
+    "end": 1.487,
     "spk": "narrator"
   },
   {
     "word": "a",
-    "start": 1.642,
-    "end": 1.696,
+    "start": 1.677,
+    "end": 1.733,
     "spk": "narrator"
   },
   {
     "word": "child",
-    "start": 1.707,
-    "end": 2.099,
+    "start": 1.744,
+    "end": 2.146,
     "spk": "narrator"
   },
   {
     "word": "sang",
-    "start": 2.11,
-    "end": 2.415,
+    "start": 2.157,
+    "end": 2.469,
     "spk": "narrator"
   },
   {
     "word": "beneath",
-    "start": 2.426,
-    "end": 2.72,
+    "start": 2.48,
+    "end": 2.781,
     "spk": "narrator"
   },
   {
     "word": "the",
-    "start": 2.731,
-    "end": 2.829,
+    "start": 2.792,
+    "end": 2.893,
     "spk": "narrator"
   },
   {
     "word": "golden",
-    "start": 2.84,
-    "end": 3.178,
+    "start": 2.904,
+    "end": 3.25,
     "spk": "narrator"
   },
   {
     "word": "wreaths",
-    "start": 3.189,
-    "end": 3.679,
+    "start": 3.261,
+    "end": 3.763,
     "spk": "narrator"
   },
   {
     "word": "Until",
-    "start": 4.493,
-    "end": 4.747,
+    "start": 4.578,
+    "end": 4.832,
     "spk": "narrator"
   },
   {
     "word": "the",
-    "start": 4.758,
-    "end": 4.834,
+    "start": 4.843,
+    "end": 4.919,
     "spk": "narrator"
   },
   {
     "word": "headless",
-    "start": 4.845,
-    "end": 5.184,
+    "start": 4.93,
+    "end": 5.269,
     "spk": "narrator"
   },
   {
     "word": "Dullahan",
-    "start": 5.194,
-    "end": 5.609,
+    "start": 5.279,
+    "end": 5.694,
     "spk": "narrator"
   },
   {
     "word": "rode",
-    "start": 5.62,
-    "end": 5.817,
+    "start": 5.705,
+    "end": 5.902,
     "spk": "narrator"
   },
   {
     "word": "to",
-    "start": 5.828,
-    "end": 5.904,
+    "start": 5.913,
+    "end": 5.989,
     "spk": "narrator"
   },
   {
     "word": "claim",
-    "start": 5.915,
-    "end": 6.166,
+    "start": 6.0,
+    "end": 6.251,
     "spk": "narrator"
   },
   {
     "word": "a",
-    "start": 6.177,
-    "end": 6.232,
+    "start": 6.262,
+    "end": 6.317,
     "spk": "narrator"
   },
   {
     "word": "soul",
-    "start": 6.243,
-    "end": 6.679,
+    "start": 6.328,
+    "end": 6.764,
     "spk": "narrator"
   },
   {
     "word": "I",
-    "start": 7.921,
-    "end": 7.963,
+    "start": 8.006,
+    "end": 8.051,
     "spk": "dullahan"
   },
   {
     "word": "am",
-    "start": 7.977,
-    "end": 8.135,
+    "start": 8.067,
+    "end": 8.256,
     "spk": "dullahan"
   },
   {
     "word": "the",
-    "start": 8.148,
-    "end": 8.241,
+    "start": 8.271,
+    "end": 8.381,
     "spk": "dullahan"
   },
   {
     "word": "Dullahan",
-    "start": 8.254,
-    "end": 8.954,
+    "start": 8.397,
+    "end": 9.23,
     "spk": "dullahan"
   },
   {
     "word": "No",
-    "start": 9.329,
-    "end": 9.502,
+    "start": 9.619,
+    "end": 9.811,
     "spk": "dullahan"
   },
   {
     "word": "gate",
-    "start": 9.516,
-    "end": 9.803,
+    "start": 9.827,
+    "end": 10.145,
     "spk": "dullahan"
   },
   {
     "word": "can",
-    "start": 9.817,
-    "end": 10.008,
+    "start": 10.16,
+    "end": 10.372,
     "spk": "dullahan"
   },
   {
     "word": "bar",
-    "start": 10.022,
-    "end": 10.254,
+    "start": 10.387,
+    "end": 10.644,
     "spk": "dullahan"
   },
   {
     "word": "my",
-    "start": 10.268,
-    "end": 10.459,
+    "start": 10.659,
+    "end": 10.871,
     "spk": "dullahan"
   },
   {
     "word": "ride",
-    "start": 10.473,
-    "end": 11.089,
+    "start": 10.887,
+    "end": 11.568,
     "spk": "dullahan"
   },
   {
     "word": "When",
-    "start": 11.505,
-    "end": 11.618,
+    "start": 12.001,
+    "end": 12.125,
     "spk": "dullahan"
   },
   {
     "word": "I",
-    "start": 11.632,
-    "end": 11.712,
+    "start": 12.139,
+    "end": 12.226,
     "spk": "dullahan"
   },
   {
     "word": "speak",
-    "start": 11.726,
-    "end": 12.008,
+    "start": 12.241,
+    "end": 12.547,
     "spk": "dullahan"
   },
   {
     "word": "your",
-    "start": 12.021,
-    "end": 12.182,
+    "start": 12.561,
+    "end": 12.736,
     "spk": "dullahan"
   },
   {
     "word": "name",
-    "start": 12.195,
-    "end": 12.585,
+    "start": 12.75,
+    "end": 13.172,
     "spk": "dullahan"
   },
   {
     "word": "your",
-    "start": 12.826,
-    "end": 12.988,
+    "start": 13.434,
+    "end": 13.609,
     "spk": "dullahan"
   },
   {
     "word": "soul",
-    "start": 13.001,
-    "end": 13.377,
+    "start": 13.623,
+    "end": 14.031,
     "spk": "dullahan"
   },
   {
     "word": "is",
-    "start": 13.39,
-    "end": 13.498,
+    "start": 14.045,
+    "end": 14.162,
     "spk": "dullahan"
   },
   {
     "word": "mine",
-    "start": 13.511,
-    "end": 14.021,
+    "start": 14.176,
+    "end": 14.729,
     "spk": "dullahan"
   },
   {
     "word": "I",
-    "start": 15.299,
-    "end": 15.424,
+    "start": 16.0,
+    "end": 16.133,
     "spk": "grim"
   },
   {
     "word": "am",
-    "start": 15.437,
-    "end": 15.542,
+    "start": 16.147,
+    "end": 16.258,
     "spk": "grim"
   },
   {
     "word": "the",
-    "start": 15.568,
-    "end": 15.659,
+    "start": 16.286,
+    "end": 16.383,
     "spk": "grim"
   },
   {
     "word": "Church",
-    "start": 15.672,
-    "end": 15.985,
+    "start": 16.397,
+    "end": 16.73,
     "spk": "grim"
   },
   {
     "word": "Grim",
-    "start": 15.998,
-    "end": 16.337,
+    "start": 16.744,
+    "end": 17.105,
     "spk": "grim"
   },
   {
     "word": "bound",
-    "start": 16.545,
-    "end": 16.806,
+    "start": 17.327,
+    "end": 17.605,
     "spk": "grim"
   },
   {
     "word": "to",
-    "start": 16.819,
-    "end": 16.91,
+    "start": 17.619,
+    "end": 17.716,
     "spk": "grim"
   },
   {
     "word": "this",
-    "start": 16.936,
-    "end": 17.132,
+    "start": 17.744,
+    "end": 17.952,
     "spk": "grim"
   },
   {
     "word": "hallowed",
-    "start": 17.158,
-    "end": 17.445,
+    "start": 17.98,
+    "end": 18.285,
     "spk": "grim"
   },
   {
     "word": "ground",
-    "start": 17.471,
-    "end": 17.953,
+    "start": 18.313,
+    "end": 18.827,
     "spk": "grim"
   },
   {
     "word": "Step",
-    "start": 18.379,
-    "end": 18.606,
+    "start": 19.251,
+    "end": 19.494,
     "spk": "grim"
   },
   {
     "word": "past",
-    "start": 18.619,
-    "end": 18.927,
+    "start": 19.508,
+    "end": 19.839,
     "spk": "grim"
   },
   {
     "word": "the",
-    "start": 18.952,
-    "end": 19.042,
+    "start": 19.866,
+    "end": 19.963,
     "spk": "grim"
   },
   {
     "word": "gate",
-    "start": 19.068,
-    "end": 19.35,
+    "start": 19.99,
+    "end": 20.293,
     "spk": "grim"
   },
   {
     "word": "and",
-    "start": 19.542,
-    "end": 19.632,
+    "start": 20.5,
+    "end": 20.596,
     "spk": "grim"
   },
   {
     "word": "meet",
-    "start": 19.658,
-    "end": 19.825,
+    "start": 20.624,
+    "end": 20.803,
     "spk": "grim"
   },
   {
     "word": "the",
-    "start": 19.85,
-    "end": 19.953,
+    "start": 20.83,
+    "end": 20.94,
     "spk": "grim"
   },
   {
     "word": "midnight",
-    "start": 19.966,
-    "end": 20.389,
+    "start": 20.954,
+    "end": 21.408,
     "spk": "grim"
   },
   {
     "word": "bell",
-    "start": 20.415,
-    "end": 20.761,
+    "start": 21.436,
+    "end": 21.808,
     "spk": "grim"
   },
   {
     "word": "On",
-    "start": 22.253,
-    "end": 22.34,
+    "start": 23.295,
+    "end": 23.382,
     "spk": "narrator"
   },
   {
     "word": "the",
-    "start": 22.351,
-    "end": 22.417,
+    "start": 23.393,
+    "end": 23.459,
     "spk": "narrator"
   },
   {
     "word": "candlelit",
-    "start": 22.428,
-    "end": 22.925,
+    "start": 23.47,
+    "end": 23.967,
     "spk": "narrator"
   },
   {
     "word": "steps",
-    "start": 22.936,
-    "end": 23.389,
+    "start": 23.978,
+    "end": 24.431,
     "spk": "narrator"
   },
   {
     "word": "a",
-    "start": 23.566,
-    "end": 23.621,
+    "start": 24.608,
+    "end": 24.663,
     "spk": "narrator"
   },
   {
     "word": "child",
-    "start": 23.632,
-    "end": 24.018,
+    "start": 24.674,
+    "end": 25.06,
     "spk": "narrator"
   },
   {
     "word": "sang",
-    "start": 24.029,
-    "end": 24.327,
+    "start": 25.071,
+    "end": 25.369,
     "spk": "narrator"
   },
   {
     "word": "carols",
-    "start": 24.338,
-    "end": 24.824,
+    "start": 25.38,
+    "end": 25.866,
     "spk": "narrator"
   },
   {
     "word": "clutching",
-    "start": 25.023,
-    "end": 25.376,
+    "start": 26.065,
+    "end": 26.418,
     "spk": "narrator"
   },
   {
     "word": "her",
-    "start": 25.387,
-    "end": 25.487,
+    "start": 26.429,
+    "end": 26.529,
     "spk": "narrator"
   },
   {
     "word": "mother's",
-    "start": 25.498,
-    "end": 25.851,
+    "start": 26.54,
+    "end": 26.893,
     "spk": "narrator"
   },
   {
     "word": "gold",
-    "start": 25.862,
-    "end": 26.127,
+    "start": 26.904,
+    "end": 27.169,
     "spk": "narrator"
   },
   {
     "word": "coin",
-    "start": 26.138,
-    "end": 26.558,
+    "start": 27.18,
+    "end": 27.6,
     "spk": "narrator"
   },
   {
     "word": "Then",
-    "start": 27.864,
-    "end": 28.052,
+    "start": 28.906,
+    "end": 29.094,
     "spk": "narrator"
   },
   {
     "word": "hoofbeats",
-    "start": 28.063,
-    "end": 28.559,
+    "start": 29.105,
+    "end": 29.601,
     "spk": "narrator"
   },
   {
     "word": "shattered",
-    "start": 28.57,
-    "end": 28.944,
+    "start": 29.612,
+    "end": 29.986,
     "spk": "narrator"
   },
   {
     "word": "the",
-    "start": 28.955,
-    "end": 29.032,
+    "start": 29.997,
+    "end": 30.074,
     "spk": "narrator"
   },
   {
     "word": "snow",
-    "start": 29.043,
-    "end": 29.473,
+    "start": 30.085,
+    "end": 30.515,
     "spk": "narrator"
   },
   {
     "word": "and",
-    "start": 29.715,
-    "end": 29.825,
+    "start": 30.757,
+    "end": 30.867,
     "spk": "narrator"
   },
   {
     "word": "the",
-    "start": 29.836,
-    "end": 29.935,
+    "start": 30.878,
+    "end": 30.977,
     "spk": "narrator"
   },
   {
     "word": "Dullahan",
-    "start": 29.946,
-    "end": 30.387,
+    "start": 30.988,
+    "end": 31.429,
     "spk": "narrator"
   },
   {
     "word": "raised",
-    "start": 30.398,
-    "end": 30.673,
+    "start": 31.44,
+    "end": 31.715,
     "spk": "narrator"
   },
   {
     "word": "his",
-    "start": 30.684,
-    "end": 30.783,
+    "start": 31.726,
+    "end": 31.825,
     "spk": "narrator"
   },
   {
     "word": "head",
-    "start": 30.794,
-    "end": 30.992,
+    "start": 31.836,
+    "end": 32.034,
     "spk": "narrator"
   },
   {
     "word": "to",
-    "start": 31.004,
-    "end": 31.092,
+    "start": 32.046,
+    "end": 32.134,
     "spk": "narrator"
   },
   {
     "word": "call",
-    "start": 31.103,
-    "end": 31.345,
+    "start": 32.145,
+    "end": 32.387,
     "spk": "narrator"
   },
   {
     "word": "her",
-    "start": 31.356,
-    "end": 31.444,
+    "start": 32.398,
+    "end": 32.486,
     "spk": "narrator"
   },
   {
     "word": "name",
-    "start": 31.455,
-    "end": 31.818,
+    "start": 32.497,
+    "end": 32.86,
     "spk": "narrator"
   },
   {
     "word": "The",
-    "start": 33.133,
-    "end": 33.19,
+    "start": 34.176,
+    "end": 34.233,
     "spk": "narrator"
   },
   {
     "word": "Church",
-    "start": 33.201,
-    "end": 33.523,
+    "start": 34.244,
+    "end": 34.566,
     "spk": "narrator"
   },
   {
     "word": "Grim",
-    "start": 33.534,
-    "end": 33.823,
+    "start": 34.577,
+    "end": 34.866,
     "spk": "narrator"
   },
   {
     "word": "lunged",
-    "start": 33.834,
-    "end": 34.156,
+    "start": 34.877,
+    "end": 35.199,
     "spk": "narrator"
   },
   {
     "word": "from",
-    "start": 34.168,
-    "end": 34.279,
+    "start": 35.211,
+    "end": 35.322,
     "spk": "narrator"
   },
   {
     "word": "the",
-    "start": 34.29,
-    "end": 34.357,
+    "start": 35.333,
+    "end": 35.4,
     "spk": "narrator"
   },
   {
     "word": "graveyard",
-    "start": 34.368,
-    "end": 34.901,
+    "start": 35.411,
+    "end": 35.944,
     "spk": "narrator"
   },
   {
     "word": "shielding",
-    "start": 35.123,
-    "end": 35.501,
+    "start": 36.166,
+    "end": 36.544,
     "spk": "narrator"
   },
   {
     "word": "the",
-    "start": 35.512,
-    "end": 35.579,
+    "start": 36.555,
+    "end": 36.622,
     "spk": "narrator"
   },
   {
     "word": "Christmas",
-    "start": 35.59,
-    "end": 35.979,
+    "start": 36.633,
+    "end": 37.022,
     "spk": "narrator"
   },
   {
     "word": "tree",
-    "start": 35.99,
-    "end": 36.29,
+    "start": 37.033,
+    "end": 37.333,
     "spk": "narrator"
   },
   {
     "word": "as",
-    "start": 36.302,
-    "end": 36.413,
+    "start": 37.345,
+    "end": 37.456,
     "spk": "narrator"
   },
   {
     "word": "the",
-    "start": 36.424,
-    "end": 36.502,
+    "start": 37.467,
+    "end": 37.545,
     "spk": "narrator"
   },
   {
     "word": "child",
-    "start": 36.513,
-    "end": 36.868,
+    "start": 37.556,
+    "end": 37.911,
     "spk": "narrator"
   },
   {
     "word": "fled",
-    "start": 36.879,
-    "end": 37.124,
+    "start": 37.922,
+    "end": 38.167,
     "spk": "narrator"
   },
   {
     "word": "inside",
-    "start": 37.135,
-    "end": 37.702,
+    "start": 38.178,
+    "end": 38.745,
     "spk": "narrator"
   },
   {
     "word": "No",
-    "start": 39.0,
-    "end": 39.214,
+    "start": 40.043,
+    "end": 40.257,
     "spk": "narrator"
   },
   {
     "word": "iron",
-    "start": 39.225,
-    "end": 39.533,
+    "start": 40.268,
+    "end": 40.576,
     "spk": "narrator"
   },
   {
     "word": "gate",
-    "start": 39.544,
-    "end": 39.785,
+    "start": 40.587,
+    "end": 40.828,
     "spk": "narrator"
   },
   {
     "word": "could",
-    "start": 39.796,
-    "end": 39.939,
+    "start": 40.839,
+    "end": 40.982,
     "spk": "narrator"
   },
   {
     "word": "stop",
-    "start": 39.95,
-    "end": 40.235,
+    "start": 40.993,
+    "end": 41.278,
     "spk": "narrator"
   },
   {
     "word": "the",
-    "start": 40.246,
-    "end": 40.323,
+    "start": 41.289,
+    "end": 41.366,
     "spk": "narrator"
   },
   {
     "word": "rider",
-    "start": 40.334,
-    "end": 40.685,
+    "start": 41.377,
+    "end": 41.728,
     "spk": "narrator"
   },
   {
     "word": "whose",
-    "start": 40.893,
-    "end": 41.058,
+    "start": 41.936,
+    "end": 42.101,
     "spk": "narrator"
   },
   {
     "word": "bone",
-    "start": 41.069,
-    "end": 41.321,
+    "start": 42.112,
+    "end": 42.364,
     "spk": "narrator"
   },
   {
     "word": "whip",
-    "start": 41.332,
-    "end": 41.53,
+    "start": 42.375,
+    "end": 42.573,
     "spk": "narrator"
   },
   {
     "word": "tore",
-    "start": 41.541,
-    "end": 41.771,
+    "start": 42.584,
+    "end": 42.814,
     "spk": "narrator"
   },
   {
     "word": "into",
-    "start": 41.782,
-    "end": 41.936,
+    "start": 42.825,
+    "end": 42.979,
     "spk": "narrator"
   },
   {
     "word": "the",
-    "start": 41.947,
-    "end": 42.034,
+    "start": 42.99,
+    "end": 43.077,
     "spk": "narrator"
   },
   {
     "word": "guardian's",
-    "start": 42.045,
-    "end": 42.473,
+    "start": 43.088,
+    "end": 43.516,
     "spk": "narrator"
   },
   {
     "word": "side",
-    "start": 42.484,
-    "end": 42.879,
+    "start": 43.527,
+    "end": 43.922,
     "spk": "narrator"
   },
   {
     "word": "Yet",
-    "start": 44.185,
-    "end": 44.309,
+    "start": 45.227,
+    "end": 45.351,
     "spk": "narrator"
   },
   {
     "word": "the",
-    "start": 44.32,
-    "end": 44.409,
+    "start": 45.362,
+    "end": 45.451,
     "spk": "narrator"
   },
   {
     "word": "sacrificial",
-    "start": 44.42,
-    "end": 45.061,
+    "start": 45.462,
+    "end": 46.103,
     "spk": "narrator"
   },
   {
     "word": "hound",
-    "start": 45.072,
-    "end": 45.316,
+    "start": 46.114,
+    "end": 46.358,
     "spk": "narrator"
   },
   {
     "word": "rose",
-    "start": 45.327,
-    "end": 45.592,
+    "start": 46.369,
+    "end": 46.634,
     "spk": "narrator"
   },
   {
     "word": "unbroken",
-    "start": 45.603,
-    "end": 46.134,
+    "start": 46.645,
+    "end": 47.176,
     "spk": "narrator"
   },
   {
     "word": "bound",
-    "start": 46.366,
-    "end": 46.665,
+    "start": 47.408,
+    "end": 47.707,
     "spk": "narrator"
   },
   {
     "word": "by",
-    "start": 46.676,
-    "end": 46.809,
+    "start": 47.718,
+    "end": 47.851,
     "spk": "narrator"
   },
   {
     "word": "ancient",
-    "start": 46.82,
-    "end": 47.196,
+    "start": 47.862,
+    "end": 48.238,
     "spk": "narrator"
   },
   {
     "word": "blood",
-    "start": 47.207,
-    "end": 47.45,
+    "start": 48.249,
+    "end": 48.492,
     "spk": "narrator"
   },
   {
     "word": "to",
-    "start": 47.461,
-    "end": 47.561,
+    "start": 48.503,
+    "end": 48.603,
     "spk": "narrator"
   },
   {
     "word": "guard",
-    "start": 47.572,
-    "end": 47.815,
+    "start": 48.614,
+    "end": 48.857,
     "spk": "narrator"
   },
   {
     "word": "the",
-    "start": 47.826,
-    "end": 47.892,
+    "start": 48.868,
+    "end": 48.934,
     "spk": "narrator"
   },
   {
     "word": "church",
-    "start": 47.904,
-    "end": 48.39,
+    "start": 48.946,
+    "end": 49.432,
     "spk": "narrator"
   },
   {
     "word": "Dark",
-    "start": 49.71,
-    "end": 49.93,
+    "start": 50.753,
+    "end": 50.973,
     "spk": "narrator"
   },
   {
     "word": "bone",
-    "start": 49.941,
-    "end": 50.184,
+    "start": 50.984,
+    "end": 51.227,
     "spk": "narrator"
   },
   {
     "word": "spires",
-    "start": 50.195,
-    "end": 50.603,
+    "start": 51.238,
+    "end": 51.646,
     "spk": "narrator"
   },
   {
     "word": "erupted",
-    "start": 50.614,
-    "end": 51.033,
+    "start": 51.657,
+    "end": 52.076,
     "spk": "narrator"
   },
   {
     "word": "from",
-    "start": 51.044,
-    "end": 51.154,
+    "start": 52.087,
+    "end": 52.197,
     "spk": "narrator"
   },
   {
     "word": "the",
-    "start": 51.166,
-    "end": 51.232,
+    "start": 52.209,
+    "end": 52.275,
     "spk": "narrator"
   },
   {
     "word": "snow",
-    "start": 51.243,
-    "end": 51.596,
+    "start": 52.286,
+    "end": 52.639,
     "spk": "narrator"
   },
   {
     "word": "as",
-    "start": 51.607,
-    "end": 51.75,
+    "start": 52.65,
+    "end": 52.793,
     "spk": "narrator"
   },
   {
     "word": "phantom",
-    "start": 51.761,
-    "end": 52.114,
+    "start": 52.804,
+    "end": 53.157,
     "spk": "narrator"
   },
   {
     "word": "flames",
-    "start": 52.125,
-    "end": 52.511,
+    "start": 53.168,
+    "end": 53.554,
     "spk": "narrator"
   },
   {
     "word": "swarmed",
-    "start": 52.522,
-    "end": 52.908,
+    "start": 53.565,
+    "end": 53.951,
     "spk": "narrator"
   },
   {
     "word": "the",
-    "start": 52.919,
-    "end": 52.997,
+    "start": 53.962,
+    "end": 54.04,
     "spk": "narrator"
   },
   {
     "word": "doors",
-    "start": 53.008,
-    "end": 53.493,
+    "start": 54.051,
+    "end": 54.536,
     "spk": "narrator"
   },
   {
     "word": "Then",
-    "start": 54.809,
-    "end": 55.001,
+    "start": 55.852,
+    "end": 56.044,
     "spk": "narrator"
   },
   {
     "word": "the",
-    "start": 55.012,
-    "end": 55.112,
+    "start": 56.055,
+    "end": 56.155,
     "spk": "narrator"
   },
   {
     "word": "Grim",
-    "start": 55.123,
-    "end": 55.356,
+    "start": 56.166,
+    "end": 56.399,
     "spk": "narrator"
   },
   {
     "word": "howled",
-    "start": 55.367,
-    "end": 55.743,
+    "start": 56.41,
+    "end": 56.786,
     "spk": "narrator"
   },
   {
     "word": "tolling",
-    "start": 55.943,
-    "end": 56.242,
+    "start": 56.986,
+    "end": 57.285,
     "spk": "narrator"
   },
   {
     "word": "the",
-    "start": 56.253,
-    "end": 56.308,
+    "start": 57.296,
+    "end": 57.351,
     "spk": "narrator"
   },
   {
     "word": "midnight",
-    "start": 56.319,
-    "end": 56.729,
+    "start": 57.362,
+    "end": 57.772,
     "spk": "narrator"
   },
   {
     "word": "bell",
-    "start": 56.74,
-    "end": 56.984,
+    "start": 57.783,
+    "end": 58.027,
     "spk": "narrator"
   },
   {
     "word": "whose",
-    "start": 56.995,
-    "end": 57.194,
+    "start": 58.038,
+    "end": 58.237,
     "spk": "narrator"
   },
   {
     "word": "silver",
-    "start": 57.205,
-    "end": 57.537,
+    "start": 58.248,
+    "end": 58.58,
     "spk": "narrator"
   },
   {
     "word": "waves",
-    "start": 57.548,
-    "end": 57.825,
+    "start": 58.591,
+    "end": 58.868,
     "spk": "narrator"
   },
   {
     "word": "shattered",
-    "start": 57.836,
-    "end": 58.235,
+    "start": 58.879,
+    "end": 59.278,
     "spk": "narrator"
   },
   {
     "word": "every",
-    "start": 58.246,
-    "end": 58.479,
+    "start": 59.289,
+    "end": 59.522,
     "spk": "narrator"
   },
   {
     "word": "flame",
-    "start": 58.49,
-    "end": 58.933,
+    "start": 59.533,
+    "end": 59.976,
     "spk": "narrator"
   },
   {
     "word": "Cornered",
-    "start": 60.25,
-    "end": 60.59,
+    "start": 61.292,
+    "end": 61.632,
     "spk": "narrator"
   },
   {
     "word": "the",
-    "start": 60.779,
-    "end": 60.889,
+    "start": 61.821,
+    "end": 61.931,
     "spk": "narrator"
   },
   {
     "word": "Dullahan",
-    "start": 60.901,
-    "end": 61.311,
+    "start": 61.943,
+    "end": 62.353,
     "spk": "narrator"
   },
   {
     "word": "screamed",
-    "start": 61.322,
-    "end": 61.677,
+    "start": 62.364,
+    "end": 62.719,
     "spk": "narrator"
   },
   {
     "word": "to",
-    "start": 61.688,
-    "end": 61.743,
+    "start": 62.73,
+    "end": 62.785,
     "spk": "narrator"
   },
   {
     "word": "speak",
-    "start": 61.754,
-    "end": 62.042,
+    "start": 62.796,
+    "end": 63.084,
     "spk": "narrator"
   },
   {
     "word": "the",
-    "start": 62.054,
-    "end": 62.131,
+    "start": 63.096,
+    "end": 63.173,
     "spk": "narrator"
   },
   {
     "word": "child's",
-    "start": 62.142,
-    "end": 62.553,
+    "start": 63.184,
+    "end": 63.595,
     "spk": "narrator"
   },
   {
     "word": "name",
-    "start": 62.564,
-    "end": 62.874,
+    "start": 63.606,
+    "end": 63.916,
     "spk": "narrator"
   },
   {
     "word": "firing",
-    "start": 63.129,
-    "end": 63.484,
+    "start": 64.171,
+    "end": 64.526,
     "spk": "narrator"
   },
   {
     "word": "a",
-    "start": 63.495,
-    "end": 63.55,
+    "start": 64.537,
+    "end": 64.592,
     "spk": "narrator"
   },
   {
     "word": "crimson",
-    "start": 63.561,
-    "end": 63.983,
+    "start": 64.603,
+    "end": 65.025,
     "spk": "narrator"
   },
   {
     "word": "curse",
-    "start": 63.994,
-    "end": 64.293,
+    "start": 65.036,
+    "end": 65.335,
     "spk": "narrator"
   },
   {
     "word": "toward",
-    "start": 64.304,
-    "end": 64.537,
+    "start": 65.346,
+    "end": 65.579,
     "spk": "narrator"
   },
   {
     "word": "the",
-    "start": 64.548,
-    "end": 64.615,
+    "start": 65.59,
+    "end": 65.657,
     "spk": "narrator"
   },
   {
     "word": "door",
-    "start": 64.626,
-    "end": 65.003,
+    "start": 65.668,
+    "end": 66.045,
     "spk": "narrator"
   },
   {
     "word": "From",
-    "start": 66.287,
-    "end": 66.393,
+    "start": 67.33,
+    "end": 67.436,
     "spk": "narrator"
   },
   {
     "word": "the",
-    "start": 66.404,
-    "end": 66.459,
+    "start": 67.447,
+    "end": 67.502,
     "spk": "narrator"
   },
   {
     "word": "shadows",
-    "start": 66.471,
-    "end": 67.036,
+    "start": 67.514,
+    "end": 68.079,
     "spk": "narrator"
   },
   {
     "word": "the",
-    "start": 67.158,
-    "end": 67.258,
+    "start": 68.201,
+    "end": 68.301,
     "spk": "narrator"
   },
   {
     "word": "child",
-    "start": 67.269,
-    "end": 67.657,
+    "start": 68.312,
+    "end": 68.7,
     "spk": "narrator"
   },
   {
     "word": "threw",
-    "start": 67.668,
-    "end": 67.856,
+    "start": 68.711,
+    "end": 68.899,
     "spk": "narrator"
   },
   {
     "word": "her",
-    "start": 67.868,
-    "end": 67.978,
+    "start": 68.911,
+    "end": 69.021,
     "spk": "narrator"
   },
   {
     "word": "last",
-    "start": 67.989,
-    "end": 68.344,
+    "start": 69.032,
+    "end": 69.387,
     "spk": "narrator"
   },
   {
     "word": "gold",
-    "start": 68.355,
-    "end": 68.61,
+    "start": 69.398,
+    "end": 69.653,
     "spk": "narrator"
   },
   {
     "word": "coin",
-    "start": 68.621,
-    "end": 68.932,
+    "start": 69.664,
+    "end": 69.975,
     "spk": "narrator"
   },
   {
     "word": "into",
-    "start": 68.943,
-    "end": 69.109,
+    "start": 69.986,
+    "end": 70.152,
     "spk": "narrator"
   },
   {
     "word": "the",
-    "start": 69.12,
-    "end": 69.209,
+    "start": 70.163,
+    "end": 70.252,
     "spk": "narrator"
   },
   {
     "word": "snow",
-    "start": 69.22,
-    "end": 69.664,
+    "start": 70.263,
+    "end": 70.707,
     "spk": "narrator"
   },
   {
     "word": "Blinded",
-    "start": 71.21,
-    "end": 71.531,
+    "start": 72.252,
+    "end": 72.574,
     "spk": "narrator"
   },
   {
     "word": "by",
-    "start": 71.542,
-    "end": 71.686,
+    "start": 72.585,
+    "end": 72.729,
     "spk": "narrator"
   },
   {
     "word": "gold",
-    "start": 71.697,
-    "end": 72.041,
+    "start": 72.74,
+    "end": 73.084,
     "spk": "narrator"
   },
   {
     "word": "the",
-    "start": 72.229,
-    "end": 72.318,
+    "start": 73.273,
+    "end": 73.362,
     "spk": "narrator"
   },
   {
     "word": "headless",
-    "start": 72.329,
-    "end": 72.717,
+    "start": 73.373,
+    "end": 73.762,
     "spk": "narrator"
   },
   {
     "word": "rider",
-    "start": 72.728,
-    "end": 73.016,
+    "start": 73.773,
+    "end": 74.061,
     "spk": "narrator"
   },
   {
     "word": "faltered",
-    "start": 73.027,
-    "end": 73.471,
+    "start": 74.072,
+    "end": 74.517,
     "spk": "narrator"
   },
   {
     "word": "and",
-    "start": 73.725,
-    "end": 73.836,
+    "start": 74.772,
+    "end": 74.883,
     "spk": "narrator"
   },
   {
     "word": "the",
-    "start": 73.847,
-    "end": 73.925,
+    "start": 74.894,
+    "end": 74.972,
     "spk": "narrator"
   },
   {
     "word": "Grim's",
-    "start": 73.936,
-    "end": 74.268,
+    "start": 74.983,
+    "end": 75.316,
     "spk": "narrator"
   },
   {
     "word": "moonlight",
-    "start": 74.28,
-    "end": 74.69,
+    "start": 75.327,
+    "end": 75.738,
     "spk": "narrator"
   },
   {
     "word": "blast",
-    "start": 74.701,
-    "end": 75.011,
+    "start": 75.749,
+    "end": 76.06,
     "spk": "narrator"
   },
   {
     "word": "shattered",
-    "start": 75.022,
-    "end": 75.377,
+    "start": 76.071,
+    "end": 76.426,
     "spk": "narrator"
   },
   {
     "word": "him",
-    "start": 75.388,
-    "end": 75.488,
+    "start": 76.437,
+    "end": 76.537,
     "spk": "narrator"
   },
   {
     "word": "into",
-    "start": 75.499,
-    "end": 75.709,
+    "start": 76.548,
+    "end": 76.759,
     "spk": "narrator"
   },
   {
     "word": "ash",
-    "start": 75.72,
-    "end": 76.175,
+    "start": 76.77,
+    "end": 77.225,
     "spk": "narrator"
   },
   {
     "word": "Inside",
-    "start": 77.503,
-    "end": 77.998,
+    "start": 78.546,
+    "end": 79.041,
     "spk": "narrator"
   },
   {
     "word": "Christmas",
-    "start": 78.197,
-    "end": 78.596,
+    "start": 79.24,
+    "end": 79.639,
     "spk": "narrator"
   },
   {
     "word": "carols",
-    "start": 78.607,
-    "end": 79.04,
+    "start": 79.65,
+    "end": 80.083,
     "spk": "narrator"
   },
   {
     "word": "echoed",
-    "start": 79.051,
-    "end": 79.372,
+    "start": 80.094,
+    "end": 80.415,
     "spk": "narrator"
   },
   {
     "word": "softly",
-    "start": 79.383,
-    "end": 79.871,
+    "start": 80.426,
+    "end": 80.914,
     "spk": "narrator"
   },
   {
     "word": "as",
-    "start": 79.882,
-    "end": 79.993,
+    "start": 80.925,
+    "end": 81.036,
     "spk": "narrator"
   },
   {
     "word": "the",
-    "start": 80.004,
-    "end": 80.092,
+    "start": 81.047,
+    "end": 81.135,
     "spk": "narrator"
   },
   {
     "word": "wounded",
-    "start": 80.104,
-    "end": 80.425,
+    "start": 81.147,
+    "end": 81.468,
     "spk": "narrator"
   },
   {
     "word": "Grim",
-    "start": 80.436,
-    "end": 80.691,
+    "start": 81.479,
+    "end": 81.734,
     "spk": "narrator"
   },
   {
     "word": "bowed",
-    "start": 80.702,
-    "end": 81.001,
+    "start": 81.745,
+    "end": 82.044,
     "spk": "narrator"
   },
   {
     "word": "beside",
-    "start": 81.012,
-    "end": 81.345,
+    "start": 82.055,
+    "end": 82.388,
     "spk": "narrator"
   },
   {
     "word": "the",
-    "start": 81.356,
-    "end": 81.411,
+    "start": 82.399,
+    "end": 82.454,
     "spk": "narrator"
   },
   {
     "word": "trembling",
-    "start": 81.423,
-    "end": 81.799,
+    "start": 82.466,
+    "end": 82.842,
     "spk": "narrator"
   },
   {
     "word": "child",
-    "start": 81.81,
-    "end": 82.32,
+    "start": 82.853,
+    "end": 83.363,
     "spk": "narrator"
   },
   {
     "word": "Keep",
-    "start": 83.626,
-    "end": 83.761,
+    "start": 84.669,
+    "end": 84.816,
     "spk": "grim"
   },
   {
     "word": "your",
-    "start": 83.786,
-    "end": 83.922,
+    "start": 84.844,
+    "end": 84.993,
     "spk": "grim"
   },
   {
     "word": "faith",
-    "start": 83.935,
-    "end": 84.196,
+    "start": 85.007,
+    "end": 85.293,
     "spk": "grim"
   },
   {
     "word": "close",
-    "start": 84.221,
-    "end": 84.631,
+    "start": 85.32,
+    "end": 85.77,
     "spk": "grim"
   },
   {
     "word": "little",
-    "start": 84.793,
-    "end": 85.066,
+    "start": 85.947,
+    "end": 86.246,
     "spk": "grim"
   },
   {
     "word": "one",
-    "start": 85.091,
-    "end": 85.389,
+    "start": 86.273,
+    "end": 86.6,
     "spk": "grim"
   },
   {
     "word": "Gold",
-    "start": 85.853,
-    "end": 86.059,
+    "start": 87.066,
+    "end": 87.291,
     "spk": "grim"
   },
   {
     "word": "fades",
-    "start": 86.083,
-    "end": 86.506,
+    "start": 87.318,
+    "end": 87.78,
     "spk": "grim"
   },
   {
     "word": "but",
-    "start": 86.681,
-    "end": 86.817,
+    "start": 87.971,
+    "end": 88.121,
     "spk": "grim"
   },
   {
     "word": "the",
-    "start": 86.842,
-    "end": 86.929,
+    "start": 88.148,
+    "end": 88.243,
     "spk": "grim"
   },
   {
     "word": "night",
-    "start": 86.942,
-    "end": 87.153,
+    "start": 88.257,
+    "end": 88.488,
     "spk": "grim"
   },
   {
     "word": "does",
-    "start": 87.166,
-    "end": 87.352,
+    "start": 88.502,
+    "end": 88.706,
     "spk": "grim"
   },
   {
     "word": "not",
-    "start": 87.365,
-    "end": 87.738,
+    "start": 88.719,
+    "end": 89.127,
     "spk": "grim"
   },
   {
     "word": "Thank",
-    "start": 89.065,
-    "end": 89.323,
+    "start": 90.449,
+    "end": 90.707,
     "spk": "kid"
   },
   {
     "word": "you",
-    "start": 89.337,
-    "end": 89.684,
+    "start": 90.721,
+    "end": 91.068,
     "spk": "kid"
   },
   {
     "word": "The",
-    "start": 91.382,
-    "end": 91.439,
+    "start": 92.766,
+    "end": 92.823,
     "spk": "narrator"
   },
   {
     "word": "church",
-    "start": 91.45,
-    "end": 91.777,
+    "start": 92.834,
+    "end": 93.161,
     "spk": "narrator"
   },
   {
     "word": "doors",
-    "start": 91.788,
-    "end": 92.115,
+    "start": 93.172,
+    "end": 93.499,
     "spk": "narrator"
   },
   {
     "word": "closed",
-    "start": 92.126,
-    "end": 92.485,
+    "start": 93.51,
+    "end": 93.869,
     "spk": "narrator"
   },
   {
     "word": "in",
-    "start": 92.496,
-    "end": 92.583,
+    "start": 93.88,
+    "end": 93.967,
     "spk": "narrator"
   },
   {
     "word": "peace",
-    "start": 92.594,
-    "end": 92.986,
+    "start": 93.978,
+    "end": 94.37,
     "spk": "narrator"
   },
   {
     "word": "hiding",
-    "start": 93.226,
-    "end": 93.498,
+    "start": 94.61,
+    "end": 94.882,
     "spk": "narrator"
   },
   {
     "word": "the",
-    "start": 93.509,
-    "end": 93.585,
+    "start": 94.893,
+    "end": 94.969,
     "spk": "narrator"
   },
   {
     "word": "snow",
-    "start": 93.596,
-    "end": 93.923,
+    "start": 94.98,
+    "end": 95.307,
     "spk": "narrator"
   },
   {
     "word": "outside",
-    "start": 93.934,
-    "end": 94.489,
+    "start": 95.318,
+    "end": 95.873,
     "spk": "narrator"
   },
   {
     "word": "Midnight",
-    "start": 99.048,
-    "end": 99.464,
+    "start": 100.432,
+    "end": 100.887,
     "spk": "dullahan_whisper"
   },
   {
     "word": "Mass",
-    "start": 99.48,
-    "end": 99.817,
+    "start": 100.904,
+    "end": 101.275,
     "spk": "dullahan_whisper"
   },
   {
     "word": "is",
-    "start": 99.833,
-    "end": 100.025,
+    "start": 101.293,
+    "end": 101.505,
     "spk": "dullahan_whisper"
   },
   {
     "word": "not",
-    "start": 100.041,
-    "end": 100.346,
+    "start": 101.523,
+    "end": 101.858,
     "spk": "dullahan_whisper"
   },
   {
     "word": "over",
-    "start": 100.362,
-    "end": 100.859,
+    "start": 101.876,
+    "end": 102.424,
     "spk": "dullahan_whisper"
   }
 ]

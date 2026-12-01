@@ -22,7 +22,7 @@
         "#182840"
       ],
       "motif": "columns",
-      "accent": "#b8dcff"
+      "accent": "#9ae8ff"
     },
     "christmas-church": {
       "bg": [
@@ -40,33 +40,48 @@
       "y": 1410,
       "scale": 0.92,
       "flip": 1,
+      "z": 2,
       "aura": {
-        "color": "#ff2c3c",
-        "intensity": 0.85
+        "colors": [
+          "#6e0d18",
+          "#ff2c3c",
+          "#ffe066"
+        ],
+        "r": 220,
+        "h": 240
       },
-      "rim": "#ff6e7a",
+      "rim": "#ff5a68",
+      "rimPx": 6,
       "vis": [
         [
           0,
-          75.00999999999999
+          76.452
         ],
         [
-          97.048,
+          98.432,
           115
         ]
       ]
     },
     "grim": {
       "kind": "grim",
+      "variant": "v2",
       "x": 770,
-      "y": 1320,
+      "y": 1340,
       "scale": 1.08,
       "flip": -1,
+      "z": 2,
       "aura": {
-        "color": "#b8dcff",
-        "intensity": 0.9
+        "colors": [
+          "#1a4a8a",
+          "#7ec8ff",
+          "#ffffff"
+        ],
+        "r": 240,
+        "h": 210
       },
-      "rim": "#e8f4ff",
+      "rim": "#a8dcff",
+      "rimPx": 7,
       "vis": [
         [
           0,
@@ -77,160 +92,636 @@
           20
         ],
         [
-          33.133,
-          91.382
+          33.576,
+          92.766
         ]
       ]
     },
     "kid": {
       "kind": "kid",
       "variant": "xmas",
-      "x": 640,
-      "y": 1370,
-      "scale": 0.85,
+      "x": 620,
+      "y": 1320,
+      "scale": 0.8,
       "flip": -1,
+      "z": 3,
       "vis": [
         [
           20,
-          37.333000000000006
+          36.976000000000006
         ],
         [
-          22.253,
-          24.753
+          23.295,
+          25.695
         ],
         [
-          77.503,
-          93.382
+          78.546,
+          94.766
         ]
       ]
     }
   },
+  "props": [
+    {
+      "type": "shape",
+      "x": 540,
+      "y": 1340,
+      "scale": 1,
+      "z": 4,
+      "vis": [
+        [
+          24.095000000000002,
+          78.546
+        ]
+      ],
+      "shapes": [
+        {
+          "k": "glow",
+          "cx": 0,
+          "cy": 0,
+          "r": 210,
+          "color": "#ffd866",
+          "op": 0.85
+        },
+        {
+          "k": "ell",
+          "cx": 0,
+          "cy": 0,
+          "rx": 22,
+          "ry": 12,
+          "fill": "#ffdf6b",
+          "stroke": "#fff7cc",
+          "sw": 4
+        },
+        {
+          "k": "poly",
+          "pts": [
+            [
+              0,
+              -140
+            ],
+            [
+              10,
+              -14
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              -10,
+              -14
+            ]
+          ],
+          "fill": "#fff8d6",
+          "op": 0.9
+        },
+        {
+          "k": "poly",
+          "pts": [
+            [
+              -120,
+              0
+            ],
+            [
+              -14,
+              -8
+            ],
+            [
+              120,
+              0
+            ],
+            [
+              14,
+              8
+            ]
+          ],
+          "fill": "#fff8d6",
+          "op": 0.85
+        }
+      ]
+    }
+  ],
   "cues": [
     {
       "actor": "dullahan",
       "t0": 0,
       "t1": 4,
-      "action": "run"
-    },
-    {
-      "actor": "dullahan",
-      "t0": 4.5,
-      "t1": 11.5,
-      "action": "talk"
-    },
-    {
-      "actor": "dullahan",
-      "t0": 27.864,
-      "t1": 39,
-      "action": "run"
-    },
-    {
-      "actor": "dullahan",
-      "t0": 39,
-      "t1": 49.71,
-      "action": "strike"
-    },
-    {
-      "actor": "dullahan",
-      "t0": 49.71,
-      "t1": 60.25,
-      "action": "special"
-    },
-    {
-      "actor": "dullahan",
-      "t0": 60.25,
-      "t1": 71.21,
-      "action": "roar"
-    },
-    {
-      "actor": "dullahan",
-      "t0": 71.21,
-      "t1": 75.00999999999999,
-      "action": "defeat"
-    },
-    {
-      "actor": "dullahan",
-      "t0": 97.048,
-      "t1": 115,
-      "action": "talk"
+      "action": "run",
+      "params": {
+        "x": [
+          -200,
+          300
+        ],
+        "y": [
+          1410,
+          1410
+        ],
+        "ease": "outCubic"
+      }
     },
     {
       "actor": "grim",
       "t0": 0,
       "t1": 4,
-      "action": "growl"
+      "action": "lunge",
+      "params": {
+        "x": [
+          1100,
+          760
+        ],
+        "y": [
+          1340,
+          1340
+        ],
+        "arc": 140,
+        "ease": "outCubic"
+      }
+    },
+    {
+      "actor": "dullahan",
+      "t0": 4.5,
+      "t1": 11.2,
+      "action": "talk",
+      "params": {
+        "x": [
+          320,
+          320
+        ],
+        "y": [
+          1410,
+          1410
+        ]
+      }
     },
     {
       "actor": "grim",
       "t0": 11.8,
-      "t1": 20,
-      "action": "growl"
-    },
-    {
-      "actor": "grim",
-      "t0": 33.133,
-      "t1": 34.933,
-      "action": "lunge"
-    },
-    {
-      "actor": "grim",
-      "t0": 34.933,
-      "t1": 39,
-      "action": "crouch"
-    },
-    {
-      "actor": "grim",
-      "t0": 39,
-      "t1": 49.71,
-      "action": "crouch"
-    },
-    {
-      "actor": "grim",
-      "t0": 49.71,
-      "t1": 60.25,
-      "action": "growl"
-    },
-    {
-      "actor": "grim",
-      "t0": 60.25,
-      "t1": 77.503,
-      "action": "lunge"
-    },
-    {
-      "actor": "grim",
-      "t0": 77.503,
-      "t1": 91.382,
-      "action": "walk"
+      "t1": 18.8,
+      "action": "growl",
+      "params": {
+        "x": [
+          740,
+          740
+        ],
+        "y": [
+          1340,
+          1340
+        ]
+      }
     },
     {
       "actor": "kid",
       "t0": 20,
-      "t1": 27.864,
-      "action": "walk"
+      "t1": 28.906,
+      "action": "walk",
+      "params": {
+        "x": [
+          720,
+          600
+        ],
+        "y": [
+          1310,
+          1320
+        ],
+        "flip": -1
+      }
     },
     {
       "actor": "kid",
-      "t0": 27.864,
-      "t1": 35.333000000000006,
-      "action": "cower"
+      "t0": 28.906,
+      "t1": 35.476000000000006,
+      "action": "cower",
+      "params": {
+        "x": [
+          600,
+          620
+        ],
+        "y": [
+          1320,
+          1320
+        ],
+        "flip": -1
+      }
     },
     {
       "actor": "kid",
-      "t0": 35.333000000000006,
-      "t1": 37.333000000000006,
-      "action": "run"
+      "t0": 35.476000000000006,
+      "t1": 36.976000000000006,
+      "action": "run",
+      "params": {
+        "x": [
+          620,
+          1420
+        ],
+        "y": [
+          1320,
+          1320
+        ],
+        "flip": 1,
+        "speed": 3,
+        "ease": "inCubic"
+      }
+    },
+    {
+      "actor": "dullahan",
+      "t0": 20,
+      "t1": 28.906,
+      "action": "run",
+      "params": {
+        "x": [
+          -480,
+          -480
+        ],
+        "y": [
+          1410,
+          1410
+        ]
+      }
+    },
+    {
+      "actor": "dullahan",
+      "t0": 28.906,
+      "t1": 34.176,
+      "action": "run",
+      "params": {
+        "x": [
+          -420,
+          270
+        ],
+        "y": [
+          1410,
+          1410
+        ],
+        "ease": "outCubic"
+      }
+    },
+    {
+      "actor": "grim",
+      "t0": 33.576,
+      "t1": 34.326,
+      "action": "crouch",
+      "params": {
+        "x": [
+          560,
+          560
+        ],
+        "y": [
+          590,
+          590
+        ],
+        "scale": [
+          0.58,
+          0.58
+        ],
+        "flip": -1
+      }
+    },
+    {
+      "actor": "grim",
+      "t0": 34.326,
+      "t1": 35.276,
+      "action": "lunge",
+      "params": {
+        "x": [
+          560,
+          770
+        ],
+        "y": [
+          590,
+          1340
+        ],
+        "arc": 220,
+        "scale": [
+          0.58,
+          1.12
+        ],
+        "flip": -1,
+        "ease": "inCubic"
+      }
+    },
+    {
+      "actor": "grim",
+      "t0": 35.276,
+      "t1": 40.043,
+      "action": "growl",
+      "params": {
+        "x": [
+          770,
+          750
+        ],
+        "y": [
+          1340,
+          1340
+        ],
+        "scale": [
+          1.12,
+          1.12
+        ],
+        "flip": -1
+      }
+    },
+    {
+      "actor": "dullahan",
+      "t0": 34.176,
+      "t1": 40.043,
+      "action": "strike",
+      "params": {
+        "x": [
+          270,
+          320
+        ],
+        "y": [
+          1410,
+          1410
+        ]
+      }
+    },
+    {
+      "actor": "dullahan",
+      "t0": 40.043,
+      "t1": 45.227,
+      "action": "attack",
+      "params": {
+        "x": [
+          270,
+          440
+        ],
+        "y": [
+          1410,
+          1410
+        ],
+        "ease": "outCubic"
+      }
+    },
+    {
+      "actor": "grim",
+      "t0": 40.043,
+      "t1": 42.243,
+      "action": "crouch",
+      "params": {
+        "x": [
+          750,
+          750
+        ],
+        "y": [
+          1340,
+          1340
+        ]
+      }
+    },
+    {
+      "actor": "grim",
+      "t0": 42.243,
+      "t1": 45.227,
+      "action": "lunge",
+      "params": {
+        "x": [
+          750,
+          880
+        ],
+        "y": [
+          1340,
+          1340
+        ],
+        "arc": 70,
+        "ease": "outCubic"
+      }
+    },
+    {
+      "actor": "grim",
+      "t0": 45.227,
+      "t1": 50.753,
+      "action": "run",
+      "params": {
+        "x": [
+          880,
+          680
+        ],
+        "y": [
+          1340,
+          1340
+        ],
+        "ease": "outCubic"
+      }
+    },
+    {
+      "actor": "dullahan",
+      "t0": 45.227,
+      "t1": 50.753,
+      "action": "hurt",
+      "params": {
+        "x": [
+          440,
+          260
+        ],
+        "y": [
+          1410,
+          1410
+        ],
+        "ease": "outCubic"
+      }
+    },
+    {
+      "actor": "dullahan",
+      "t0": 50.753,
+      "t1": 55.852,
+      "action": "special",
+      "params": {
+        "x": [
+          260,
+          290
+        ],
+        "y": [
+          1410,
+          1410
+        ]
+      }
+    },
+    {
+      "actor": "grim",
+      "t0": 50.753,
+      "t1": 55.852,
+      "action": "crouch",
+      "params": {
+        "x": [
+          680,
+          760
+        ],
+        "y": [
+          1340,
+          1340
+        ]
+      }
+    },
+    {
+      "actor": "grim",
+      "t0": 55.852,
+      "t1": 61.292,
+      "action": "growl",
+      "params": {
+        "x": [
+          760,
+          740
+        ],
+        "y": [
+          1340,
+          1280
+        ],
+        "arc": 120
+      }
+    },
+    {
+      "actor": "dullahan",
+      "t0": 57.052,
+      "t1": 61.292,
+      "action": "hurt",
+      "params": {
+        "x": [
+          290,
+          180
+        ],
+        "y": [
+          1410,
+          1410
+        ],
+        "ease": "outCubic"
+      }
+    },
+    {
+      "actor": "dullahan",
+      "t0": 61.292,
+      "t1": 72.252,
+      "action": "roar",
+      "params": {
+        "x": [
+          180,
+          270
+        ],
+        "y": [
+          1410,
+          1410
+        ]
+      }
     },
     {
       "actor": "kid",
-      "t0": 22.253,
-      "t1": 24.753,
-      "action": "peek"
+      "t0": 23.295,
+      "t1": 25.695,
+      "action": "peek",
+      "params": {
+        "x": [
+          880,
+          860
+        ],
+        "y": [
+          1310,
+          1310
+        ],
+        "flip": -1
+      }
+    },
+    {
+      "actor": "grim",
+      "t0": 61.292,
+      "t1": 72.252,
+      "action": "growl",
+      "params": {
+        "x": [
+          740,
+          770
+        ],
+        "y": [
+          1340,
+          1340
+        ]
+      }
+    },
+    {
+      "actor": "grim",
+      "t0": 72.252,
+      "t1": 78.546,
+      "action": "lunge",
+      "params": {
+        "x": [
+          770,
+          580
+        ],
+        "y": [
+          1340,
+          1340
+        ],
+        "arc": 110,
+        "ease": "outCubic"
+      }
+    },
+    {
+      "actor": "dullahan",
+      "t0": 72.252,
+      "t1": 76.452,
+      "action": "defeat",
+      "params": {
+        "x": [
+          270,
+          -480
+        ],
+        "y": [
+          1410,
+          1410
+        ],
+        "arc": 90,
+        "ease": "inCubic"
+      }
+    },
+    {
+      "actor": "grim",
+      "t0": 78.546,
+      "t1": 92.766,
+      "action": "walk",
+      "params": {
+        "x": [
+          580,
+          720
+        ],
+        "y": [
+          1340,
+          1340
+        ]
+      }
     },
     {
       "actor": "kid",
-      "t0": 77.503,
-      "t1": 93.382,
-      "action": "look-up"
+      "t0": 78.546,
+      "t1": 94.766,
+      "action": "look-up",
+      "params": {
+        "x": [
+          620,
+          620
+        ],
+        "y": [
+          1320,
+          1320
+        ],
+        "flip": 1
+      }
+    },
+    {
+      "actor": "dullahan",
+      "t0": 98.432,
+      "t1": 115,
+      "action": "talk",
+      "params": {
+        "x": [
+          -280,
+          260
+        ],
+        "y": [
+          1410,
+          1410
+        ],
+        "ease": "outCubic"
+      }
     }
   ],
   "shots": [
@@ -238,26 +729,26 @@
       "t": 0,
       "type": "wide",
       "scene": "domain-christmas-church",
-      "push": 1.04,
+      "push": 1.05,
       "pan": [
         0,
-        -6
+        -8
       ]
     },
     {
       "t": 1.333,
-      "type": "cu",
+      "type": "follow",
       "actor": "dullahan",
-      "push": 1.05,
+      "push": 1.06,
       "pan": [
-        8,
+        16,
         0
       ]
     },
     {
       "t": 2.667,
       "type": "versus",
-      "push": 1.05,
+      "push": 1.06,
       "pan": [
         0,
         -6
@@ -313,12 +804,22 @@
       "scene": "domain-christmas-church",
       "push": 1.04,
       "pan": [
-        -12,
+        -10,
         0
       ]
     },
     {
-      "t": 23.283,
+      "t": 23.295,
+      "type": "cu",
+      "actor": "kid",
+      "push": 1.05,
+      "pan": [
+        -6,
+        0
+      ]
+    },
+    {
+      "t": 23.544,
       "type": "cu",
       "actor": "kid",
       "push": 1.04,
@@ -328,89 +829,126 @@
       ]
     },
     {
-      "t": 26.567,
-      "type": "follow",
-      "actor": "dullahan",
-      "push": 1.05,
-      "pan": [
-        16,
-        0
-      ]
-    },
-    {
-      "t": 29.85,
-      "type": "cu",
-      "actor": "dullahan",
-      "push": 1.04,
-      "pan": [
-        0,
-        -6
-      ]
-    },
-    {
-      "t": 33.133,
-      "type": "wide",
-      "push": 1.04,
+      "t": 25.695,
+      "type": "versus",
+      "push": 1.06,
       "pan": [
         0,
         -8
-      ]
-    },
-    {
-      "t": 35.089,
-      "type": "versus",
-      "push": 1.04,
-      "pan": [
-        0,
-        -6
       ],
       "a": "dullahan",
       "b": "grim"
     },
     {
-      "t": 37.044,
-      "type": "follow",
-      "actor": "kid",
-      "push": 1.04,
+      "t": 27.088,
+      "type": "wide",
+      "push": 1.05,
       "pan": [
         18,
         0
       ]
     },
     {
-      "t": 39,
-      "type": "wide",
-      "push": 1.04,
+      "t": 30.632,
+      "type": "follow",
+      "actor": "dullahan",
+      "push": 1.05,
       "pan": [
-        10,
+        12,
         0
       ]
     },
     {
-      "t": 41.678,
+      "t": 33.576,
+      "type": "wide",
+      "cx": 540,
+      "cy": 760,
+      "zoom": 1.15,
+      "push": 1.06,
+      "pan": [
+        0,
+        -14
+      ]
+    },
+    {
+      "t": 34.326,
+      "type": "wide",
+      "cx": 560,
+      "cy": 1020,
+      "zoom": 0.96,
+      "push": 1.04,
+      "pan": [
+        0,
+        26
+      ]
+    },
+    {
+      "t": 35.476,
+      "type": "wide",
+      "cx": 740,
+      "cy": 1120,
+      "zoom": 1,
+      "push": 1.04,
+      "pan": [
+        30,
+        0
+      ]
+    },
+    {
+      "t": 37.276,
       "type": "versus",
+      "push": 1.04,
+      "pan": [
+        0,
+        -6
+      ],
+      "a": "dullahan",
+      "b": "grim"
+    },
+    {
+      "t": 40.043,
+      "type": "wide",
       "push": 1.05,
       "pan": [
         12,
+        0
+      ]
+    },
+    {
+      "t": 42.721,
+      "type": "versus",
+      "push": 1.05,
+      "pan": [
+        10,
         0
       ],
       "a": "dullahan",
       "b": "grim"
     },
     {
-      "t": 44.355,
+      "t": 45.398,
       "type": "cu",
       "actor": "grim",
-      "push": 1.04,
+      "push": 1.05,
       "pan": [
-        -8,
+        -6,
         0
       ]
     },
     {
-      "t": 47.032,
-      "type": "low",
-      "actor": "grim",
+      "t": 48.075,
+      "type": "versus",
+      "push": 1.06,
+      "pan": [
+        -14,
+        0
+      ],
+      "a": "dullahan",
+      "b": "grim"
+    },
+    {
+      "t": 50.753,
+      "type": "wide",
       "push": 1.05,
       "pan": [
         0,
@@ -418,36 +956,30 @@
       ]
     },
     {
-      "t": 49.71,
-      "type": "wide",
-      "push": 1.04,
-      "pan": [
-        0,
-        -10
-      ]
-    },
-    {
-      "t": 52.345,
-      "type": "cu",
-      "actor": "dullahan",
-      "push": 1.04,
+      "t": 53.388,
+      "type": "versus",
+      "push": 1.05,
       "pan": [
         8,
         0
-      ]
+      ],
+      "a": "dullahan",
+      "b": "grim"
     },
     {
-      "t": 54.98,
-      "type": "cu",
-      "actor": "grim",
+      "t": 56.023,
+      "type": "wide",
+      "cx": 540,
+      "cy": 860,
+      "zoom": 0.94,
       "push": 1.05,
       "pan": [
         0,
-        -10
+        -16
       ]
     },
     {
-      "t": 57.615,
+      "t": 58.657,
       "type": "versus",
       "push": 1.05,
       "pan": [
@@ -458,47 +990,26 @@
       "b": "grim"
     },
     {
-      "t": 60.25,
+      "t": 61.292,
       "type": "cu",
       "actor": "dullahan",
-      "push": 1.05,
+      "push": 1.06,
       "pan": [
         0,
         -6
       ]
     },
     {
-      "t": 64.563,
-      "type": "insert",
-      "actor": "kid",
-      "push": 1.05,
-      "pan": [
-        0,
-        8
-      ]
-    },
-    {
-      "t": 68.876,
-      "type": "versus",
-      "push": 1.05,
-      "pan": [
-        0,
-        -8
-      ],
-      "a": "dullahan",
-      "b": "grim"
-    },
-    {
-      "t": 73.19,
+      "t": 74.052,
       "type": "wide",
       "push": 1.05,
       "pan": [
-        0,
-        -6
+        -16,
+        0
       ]
     },
     {
-      "t": 77.503,
+      "t": 78.546,
       "type": "wide",
       "push": 1.03,
       "pan": [
@@ -507,7 +1018,7 @@
       ]
     },
     {
-      "t": 82.129,
+      "t": 83.286,
       "type": "cu",
       "actor": "grim",
       "push": 1.04,
@@ -517,7 +1028,7 @@
       ]
     },
     {
-      "t": 86.756,
+      "t": 88.026,
       "type": "cu",
       "actor": "kid",
       "push": 1.04,
@@ -527,7 +1038,7 @@
       ]
     },
     {
-      "t": 91.382,
+      "t": 92.766,
       "type": "wide",
       "scene": "domain-christmas-church",
       "push": 1.03,
@@ -537,7 +1048,7 @@
       ]
     },
     {
-      "t": 99.255,
+      "t": 100.177,
       "type": "cu",
       "actor": "dullahan",
       "push": 1.05,
@@ -547,7 +1058,7 @@
       ]
     },
     {
-      "t": 107.127,
+      "t": 107.589,
       "type": "wide",
       "push": 1.04,
       "pan": [
@@ -572,75 +1083,174 @@
       "x": 220,
       "y": 1120,
       "w": 150,
-      "color": "#b8dcff",
+      "color": "#9ae8ff",
       "dur": 0.75
     },
     {
+      "type": "slash",
+      "t0": 2.6,
+      "x": 300,
+      "y": 1060,
+      "x2": 760,
+      "y2": 1080,
+      "r": 210,
+      "fly": 0.35,
+      "color": "#ff2c3c"
+    },
+    {
+      "type": "lightning",
+      "t0": 35.176,
+      "dur": 0.6,
+      "x": 770,
+      "y": 200,
+      "x2": 770,
+      "y2": 1340,
+      "color": "#9ae8ff",
+      "color2": "#ffffff",
+      "w": 26,
+      "branches": 5
+    },
+    {
       "type": "pillar",
-      "t0": 33.133,
+      "t0": 35.276,
       "dur": 0.7,
       "x": 770,
-      "color": "#b8dcff"
+      "y": 1340,
+      "w": 180,
+      "color": "#9ae8ff"
     },
     {
       "type": "slash",
-      "t0": 33.733000000000004,
-      "dur": 0.45,
-      "x": 540,
-      "y": 960,
-      "ang": -22,
+      "t0": 41.842999999999996,
+      "x": 360,
+      "y": 1040,
+      "x2": 780,
+      "y2": 1080,
+      "r": 250,
+      "fly": 0.34,
       "color": "#ff2c3c"
     },
     {
-      "type": "impact",
-      "t0": 34.033,
-      "dur": 0.4,
-      "x": 580,
-      "y": 960,
-      "color": "#b8dcff"
+      "type": "glint",
+      "t0": 45.427,
+      "dur": 0.5,
+      "actor": "grim",
+      "at": "eye",
+      "color": "#9ae8ff",
+      "r": 130
     },
     {
       "type": "slash",
-      "t0": 41.2,
-      "dur": 0.45,
-      "x": 660,
-      "y": 980,
-      "ang": 18,
-      "color": "#ff2c3c"
+      "t0": 46.427,
+      "x": 740,
+      "y": 1100,
+      "x2": 300,
+      "y2": 1020,
+      "r": 230,
+      "fly": 0.32,
+      "color": "#9ae8ff",
+      "flipV": true
     },
     {
-      "type": "rise",
-      "t0": 50.11,
-      "dur": 4.5,
-      "kind": "monolith",
-      "color": "#2b1218"
+      "type": "spikes",
+      "t0": 51.253,
+      "dur": 1.8,
+      "x": 300,
+      "y": 1080,
+      "x2": 780,
+      "y2": 1120,
+      "n": 8,
+      "stagger": 0.1,
+      "fly": 0.45,
+      "arc": 160,
+      "color": "#e8dfc8",
+      "color2": "#ff2c3c"
     },
     {
       "type": "orbs",
-      "t0": 54.51,
-      "dur": 2.2,
-      "from": "grim",
-      "to": "dullahan",
-      "count": 8,
+      "t0": 52.953,
+      "x": 280,
+      "y": 980,
+      "x2": 780,
+      "y2": 1040,
+      "n": 6,
+      "stagger": 0.12,
+      "fly": 0.55,
+      "arc": 220,
+      "r": 28,
+      "color": "#ff3848"
+    },
+    {
+      "type": "lightning",
+      "t0": 56.151999999999994,
+      "dur": 0.7,
+      "x": 480,
+      "y": 540,
+      "x2": 280,
+      "y2": 1180,
+      "color": "#ffd866",
+      "color2": "#9ae8ff",
+      "w": 28,
+      "branches": 5
+    },
+    {
+      "type": "orbs",
+      "t0": 56.452,
+      "x": 480,
+      "y": 560,
+      "x2": 260,
+      "y2": 1140,
+      "n": 9,
+      "stagger": 0.09,
+      "fly": 0.55,
+      "arc": 240,
+      "r": 30,
+      "color": "#ffd866"
+    },
+    {
+      "type": "pillar",
+      "t0": 24.095000000000002,
+      "dur": 0.9,
+      "x": 540,
+      "y": 1340,
+      "w": 120,
       "color": "#ffd866"
     },
     {
       "type": "beam-clash",
-      "t0": 69.71,
-      "dur": 3,
-      "left": "dullahan",
-      "right": "grim",
-      "colL": "#ff2c3c",
-      "colR": "#ffd866",
-      "win": "R"
+      "t0": 25.695,
+      "dur": 3.8,
+      "x": 300,
+      "y": 1060,
+      "x2": 760,
+      "y2": 1100,
+      "colorL": "#ff2c3c",
+      "colorR": "#ffd866",
+      "w": 84,
+      "win": "R",
+      "winAt": 2.4
+    },
+    {
+      "type": "lightning",
+      "t0": 72.85199999999999,
+      "dur": 0.7,
+      "x": 540,
+      "y": 180,
+      "x2": 260,
+      "y2": 1200,
+      "color": "#ffd866",
+      "color2": "#9ae8ff",
+      "w": 32,
+      "branches": 6
     },
     {
       "type": "glint",
-      "t0": 98.048,
+      "t0": 99.432,
       "dur": 2,
       "actor": "dullahan",
-      "marker": "eye",
-      "color": "#ffe066"
+      "at": "eye",
+      "color": "#ffe066",
+      "r": 140
     }
   ],
   "text": [
@@ -695,7 +1305,7 @@
       "shadow": "#1a2e4a",
       "bg": {
         "fill": "#0a0614",
-        "stroke": "#b8dcff",
+        "stroke": "#9ae8ff",
         "sw": 6
       }
     },
@@ -706,7 +1316,7 @@
       "x": 540,
       "y": 425,
       "size": 40,
-      "color": "#b8dcff",
+      "color": "#9ae8ff",
       "anim": "pop"
     },
     {
@@ -730,7 +1340,7 @@
       "x": 540,
       "y": 1000,
       "size": 70,
-      "color": "#b8dcff",
+      "color": "#9ae8ff",
       "anim": "blink",
       "shadow": "#000"
     },
@@ -751,12 +1361,12 @@
       "x": 540,
       "y": 240,
       "size": 50,
-      "color": "#b8dcff",
+      "color": "#9ae8ff",
       "anim": "pop"
     },
     {
       "text": "CAN ONE GRIM STOP THE DEATH COACH?",
-      "t0": 100.648,
+      "t0": 102.032,
       "t1": 114.9,
       "x": 540,
       "y": 1580,
@@ -801,9 +1411,21 @@
       "color": "#ffffff"
     },
     {
-      "t0": 71.71,
-      "dur": 0.14,
-      "amp": 0.9,
+      "t0": 35.276,
+      "dur": 0.12,
+      "amp": 0.85,
+      "color": "#d8f4ff"
+    },
+    {
+      "t0": 56.151999999999994,
+      "dur": 0.12,
+      "amp": 0.8,
+      "color": "#fff4c4"
+    },
+    {
+      "t0": 72.85199999999999,
+      "dur": 0.16,
+      "amp": 0.95,
       "color": "#ffffff"
     }
   ],
@@ -839,14 +1461,29 @@
       "amp": 26
     },
     {
-      "t0": 41.4,
-      "dur": 0.35,
-      "amp": 12
+      "t0": 35.276,
+      "dur": 0.5,
+      "amp": 22
     },
     {
-      "t0": 71.71,
-      "dur": 0.6,
+      "t0": 42.143,
+      "dur": 0.4,
       "amp": 18
+    },
+    {
+      "t0": 46.727,
+      "dur": 0.4,
+      "amp": 18
+    },
+    {
+      "t0": 56.352,
+      "dur": 0.5,
+      "amp": 20
+    },
+    {
+      "t0": 72.85199999999999,
+      "dur": 0.8,
+      "amp": 26
     }
   ],
   "cinema": [
@@ -863,8 +1500,8 @@
       18.85
     ],
     [
-      39,
-      77.503
+      40.043,
+      78.546
     ]
   ],
   "embers": [
@@ -881,7 +1518,7 @@
     [
       11.8,
       18.8,
-      "#b8dcff"
+      "#9ae8ff"
     ],
     [
       20,

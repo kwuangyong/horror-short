@@ -2,56 +2,35 @@
   "fps": 30,
   "width": 1080,
   "height": 1920,
-  "duration": 134.695,
+  "duration": 115,
   "sides": {
     "left": "dullahan",
     "right": "grim"
   },
   "domains": {
     "otherworld": {
-      "sky": [
-        "#0c0306",
-        "#280810"
-      ],
-      "glow": "#ff2c3c",
-      "floor": [
-        "#1c090e",
-        "#080305"
+      "bg": [
+        "#14080e",
+        "#2e0e18"
       ],
       "motif": "spires",
-      "rock": "#18080c",
-      "motes": "#ff4a58",
-      "mist": "#8a1420",
-      "horizon": 1080
+      "accent": "#ff2c3c"
     },
     "churchyard": {
-      "sky": [
-        "#060d18",
-        "#15253d"
-      ],
-      "glow": "#b8dcff",
-      "floor": [
-        "#122034",
-        "#080e18"
+      "bg": [
+        "#0a1220",
+        "#182840"
       ],
       "motif": "columns",
-      "rock": "#1e2c44",
-      "motes": "#d8ecff",
-      "mist": "#5a7ea8",
-      "horizon": 1080
+      "accent": "#b8dcff"
     },
     "christmas-church": {
-      "sky": [
+      "bg": [
         "#0c1524",
         "#1b2b42"
       ],
-      "glow": "#ffd866",
-      "floor": [
-        "#141f30",
-        "#0a101a"
-      ],
       "motif": "monoliths",
-      "horizon": 1080
+      "accent": "#ffd866"
     }
   },
   "actors": {
@@ -61,7 +40,6 @@
       "y": 1410,
       "scale": 0.92,
       "flip": 1,
-      "z": 30,
       "aura": {
         "color": "#ff2c3c",
         "intensity": 0.85
@@ -70,21 +48,20 @@
       "vis": [
         [
           0,
-          103.34500000000001
+          75.00999999999999
         ],
         [
-          125.064,
-          134.695
+          97.048,
+          115
         ]
       ]
     },
     "grim": {
       "kind": "grim",
-      "x": 800,
-      "y": 1350,
-      "scale": 1.02,
+      "x": 770,
+      "y": 1320,
+      "scale": 1.08,
       "flip": -1,
-      "z": 32,
       "aura": {
         "color": "#b8dcff",
         "intensity": 0.9
@@ -93,1635 +70,486 @@
       "vis": [
         [
           0,
-          3
+          4
         ],
         [
-          13.8,
-          23.5
+          11.5,
+          20
         ],
         [
-          44.626,
-          118.564
+          33.133,
+          91.382
         ]
       ]
     },
     "kid": {
       "kind": "kid",
+      "variant": "xmas",
       "x": 640,
-      "y": 1360,
-      "scale": 0.82,
+      "y": 1370,
+      "scale": 0.85,
       "flip": -1,
-      "z": 28,
       "vis": [
         [
-          23.5,
-          52.691
+          20,
+          37.333000000000006
         ],
         [
-          88.066,
-          90.266
+          22.253,
+          24.753
         ],
         [
-          106.182,
-          121.064
+          77.503,
+          93.382
         ]
       ]
     }
-  },
-  "props": [
-    {
-      "type": "spire",
-      "x": 140,
-      "y": 1390,
-      "scale": 0.95,
-      "h": 520,
-      "w": 150,
-      "tilt": -10,
-      "color": "#ff2c3c",
-      "rock": "#241016",
-      "track": "rise",
-      "scene": "domain-christmas-church",
-      "z": 14,
-      "seed": 3
-    },
-    {
-      "type": "spire",
-      "x": 540,
-      "y": 1380,
-      "scale": 0.88,
-      "h": 460,
-      "w": 130,
-      "tilt": 12,
-      "color": "#ff2c3c",
-      "rock": "#241016",
-      "track": "rise",
-      "scene": "domain-christmas-church",
-      "z": 12,
-      "seed": 7
-    },
-    {
-      "type": "spire",
-      "x": 940,
-      "y": 1390,
-      "scale": 0.85,
-      "h": 410,
-      "w": 120,
-      "tilt": -6,
-      "color": "#ffd866",
-      "rock": "#1e1620",
-      "track": "rise",
-      "scene": "domain-christmas-church",
-      "z": 12,
-      "seed": 11
-    }
-  ],
-  "tracks": {
-    "rise": [
-      {
-        "t0": 0,
-        "t1": 69.894,
-        "v": 0
-      },
-      {
-        "t0": 69.894,
-        "t1": 71.09400000000001,
-        "v": 1,
-        "ease": "outCubic"
-      },
-      {
-        "t0": 71.09400000000001,
-        "t1": 134.695,
-        "v": 1
-      }
-    ]
   },
   "cues": [
     {
       "actor": "dullahan",
       "t0": 0,
-      "t1": 1,
-      "action": "special",
-      "params": {
-        "x": [
-          240,
-          270
-        ],
-        "y": [
-          1410,
-          1410
-        ],
-        "scale": 0.92,
-        "flip": 1
-      }
+      "t1": 4,
+      "action": "run"
     },
     {
       "actor": "dullahan",
-      "t0": 1,
-      "t1": 2,
-      "action": "run",
-      "params": {
-        "x": [
-          200,
-          320
-        ],
-        "y": [
-          1410,
-          1410
-        ],
-        "scale": 0.92,
-        "flip": 1,
-        "speed": 2.8
-      }
+      "t0": 4.5,
+      "t1": 11.5,
+      "action": "talk"
     },
     {
       "actor": "dullahan",
-      "t0": 2,
-      "t1": 3,
-      "action": "strike",
-      "params": {
-        "x": [
-          320,
-          340
-        ],
-        "y": [
-          1410,
-          1410
-        ],
-        "scale": 0.92,
-        "flip": 1
-      }
-    },
-    {
-      "actor": "grim",
-      "t0": 0,
-      "t1": 2,
-      "action": "crouch",
-      "params": {
-        "x": [
-          800,
-          800
-        ],
-        "y": [
-          1350,
-          1350
-        ],
-        "scale": 1.02,
-        "flip": -1
-      }
-    },
-    {
-      "actor": "grim",
-      "t0": 2,
-      "t1": 3,
-      "action": "lunge",
-      "params": {
-        "x": [
-          820,
-          740
-        ],
-        "y": [
-          1350,
-          1350
-        ],
-        "scale": 1.02,
-        "flip": -1
-      }
+      "t0": 27.864,
+      "t1": 39,
+      "action": "run"
     },
     {
       "actor": "dullahan",
-      "t0": 5,
-      "t1": 11.8,
-      "action": "talk",
-      "params": {
-        "x": [
-          290,
-          310
-        ],
-        "y": [
-          1410,
-          1410
-        ],
-        "scale": 0.96,
-        "flip": 1
-      }
-    },
-    {
-      "actor": "grim",
-      "t0": 14,
-      "t1": 21.2,
-      "action": "growl",
-      "params": {
-        "x": [
-          780,
-          760
-        ],
-        "y": [
-          1350,
-          1350
-        ],
-        "scale": 1.05,
-        "flip": -1
-      }
-    },
-    {
-      "actor": "dullahan",
-      "t0": 23.5,
-      "t1": 44.626,
-      "action": "run",
-      "params": {
-        "x": [
-          180,
-          290
-        ],
-        "y": [
-          1410,
-          1410
-        ],
-        "scale": 0.92,
-        "flip": 1
-      }
-    },
-    {
-      "actor": "dullahan",
-      "t0": 44.626,
-      "t1": 56.543,
-      "action": "special"
-    },
-    {
-      "actor": "dullahan",
-      "t0": 56.543,
-      "t1": 62.407,
+      "t0": 39,
+      "t1": 49.71,
       "action": "strike"
     },
     {
       "actor": "dullahan",
-      "t0": 62.407,
-      "t1": 64.286,
-      "action": "talk"
-    },
-    {
-      "actor": "dullahan",
-      "t0": 64.286,
-      "t1": 75.605,
+      "t0": 49.71,
+      "t1": 60.25,
       "action": "special"
     },
     {
       "actor": "dullahan",
-      "t0": 77.605,
-      "t1": 81.043,
-      "action": "hurt"
-    },
-    {
-      "actor": "dullahan",
-      "t0": 81.043,
-      "t1": 93.301,
-      "action": "hurt"
-    },
-    {
-      "actor": "dullahan",
-      "t0": 93.301,
-      "t1": 100.14500000000001,
+      "t0": 60.25,
+      "t1": 71.21,
       "action": "roar"
     },
     {
       "actor": "dullahan",
-      "t0": 100.14500000000001,
-      "t1": 103.34500000000001,
+      "t0": 71.21,
+      "t1": 75.00999999999999,
       "action": "defeat"
     },
     {
       "actor": "dullahan",
-      "t0": 125.064,
-      "t1": 134.695,
+      "t0": 97.048,
+      "t1": 115,
       "action": "talk"
     },
     {
       "actor": "grim",
-      "t0": 44.626,
-      "t1": 46.126,
-      "action": "lunge"
-    },
-    {
-      "actor": "grim",
-      "t0": 46.126,
-      "t1": 56.543,
-      "action": "crouch"
-    },
-    {
-      "actor": "grim",
-      "t0": 56.543,
-      "t1": 64.286,
-      "action": "crouch"
-    },
-    {
-      "actor": "grim",
-      "t0": 64.286,
-      "t1": 75.605,
+      "t0": 0,
+      "t1": 4,
       "action": "growl"
     },
     {
       "actor": "grim",
-      "t0": 75.605,
-      "t1": 81.043,
-      "action": "lunge"
-    },
-    {
-      "actor": "grim",
-      "t0": 81.043,
-      "t1": 93.301,
-      "action": "run"
-    },
-    {
-      "actor": "grim",
-      "t0": 93.301,
-      "t1": 106.182,
-      "action": "lunge"
-    },
-    {
-      "actor": "grim",
-      "t0": 106.182,
-      "t1": 111.705,
-      "action": "walk"
-    },
-    {
-      "actor": "grim",
-      "t0": 111.705,
-      "t1": 118.564,
+      "t0": 11.8,
+      "t1": 20,
       "action": "growl"
     },
     {
-      "actor": "kid",
-      "t0": 23.5,
-      "t1": 29,
+      "actor": "grim",
+      "t0": 33.133,
+      "t1": 34.933,
+      "action": "lunge"
+    },
+    {
+      "actor": "grim",
+      "t0": 34.933,
+      "t1": 39,
+      "action": "crouch"
+    },
+    {
+      "actor": "grim",
+      "t0": 39,
+      "t1": 49.71,
+      "action": "crouch"
+    },
+    {
+      "actor": "grim",
+      "t0": 49.71,
+      "t1": 60.25,
+      "action": "growl"
+    },
+    {
+      "actor": "grim",
+      "t0": 60.25,
+      "t1": 77.503,
+      "action": "lunge"
+    },
+    {
+      "actor": "grim",
+      "t0": 77.503,
+      "t1": 91.382,
       "action": "walk"
     },
     {
       "actor": "kid",
-      "t0": 29,
-      "t1": 50.491,
+      "t0": 20,
+      "t1": 27.864,
+      "action": "walk"
+    },
+    {
+      "actor": "kid",
+      "t0": 27.864,
+      "t1": 35.333000000000006,
       "action": "cower"
     },
     {
       "actor": "kid",
-      "t0": 50.491,
-      "t1": 52.691,
-      "action": "run",
-      "params": {
-        "x": [
-          640,
-          1280
-        ],
-        "y": [
-          1360,
-          1360
-        ],
-        "scale": 0.82,
-        "flip": 1,
-        "speed": 2.6
-      }
+      "t0": 35.333000000000006,
+      "t1": 37.333000000000006,
+      "action": "run"
     },
     {
       "actor": "kid",
-      "t0": 88.066,
-      "t1": 90.266,
-      "action": "peek",
-      "params": {
-        "x": [
-          640,
-          640
-        ],
-        "y": [
-          1360,
-          1360
-        ],
-        "scale": 0.82,
-        "flip": -1
-      }
+      "t0": 22.253,
+      "t1": 24.753,
+      "action": "peek"
     },
     {
       "actor": "kid",
-      "t0": 106.182,
-      "t1": 116.047,
+      "t0": 77.503,
+      "t1": 93.382,
       "action": "look-up"
-    },
-    {
-      "actor": "kid",
-      "t0": 116.047,
-      "t1": 121.064,
-      "action": "talk"
     }
   ],
   "shots": [
     {
       "t": 0,
-      "type": "ecu",
-      "scene": "domain-christmas-church",
-      "actor": "dullahan",
-      "anchor": {
-        "actor": "dullahan",
-        "at": "head",
-        "sx": 540,
-        "sy": 960
-      },
-      "push": 1.22,
-      "pushEase": "inCubic",
-      "pan": [
-        18,
-        -8
-      ],
-      "hand": 4
-    },
-    {
-      "t": 1,
-      "type": "low",
-      "actor": "dullahan",
-      "push": 1.2,
-      "pushEase": "outQuart",
-      "pan": [
-        40,
-        -18
-      ],
-      "hand": 6,
-      "whip": 0.18,
-      "whipDir": 1,
-      "crash": {
-        "at": 1.45,
-        "dur": 0.08,
-        "k": 1.5
-      }
-    },
-    {
-      "t": 2,
-      "type": "cu",
-      "actor": "grim",
-      "anchor": {
-        "actor": "grim",
-        "at": "head",
-        "sx": 540,
-        "sy": 960
-      },
-      "push": 1.18,
-      "pushEase": "outBack",
-      "pan": [
-        -16,
-        0
-      ],
-      "hand": 5,
-      "tr": {
-        "type": "whip",
-        "dir": -1,
-        "dur": 0.16
-      },
-      "whip": 0.18,
-      "whipDir": -1
-    },
-    {
-      "t": 3,
-      "type": "wide",
-      "scene": "domain-otherworld",
-      "cx": 540,
-      "cy": 960,
-      "zoom": 0.85,
-      "push": 1.05,
-      "pan": [
-        10,
-        0
-      ],
-      "pushEase": "outCubic"
-    },
-    {
-      "t": 5,
-      "type": "low",
-      "scene": "domain-otherworld",
-      "actor": "dullahan",
-      "push": 1.14,
-      "pushEase": "outCubic",
-      "pan": [
-        0,
-        -24
-      ],
-      "hand": 4
-    },
-    {
-      "t": 6.7,
-      "type": "cu",
-      "actor": "dullahan",
-      "anchor": {
-        "actor": "dullahan",
-        "at": "head",
-        "sx": 540,
-        "sy": 960
-      },
-      "push": 1.12,
-      "pushEase": "inOut",
-      "pan": [
-        12,
-        -8
-      ]
-    },
-    {
-      "t": 8.4,
-      "type": "ecu",
-      "actor": "dullahan",
-      "anchor": {
-        "actor": "dullahan",
-        "at": "eye",
-        "sx": 540,
-        "sy": 960
-      },
-      "push": 1.18,
-      "pushEase": "inCubic",
-      "pan": [
-        0,
-        -10
-      ]
-    },
-    {
-      "t": 10.1,
-      "type": "wide",
-      "cx": 540,
-      "cy": 960,
-      "zoom": 0.88,
-      "push": 1.08,
-      "pushEase": "outQuart",
-      "pan": [
-        -20,
-        -10
-      ]
-    },
-    {
-      "t": 11.82,
-      "type": "wide",
-      "scene": "domain-churchyard",
-      "cx": 540,
-      "cy": 960,
-      "zoom": 0.85,
-      "push": 1.05,
-      "pan": [
-        -10,
-        0
-      ],
-      "pushEase": "outCubic"
-    },
-    {
-      "t": 14,
-      "type": "low",
-      "scene": "domain-churchyard",
-      "actor": "grim",
-      "push": 1.14,
-      "pushEase": "outCubic",
-      "pan": [
-        0,
-        -24
-      ],
-      "hand": 4
-    },
-    {
-      "t": 15.8,
-      "type": "cu",
-      "actor": "grim",
-      "anchor": {
-        "actor": "grim",
-        "at": "head",
-        "sx": 540,
-        "sy": 960
-      },
-      "push": 1.12,
-      "pushEase": "inOut",
-      "pan": [
-        -12,
-        -8
-      ]
-    },
-    {
-      "t": 17.6,
-      "type": "ecu",
-      "actor": "grim",
-      "anchor": {
-        "actor": "grim",
-        "at": "eye",
-        "sx": 540,
-        "sy": 960
-      },
-      "push": 1.18,
-      "pushEase": "inCubic",
-      "pan": [
-        0,
-        -10
-      ]
-    },
-    {
-      "t": 19.4,
-      "type": "wide",
-      "cx": 540,
-      "cy": 960,
-      "zoom": 0.88,
-      "push": 1.08,
-      "pushEase": "outQuart",
-      "pan": [
-        20,
-        -10
-      ]
-    },
-    {
-      "t": 21.26,
       "type": "wide",
       "scene": "domain-christmas-church",
-      "cx": 540,
-      "cy": 960,
-      "zoom": 0.85,
+      "push": 1.04,
+      "pan": [
+        0,
+        -6
+      ]
+    },
+    {
+      "t": 1.333,
+      "type": "cu",
+      "actor": "dullahan",
       "push": 1.05,
-      "pan": [
-        0,
-        -10
-      ],
-      "pushEase": "outCubic"
-    },
-    {
-      "t": 23.5,
-      "type": "wide",
-      "scene": "domain-christmas-church",
-      "cx": 540,
-      "cy": 960,
-      "zoom": 0.82,
-      "push": 1.08,
-      "pushEase": "inOut",
-      "pan": [
-        -30,
-        10
-      ]
-    },
-    {
-      "t": 26.141,
-      "type": "low",
-      "actor": "dullahan",
-      "push": 1.16,
-      "pushEase": "outCubic",
-      "pan": [
-        0,
-        -24
-      ],
-      "dutch": -5,
-      "hand": 5
-    },
-    {
-      "t": 28.782,
-      "type": "wide",
-      "cx": 540,
-      "cy": 960,
-      "zoom": 0.85,
-      "push": 1.06,
-      "pushEase": "outQuart",
-      "pan": [
-        26,
-        -10
-      ]
-    },
-    {
-      "t": 31.422,
-      "type": "follow",
-      "actor": "kid",
-      "push": 1.12,
-      "pushEase": "lin",
-      "pan": [
-        40,
-        0
-      ],
-      "hand": 4
-    },
-    {
-      "t": 34.063,
-      "type": "cu",
-      "actor": "kid",
-      "anchor": {
-        "actor": "kid",
-        "at": "head",
-        "sx": 540,
-        "sy": 960
-      },
-      "push": 1.14,
-      "pushEase": "inCubic",
-      "pan": [
-        0,
-        -12
-      ]
-    },
-    {
-      "t": 36.704,
-      "type": "ots",
-      "actor": "kid",
-      "target": "dullahan",
-      "cx": 460,
-      "cy": 960,
-      "zoom": 1.15,
-      "push": 1.16,
-      "pushEase": "outCubic",
-      "pan": [
-        12,
-        -8
-      ]
-    },
-    {
-      "t": 39.344,
-      "type": "low",
-      "actor": "dullahan",
-      "push": 1.18,
-      "pushEase": "inCubic",
-      "pan": [
-        0,
-        -32
-      ],
-      "tr": {
-        "type": "whip",
-        "dir": -1,
-        "dur": 0.18
-      },
-      "whip": 0.18,
-      "whipDir": -1
-    },
-    {
-      "t": 41.985,
-      "type": "ecu",
-      "actor": "dullahan",
-      "anchor": {
-        "actor": "dullahan",
-        "at": "eye",
-        "sx": 540,
-        "sy": 960
-      },
-      "push": 1.22,
-      "pushEase": "outBack",
-      "pan": [
-        0,
-        -10
-      ]
-    },
-    {
-      "t": 44.626,
-      "type": "wide",
-      "cx": 540,
-      "cy": 960,
-      "zoom": 0.84,
-      "push": 1.08,
-      "pushEase": "outQuart",
-      "pan": [
-        0,
-        -24
-      ]
-    },
-    {
-      "t": 47.009,
-      "type": "low",
-      "actor": "grim",
-      "push": 1.16,
-      "pushEase": "outCubic",
-      "pan": [
-        0,
-        -28
-      ],
-      "hand": 5
-    },
-    {
-      "t": 49.393,
-      "type": "cu",
-      "actor": "grim",
-      "anchor": {
-        "actor": "grim",
-        "at": "head",
-        "sx": 540,
-        "sy": 960
-      },
-      "push": 1.14,
-      "pushEase": "outBack",
-      "pan": [
-        -20,
-        0
-      ],
-      "tr": {
-        "type": "whip",
-        "dir": 1,
-        "dur": 0.16
-      },
-      "whip": 0.18,
-      "whipDir": 1
-    },
-    {
-      "t": 51.776,
-      "type": "follow",
-      "actor": "kid",
-      "anchor": {
-        "actor": "kid",
-        "at": "body",
-        "sx": 540,
-        "sy": 960
-      },
-      "push": 1.12,
-      "pushEase": "lin",
-      "pan": [
-        50,
-        0
-      ],
-      "hand": 6
-    },
-    {
-      "t": 54.16,
-      "type": "wide",
-      "cx": 540,
-      "cy": 960,
-      "zoom": 0.84,
-      "push": 1.08,
-      "pushEase": "inOut",
-      "pan": [
-        0,
-        -12
-      ]
-    },
-    {
-      "t": 56.543,
-      "type": "ecu",
-      "actor": "dullahan",
-      "anchor": {
-        "actor": "dullahan",
-        "at": "eye",
-        "sx": 540,
-        "sy": 960
-      },
-      "push": 1.2,
-      "pushEase": "inCubic",
-      "pan": [
-        0,
-        -8
-      ]
-    },
-    {
-      "t": 57.878,
-      "type": "follow",
-      "actor": "dullahan",
-      "anchor": {
-        "actor": "dullahan",
-        "at": "body",
-        "sx": 540,
-        "sy": 960
-      },
-      "push": 1.16,
-      "pushEase": "outQuart",
-      "pan": [
-        60,
-        0
-      ],
-      "whip": 0.2,
-      "whipDir": 1
-    },
-    {
-      "t": 59.213,
-      "type": "versus",
-      "push": 1.14,
-      "pushEase": "outBack",
-      "pan": [
-        30,
-        0
-      ],
-      "tr": {
-        "type": "whip",
-        "dir": 1,
-        "dur": 0.16
-      },
-      "crash": {
-        "at": 58.743,
-        "dur": 0.08,
-        "k": 1.5
-      },
-      "a": "dullahan",
-      "b": "grim"
-    },
-    {
-      "t": 60.548,
-      "type": "cu",
-      "actor": "grim",
-      "anchor": {
-        "actor": "grim",
-        "at": "body",
-        "sx": 540,
-        "sy": 960
-      },
-      "push": 1.14,
-      "pushEase": "outQuart",
-      "pan": [
-        18,
-        8
-      ],
-      "hand": 6
-    },
-    {
-      "t": 61.883,
-      "type": "wide",
-      "cx": 540,
-      "cy": 960,
-      "zoom": 0.85,
-      "push": 1.08,
-      "pushEase": "inOut",
-      "pan": [
-        -16,
-        -10
-      ]
-    },
-    {
-      "t": 63.219,
-      "type": "ecu",
-      "actor": "dullahan",
-      "anchor": {
-        "actor": "dullahan",
-        "at": "head",
-        "sx": 540,
-        "sy": 960
-      },
-      "push": 1.2,
-      "pushEase": "inCubic",
-      "pan": [
-        0,
-        -10
-      ]
-    },
-    {
-      "t": 64.554,
-      "type": "low",
-      "actor": "dullahan",
-      "push": 1.14,
-      "pushEase": "outCubic",
-      "pan": [
-        0,
-        -24
-      ]
-    },
-    {
-      "t": 65.889,
-      "type": "ecu",
-      "actor": "grim",
-      "anchor": {
-        "actor": "grim",
-        "at": "eye",
-        "sx": 540,
-        "sy": 960
-      },
-      "push": 1.22,
-      "pushEase": "outBack",
-      "pan": [
-        0,
-        -8
-      ]
-    },
-    {
-      "t": 67.224,
-      "type": "versus",
-      "push": 1.12,
-      "pushEase": "outCubic",
-      "pan": [
-        -24,
-        0
-      ],
-      "tr": {
-        "type": "whip",
-        "dir": -1,
-        "dur": 0.16
-      },
-      "a": "dullahan",
-      "b": "grim"
-    },
-    {
-      "t": 68.559,
-      "type": "low",
-      "actor": "grim",
-      "push": 1.14,
-      "pushEase": "outQuart",
-      "pan": [
-        -20,
-        -12
-      ]
-    },
-    {
-      "t": 69.894,
-      "type": "low",
-      "actor": "dullahan",
-      "push": 1.15,
-      "pushEase": "inCubic",
-      "pan": [
-        0,
-        -24
-      ],
-      "dutch": -6,
-      "hand": 5
-    },
-    {
-      "t": 71.009,
-      "type": "high",
-      "cx": 540,
-      "cy": 960,
-      "zoom": 1,
-      "push": 1.14,
-      "pushEase": "outBack",
-      "pan": [
-        0,
-        20
-      ]
-    },
-    {
-      "t": 72.124,
-      "type": "cu",
-      "actor": "dullahan",
-      "anchor": {
-        "actor": "dullahan",
-        "at": "head",
-        "sx": 540,
-        "sy": 960
-      },
-      "push": 1.16,
-      "pushEase": "outCubic",
-      "pan": [
-        18,
-        10
-      ],
-      "tr": {
-        "type": "whip",
-        "dir": 1,
-        "dur": 0.16
-      },
-      "whip": 0.18,
-      "whipDir": 1
-    },
-    {
-      "t": 73.239,
-      "type": "ots",
-      "actor": "dullahan",
-      "target": "grim",
-      "cx": 600,
-      "cy": 960,
-      "zoom": 1.15,
-      "push": 1.14,
-      "pushEase": "outQuart",
-      "pan": [
-        18,
-        -8
-      ]
-    },
-    {
-      "t": 74.354,
-      "type": "wide",
-      "cx": 540,
-      "cy": 960,
-      "zoom": 0.85,
-      "push": 1.1,
-      "pushEase": "inOut",
-      "pan": [
-        0,
-        -14
-      ]
-    },
-    {
-      "t": 75.469,
-      "type": "ecu",
-      "actor": "grim",
-      "anchor": {
-        "actor": "grim",
-        "at": "head",
-        "sx": 540,
-        "sy": 960
-      },
-      "push": 1.22,
-      "pushEase": "outBack",
-      "pan": [
-        0,
-        -14
-      ]
-    },
-    {
-      "t": 76.583,
-      "type": "versus",
-      "push": 1.14,
-      "pushEase": "outQuart",
-      "pan": [
-        -32,
-        0
-      ],
-      "tr": {
-        "type": "whip",
-        "dir": -1,
-        "dur": 0.18
-      },
-      "whip": 0.2,
-      "whipDir": -1,
-      "a": "dullahan",
-      "b": "grim"
-    },
-    {
-      "t": 77.698,
-      "type": "cu",
-      "actor": "dullahan",
-      "anchor": {
-        "actor": "dullahan",
-        "at": "body",
-        "sx": 540,
-        "sy": 960
-      },
-      "push": 1.12,
-      "pushEase": "outCubic",
-      "pan": [
-        -16,
-        8
-      ]
-    },
-    {
-      "t": 78.813,
-      "type": "wide",
-      "cx": 540,
-      "cy": 960,
-      "zoom": 0.86,
-      "push": 1.1,
-      "pushEase": "inOut",
-      "pan": [
-        12,
-        -12
-      ]
-    },
-    {
-      "t": 79.928,
-      "type": "cu",
-      "actor": "grim",
-      "push": 1.1,
-      "pushEase": "outCubic",
-      "pan": [
-        -10,
-        -8
-      ]
-    },
-    {
-      "t": 81.043,
-      "type": "low",
-      "actor": "grim",
-      "push": 1.18,
-      "pushEase": "inCubic",
-      "pan": [
-        0,
-        -28
-      ],
-      "hand": 5
-    },
-    {
-      "t": 82.269,
-      "type": "follow",
-      "actor": "grim",
-      "anchor": {
-        "actor": "grim",
-        "at": "body",
-        "sx": 540,
-        "sy": 960
-      },
-      "push": 1.2,
-      "pushEase": "outQuart",
-      "pan": [
-        -48,
-        0
-      ],
-      "whip": 0.22,
-      "whipDir": -1
-    },
-    {
-      "t": 83.495,
-      "type": "versus",
-      "push": 1.16,
-      "pushEase": "outBack",
-      "pan": [
-        -36,
-        0
-      ],
-      "tr": {
-        "type": "whip",
-        "dir": -1,
-        "dur": 0.16
-      },
-      "crash": {
-        "at": 83.24300000000001,
-        "dur": 0.08,
-        "k": 1.5
-      },
-      "a": "dullahan",
-      "b": "grim"
-    },
-    {
-      "t": 84.72,
-      "type": "cu",
-      "actor": "dullahan",
-      "anchor": {
-        "actor": "dullahan",
-        "at": "body",
-        "sx": 540,
-        "sy": 960
-      },
-      "push": 1.16,
-      "pushEase": "outCubic",
-      "pan": [
-        -16,
-        6
-      ]
-    },
-    {
-      "t": 85.946,
-      "type": "ecu",
-      "actor": "dullahan",
-      "anchor": {
-        "actor": "dullahan",
-        "at": "head",
-        "sx": 540,
-        "sy": 960
-      },
-      "push": 1.22,
-      "pushEase": "inCubic",
-      "pan": [
-        0,
-        8
-      ]
-    },
-    {
-      "t": 87.172,
-      "type": "wide",
-      "cx": 540,
-      "cy": 960,
-      "zoom": 0.85,
-      "push": 1.12,
-      "pushEase": "outQuart",
-      "pan": [
-        -24,
-        -10
-      ]
-    },
-    {
-      "t": 88.398,
-      "type": "insert",
-      "actor": "kid",
-      "anchor": {
-        "actor": "kid",
-        "at": "head",
-        "sx": 540,
-        "sy": 960
-      },
-      "zoom": 1.8,
-      "push": 1.18,
-      "pushEase": "inCubic",
-      "pan": [
-        0,
-        16
-      ]
-    },
-    {
-      "t": 89.624,
-      "type": "cu",
-      "actor": "kid",
-      "push": 1.14,
-      "pushEase": "outBack",
-      "pan": [
-        12,
-        0
-      ]
-    },
-    {
-      "t": 90.849,
-      "type": "ecu",
-      "actor": "grim",
-      "anchor": {
-        "actor": "grim",
-        "at": "eye",
-        "sx": 540,
-        "sy": 960
-      },
-      "push": 1.18,
-      "pushEase": "outBack",
-      "pan": [
-        0,
-        -8
-      ],
-      "whip": 0.18,
-      "whipDir": -1
-    },
-    {
-      "t": 92.075,
-      "type": "wide",
-      "cx": 540,
-      "cy": 960,
-      "zoom": 0.86,
-      "push": 1.08,
-      "pushEase": "inOut",
-      "pan": [
-        -14,
-        -8
-      ]
-    },
-    {
-      "t": 93.301,
-      "type": "ecu",
-      "actor": "dullahan",
-      "anchor": {
-        "actor": "dullahan",
-        "at": "head",
-        "sx": 540,
-        "sy": 960
-      },
-      "push": 1.22,
-      "pushEase": "inCubic",
-      "pan": [
-        0,
-        -10
-      ]
-    },
-    {
-      "t": 94.589,
-      "type": "low",
-      "actor": "grim",
-      "push": 1.18,
-      "pushEase": "outCubic",
-      "pan": [
-        0,
-        -24
-      ]
-    },
-    {
-      "t": 95.877,
-      "type": "versus",
-      "push": 1.14,
-      "pushEase": "inOut",
-      "pan": [
-        0,
-        -14
-      ],
-      "a": "dullahan",
-      "b": "grim"
-    },
-    {
-      "t": 97.165,
-      "type": "wide",
-      "cx": 540,
-      "cy": 960,
-      "zoom": 0.86,
-      "push": 1.1,
-      "pushEase": "outQuart",
-      "pan": [
-        0,
-        -18
-      ],
-      "dutch": 5
-    },
-    {
-      "t": 98.453,
-      "type": "follow",
-      "actor": "grim",
-      "anchor": {
-        "actor": "grim",
-        "at": "body",
-        "sx": 540,
-        "sy": 960
-      },
-      "push": 1.18,
-      "pushEase": "inCubic",
-      "pan": [
-        -56,
-        0
-      ],
-      "tr": {
-        "type": "whip",
-        "dir": -1,
-        "dur": 0.16
-      },
-      "whip": 0.2,
-      "whipDir": -1
-    },
-    {
-      "t": 99.742,
-      "type": "ecu",
-      "actor": "grim",
-      "anchor": {
-        "actor": "grim",
-        "at": "eye",
-        "sx": 540,
-        "sy": 960
-      },
-      "push": 1.24,
-      "pushEase": "inCubic",
-      "pan": [
-        -12,
-        0
-      ],
-      "slow": 0.32
-    },
-    {
-      "t": 101.03,
-      "type": "versus",
-      "push": 1.26,
-      "pushEase": "outBack",
-      "pan": [
-        0,
-        -16
-      ],
-      "crash": {
-        "at": 100.14500000000001,
-        "dur": 0.08,
-        "k": 1.5
-      },
-      "a": "dullahan",
-      "b": "grim"
-    },
-    {
-      "t": 102.318,
-      "type": "cu",
-      "actor": "dullahan",
-      "push": 1.14,
-      "pushEase": "outQuart",
-      "pan": [
-        -18,
-        18
-      ]
-    },
-    {
-      "t": 103.606,
-      "type": "wide",
-      "cx": 540,
-      "cy": 960,
-      "zoom": 0.84,
-      "push": 1.06,
-      "pushEase": "outCubic",
-      "pan": [
-        0,
-        -10
-      ]
-    },
-    {
-      "t": 104.894,
-      "type": "cu",
-      "actor": "grim",
-      "push": 1.08,
-      "pushEase": "inOut",
-      "pan": [
-        0,
-        10
-      ]
-    },
-    {
-      "t": 106.182,
-      "type": "wide",
-      "cx": 540,
-      "cy": 960,
-      "zoom": 0.84,
-      "push": 1.06,
-      "pushEase": "outCubic",
-      "pan": [
-        20,
-        -12
-      ]
-    },
-    {
-      "t": 108.246,
-      "type": "cu",
-      "actor": "kid",
-      "anchor": {
-        "actor": "kid",
-        "at": "head",
-        "sx": 540,
-        "sy": 960
-      },
-      "push": 1.08,
-      "pushEase": "inOut",
-      "pan": [
-        0,
-        10
-      ]
-    },
-    {
-      "t": 110.309,
-      "type": "cu",
-      "actor": "grim",
-      "anchor": {
-        "actor": "grim",
-        "at": "head",
-        "sx": 540,
-        "sy": 960
-      },
-      "push": 1.1,
-      "pushEase": "outCubic",
-      "pan": [
-        -8,
-        0
-      ]
-    },
-    {
-      "t": 112.373,
-      "type": "cu",
-      "actor": "grim",
-      "push": 1.08,
-      "pushEase": "inOut",
       "pan": [
         8,
         0
       ]
     },
     {
-      "t": 114.437,
-      "type": "cu",
-      "actor": "kid",
-      "push": 1.1,
-      "pushEase": "outCubic",
+      "t": 2.667,
+      "type": "versus",
+      "push": 1.05,
       "pan": [
         0,
         -6
-      ]
+      ],
+      "a": "dullahan",
+      "b": "grim"
     },
     {
-      "t": 116.5,
-      "type": "wide",
-      "cx": 540,
-      "cy": 960,
-      "zoom": 0.86,
+      "t": 4.5,
+      "type": "low",
+      "scene": "domain-otherworld",
+      "actor": "dullahan",
       "push": 1.05,
-      "pushEase": "inOut",
       "pan": [
         0,
         -10
       ]
     },
     {
-      "t": 118.564,
-      "type": "wide",
-      "scene": "domain-christmas-church",
-      "cx": 540,
-      "cy": 960,
-      "zoom": 0.86,
-      "push": 1.06,
-      "pushEase": "lin",
+      "t": 7.85,
+      "type": "cu",
+      "actor": "dullahan",
+      "push": 1.05,
       "pan": [
-        22,
+        6,
         -6
       ]
     },
     {
-      "t": 121.252,
-      "type": "cu",
-      "actor": "kid",
-      "push": 1.08,
-      "pushEase": "inOut",
+      "t": 11.8,
+      "type": "low",
+      "scene": "domain-churchyard",
+      "actor": "grim",
+      "push": 1.05,
       "pan": [
-        12,
+        0,
+        -10
+      ]
+    },
+    {
+      "t": 15.3,
+      "type": "cu",
+      "actor": "grim",
+      "push": 1.05,
+      "pan": [
+        -6,
+        -6
+      ]
+    },
+    {
+      "t": 20,
+      "type": "wide",
+      "scene": "domain-christmas-church",
+      "push": 1.04,
+      "pan": [
+        -12,
         0
       ]
     },
     {
-      "t": 123.941,
-      "type": "ecu",
-      "actor": "dullahan",
-      "anchor": {
-        "actor": "dullahan",
-        "at": "eye",
-        "sx": 540,
-        "sy": 960
-      },
-      "push": 1.14,
-      "pushEase": "inCubic",
+      "t": 23.283,
+      "type": "cu",
+      "actor": "kid",
+      "push": 1.04,
       "pan": [
         0,
-        14
+        -6
       ]
     },
     {
-      "t": 126.629,
-      "type": "wide",
-      "cx": 540,
-      "cy": 960,
-      "zoom": 0.88,
-      "push": 1.12,
-      "pushEase": "lin",
+      "t": 26.567,
+      "type": "follow",
+      "actor": "dullahan",
+      "push": 1.05,
       "pan": [
-        -10,
-        10
+        16,
+        0
       ]
     },
     {
-      "t": 129.318,
+      "t": 29.85,
       "type": "cu",
       "actor": "dullahan",
-      "push": 1.18,
-      "pushEase": "inCubic",
+      "push": 1.04,
+      "pan": [
+        0,
+        -6
+      ]
+    },
+    {
+      "t": 33.133,
+      "type": "wide",
+      "push": 1.04,
       "pan": [
         0,
         -8
       ]
     },
     {
-      "t": 132.006,
-      "type": "ecu",
+      "t": 35.089,
+      "type": "versus",
+      "push": 1.04,
+      "pan": [
+        0,
+        -6
+      ],
+      "a": "dullahan",
+      "b": "grim"
+    },
+    {
+      "t": 37.044,
+      "type": "follow",
+      "actor": "kid",
+      "push": 1.04,
+      "pan": [
+        18,
+        0
+      ]
+    },
+    {
+      "t": 39,
+      "type": "wide",
+      "push": 1.04,
+      "pan": [
+        10,
+        0
+      ]
+    },
+    {
+      "t": 41.678,
+      "type": "versus",
+      "push": 1.05,
+      "pan": [
+        12,
+        0
+      ],
+      "a": "dullahan",
+      "b": "grim"
+    },
+    {
+      "t": 44.355,
+      "type": "cu",
+      "actor": "grim",
+      "push": 1.04,
+      "pan": [
+        -8,
+        0
+      ]
+    },
+    {
+      "t": 47.032,
+      "type": "low",
+      "actor": "grim",
+      "push": 1.05,
+      "pan": [
+        0,
+        -10
+      ]
+    },
+    {
+      "t": 49.71,
+      "type": "wide",
+      "push": 1.04,
+      "pan": [
+        0,
+        -10
+      ]
+    },
+    {
+      "t": 52.345,
+      "type": "cu",
       "actor": "dullahan",
-      "anchor": {
-        "actor": "dullahan",
-        "at": "eye",
-        "sx": 540,
-        "sy": 960
-      },
-      "push": 1.24,
-      "pushEase": "inCubic",
+      "push": 1.04,
+      "pan": [
+        8,
+        0
+      ]
+    },
+    {
+      "t": 54.98,
+      "type": "cu",
+      "actor": "grim",
+      "push": 1.05,
+      "pan": [
+        0,
+        -10
+      ]
+    },
+    {
+      "t": 57.615,
+      "type": "versus",
+      "push": 1.05,
+      "pan": [
+        -12,
+        0
+      ],
+      "a": "dullahan",
+      "b": "grim"
+    },
+    {
+      "t": 60.25,
+      "type": "cu",
+      "actor": "dullahan",
+      "push": 1.05,
+      "pan": [
+        0,
+        -6
+      ]
+    },
+    {
+      "t": 64.563,
+      "type": "insert",
+      "actor": "kid",
+      "push": 1.05,
+      "pan": [
+        0,
+        8
+      ]
+    },
+    {
+      "t": 68.876,
+      "type": "versus",
+      "push": 1.05,
+      "pan": [
+        0,
+        -8
+      ],
+      "a": "dullahan",
+      "b": "grim"
+    },
+    {
+      "t": 73.19,
+      "type": "wide",
+      "push": 1.05,
+      "pan": [
+        0,
+        -6
+      ]
+    },
+    {
+      "t": 77.503,
+      "type": "wide",
+      "push": 1.03,
+      "pan": [
+        8,
+        -6
+      ]
+    },
+    {
+      "t": 82.129,
+      "type": "cu",
+      "actor": "grim",
+      "push": 1.04,
+      "pan": [
+        -6,
+        0
+      ]
+    },
+    {
+      "t": 86.756,
+      "type": "cu",
+      "actor": "kid",
+      "push": 1.04,
+      "pan": [
+        0,
+        -4
+      ]
+    },
+    {
+      "t": 91.382,
+      "type": "wide",
+      "scene": "domain-christmas-church",
+      "push": 1.03,
+      "pan": [
+        -10,
+        0
+      ]
+    },
+    {
+      "t": 99.255,
+      "type": "cu",
+      "actor": "dullahan",
+      "push": 1.05,
+      "pan": [
+        0,
+        -6
+      ]
+    },
+    {
+      "t": 107.127,
+      "type": "wide",
+      "push": 1.04,
       "pan": [
         0,
         -6
@@ -1731,202 +559,94 @@
   "fx": [
     {
       "type": "pillar",
-      "t0": 5,
+      "t0": 4.5,
       "x": 860,
-      "y": 1400,
+      "y": 1120,
       "w": 150,
       "color": "#ff2c3c",
       "dur": 0.75
     },
     {
       "type": "pillar",
-      "t0": 14,
+      "t0": 11.8,
       "x": 220,
-      "y": 1350,
+      "y": 1120,
       "w": 150,
       "color": "#b8dcff",
       "dur": 0.75
     },
     {
-      "type": "slash",
-      "t0": 0.35,
-      "x": 260,
-      "y": 980,
-      "x2": 780,
-      "y2": 880,
-      "fly": 0.35,
-      "color": "#ff2c3c"
+      "type": "pillar",
+      "t0": 33.133,
+      "dur": 0.7,
+      "x": 770,
+      "color": "#b8dcff"
     },
     {
       "type": "slash",
-      "t0": 2,
-      "x": 800,
-      "y": 900,
-      "x2": 340,
-      "y2": 960,
-      "fly": 0.32,
-      "color": "#b8dcff",
-      "flipV": true
-    },
-    {
-      "type": "impact",
-      "t0": 2.05,
+      "t0": 33.733000000000004,
       "dur": 0.45,
       "x": 540,
-      "y": 920,
-      "color": "#ffffff"
-    },
-    {
-      "type": "pillar",
-      "t0": 44.626,
-      "dur": 0.75,
-      "x": 800,
-      "y": 1350,
-      "color": "#b8dcff"
-    },
-    {
-      "type": "impact",
-      "t0": 46.425999999999995,
-      "dur": 0.4,
-      "x": 540,
-      "y": 980,
-      "color": "#b8dcff"
-    },
-    {
-      "type": "slash",
-      "t0": 58.342999999999996,
-      "x": 320,
-      "y": 980,
-      "x2": 780,
-      "y2": 900,
-      "fly": 0.35,
-      "color": "#ff2c3c"
-    },
-    {
-      "type": "impact",
-      "t0": 58.743,
-      "dur": 0.4,
-      "x": 760,
-      "y": 940,
-      "color": "#ff2c3c"
-    },
-    {
-      "type": "glint",
-      "t0": 64.786,
-      "dur": 0.5,
-      "actor": "grim",
-      "at": "eye",
-      "color": "#b8dcff"
-    },
-    {
-      "type": "orbs",
-      "t0": 71.29400000000001,
-      "x": 320,
-      "y": 920,
-      "x2": 780,
-      "y2": 960,
-      "n": 6,
-      "color": "#ff4a58"
-    },
-    {
-      "type": "glint",
-      "t0": 76.00500000000001,
-      "dur": 0.5,
-      "actor": "grim",
-      "at": "eye",
-      "color": "#ffd866"
-    },
-    {
-      "type": "orbs",
-      "t0": 76.205,
-      "x": 780,
-      "y": 940,
-      "x2": 300,
-      "y2": 960,
-      "n": 8,
-      "color": "#ffd866"
-    },
-    {
-      "type": "impact",
-      "t0": 78.405,
-      "dur": 0.45,
-      "x": 380,
-      "y": 940,
-      "color": "#b8dcff"
-    },
-    {
-      "type": "pillar",
-      "t0": 81.44300000000001,
-      "dur": 0.75,
-      "x": 800,
-      "y": 1350,
-      "color": "#b8dcff"
-    },
-    {
-      "type": "slash",
-      "t0": 82.843,
-      "x": 780,
-      "y": 920,
-      "x2": 280,
-      "y2": 980,
-      "fly": 0.32,
-      "color": "#b8dcff",
-      "flipV": true
-    },
-    {
-      "type": "impact",
-      "t0": 83.24300000000001,
-      "dur": 0.5,
-      "x": 320,
       "y": 960,
-      "color": "#ffd866"
+      "ang": -22,
+      "color": "#ff2c3c"
     },
     {
-      "type": "beam",
-      "t0": 93.70100000000001,
-      "dur": 1.4,
-      "x": 310,
-      "y": 940,
-      "x2": 780,
-      "y2": 960,
-      "w": 68,
+      "type": "impact",
+      "t0": 34.033,
+      "dur": 0.4,
+      "x": 580,
+      "y": 960,
+      "color": "#b8dcff"
+    },
+    {
+      "type": "slash",
+      "t0": 41.2,
+      "dur": 0.45,
+      "x": 660,
+      "y": 980,
+      "ang": 18,
       "color": "#ff2c3c"
+    },
+    {
+      "type": "rise",
+      "t0": 50.11,
+      "dur": 4.5,
+      "kind": "monolith",
+      "color": "#2b1218"
+    },
+    {
+      "type": "orbs",
+      "t0": 54.51,
+      "dur": 2.2,
+      "from": "grim",
+      "to": "dullahan",
+      "count": 8,
+      "color": "#ffd866"
     },
     {
       "type": "beam-clash",
-      "t0": 95.101,
-      "dur": 3.8,
-      "x": 310,
-      "y": 940,
-      "x2": 780,
-      "y2": 960,
-      "colorL": "#ff2c3c",
-      "colorR": "#ffd866",
-      "w": 74,
-      "win": "R",
-      "winAt": 3.1
-    },
-    {
-      "type": "impact",
-      "t0": 100.14500000000001,
-      "dur": 0.7,
-      "x": 540,
-      "y": 920,
-      "color": "#ffffff"
+      "t0": 69.71,
+      "dur": 3,
+      "left": "dullahan",
+      "right": "grim",
+      "colL": "#ff2c3c",
+      "colR": "#ffd866",
+      "win": "R"
     },
     {
       "type": "glint",
-      "t0": 126.767,
-      "dur": 2.5,
+      "t0": 98.048,
+      "dur": 2,
       "actor": "dullahan",
-      "at": "eye",
-      "color": "#ff2c3c"
+      "marker": "eye",
+      "color": "#ffe066"
     }
   ],
   "text": [
     {
-      "t0": 2.25,
-      "t1": 2.95,
+      "t0": 2.8,
+      "t1": 3.95,
       "text": "WHO SURVIVES?",
       "x": 540,
       "y": 400,
@@ -1938,8 +658,8 @@
       "shadowDy": 10
     },
     {
-      "t0": 5.2,
-      "t1": 11.82,
+      "t0": 4.7,
+      "t1": 11.219999999999999,
       "text": "THE DULLAHAN",
       "x": 540,
       "y": 300,
@@ -1954,8 +674,8 @@
       }
     },
     {
-      "t0": 5.6,
-      "t1": 11.82,
+      "t0": 5.1,
+      "t1": 11.219999999999999,
       "text": "CELTIC HARBINGER OF DEATH",
       "x": 540,
       "y": 425,
@@ -1964,8 +684,8 @@
       "anim": "pop"
     },
     {
-      "t0": 14.2,
-      "t1": 21.22,
+      "t0": 12,
+      "t1": 18.82,
       "text": "CHURCH GRIM",
       "x": 540,
       "y": 300,
@@ -1980,8 +700,8 @@
       }
     },
     {
-      "t0": 14.6,
-      "t1": 21.22,
+      "t0": 12.4,
+      "t1": 18.82,
       "text": "GUARDIAN OF HALLOWED GROUND",
       "x": 540,
       "y": 425,
@@ -1990,8 +710,8 @@
       "anim": "pop"
     },
     {
-      "t0": 21.32,
-      "t1": 23.6,
+      "t0": 18.92,
+      "t1": 20.1,
       "text": "VS",
       "x": 540,
       "y": 780,
@@ -2004,8 +724,8 @@
       "spacing": 6
     },
     {
-      "t0": 21.62,
-      "t1": 23.6,
+      "t0": 19.220000000000002,
+      "t1": 20.1,
       "text": "WHO WINS?  COMMENT",
       "x": 540,
       "y": 1000,
@@ -2017,208 +737,173 @@
     {
       "text": "CHRISTMAS MIDNIGHT MASS",
       "t0": 0.2,
-      "t1": 1,
+      "t1": 1.5,
       "x": 540,
-      "y": 310,
-      "size": 52,
+      "y": 240,
+      "size": 54,
       "color": "#ffd866",
-      "anim": "slam",
-      "shadow": "#0a0614"
+      "anim": "pop"
     },
     {
       "text": "WHO OWNS THE THRESHOLD?",
-      "t0": 2,
-      "t1": 2.95,
+      "t0": 2.8,
+      "t1": 4,
       "x": 540,
-      "y": 560,
-      "size": 54,
+      "y": 240,
+      "size": 50,
       "color": "#b8dcff",
-      "anim": "slam",
-      "shadow": "#0a0614"
+      "anim": "pop"
     },
     {
       "text": "CAN ONE GRIM STOP THE DEATH COACH?",
-      "t0": 130.495,
-      "t1": 134.595,
+      "t0": 100.648,
+      "t1": 114.9,
       "x": 540,
       "y": 1580,
       "size": 48,
       "color": "#ff2c3c",
-      "anim": "pop",
-      "shadow": "#000000"
+      "anim": "pop"
     }
   ],
   "glitch": [
     [
-      2.45,
-      3
+      3.45,
+      4
     ]
   ],
   "flash": [
     {
-      "t0": 2.62,
+      "t0": 3.62,
       "dur": 0.14,
       "amp": 0.85
     },
     {
-      "t0": 5,
+      "t0": 4.5,
       "dur": 0.2,
       "amp": 0.9,
       "color": "#ffffff"
     },
     {
-      "t0": 14,
+      "t0": 11.8,
       "dur": 0.2,
       "amp": 0.9,
       "color": "#ffffff"
     },
     {
-      "t0": 21.32,
+      "t0": 18.92,
       "dur": 0.2,
       "amp": 0.9
     },
     {
-      "t0": 2,
-      "dur": 0.12,
-      "amp": 0.9,
+      "t0": 2.8,
+      "dur": 0.1,
+      "amp": 0.75,
       "color": "#ffffff"
     },
     {
-      "t0": 100.14500000000001,
-      "dur": 0.16,
-      "amp": 1,
+      "t0": 71.71,
+      "dur": 0.14,
+      "amp": 0.9,
       "color": "#ffffff"
     }
   ],
   "shake": [
     {
-      "t0": 2.25,
+      "t0": 2.8,
       "dur": 0.4,
       "amp": 14
     },
     {
-      "t0": 4.3,
+      "t0": 4.2,
       "dur": 0.4,
       "amp": 18
     },
     {
-      "t0": 13.3,
+      "t0": 11.5,
       "dur": 0.4,
       "amp": 18
     },
     {
-      "t0": 5,
+      "t0": 4.5,
       "dur": 0.5,
       "amp": 18
     },
     {
-      "t0": 14,
+      "t0": 11.8,
       "dur": 0.5,
       "amp": 18
     },
     {
-      "t0": 21.32,
+      "t0": 18.92,
       "dur": 0.5,
       "amp": 26
     },
     {
-      "t0": 44.626,
-      "dur": 0.5,
-      "amp": 18
+      "t0": 41.4,
+      "dur": 0.35,
+      "amp": 12
     },
     {
-      "t0": 58.743,
-      "dur": 0.4,
-      "amp": 16
-    },
-    {
-      "t0": 78.405,
-      "dur": 0.5,
-      "amp": 20
-    },
-    {
-      "t0": 83.24300000000001,
+      "t0": 71.71,
       "dur": 0.6,
-      "amp": 22
-    },
-    {
-      "t0": 100.14500000000001,
-      "dur": 0.9,
-      "amp": 28
+      "amp": 18
     }
   ],
   "cinema": [
     [
       0,
-      2.95
+      3.95
     ],
     [
-      5,
-      11.850000000000001
+      4.5,
+      11.25
     ],
     [
-      14,
-      21.25
+      11.8,
+      18.85
     ],
     [
-      56.543,
-      106.182
+      39,
+      77.503
     ]
   ],
   "embers": [
     [
       0,
-      2.95,
+      3.95,
       "#ff2c3c"
     ],
     [
-      5,
+      4.5,
+      11.2,
+      "#ff2c3c"
+    ],
+    [
       11.8,
-      "#ff2c3c"
-    ],
-    [
-      14,
-      21.2,
+      18.8,
       "#b8dcff"
     ],
     [
-      23.5,
-      106.182,
+      20,
+      115,
       "#ffd866"
     ]
   ],
-  "slow": [
-    {
-      "t0": 98.94500000000001,
-      "t1": 100.14500000000001,
-      "rate": 0.35
-    }
-  ],
-  "freeze": [
-    {
-      "t0": 58.743,
-      "dur": 0.08
-    },
-    {
-      "t0": 100.14500000000001,
-      "dur": 0.12
-    }
-  ],
   "splits": [
     {
-      "t0": 3,
+      "t0": 4,
       "shatter": 999,
-      "end": 5.02,
+      "end": 4.52,
       "left": {
         "kind": "dullahan",
         "N": 16,
         "label": "THE DULLAHAN",
         "subLabel": "IRISH HEADLESS RIDER",
         "fx": 0,
-        "fy": 280,
-        "fscale": 0.4,
+        "fy": 260,
+        "fscale": 0.48,
         "idle": "idle",
-        "lockT": 4.3
+        "lockT": 4.2
       },
       "right": {
         "kind": "grim",
@@ -2232,23 +917,23 @@
         "spin": 9
       },
       "dive": {
-        "t0": 4.35,
-        "t1": 5,
+        "t0": 4.25,
+        "t1": 4.5,
         "side": "L"
       }
     },
     {
-      "t0": 11.82,
+      "t0": 11.219999999999999,
       "shatter": 999,
-      "end": 14.02,
+      "end": 11.82,
       "left": {
         "kind": "dullahan",
         "N": 16,
         "label": "THE DULLAHAN",
         "subLabel": "IRISH HEADLESS RIDER",
         "fx": 0,
-        "fy": 280,
-        "fscale": 0.4,
+        "fy": 260,
+        "fscale": 0.48,
         "idle": "idle",
         "locked": true
       },
@@ -2261,31 +946,31 @@
         "fy": 260,
         "fscale": 0.48,
         "idle": "idle",
-        "lockT": 13.3
+        "lockT": 11.5
       },
       "emerge": {
-        "t0": 11.82,
-        "t1": 12.17,
+        "t0": 11.219999999999999,
+        "t1": 11.569999999999999,
         "side": "L"
       },
       "dive": {
-        "t0": 13.4,
-        "t1": 14,
+        "t0": 11.6,
+        "t1": 11.8,
         "side": "R"
       }
     },
     {
-      "t0": 21.259999999999998,
-      "shatter": 23.5,
-      "end": 24.4,
+      "t0": 18.86,
+      "shatter": 20,
+      "end": 20.9,
       "left": {
         "kind": "dullahan",
         "N": 16,
         "label": "THE DULLAHAN",
         "subLabel": "IRISH HEADLESS RIDER",
         "fx": 0,
-        "fy": 280,
-        "fscale": 0.4,
+        "fy": 260,
+        "fscale": 0.48,
         "idle": "idle",
         "locked": true
       },
@@ -2301,8 +986,8 @@
         "locked": true
       },
       "emerge": {
-        "t0": 21.259999999999998,
-        "t1": 21.62,
+        "t0": 18.86,
+        "t1": 19.220000000000002,
         "side": "R"
       }
     }

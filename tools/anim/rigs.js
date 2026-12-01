@@ -471,7 +471,68 @@
   BEC.idle = BEC['idle-still'];
 
   // =============================================================== THE KID v2 (no hood: messy dark hair, big eyes, baggy striped pyjamas, red scarf + shoes, big flashlight)
-  function buildKid() {
+  function buildXmasKid() {
+    const rig = newRig(); const root = $('g'); const lift = $('g', {}, root);
+    const skin = rgb(246, 214, 192), skinD = rgb(216, 174, 152), coat = rgb(182, 36, 44), coatD = rgb(132, 22, 28), fur = rgb(240, 232, 220), boot = rgb(52, 38, 34), ink = rgb(32, 24, 36), scarfC = rgb(218, 178, 92), hairC = rgb(88, 58, 42), hairL = rgb(120, 82, 58);
+    const body = joint(lift, 0, -62); rig.body = body; const B = body.c;
+    // Winter boots & legs
+    rig.legs = [-18, 18].map((hx) => { const j = joint(B, hx, -66); limb(j.c, [hx, -66], [hx, -10], 26, 22, rgb(56, 54, 68)); ell(j.c, hx + 6, -4, 20, 11, boot); ell(j.c, hx, -12, 16, 6, fur); return j; });
+    rig.scarf = G.reg($('path', { fill: scarfC }, B), scarfC);
+    const arm = (sx, parent) => { const j = joint(parent, sx, -162); limb(j.c, [sx, -162], [sx, -88], 26, 22, coat); ell(j.c, sx, -86, 13, 8, fur); ell(j.c, sx, -78, 11, 11, skin); return j; };
+    rig.aL = arm(-42, B);
+    // Warm red winter cloak/coat with cream fur hem
+    poly(B, [[-44, -186], [44, -186], [62, -56], [-62, -56]], coat);
+    poly(B, [[16, -186], [44, -186], [62, -56], [24, -56]], coatD);
+    ell(B, 0, -56, 63, 10, fur);
+    for (const by of [-152, -122, -92]) ell(B, 0, by, 4, 4, scarfC);
+    poly(B, [[-38, -200], [38, -200], [42, -174], [-42, -174]], scarfC);
+    // Right arm holding warm brass Christmas candle lantern
+    const aR = arm(42, B); rig.aR = aR;
+    rig.beam = $('polygon', { points: '42,-28 110,120 -26,120', fill: '#ffe89a', opacity: 0 }, aR.c);
+    $('rect', { x: 38, y: -76, width: 8, height: 18, rx: 3, fill: '#b88a32' }, aR.c);
+    $('polygon', { points: '26,-58 58,-58 52,-18 32,-18', fill: '#ffe696', stroke: '#8c621c', 'stroke-width': 3 }, aR.c);
+    $('polygon', { points: '24,-58 60,-58 42,-70', fill: '#6e4c18' }, aR.c);
+    ell(aR.c, 42, -38, 9, 12, '#fff8d6');
+    // Balanced, cute head with chestnut hair & red hooded beret
+    const hd = joint(B, 0, -192); rig.head = hd; const H = hd.c; const hy = -244;
+    rig.hairBack = ell(H, 0, hy + 2, 46, 44, hairC);
+    poly(H, [[-14, -196], [14, -196], [12, -214], [-12, -214]], skinD);
+    ell(H, -40, hy + 4, 7, 10, skinD); ell(H, 40, hy + 4, 7, 10, skinD);
+    ell(H, 0, hy + 2, 41, 43, skinD); ell(H, -1, hy + 1, 39, 41, skin);
+    rig.locks = [];
+    // Soft hair fringe + warm red hood/beret
+    ell(H, 0, hy - 22, 42, 24, hairC);
+    for (const [fx, fw, fl_] of [[-22, 10, 12], [-4, 12, 14], [16, 10, 11]]) poly(H, [[fx - fw, hy - 22], [fx + fw, hy - 22], [fx + 1, hy - 22 + fl_]], hairC);
+    $('path', { d: `M-44,${hy - 12} Q-36,${hy - 58} 0,${hy - 62} Q36,${hy - 58} 44,${hy - 12} Q20,${hy - 26} 0,${hy - 26} Q-20,${hy - 26} -44,${hy - 12} Z`, fill: coat, stroke: coatD, 'stroke-width': 2 }, H);
+    ell(H, 0, hy - 62, 10, 10, fur); // pom-pom
+    // Natural expressive eyes
+    rig.eyes = [-1, 1].map((s) => { const j = joint(H, s * 15, hy + 3); ell(j.c, s * 15, hy + 3, 9, 11, '#ffffff'); const iris = ell(j.c, s * 15, hy + 4, 6, 7.5, rgb(86, 56, 42)); const pu = ell(j.c, s * 15, hy + 4, 3.6, 4.6, ink); ell(j.c, s * 15 - 2, hy, 2.4, 2.4, '#ffffff'); $('path', { d: `M${s * 15 - 10} ${hy - 4} Q${s * 15} ${hy - 14} ${s * 15 + 10} ${hy - 4}`, stroke: ink, 'stroke-width': 2.5, fill: 'none', 'stroke-linecap': 'round' }, j.c); return { j, s, pu, iris }; });
+    rig.brows = [-1, 1].map((s) => { const j = joint(H, s * 15, hy - 14); poly(j.c, [[s * 24, hy - 14], [s * 7, hy - 12], [s * 7, hy - 16], [s * 24, hy - 18]], hairC); return { j, s }; });
+    ell(H, 0, hy + 13, 3.5, 2.2, skinD);
+    rig.mouth = ell(H, 0, hy + 25, 6, 2.5, rgb(148, 72, 74)); rig.tongue = ell(H, 0, hy + 27, 4, 2, rgb(220, 110, 120), { opacity: 0 });
+    for (const s of [-1, 1]) ell(H, s * 26, hy + 16, 8, 4.5, rgb(236, 140, 146), { opacity: 0.48 });
+    rig.mk = {}; const mk = (n, p, x, y) => { rig.mk[n] = $('circle', { cx: x, cy: y, r: 1, fill: 'none' }, p); };
+    mk('head', H, 0, hy); mk('eye', H, 0, hy + 3); mk('body', B, 0, -120); mk('lens', aR.c, 42, -38);
+    rig.root = root;
+    rig.N = { bodyRot: 0, bodyY: 0, head: 0, lookX: 0, lookY: 0, aL: -14, aR: 45, lL: -6, lR: 6, scarf: [150, 95], beam: 0, beamOn: 0, wide: 0.2, mouth: 0.15, sleep: 0, brow: 0.5, shakeX: 0, shakeY: 0, sx: 1, sy: 1, hair: 0.1, smile: 0.3 };
+    rig.apply = (P, t) => {
+      body.set(P.bodyRot, P.sx, P.sy, P.shakeX, P.bodyY + P.shakeY);
+      rig.legs[0].set(-P.lL); rig.legs[1].set(-P.lR); rig.aL.set(-P.aL); aR.set(-P.aR);
+      hd.set(P.head);
+      const bl = P.sleep > 0.5 ? 0.08 : Math.max(0.1, 1 - blink(t, 3.6));
+      rig.eyes.forEach((E) => { E.j.set(0, 1 + P.wide * 0.12, Math.max(0.08, bl * (1 + P.wide * 0.12) * (1 - P.sleep))); E.pu.setAttribute('cx', E.s * 15 + P.lookX * 3); E.iris.setAttribute('cx', E.s * 15 + P.lookX * 3); E.pu.setAttribute('cy', hy + 4 + P.lookY * 3); E.iris.setAttribute('cy', hy + 4 + P.lookY * 3); });
+      rig.brows.forEach((E) => E.j.set(E.s * (P.brow - 0.5) * -16, 1, 1, 0, -P.wide * 5));
+      const mo = clamp(P.mouth, 0, 1.0); rig.mouth.setAttribute('rx', 5 + mo * 3 + P.smile * 3); rig.mouth.setAttribute('ry', 2.2 + mo * 6); rig.tongue.setAttribute('opacity', mo > 0.65 ? 0.8 : 0);
+      rig.beam.setAttribute('opacity', 0.25 * P.beam);
+      const ta = P.scarf[0] + 10 * Math.sin(t * 2.5), tl = P.scarf[1], pl = [], pr = [];
+      for (let i = 0; i <= 10; i++) { const u = i / 10, d = [Math.sin(ta * rad), Math.cos(ta * rad)], wv = 12 * Math.sin(u * 6.9 + t * 4) * u, px = 22 + d[0] * tl * u - d[1] * wv, py = -182 + d[1] * tl * u + d[0] * wv, wd = 18 - 6 * u;
+        pl.push([px - d[1] * wd / 2, py + d[0] * wd / 2]); pr.push([px + d[1] * wd / 2, py - d[0] * wd / 2]); }
+      rig.scarf.setAttribute('d', 'M' + pl.concat(pr.reverse()).map((q) => f2(q[0]) + ' ' + f2(q[1])).join('L') + 'Z');
+    };
+    return rig;
+  }
+  function buildKid(variant) {
+    if (variant === 'xmas') return buildXmasKid();
     const rig = newRig(); const root = $('g'); const lift = $('g', {}, root);
     const skin = rgb(244, 212, 188), skinD = rgb(214, 172, 152), pj = rgb(201, 206, 230), pjS = rgb(143, 152, 200), pjD = rgb(158, 166, 206), shoe = rgb(196, 18, 31), shoeD = rgb(130, 10, 24), ink = rgb(30, 24, 40), scarfC = rgb(196, 18, 31), scarfD = rgb(130, 10, 24), fl = rgb(62, 70, 104), flL = rgb(112, 120, 156), hairC = rgb(42, 34, 58), hairL = rgb(74, 62, 98);
     const body = joint(lift, 0, -62); rig.body = body; const B = body.c;

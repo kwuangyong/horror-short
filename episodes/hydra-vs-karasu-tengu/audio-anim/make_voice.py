@@ -85,13 +85,13 @@ def char_fx(spk, raw, out):
            "[a]equalizer=f=110:t=q:w=1:g=2,acompressor=threshold=-22dB:ratio=2:makeup=2[l0];"
            "[b]highpass=f=1800,lowpass=f=6000,adelay=40:all=1,volume=0.1[l1];"
            f"[1:a]bandpass=f=420:width_type=h:w=500,tremolo=f=9:d=0.9,volume=0.06,afade=t=in:d=0.1,afade=t=out:st={max(d-0.1,0):.2f}:d=0.3[g];"
-           f"[l0][l1][g]amix=inputs=3:normalize=0:duration=first,aecho=0.8:0.5:60|120:0.15|0.08,{LIM}", "-ar", "48000", out)
+           f"[l0][l1][g]amix=inputs=3:normalize=0:duration=first,aecho=0.8:0.5:60|120:0.15|0.08,volume=1.8,{LIM}", "-ar", "48000", out)
     elif spk == "tengu_intro":   # CLEAN: no pitch shift, whisper layer -20 dB, light hall
         ff("-i", raw, "-filter_complex",
            "[0:a]aresample=48000,asplit=2[a][b];"
            "[a]equalizer=f=100:t=q:w=1:g=2,acompressor=threshold=-22dB:ratio=2:makeup=2[l0];"
            "[b]highpass=f=1800,lowpass=f=6000,adelay=40:all=1,volume=0.1[l1];"
-           f"[l0][l1]amix=inputs=2:normalize=0:duration=first,aecho=0.85:0.7:90|210|380:0.25|0.16|0.1,{LIM}", "-ar", "48000", out)
+           f"[l0][l1]amix=inputs=2:normalize=0:duration=first,aecho=0.85:0.7:90|210|380:0.25|0.16|0.1,volume=1.5,{LIM}", "-ar", "48000", out)
     elif spk == "hydra":   # mild: -2 st main, whisper +40 ms (-18 dB), shadow -5 st (-14 dB), wet echo; no crusher, no gurgle
         ff("-i", raw, "-filter_complex",
            "[0:a]aresample=48000,asplit=3[a][b][e];"

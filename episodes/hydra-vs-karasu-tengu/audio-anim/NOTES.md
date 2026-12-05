@@ -24,3 +24,17 @@ Needs: kokoro-onnx, soundfile, numpy, scipy, ffmpeg with rubberband. captions_dy
 
 ## Fix v2 (user: intro voices raspy)
 Hydra and Tengu intros now use the Kokoro blend 60% am_onyx + 40% bm_george, -3 st, no distortion/hiss layer; only a soft +40 ms whisper layer (low-passed, vol 0.3-0.35) plus: Hydra = very light water gurgle + damp short echo, Tengu = light hall echo. Other character voices: bit-crusher cut (rasp layer bits 8 mix 0.1, whisper layer mix 0.1, hoarse mix 0.08). Every clip is time-fitted (atempo + pad) to its previous duration, so words/sections/cues are unchanged within 0.01 s. Mix -14.2 LUFS, 147.65 s.
+
+## Fix v3 (user: intro voices STILL raspy) - measured root cause
+Measured with scipy/ebur128 on clips and voice_dark.wav (tool: scratchpad meas.py; metrics = clipped samples >0.98, HF>5 kHz share, spectral flatness 0.2-8 kHz).
+Causes found (BEFORE):
+1. `alimiter` runs with default `level=1` (auto-normalise): every character clip was re-normalised to the limit and voice_dark.wav hit 1.000 with **1075 clipped samples** (FW1 293, kid 10, FW2 2, narrator lines ~400). The loud/hard-limited clips = the "rè" in loud parts. Intro clips themselves did not clip.
+2. Stacked rubberband -3 st (0.84) + second rubberband layer + compressor ratio 3 + atempo-fit to old length on top of Kokoro speed x1.13-1.35 (intro speed factor 1.35*0.84) = fast-speech + phase/formant artefacts (the clean-blend fix v2 kept all of this).
+3. Other: rasp/whisper layers with acrusher (bit-crusher), 9 Hz gurgle at vol 3.2 (hydra), -7 st shadow at 0.6 (hydra), hall echo 0.5 (tengu), atempo=0.97 on hydra.
+Not the cause: resample (24k->48k lossless-ish, no content >12 kHz), mp3 (192 kbps, 48 kHz), loudnorm (TP -3.6 dB, no clipping in the mix).
+Fix: intro Hydra/Tengu = Kokoro blend 60/40 (am_onyx/bm_george), NO pitch shift, NO distortion, NO atempo/rubberband; Kokoro speed per clip chosen by a loop (final length 0-4% under the previous length, then padded with silence; effective speed Hydra x0.80-0.91, Tengu x0.80-1.0 of the old intro speed, i.e. intro now ~1.0 instead of 1.13 raw speed). Difference Hydra/Tengu = low shelf + short damp echo (Hydra) vs hall echo (Tengu) + whisper layer at -20 dB (+40 ms, 1.8-6 kHz). Gurgle at -24 dB. Other characters: bit-crusher removed, pitch -2 st (hydra, tengu) / -1 st (hoarse, FW1) / +1 st (kid), layers <= -14..-18 dB, no atempo (speed loop fits length). All limiters `level=0`.
+Numbers (voice_dark.wav / clips): clipped samples 1075 -> 0; voice peak 1.000 -> 0.890; FW1 clip 293 -> 0 (HF share 10.0 -> 8.3 %); kid 10 -> 0; FW2 2 -> 0; Hydra intro flatness 0.022 -> 0.026, HF>5k 0.1 -> 0.1 %; Tengu intro HF 0.8 -> 1.2 %, flatness 0.098 -> 0.106 (tonal, no noise floor); intro window voice: peak 0.62 -> 0.64, no clipping; intro level re-matched to narrator (rms -18.0 dB vs narrator -17.4).
+Mix: 48 kHz mp3 192 kbps, -14.2 LUFS, true peak -3.6 dBTP (no clipping, was -3.6), LRA 3.0, 147.65 s.
+Cue marks: words.json max shift 0.001 s (338 words), sections.json sentence starts max 0.01 s, cues.json identical -> NO timeline mark changes. Shot lengths and captions unchanged.
+Not touched: tools/voice_fx.sh (shared house "deep": -2 st, atempo 0.94, narrator); its limiter has default level=1 (not clipping in measured narrator clips: peak 0.52).
+Rebuild: python3 make_voice.py && python3 post_voice.py && python3 make_music.py && bash mix_test.sh

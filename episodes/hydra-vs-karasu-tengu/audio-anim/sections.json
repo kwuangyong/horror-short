@@ -1,5 +1,5 @@
 {
- "duration": 145.61449999999985,
+ "duration": 145.6145416666665,
  "sections": [
   {
    "section": 0,
@@ -526,7 +526,7 @@
    "speaker": "narrator",
    "text": "Then poison orbs swelled from the lowest heads.",
    "start": 93.81,
-   "end": 96.59,
+   "end": 96.6,
    "anchor": 89.0,
    "late": 4.81
   },
@@ -534,10 +534,10 @@
    "section": 2,
    "speaker": "narrator",
    "text": "One orb burst on his wing, and he fell.",
-   "start": 96.91,
+   "start": 96.92,
    "end": 99.31,
    "anchor": 94.0,
-   "late": 2.91
+   "late": 2.92
   },
   {
    "section": 2,

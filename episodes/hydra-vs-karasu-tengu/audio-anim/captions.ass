@@ -1,0 +1,125 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Bebas Neue,92,&H00EBF2F5&,&H00EBF2F5&,&H00000000,&H96000000,-1,0,0,0,100,100,1,0,1,5,4,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:04.40,0:00:04.87,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}I AM
+Dialogue: 0,0:00:04.87,0:00:06.58,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}THE LERNAEAN HYDRA
+Dialogue: 0,0:00:06.58,0:00:07.68,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}CUT ONE HEAD
+Dialogue: 0,0:00:07.68,0:00:09.01,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}AND TWO RETURN
+Dialogue: 0,0:00:09.01,0:00:10.22,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}TONIGHT THE MARSH
+Dialogue: 0,0:00:10.22,0:00:11.14,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}DRINKS YOU
+Dialogue: 0,0:00:11.14,0:00:12.82,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}I AM KARASU-TENGU
+Dialogue: 0,0:00:12.82,0:00:14.45,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}OF MOUNT KURAMA
+Dialogue: 0,0:00:14.45,0:00:15.17,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}I TRAINED
+Dialogue: 0,0:00:15.17,0:00:17.17,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}BESIDE YOSHITSUNE
+Dialogue: 0,0:00:17.17,0:00:18.98,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}NINE HEADS
+Dialogue: 0,0:00:18.98,0:00:21.11,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}NINE BREATHS
+Dialogue: 0,0:00:21.94,0:00:22.86,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AT DUSK A KID
+Dialogue: 0,0:00:22.86,0:00:23.86,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}CARRIED A {\c&H002F26E3&}LANTERN{\c&H00EBF2F5&}
+Dialogue: 0,0:00:23.86,0:00:24.48,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}TO THE MARSH
+Dialogue: 0,0:00:24.48,0:00:25.53,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}FOR WATER
+Dialogue: 0,0:00:25.53,0:00:26.70,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE VILLAGE WELL
+Dialogue: 0,0:00:26.70,0:00:28.25,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}DRANK FROM THAT MARSH
+Dialogue: 0,0:00:28.25,0:00:29.80,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}ABOVE A CROW-BEAKED
+Dialogue: 0,0:00:29.80,0:00:31.16,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}SPIRIT KEPT WATCH
+Dialogue: 0,0:00:31.16,0:00:32.47,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BUT FISH FLOATED DEAD
+Dialogue: 0,0:00:32.47,0:00:34.26,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND A FEATHER {\c&H002F26E3&}MELTED{\c&H00EBF2F5&}
+Dialogue: 0,0:00:34.26,0:00:35.06,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THEN THE MARSH
+Dialogue: 0,0:00:35.06,0:00:36.50,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}WENT SILENT
+Dialogue: 0,0:00:36.90,0:00:38.23,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE WATER EXPLODED
+Dialogue: 0,0:00:38.23,0:00:39.88,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND NINE NECKS {\c&H002F26E3&}ROSE{\c&H00EBF2F5&}
+Dialogue: 0,0:00:39.88,0:00:40.89,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}ITS BODY COILED
+Dialogue: 0,0:00:40.89,0:00:41.88,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}INTO THE MARSH
+Dialogue: 0,0:00:41.88,0:00:43.40,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}VAST AS A {\c&H002F26E3&}HILL{\c&H00EBF2F5&}
+Dialogue: 0,0:00:43.61,0:00:45.60,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}I SEE YOU WATCHING
+Dialogue: 0,0:00:45.60,0:00:46.52,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE KID RAISED
+Dialogue: 0,0:00:46.52,0:00:47.67,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE LANTERN AND SAW
+Dialogue: 0,0:00:47.67,0:00:49.29,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}NINE PAIRS OF {\c&H002F26E3&}EYES{\c&H00EBF2F5&}
+Dialogue: 0,0:00:49.29,0:00:49.95,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BUT A BLACK
+Dialogue: 0,0:00:49.95,0:00:50.80,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}SHADOW TORE
+Dialogue: 0,0:00:50.80,0:00:52.05,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THROUGH THE {\c&H002F26E3&}CLOUDS{\c&H00EBF2F5&}
+Dialogue: 0,0:00:52.05,0:00:53.34,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}KARASU-TENGU LANDED
+Dialogue: 0,0:00:53.34,0:00:54.05,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}ON THE ROOF
+Dialogue: 0,0:00:54.05,0:00:55.46,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND THE WATER {\c&H002F26E3&}BENT{\c&H00EBF2F5&}
+Dialogue: 0,0:00:55.46,0:00:56.51,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}STEEL MET FANGS
+Dialogue: 0,0:00:56.51,0:00:58.04,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}SO THE KID RAN
+Dialogue: 0,0:00:58.04,0:00:59.12,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}TENGU STRUCK FIRST
+Dialogue: 0,0:00:59.12,0:01:00.55,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BECAUSE ONE {\c&H002F26E3&}BLADE{\c&H00EBF2F5&}
+Dialogue: 0,0:01:00.55,0:01:01.94,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BEATS NINE MOUTHS
+Dialogue: 0,0:01:01.94,0:01:02.81,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THREE HEADS FELL
+Dialogue: 0,0:01:02.81,0:01:03.48,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BUT TWO GREW
+Dialogue: 0,0:01:03.48,0:01:04.66,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}FROM EACH STUMP
+Dialogue: 0,0:01:04.66,0:01:05.62,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HE FANNED {\c&H002F26E3&}FIRE{\c&H00EBF2F5&}
+Dialogue: 0,0:01:05.62,0:01:06.62,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}ACROSS THE STUMPS
+Dialogue: 0,0:01:06.62,0:01:08.14,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND NOTHING GREW BACK
+Dialogue: 0,0:01:08.14,0:01:10.33,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}NINE MOUTHS
+Dialogue: 0,0:01:10.33,0:01:12.44,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}ONE BLADE
+Dialogue: 0,0:01:12.44,0:01:13.68,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THEN THE MARSH ITSELF
+Dialogue: 0,0:01:13.68,0:01:15.34,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H002F26E3&}ROSE{\c&H00EBF2F5&} AGAINST HIM
+Dialogue: 0,0:01:15.34,0:01:15.85,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BUT {\c&H002F26E3&}PRIDE{\c&H00EBF2F5&}
+Dialogue: 0,0:01:15.85,0:01:16.83,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}MADE HIM SLOPPY
+Dialogue: 0,0:01:16.83,0:01:17.33,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}SO HE CUT
+Dialogue: 0,0:01:17.33,0:01:18.79,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}MORE THAN HE BURNED
+Dialogue: 0,0:01:18.79,0:01:19.65,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HIS BLADE RANG
+Dialogue: 0,0:01:19.65,0:01:20.89,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}OFF THE MIDDLE HEAD
+Dialogue: 0,0:01:20.89,0:01:22.28,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}WHICH COULD NOT DIE
+Dialogue: 0,0:01:22.28,0:01:23.93,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}CUT MORE
+Dialogue: 0,0:01:23.93,0:01:25.64,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}GROW MORE
+Dialogue: 0,0:01:25.64,0:01:26.74,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}POISON SPLASHED HIS
+Dialogue: 0,0:01:26.74,0:01:28.00,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}FAN AND THE FEATHERS
+Dialogue: 0,0:01:28.00,0:01:29.54,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BEGAN TO {\c&H002F26E3&}CURL{\c&H00EBF2F5&}
+Dialogue: 0,0:01:30.50,0:01:31.79,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HE LIT ANOTHER FIRE
+Dialogue: 0,0:01:31.79,0:01:32.51,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BUT THE NECKS HAD
+Dialogue: 0,0:01:32.51,0:01:33.81,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}LEARNED TO {\c&H002F26E3&}DIVE{\c&H00EBF2F5&}
+Dialogue: 0,0:01:33.81,0:01:34.51,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THEN POISON
+Dialogue: 0,0:01:34.51,0:01:35.23,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H002F26E3&}ORBS{\c&H00EBF2F5&} SWELLED
+Dialogue: 0,0:01:35.23,0:01:36.91,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}FROM THE LOWEST HEADS
+Dialogue: 0,0:01:36.91,0:01:37.74,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}ONE ORB BURST
+Dialogue: 0,0:01:37.74,0:01:38.53,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}ON HIS WING
+Dialogue: 0,0:01:38.53,0:01:39.85,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND HE {\c&H002F26E3&}FELL{\c&H00EBF2F5&}
+Dialogue: 0,0:01:41.01,0:01:42.36,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}SO IT FEIGNED WEAKNESS
+Dialogue: 0,0:01:42.36,0:01:43.36,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}LEAVING A WOUNDED
+Dialogue: 0,0:01:43.36,0:01:44.43,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HEAD AS {\c&H002F26E3&}BAIT{\c&H00EBF2F5&}
+Dialogue: 0,0:01:44.43,0:01:45.50,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}PROUD TENGU DOVE
+Dialogue: 0,0:01:45.50,0:01:46.31,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}FOR THE KILL
+Dialogue: 0,0:01:46.31,0:01:47.47,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}SKIMMING LOW
+Dialogue: 0,0:01:47.47,0:01:48.46,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BUT POISON WATER
+Dialogue: 0,0:01:48.46,0:01:49.44,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}SOAKED HIS WINGS
+Dialogue: 0,0:01:49.44,0:01:50.93,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND THEY {\c&H002F26E3&}STIFFENED{\c&H00EBF2F5&}
+Dialogue: 0,0:01:50.93,0:01:52.06,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THEN COILS BURST UP
+Dialogue: 0,0:01:52.06,0:01:53.94,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND DRAGGED HIM {\c&H002F26E3&}DOWN{\c&H00EBF2F5&}
+Dialogue: 0,0:01:53.94,0:01:55.03,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}POISON MIST DRIFTED
+Dialogue: 0,0:01:55.03,0:01:56.31,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}TOWARD THE ROCKS WHERE
+Dialogue: 0,0:01:56.31,0:01:57.42,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE KID {\c&H002F26E3&}HID{\c&H00EBF2F5&}
+Dialogue: 0,0:01:57.42,0:01:58.42,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}SO TENGU SNAPPED
+Dialogue: 0,0:01:58.42,0:01:59.59,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HIS SWORD AND GAVE
+Dialogue: 0,0:01:59.59,0:02:00.91,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE MARSH {\c&H002F26E3&}NOTHING{\c&H00EBF2F5&}
+Dialogue: 0,0:02:00.91,0:02:01.74,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}ONE LAST GUST
+Dialogue: 0,0:02:01.74,0:02:02.81,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}CARRIED THE KID OUT
+Dialogue: 0,0:02:02.81,0:02:04.31,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}OF THE {\c&H002F26E3&}POISON{\c&H00EBF2F5&}
+Dialogue: 0,0:02:04.55,0:02:05.52,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}NEVER DRINK
+Dialogue: 0,0:02:05.52,0:02:07.08,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}FROM THE MARSH
+Dialogue: 0,0:02:07.08,0:02:07.73,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THEN THE MARSH
+Dialogue: 0,0:02:07.73,0:02:08.85,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}CLOSED OVER HIM
+Dialogue: 0,0:02:08.85,0:02:10.31,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND THE HYDRA {\c&H002F26E3&}WON{\c&H00EBF2F5&}
+Dialogue: 0,0:02:10.31,0:02:11.67,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}{\i1}THANK YOU
+Dialogue: 0,0:02:11.67,0:02:12.29,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE KID TOOK
+Dialogue: 0,0:02:12.29,0:02:13.29,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}ONE BLACK FEATHER
+Dialogue: 0,0:02:13.29,0:02:14.73,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND WALKED {\c&H002F26E3&}HOME{\c&H00EBF2F5&}
+Dialogue: 0,0:02:14.73,0:02:15.48,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AT SUNRISE
+Dialogue: 0,0:02:15.48,0:02:16.60,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE VILLAGE BELIEVED
+Dialogue: 0,0:02:16.60,0:02:17.67,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}IT WAS {\c&H002F26E3&}OVER{\c&H00EBF2F5&}
+Dialogue: 0,0:02:17.67,0:02:18.35,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BUT THE GRASS
+Dialogue: 0,0:02:18.35,0:02:19.23,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AROUND THE WELL
+Dialogue: 0,0:02:19.23,0:02:20.57,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BEGAN TO {\c&H002F26E3&}BROWN{\c&H00EBF2F5&}
+Dialogue: 0,0:02:20.57,0:02:21.97,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}THIRSTY
+Dialogue: 0,0:02:21.97,0:02:23.20,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}DRINK

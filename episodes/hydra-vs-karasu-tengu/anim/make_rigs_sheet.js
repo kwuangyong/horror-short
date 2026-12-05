@@ -11,10 +11,10 @@ const panel = (kind, x, y, scale, flip, action, at, params, label, clipY, cam) =
   tl.actors.a = { kind, x, y, scale, flip, z: 1, variant: 0, aura: kind === 'hydra' ? { colors: ['#2a1a4a', '#6ad04a', '#d8ff9a'], r: 340, h: 260 } : { colors: ['#1a4a8a', '#7ad0ff', '#ffffff'], r: 260, h: 240 }, rim: kind === 'hydra' ? '#a6ff4a' : '#9fd8ff', rimPx: 6 };
   tl.cues.push({ actor: 'a', action, t0: 1 - at, t1: 3, params: Object.assign({ voice: 'v' }, params || {}, clipY ? { clipY } : {}) });
   tl.text.push({ t0: 0, t1: 4, text: label, x: 540, y: 120, size: 38, color: '#ffe9a0', anim: 'fade' }); return tl; };
-const H = (a, at, p, l, cam) => panel('hydra', 420, 1500, 0.52, 1, a, at, p, 'HYDRA: ' + l, null, cam), T = (a, at, p, l, cam) => panel('karasu-tengu', 540, 1500, 0.95, 1, a, at, p, 'TENGU: ' + l, null, cam);
+const H = (a, at, p, l, cam) => panel('hydra', 400, 1500, 0.5, 1, a, at, p, 'HYDRA: ' + l, null, cam), T = (a, at, p, l, cam) => panel('karasu-tengu', 540, 1500, 0.95, 1, a, at, p, 'TENGU: ' + l, null, cam);
 const panels = [
-  H('rise-from-water', 0.62, {}, 'rise-from-water (u .5)'), H('strike', 0.22 * 0 + 0.5, { reach: 560 }, 'strike'), H('fw-lunge', 0.7, {}, 'fw-lunge'),
-  H('coil-grab', 1.0, {}, 'coil-grab'), H('regrow', 1.3, {}, 'regrow (twins)'), H('idle', 1, {}, 'CLOSE: middle head', { cx: 700, cy: 1000, zoom: 3.2 }),
+  H('rise-from-water', 0.62, {}, 'rise-from-water (u .5)'), H('strike', 1.33, { reach: 560 }, 'strike'), H('fw-lunge', 0.7, {}, 'fw-lunge'),
+  H('coil-grab', 1.0, {}, 'coil-grab'), H('regrow', 1.3, {}, 'regrow (twins)'), H('idle', 1, {}, 'CLOSE: middle head', { cx: 600, cy: 1000, zoom: 3.0 }),
   T('land-hero', 0.7, {}, 'land-hero (impact)'), T('melee-combo', 0.9, {}, 'melee-combo'), T('fan-sweep', 0.62, {}, 'fan-sweep'),
   T('dodge-air', 1, {}, 'dodge-air'), T('wing-numb', 1.5, {}, 'wing-numb'), T('idle', 1, {}, 'CLOSE: crow face', { cx: 640, cy: 1130, zoom: 3.4 }),
 ];

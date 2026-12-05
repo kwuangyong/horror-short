@@ -14,5 +14,7 @@ Sheet: `node episodes/hydra-vs-karasu-tengu/anim/make_rigs_sheet.js` -> anim/rig
 - Actions: idle perch-idle land-hero hover-brace draw-sword melee-combo fan-sweep afterimage dive-block(`sheathed`) dive-low(`dist`) dodge-air block(`sheathed`,`draw`) strike hurt-wing(=hurt/recoil) wing-numb kneel rise-from-kneel snap-sword last-gust talk talk-fw idle-scared-held(`scorch`) fade.
 - Markers: head eye mouth hand handL body blade wing. Suggested aura ['#1a4a8a','#7ad0ff','#ffffff'], rim '#9fd8ff'.
 
-## TODO for stage.js owner (not touched)
-Add 'hydra'/'karasu-tengu' to HEADSZ/HEADOFF (hydra head marker ~[70,-12] of middle neck: use `at:'head'`), DECOYS/MON_NAMES/GUA_NAMES/LABELS for split-roll.
+## v2 (Boss review)
+- Hydra: necks fan out (per-neck `bow`/`fw`, outer necks arc sideways, 3 low heads near water), heads x1.4 with ragged teeth + malformed 2nd eye + bold scars, whole rig scaled 1.4 (lift group).
+- Tengu: small tilted tokin with chin strap, suzukake (cross collar, 4 bonbori, grey-brown), wide hakama, wings x1.6 (span > 2x body).
+- stage.js: HEADSZ/HEADOFF, DECOYS, MON_NAMES (hydra), GUA_NAMES (karasu-tengu), LABELS added.

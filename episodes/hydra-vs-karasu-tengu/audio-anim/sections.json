@@ -1,5 +1,5 @@
 {
- "duration": 140.79414583333326,
+ "duration": 143.33293749999987,
  "sections": [
   {
    "section": 0,
@@ -28,71 +28,71 @@
   },
   {
    "name": "fw1",
-   "start": 42.6
+   "start": 43.61
   },
   {
    "name": "tengu_lands",
-   "start": 51.04
+   "start": 52.05
   },
   {
    "name": "fight_sword",
-   "start": 57.03
+   "start": 58.04
   },
   {
    "name": "fight_fire",
-   "start": 63.64
+   "start": 64.65
   },
   {
    "name": "terrain",
-   "start": 71.95
+   "start": 72.44
   },
   {
    "name": "immortal",
-   "start": 78.3
+   "start": 78.79
   },
   {
    "name": "breath1",
-   "start": 88.51
+   "start": 89.0
   },
   {
    "name": "adapt",
-   "start": 88.83
+   "start": 90.5
   },
   {
    "name": "orbs",
-   "start": 92.14
+   "start": 93.81
   },
   {
    "name": "breath2",
-   "start": 97.64
+   "start": 99.31
   },
   {
    "name": "bait",
-   "start": 98.9
+   "start": 101.01
   },
   {
    "name": "finale",
-   "start": 108.82
+   "start": 110.93
   },
   {
    "name": "lastgust",
-   "start": 118.8
+   "start": 120.91
   },
   {
    "name": "fw2",
-   "start": 122.01
+   "start": 124.55
   },
   {
    "name": "aftermath",
-   "start": 124.54
+   "start": 127.08
   },
   {
    "name": "ending",
-   "start": 132.2
+   "start": 134.73
   },
   {
    "name": "fw4",
-   "start": 138.04
+   "start": 140.57
   }
  ],
  "dialogue": [
@@ -163,26 +163,26 @@
    "section": 2,
    "speaker": "hydra_whisper",
    "text": "I see you watching.",
-   "start": 42.6,
-   "end": 44.28,
+   "start": 43.61,
+   "end": 45.29,
    "anchor": 36.05,
-   "late": 6.55
+   "late": 7.56
   },
   {
    "section": 2,
    "speaker": "tengu",
    "text": "Nine mouths.",
-   "start": 67.65,
-   "end": 69.52,
+   "start": 68.14,
+   "end": 70.01,
    "anchor": 67.65,
-   "late": 0.0
+   "late": 0.49
   },
   {
    "section": 2,
    "speaker": "tengu",
    "text": "One blade.",
-   "start": 69.84,
-   "end": 71.63,
+   "start": 70.33,
+   "end": 72.12,
    "anchor": null,
    "late": null
   },
@@ -190,17 +190,17 @@
    "section": 2,
    "speaker": "hydra",
    "text": "Cut more.",
-   "start": 81.79,
-   "end": 83.12,
+   "start": 82.28,
+   "end": 83.61,
    "anchor": 79.9,
-   "late": 1.89
+   "late": 2.38
   },
   {
    "section": 2,
    "speaker": "hydra",
    "text": "Grow more.",
-   "start": 83.44,
-   "end": 84.82,
+   "start": 83.93,
+   "end": 85.31,
    "anchor": null,
    "late": null
   },
@@ -208,35 +208,35 @@
    "section": 2,
    "speaker": "tengu_hoarse",
    "text": "Never drink from the marsh.",
-   "start": 122.01,
-   "end": 124.22,
+   "start": 124.55,
+   "end": 126.76,
    "anchor": 115.25,
-   "late": 6.76
+   "late": 9.3
   },
   {
    "section": 2,
    "speaker": "kid",
    "text": "...Thank you.",
-   "start": 127.77,
-   "end": 128.81,
+   "start": 130.31,
+   "end": 131.35,
    "anchor": 120.7,
-   "late": 7.07
+   "late": 9.61
   },
   {
    "section": 2,
    "speaker": "hydra_whisper",
    "text": "Thirsty?",
-   "start": 138.04,
-   "end": 139.11,
+   "start": 140.57,
+   "end": 141.65,
    "anchor": 132.5,
-   "late": 5.54
+   "late": 8.07
   },
   {
    "section": 2,
    "speaker": "hydra_whisper",
    "text": "Drink.",
-   "start": 139.43,
-   "end": 140.29,
+   "start": 141.97,
+   "end": 142.83,
    "anchor": null,
    "late": null
   }
@@ -354,107 +354,107 @@
    "section": 2,
    "speaker": "narrator",
    "text": "The water exploded, and nine necks rose.",
-   "start": 36.32,
-   "end": 38.97,
+   "start": 36.9,
+   "end": 39.55,
    "anchor": 31.8,
-   "late": 4.52
+   "late": 5.1
   },
   {
    "section": 2,
    "speaker": "narrator",
    "text": "Its body coiled into the marsh, vast as a hill.",
-   "start": 39.29,
-   "end": 42.28,
+   "start": 39.87,
+   "end": 42.86,
    "anchor": 33.6,
-   "late": 5.69
+   "late": 6.27
   },
   {
    "section": 2,
    "speaker": "hydra_whisper",
    "text": "I see you watching.",
-   "start": 42.6,
-   "end": 44.28,
+   "start": 43.61,
+   "end": 45.29,
    "anchor": 36.05,
-   "late": 6.55
+   "late": 7.56
   },
   {
    "section": 2,
    "speaker": "narrator",
    "text": "The kid raised the lantern and saw nine pairs of eyes.",
-   "start": 44.6,
-   "end": 47.96,
+   "start": 45.61,
+   "end": 48.97,
    "anchor": 37.2,
-   "late": 7.4
+   "late": 8.41
   },
   {
    "section": 2,
    "speaker": "narrator",
    "text": "But a black shadow tore through the clouds.",
-   "start": 48.28,
-   "end": 50.72,
+   "start": 49.29,
+   "end": 51.73,
    "anchor": 41.7,
-   "late": 6.58
+   "late": 7.59
   },
   {
    "section": 2,
    "speaker": "narrator",
    "text": "Karasu-tengu landed on the roof, and the water bent.",
-   "start": 51.04,
-   "end": 54.13,
+   "start": 52.05,
+   "end": 55.14,
    "anchor": 44.8,
-   "late": 6.24
+   "late": 7.25
   },
   {
    "section": 2,
    "speaker": "narrator",
    "text": "Steel met fangs, so the kid ran.",
-   "start": 54.45,
-   "end": 56.71,
+   "start": 55.46,
+   "end": 57.72,
    "anchor": 47.9,
-   "late": 6.55
+   "late": 7.56
   },
   {
    "section": 2,
    "speaker": "narrator",
    "text": "Tengu struck first, because one blade beats nine mouths.",
-   "start": 57.03,
-   "end": 60.61,
+   "start": 58.04,
+   "end": 61.62,
    "anchor": 52.8,
-   "late": 4.23
+   "late": 5.24
   },
   {
    "section": 2,
    "speaker": "narrator",
    "text": "Three heads fell, but two grew from each stump.",
-   "start": 60.93,
-   "end": 63.32,
+   "start": 61.94,
+   "end": 64.33,
    "anchor": 59.2,
-   "late": 1.73
+   "late": 2.74
   },
   {
    "section": 2,
    "speaker": "narrator",
    "text": "He fanned fire across the stumps, and nothing grew back.",
-   "start": 63.64,
-   "end": 66.81,
+   "start": 64.65,
+   "end": 67.82,
    "anchor": 61.0,
-   "late": 2.64
+   "late": 3.65
   },
   {
    "section": 2,
    "speaker": "tengu",
    "text": "Nine mouths.",
-   "start": 67.65,
-   "end": 69.52,
+   "start": 68.14,
+   "end": 70.01,
    "anchor": 67.65,
-   "late": 0.0
+   "late": 0.49
   },
   {
    "section": 2,
    "speaker": "tengu",
    "text": "One blade.",
-   "start": 69.84,
-   "end": 71.63,
+   "start": 70.33,
+   "end": 72.12,
    "anchor": null,
    "late": null
   },
@@ -462,44 +462,44 @@
    "section": 2,
    "speaker": "narrator",
    "text": "Then the marsh itself rose against him.",
-   "start": 71.95,
-   "end": 74.53,
+   "start": 72.44,
+   "end": 75.02,
    "anchor": 69.2,
-   "late": 2.75
+   "late": 3.24
   },
   {
    "section": 2,
    "speaker": "narrator",
    "text": "But pride made him sloppy, so he cut more than he burned.",
-   "start": 74.85,
-   "end": 77.98,
+   "start": 75.34,
+   "end": 78.47,
    "anchor": 74.3,
-   "late": 0.55
+   "late": 1.04
   },
   {
    "section": 2,
    "speaker": "narrator",
    "text": "His blade rang off the middle head, which could not die.",
-   "start": 78.3,
-   "end": 81.47,
+   "start": 78.79,
+   "end": 81.96,
    "anchor": 76.2,
-   "late": 2.1
+   "late": 2.59
   },
   {
    "section": 2,
    "speaker": "hydra",
    "text": "Cut more.",
-   "start": 81.79,
-   "end": 83.12,
+   "start": 82.28,
+   "end": 83.61,
    "anchor": 79.9,
-   "late": 1.89
+   "late": 2.38
   },
   {
    "section": 2,
    "speaker": "hydra",
    "text": "Grow more.",
-   "start": 83.44,
-   "end": 84.82,
+   "start": 83.93,
+   "end": 85.31,
    "anchor": null,
    "late": null
   },
@@ -507,172 +507,257 @@
    "section": 2,
    "speaker": "narrator",
    "text": "Poison splashed his fan, and the feathers began to curl.",
-   "start": 85.14,
-   "end": 88.51,
+   "start": 85.63,
+   "end": 89.0,
    "anchor": 81.2,
-   "late": 3.94
+   "late": 4.43
   },
   {
    "section": 2,
    "speaker": "narrator",
    "text": "He lit another fire, but the necks had learned to dive.",
-   "start": 88.83,
-   "end": 91.82,
+   "start": 90.5,
+   "end": 93.49,
    "anchor": 84.3,
-   "late": 4.53
+   "late": 6.2
   },
   {
    "section": 2,
    "speaker": "narrator",
    "text": "Then poison orbs swelled from the lowest heads.",
-   "start": 92.14,
-   "end": 94.92,
+   "start": 93.81,
+   "end": 96.59,
    "anchor": 89.0,
-   "late": 3.14
+   "late": 4.81
   },
   {
    "section": 2,
    "speaker": "narrator",
    "text": "One orb burst on his wing, and he fell.",
-   "start": 95.24,
-   "end": 97.64,
+   "start": 96.91,
+   "end": 99.31,
    "anchor": 94.0,
-   "late": 1.24
+   "late": 2.91
   },
   {
    "section": 2,
    "speaker": "narrator",
    "text": "So it feigned weakness, leaving a wounded head as bait.",
-   "start": 98.9,
-   "end": 102.0,
+   "start": 101.01,
+   "end": 104.11,
    "anchor": 98.9,
-   "late": 0.0
+   "late": 2.11
   },
   {
    "section": 2,
    "speaker": "narrator",
    "text": "Proud Tengu dove for the kill, skimming low.",
-   "start": 102.32,
-   "end": 105.04,
+   "start": 104.43,
+   "end": 107.15,
    "anchor": 100.6,
-   "late": 1.72
+   "late": 3.83
   },
   {
    "section": 2,
    "speaker": "narrator",
    "text": "But poison water soaked his wings, and they stiffened.",
-   "start": 105.36,
-   "end": 108.5,
+   "start": 107.47,
+   "end": 110.61,
    "anchor": 102.3,
-   "late": 3.06
+   "late": 5.17
   },
   {
    "section": 2,
    "speaker": "narrator",
    "text": "Then coils burst up and dragged him down.",
-   "start": 108.82,
-   "end": 111.51,
+   "start": 110.93,
+   "end": 113.62,
    "anchor": 105.4,
-   "late": 3.42
+   "late": 5.53
   },
   {
    "section": 2,
    "speaker": "narrator",
    "text": "Poison mist drifted toward the rocks where the kid hid.",
-   "start": 111.83,
-   "end": 114.99,
+   "start": 113.94,
+   "end": 117.1,
    "anchor": 107.2,
-   "late": 4.63
+   "late": 6.74
   },
   {
    "section": 2,
    "speaker": "narrator",
    "text": "So Tengu snapped his sword, and gave the marsh nothing.",
-   "start": 115.31,
-   "end": 118.48,
+   "start": 117.42,
+   "end": 120.59,
    "anchor": 108.8,
-   "late": 6.51
+   "late": 8.62
   },
   {
    "section": 2,
    "speaker": "narrator",
    "text": "One last gust carried the kid out of the poison.",
-   "start": 118.8,
-   "end": 121.69,
+   "start": 120.91,
+   "end": 123.8,
    "anchor": 110.4,
-   "late": 8.4
+   "late": 10.51
   },
   {
    "section": 2,
    "speaker": "tengu_hoarse",
    "text": "Never drink from the marsh.",
-   "start": 122.01,
-   "end": 124.22,
+   "start": 124.55,
+   "end": 126.76,
    "anchor": 115.25,
-   "late": 6.76
+   "late": 9.3
   },
   {
    "section": 2,
    "speaker": "narrator",
    "text": "Then the marsh closed over him, and the Hydra won.",
-   "start": 124.54,
-   "end": 127.45,
+   "start": 127.08,
+   "end": 129.99,
    "anchor": 116.7,
-   "late": 7.84
+   "late": 10.38
   },
   {
    "section": 2,
    "speaker": "kid",
    "text": "...Thank you.",
-   "start": 127.77,
-   "end": 128.81,
+   "start": 130.31,
+   "end": 131.35,
    "anchor": 120.7,
-   "late": 7.07
+   "late": 9.61
   },
   {
    "section": 2,
    "speaker": "narrator",
    "text": "The kid took one black feather and walked home.",
-   "start": 129.13,
-   "end": 131.88,
+   "start": 131.67,
+   "end": 134.41,
    "anchor": 121.4,
-   "late": 7.73
+   "late": 10.27
   },
   {
    "section": 2,
    "speaker": "narrator",
    "text": "At sunrise, the village believed it was over.",
-   "start": 132.2,
-   "end": 134.81,
+   "start": 134.73,
+   "end": 137.35,
    "anchor": 122.6,
-   "late": 9.6
+   "late": 12.13
   },
   {
    "section": 2,
    "speaker": "narrator",
    "text": "But the grass around the well began to brown.",
-   "start": 135.13,
-   "end": 137.72,
+   "start": 137.67,
+   "end": 140.25,
    "anchor": 124.6,
-   "late": 10.53
+   "late": 13.07
   },
   {
    "section": 2,
    "speaker": "hydra_whisper",
    "text": "Thirsty?",
-   "start": 138.04,
-   "end": 139.11,
+   "start": 140.57,
+   "end": 141.65,
    "anchor": 132.5,
-   "late": 5.54
+   "late": 8.07
   },
   {
    "section": 2,
    "speaker": "hydra_whisper",
    "text": "Drink.",
-   "start": 139.43,
-   "end": 140.29,
+   "start": 141.97,
+   "end": 142.83,
    "anchor": null,
    "late": null
   }
- ]
+ ],
+ "shot_script_times": {
+  "1": 0.0,
+  "2": 1.0,
+  "3": 2.0,
+  "4": 3.0,
+  "5": 4.2,
+  "6": 5.6,
+  "7": 7.0,
+  "8": 8.2,
+  "9": 9.4,
+  "10": 10.8,
+  "11": 12.2,
+  "12": 13.6,
+  "13": 14.8,
+  "14": 16.1,
+  "15": 17.4,
+  "16": 19.2,
+  "17": 20.9,
+  "18": 22.6,
+  "19": 24.3,
+  "20": 26.0,
+  "21": 27.4,
+  "22": 28.8,
+  "23": 30.7,
+  "24": 32.0,
+  "25": 33.8,
+  "26": 35.7,
+  "27": 37.4,
+  "28": 39.1,
+  "29": 40.6,
+  "30": 41.9,
+  "31": 43.5,
+  "32": 45.0,
+  "33": 46.7,
+  "34": 48.1,
+  "35": 49.7,
+  "36": 51.4,
+  "37": 53.0,
+  "38": 54.7,
+  "39": 56.2,
+  "40": 58.0,
+  "41": 59.4,
+  "42": 61.2,
+  "43": 62.8,
+  "44": 64.3,
+  "45": 66.0,
+  "46": 67.5,
+  "47": 69.4,
+  "48": 71.1,
+  "49": 73.0,
+  "50": 74.5,
+  "51": 76.4,
+  "52": 78.1,
+  "53": 79.7,
+  "54": 81.4,
+  "55": 83.1,
+  "56": 84.5,
+  "57": 86.2,
+  "58": 87.8,
+  "59": 89.2,
+  "60": 90.9,
+  "61": 92.5,
+  "62": 94.2,
+  "63": 95.8,
+  "64": 97.5,
+  "65": 99.1,
+  "66": 100.8,
+  "67": 102.5,
+  "68": 104.1,
+  "69": 105.6,
+  "70": 107.4,
+  "71": 109.0,
+  "72": 110.6,
+  "73": 113.2,
+  "74": 114.9,
+  "75": 116.9,
+  "76": 119.1,
+  "77": 120.9,
+  "78": 122.8,
+  "79": 124.8,
+  "80": 127.1,
+  "81": 129.5,
+  "82": 134.5
+ },
+ "note": "shot_script_times are SHOT LIST nominal starts; real shot starts must follow sentences[].start (see late)"
 }

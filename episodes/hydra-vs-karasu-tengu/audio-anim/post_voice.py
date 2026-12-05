@@ -10,6 +10,9 @@ for u in U:
     x = load(f"{H}/clips/{u['file']}")
     gap = 0.20 if u["section"] == 1 else 0.32
     start = (prev_end + gap) if prev_end is not None else 0.0
+    if u["text"].startswith(("I see you", "Never drink")) and prev_end is not None: start = max(start, prev_end + 0.75)   # 0.3 s silence + slam before FW
+    for pre, g in (("He lit another", 1.5), ("So it feigned", 1.7), ("The water exploded", 0.9)):   # BREATH 1 / BREATH 2 / silence before the rise
+        if u["text"].startswith(pre) and prev_end is not None: start = max(start, prev_end + g)
     if u["text"].startswith("At dusk") and prev_end is not None: start = max(start, prev_end + 1.3)   # VS slam + shatter gap
     if u["anchor"] is not None: start = max(start, u["anchor"])
     elif prev_end is None: start = 4.4
@@ -37,6 +40,6 @@ secs = [{"section": 0, "name": "hook", "start": 0.0}, {"section": 1, "name": "sp
         {"name": "lastgust", "start": first("One last gust")["start"]}, {"name": "fw2", "start": first("Never drink")["start"]},
         {"name": "aftermath", "start": first("Then the marsh closed")["start"]},
         {"name": "ending", "start": first("At sunrise")["start"]}, {"name": "fw4", "start": first("Thirsty")["start"]}]
-json.dump({"duration": end, "sections": secs, "dialogue": [s for s in sents if s["speaker"] != "narrator"], "sentences": sents}, open(f"{H}/sections.json","w"), indent=1)
+json.dump({"duration": end, "sections": secs, "dialogue": [s for s in sents if s["speaker"] != "narrator"], "sentences": sents, "shot_script_times": {str(k): v for k, v in SH.items()}, "note": "shot_script_times are SHOT LIST nominal starts; real shot starts must follow sentences[].start (see late)"}, open(f"{H}/sections.json","w"), indent=1)
 for s in sents: print(f"{s['start']:6.2f}-{s['end']:6.2f} late {s['late']} {s['speaker']:13s} {s['text'][:44]}")
 print("voice_dark", round(end,2), "words", len(words))

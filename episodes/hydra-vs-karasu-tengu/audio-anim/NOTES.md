@@ -1,0 +1,23 @@
+# audio-anim - hydra-vs-karasu-tengu (#010)
+Result: voice_dark.wav 143.3 s, music.wav 144.8 s, **mix-test.mp3 145.4 s, -14.2 LUFS, LRA 1.9, peak -3.6 dBFS**. 338 words in words.json (script says ~337). Hook 0-3 s has no narration; first word 4.40 s.
+## Network fallback (reported to Boss)
+speech.platform.bing.com is blocked by the agent proxy (403), so edge-tts was NOT used. Voices are offline Kokoro-82M (docs/07 s.12 fallback; pip kokoro-onnx, model from GitHub release/HF cached at ~/.cache/horror-short/kokoro). Network settings unchanged.
+Word times are a syllable-proportional estimate inside each clip (Kokoro has no WordBoundary), error about +-0.1 s; run tools/transcribe_words.py only if tighter sync is needed.
+## Voices (clips/u_NN.wav, one per sentence)
+- Narrator: am_onyx 60% + bm_george 40% x1.12 speed -> tools/voice_fx.sh deep.
+- Hydra: bm_george/am_onyx; 5 layers = main -3.5 st, whisper layer +40 ms (HP 2.2 kHz), hiss/rasp (HP 5.2 kHz, crushed), -7 st shadow, water gurgle (bandpassed brown noise, 9 Hz tremolo), wet echo 70-260 ms. Whisper (FW1 "I see you watching.", FW4 "Thirsty? Drink."): dry, close, breathy, +40 ms layer, no reverb.
+- Tengu: bm_lewis/am_onyx, -3 st, hall echo 90-620 ms, slow. Hoarse (FW2 "Never drink from the marsh."): -2 st, bit-crush grit, short room.
+- Kid: af_nicole/af_sky, +2 st, whisper EQ. Intros are sped x1.35 to fit.
+## Adjustments forced by real length (timeline MUST cut on words/sentences, not on SHOT LIST seconds)
+- Intro windows: Hydra intro 4.40-10.94 (6.5 s), Tengu intro 11.14-20.64 (9.5 s, 4 sentences; script assumed ~5 s each). Lock RIGHT at 11.04, VS slam 20.76, story begins 21.94 (1.3 s after VS for the shatter). Shots #5-#14 stretch accordingly (about +4.5 s vs SHOT LIST).
+- Narration runs 2-8 s later than SHOT LIST times (drift grows to ~+8 s at #70-#76, ~+10 s at ending); sections.json sentences[].start/late give the real anchors. Total 143-145 s (< 150 s limit), so ~+7 s of shot time vs script's 137 s: keep the 82 shots, stretch shot lengths ~1.75 -> ~1.85 s.
+- FW1 "I see you watching." starts at 43.03 (slam + lens crack at 42.28 after 0.3 s music gate), FW2 line at 122.44 (slam 121.69), FW4 whisper 141.97 (head breaks water at 135.56 = #81, ~3.4 s silence with drips only).
+- BREATH 1 (#55): 1.5 s gap after "Poison splashed his fan..." (ends 88.51, next line 90.3?? see sections.json); BREATH 2 (#64): 1.7 s gap after "One orb burst..." - music ducked to 0.15 in both, one drip.
+- Silence before the rise: 0.9 s extra gap before "The water exploded" (#22-#24), music out from "Then the marsh went silent".
+- Hard music cut 135.09 (before "But the grass..." = #79); sunrise warm pad 132.2-135.1 gives the false calm. The final Drink ends 142.8; mix has a 2.5 s tail for the black fade + CTA.
+## Cue table (make_music.py -> cues.json; times derived from sections.json)
+0.0 hook impact + green poison hiss + bubbles; 2.0 WHO SURVIVES slam; 2.55 rewind; 3.0-4.1 ratchet, 4.10 lock MONSTER (hit); 5.4+ light drums; ratchet to 11.04 lock GUARDIAN, gust bed; 20.76 VS slam; 21.94 shatter; story drone only; bubbles on "floated/melted"; 34.26 music out ("silent"), one drip; 36.32 explosion + 9 neck thuds; 42.0 0.3 s silence then FW1 lens crack; 51.04 Tengu lands (gust + impact); 54.45 steel clang; 57.0 war drums (125 BPM) in; sword shing + 3 slashes; regrow bubbles; fan charge + gust + flames; terrain rumble + creak + coil lash crack; clang on middle head; stone crack pillar; poison hiss; 88.5 and 97.6 breaths; orbs bubbles + charge + whooshes + burst; coil grab creak + whip; sword snap clang; 119.35 IMPACT FRAME: reverse whoosh -> 0.08 s gap -> bass drop + impact + gust; 121.66 FW2 (0.3 s silence, warm pad); 132.2 sunrise pad; 135.09 HARD CUT, drips + sub murmur; 141.97 whisper.
+## Rebuild
+cd episodes/hydra-vs-karasu-tengu/audio-anim && python3 make_voice.py && python3 post_voice.py && python3 make_music.py && bash mix_test.sh
+cd .. && python3 ../../tools/make_captions.py audio-anim/words.json --script script-anim.md --font "Bebas Neue" --size 92 --max-words 4 --max-chars 22 -o audio-anim/captions.ass
+Needs: kokoro-onnx, soundfile, numpy, scipy, ffmpeg with rubberband. captions_dyn.py --cut is for the timeline step (not done here).

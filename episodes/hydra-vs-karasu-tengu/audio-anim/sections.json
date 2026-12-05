@@ -1,5 +1,5 @@
 {
- "duration": 143.33293749999987,
+ "duration": 145.61293749999987,
  "sections": [
   {
    "section": 0,
@@ -92,7 +92,7 @@
   },
   {
    "name": "fw4",
-   "start": 140.57
+   "start": 142.85
   }
  ],
  "dialogue": [
@@ -226,17 +226,17 @@
    "section": 2,
    "speaker": "hydra_whisper",
    "text": "Thirsty?",
-   "start": 140.57,
-   "end": 141.65,
+   "start": 142.85,
+   "end": 143.93,
    "anchor": 132.5,
-   "late": 8.07
+   "late": 10.35
   },
   {
    "section": 2,
    "speaker": "hydra_whisper",
    "text": "Drink.",
-   "start": 141.97,
-   "end": 142.83,
+   "start": 144.25,
+   "end": 145.11,
    "anchor": null,
    "late": null
   }
@@ -660,17 +660,17 @@
    "section": 2,
    "speaker": "hydra_whisper",
    "text": "Thirsty?",
-   "start": 140.57,
-   "end": 141.65,
+   "start": 142.85,
+   "end": 143.93,
    "anchor": 132.5,
-   "late": 8.07
+   "late": 10.35
   },
   {
    "section": 2,
    "speaker": "hydra_whisper",
    "text": "Drink.",
-   "start": 141.97,
-   "end": 142.83,
+   "start": 144.25,
+   "end": 145.11,
    "anchor": null,
    "late": null
   }

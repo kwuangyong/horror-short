@@ -11,7 +11,7 @@ for u in U:
     gap = 0.20 if u["section"] == 1 else 0.32
     start = (prev_end + gap) if prev_end is not None else 0.0
     if u["text"].startswith(("I see you", "Never drink")) and prev_end is not None: start = max(start, prev_end + 0.75)   # 0.3 s silence + slam before FW
-    for pre, g in (("He lit another", 1.5), ("So it feigned", 1.7), ("The water exploded", 0.9)):   # BREATH 1 / BREATH 2 / silence before the rise
+    for pre, g in (("Thirsty", 2.6), ("He lit another", 1.5), ("So it feigned", 1.7), ("The water exploded", 0.9)):   # BREATH 1 / BREATH 2 / silence before the rise
         if u["text"].startswith(pre) and prev_end is not None: start = max(start, prev_end + g)
     if u["text"].startswith("At dusk") and prev_end is not None: start = max(start, prev_end + 1.3)   # VS slam + shatter gap
     if u["anchor"] is not None: start = max(start, u["anchor"])

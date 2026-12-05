@@ -70,7 +70,8 @@ Luật: mọi tập có **cảnh bé/người dân thấy monster** (POV) và **
 | Luật | Chi tiết |
 |---|---|
 | Vai trò | Chỉ là **bối cảnh và lý do để đánh**: không thẻ, không HP, không lời dẫn xoay quanh bé. Gọi "a kid / the kid / they". |
-| Ngoại hình cố định | Tóc rối sẫm (không trùm mũ), mắt to, pyjama sọc rộng, khăn quàng đỏ, giày đỏ, đèn pin to quá khổ, giới tính trung tính. |
+| Ngoại hình (v3, đổi theo tập) | **Không dùng một kiểu cố định.** Mỗi tập thiết kế bé theo bối cảnh văn hóa/địa điểm (Nhật: yukata/happi, dép rơm, đèn lồng giấy; Bắc Âu: áo len, mũ len…) với tóc, mặt, dáng, màu áo riêng, giới tính trung tính, mắt to đọc rõ cảm xúc; giữ nhất quán trong tập. Không dùng lại nguyên kiểu tập trước. |
+| **Dân làng / đám đông** | Mỗi tập có **≥ 4 kiểu người dân khác nhau** (độ tuổi, dáng, trang phục, tóc, đạo cụ: người già chống gậy, phụ nữ xách xô, đàn ông cầm đuốc, trẻ con khác bé chính…), không dùng chung một khuôn mặt; cảnh đông người rải lệch tuổi và chiều cao. |
 | Giải phóng sân đấu | Ngay sau khi guardian **chắn đòn đầu tiên**: **1 cảnh riêng bé quay lưng chạy vút ra khỏi khung** (`kit.kidFlee`), nấp sau vật cản ở xa. Sau đó **ẩn hoàn toàn** khỏi khung chiến trường (actor `vis`) suốt 1v1. |
 | Cắt về chỗ nấp | Chỉ khi có **đòn lạc / biến cố số phận** (ô B) và **lúc kết trận** (`insert`/`wide`, mỗi lần ≤ 3 s). |
 | An toàn tuyệt đối | Không bao giờ có máu trên người bé. Bé gặp nạn (B2/B3) chỉ bằng ẩn ý: đèn pin lăn rồi tắt phụt, tay buông, cát sụt, chớp trắng. |
@@ -112,6 +113,8 @@ Ngôn ngữ: tiếng Anh. Cú pháp trong `script-anim.md`: `> (apep's voice, la
 | Mắt | Lóe vệt sáng (`glint`), luôn đọc được ở cảnh cận | Phát sáng dị dạng (đồng tử dọc, xoáy thôi miên) hoặc đen kịt |
 | Chi tiết | Ký hiệu / rune / phù chú phát sáng khi dùng sức mạnh | Gân sáng, vết nứt, nhầy, vết chém cổ |
 | Nguồn | Theo văn bản gốc (Thor râu đỏ theo Edda), **không lấy thiết kế phim/game** (Marvel, God of War, Universal…) | Như vậy |
+
+**Độ đáng sợ & aura (v3, tối thiểu)**: cả hai nhân vật phải **dữ, nặng và có chi tiết**, không phẳng như hình dán. Monster: thân **dày có vảy/da kết cấu** (không phải cổ mảnh như dây), đầu có sừng/râu/gai/răng không đều, mắt phát sáng, nhầy/khói, thân xoắn lớn trồi từ nước/đất có bọt sóng, **aura độc 2–3 lớp + khói chuyển động**. Guardian: giáp/áo chiến có chi tiết (lớp giáp, dây, dải lụa, huy hiệu), cánh/áo choàng nhiều lớp với vệt sáng ở đầu lông, vũ khí có ánh kim, **aura 2–3 lớp + hạt sáng + gió**. Tham chiếu tinh thần (không sao chép): tranh sơn dầu/thủy mặc tối, ánh rim mạnh, tương phản cao.
 
 **Quy mô**: monster có lore khổng lồ (rắn thế giới, rồng, titan, Kraken, Cthulhu…) phải **áp đảo khung hình**: guardian cao ~1/4–1/5 monster khi nó vươn lên; **thân monster thành địa hình chiến trường** (`serpent-coils`: vòng thân/xúc tu trồi lên khỏi đất và lặn xuống từ tiền cảnh tới chân trời, có sương xa); nhiều góc thấp nhìn lên đầu monster và cảnh rộng cực xa. Monster cỡ người giữ cỡ người. **Mặt guardian không bị che** trong cảnh siết/cắn (`coilLift`, `headRot`).
 
@@ -161,7 +164,7 @@ Quy tắc: mỗi chuỗi **mở bằng một góc không phải `versus`**; whip
 ## 11. Camera, Chuyển động, Chuyển cảnh & Continuity
 
 ### 11.1 Ngôn ngữ máy quay như anime (cấm "chỉ nhìn ngang kiểu game")
-**Tỉ lệ**: trong 1v1, cảnh `versus` (side-on) **≤ 25 %** số cảnh, **không quá 2 cảnh `versus` liền**; mỗi chuỗi sức mạnh mở bằng góc không phải `versus`. Cả tập dùng **≥ 9 loại góc khác nhau**. Mỗi 3–4 cảnh đổi **trục** (từ phải sang trên cao, từ sau vai sang cận mặt).
+**Tỉ lệ**: trong 1v1, cảnh `versus` (side-on) **≤ 25 %** số cảnh, **không quá 2 cảnh `versus` liền**; mỗi chuỗi sức mạnh mở bằng góc không phải `versus`. Cả tập dùng **≥ 9 loại góc khác nhau**; hai cảnh `wide` không liền nhau quá 2 lần. Mỗi 3–4 cảnh đổi **trục** (từ phải sang trên cao, từ sau vai sang cận mặt).
 
 | Nhóm | Góc máy (shot type engine) | Dùng để |
 |---|---|---|
@@ -171,6 +174,8 @@ Quy tắc: mỗi chuỗi **mở bằng một góc không phải `versus`**; whip
 | **Cận mặt/chi tiết** | `cu`, `ecu` (mắt phát sáng, tay gồng, vũ khí nứt vỡ, bàn chân dậm đất), `reaction` mặt bé / người dân | xúc cảm, tụ lực |
 | **Hành động** | whip-pan, `dutch`, `hand` rung tay, crash-zoom, `slow` bullet-time, `orbit` quanh va chạm, `crane` nâng máy sau đòn kết | lực + nhịp |
 | **Fourth wall** | `fw` hoặc `ecu`/`cu` + `fw:true` (mục 17) | tương tác khán giả |
+
+**Cận mặt có chiều sâu (bắt buộc, không để cận mặt trơ trọi trên nền trống)**: ≥ **25 %** số cảnh story là `cu` / `ecu` / `reaction`, và ít nhất **một nửa số đó là cận mặt có lớp** (`layer`): mặt/nửa mặt nhân vật ở tiền cảnh lớn, lệch một bên, nhìn về phía đối thủ; **đối thủ khổng lồ (nhiều đầu, thân xoắn) lấp đầy hậu cảnh, mờ nhẹ (rack focus)**; có biến thể nhìn qua **lưng/vai** người hùng thấy cả cụm đầu monster hoặc thân cuộn trồi từ nước. Mặt người hùng biểu cảm (sợ, quyết tâm, đau), mắt monster sáng. Mỗi chuỗi chiêu có ≥ 1 cận mặt có lớp.
 
 Luật 180° áp cho `versus`/`wide`; `ots`/`pov`/`high`/`low` tự do nhưng monster vẫn ở phía TRÁI khung khi cả hai cùng hiện.
 
@@ -196,6 +201,7 @@ Luật 180° áp cho `versus`/`wide`; `ots`/`pov`/`high`/`low` tự do nhưng mo
 
 ## 12. Âm thanh & tempo (tempo vừa, dễ hiểu)
 - Lời dẫn: edge-tts `en-US-ChristopherNeural` (`--proxy "$HTTPS_PROXY"`, host `speech.platform.bing.com`), pitch −10Hz, **rate +10–15% (mặc định +12%)**, nghỉ giữa câu **0.30–0.35 s**, rồi `tools/voice_fx.sh deep`. **Phương án offline / không có mạng**: Kokoro-82M blend `60% am_onyx + 40% bm_george` qua `tools/tts_kokoro.py --fx deep` (khi đó lấy mốc từng từ bằng `tools/transcribe_words.py`).
+- **Giọng intro/nhân vật phải SẠCH, không rè**: dùng blend Kokoro 60% am_onyx + 40% bm_george, **không distortion/bitcrush, không time-stretch > ±5 %** (đổi độ dài bằng tham số `speed` của Kokoro hoặc đệm lặng, không dùng atempo/rubberband mạnh), không để limiter nén méo (kiểm clipping và độ méo trên đoạn intro trước khi giao); khác biệt giữa các nhân vật chỉ bằng pitch nhẹ, reverb, lớp thì thầm nhỏ.
 - Giọng nhân vật đa tầng, chậm hơn lời dẫn ~20%: **monster** = giọng chính hạ pitch + lớp thì thầm lệch ~40 ms + lớp rít/gầm méo + lớp bóng trầm; **guardian** = trầm vang + reverb sảnh + lớp sấm/gầm hợp lore (+ biến thể khàn khi bị thương); **bé** = giọng trẻ con thì thầm.
 - Nhạc tổng hợp bằng code: drone + **trống chiến trận ~125 BPM**, ratchet khi Split-Roll quay, hit khi khóa thẻ / VS / va chạm, **SFX nạp + phóng plasma** khớp `beam`/`beam-clash`, whoosh cho ném/chém, rumble cho động đất; đỉnh trận = **Bass drop** (khớp Impact Frame) + trống tắt 1 ô nhịp; nhịp trống nền giữ căng ở đoạn cuối; **tắt phụt** trước khoảng lặng kinh dị & câu thì thầm. Mix **−14 LUFS** (loudnorm 2 lượt + limiter), true peak ≤ −1 dBTP.
 - **120–150 s (> 2 phút)**, **74–85 cảnh** (~1.6–2.0 s/cảnh), lời dẫn + thoại **~290–360 từ**.

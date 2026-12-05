@@ -5,3 +5,8 @@
 - Tengu: 5 chiêu, giới hạn kiêu ngạo ("tengu ni naru", bản kể muộn karasu-tengu bị đánh bại vì tự phụ). Quạt thổi lửa đốt cổ Hydra = **story** (có nền: Konjaku tengu đốt chùa).
 - Sửa brief: Sōjōbō mới là thầy Yoshitsune; Karasu-tengu chỉ "trained beside". Không viện dẫn Gikeiki. Không vẽ chùa Kurama-dera thật.
 - Điều kiện: link chỉ từ kết quả tìm kiếm, chưa mở toàn văn → writer không trích nguyên văn, mọi chi tiết không có nguồn ghi "(story)".
+
+## Cổng 2 – Kịch bản: ĐẠT 15/16 (2026-12-05)
+Act 1 2/2 (#15–32 đủ 5 nhịp, entrance đúng brief, FW1 #26) · Máy + giãn cách 2/2 (versus 4/82, ≥ 12 loại góc, 0 beam) · Chiêu + FW 2/2 (FW1 #26, FW2 #74, FW4 #81, nhịp thở #55/#64, cú đau #62–64) · Hook 2/2 · Mạch lạc + tempo 2/2 (~337 từ, 82 cảnh, ~137 s) · Lore + xung đột 2/2 (độc cài #19/#54, kiêu ngạo #50/#66) · Sakuga 1/2 (cần Impact Frame + speed ramp #72 thật sự đủ mạnh khi dựng) · Bé + kết 2/2.
+Sửa của Boss: câu Tengu trong trận đổi "Nine mouths. One blade." (tránh lặp intro).
+Quyết định: Tengu bị coil giữ #69–74 là ngoại lệ hợp lệ (tay coil dài ~400 px, thân Hydra x≤300, Tengu x≥700, không chồng rig). Producer phải thêm fx `gust` mới và các fx/shot trong backlog docs/11 mục 7.

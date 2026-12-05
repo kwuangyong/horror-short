@@ -33,7 +33,7 @@ Làng hạ nguồn núi Kurama lấy nước từ đầm sương. Bé (the kid) 
 `orbs` độc xanh lục bủa vây Tengu giữa không trung (cu → ecu → low) + "WHO SURVIVES?" + tua ngược glitch.
 
 ## Thoại
-Trong trận ≤ 6 từ: Tengu "Nine heads. Nine breaths."; Hydra (nhịp lật kèo) "Cut more. Grow more." Thoại cuối: Tengu (trước ngã, FW2) "Never drink from the marsh."; bé "…Thank you." (≤ 3 từ). Thì thầm kết ≤ 5 từ: "Thirsty? Drink."
+Trong trận ≤ 6 từ: Tengu "Nine mouths. One blade."; Hydra (nhịp lật kèo) "Cut more. Grow more." Thoại cuối: Tengu (trước ngã, FW2) "Never drink from the marsh."; bé "…Thank you." (≤ 3 từ). Thì thầm kết ≤ 5 từ: "Thirsty? Drink."
 
 ## Cú lửng (C4, 3 nhịp, ~12 s)
 Bình yên giả: sáng hôm sau, làng, sương tan, bé múc nước giếng, chiếc lông quạt đen cắm cạnh giếng. Nhạc tắt: mặt nước giếng gợn, vòng sóng ngược, cỏ quanh giếng úa dần. Lộ diện: chín đôi mắt xanh lục dưới nước, một đầu trồi sát mặt nước nhìn thẳng ống kính, giữ khung vài giây → "Thirsty? Drink." → CTA "Would you let it in?" Điều kiện lore gài sớm: giếng làng (Act 1) + lời dặn của Tengu + độc làm úa cỏ.

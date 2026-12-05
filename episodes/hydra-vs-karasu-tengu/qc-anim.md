@@ -68,3 +68,10 @@ Spacing: Hydra x 260 (necks reach ~300 px), Tengu x 880 at rest (gap 620 > 420);
 5. Intro guardian cards: Tengu card is small; hydra card silhouette is the rig itself.
 6. Word timing from Kokoro is an estimate (+-0.1 s): lens-crack / impact frame were aligned to cues.json, not to phoneme-exact audio.
 No external assets. Engine/rig changes: none (all props are timeline shape props).
+
+## v3 rebuild (layered close-ups, village kid + villagers, new rigs, fixed audio)
+- Timeline: 85 real shots (+3 placeholders). Close-ups (cu/ecu/reaction/layer/behind) 25/73 story shots = 34%; layered (layer/behind/bgActor) 13/25 = 52%. 18 camera types, versus 4/73, 3 fw:true.
+- Layer/behind/bgActor shots: #37 and #56 behind Tengu (Hydra head cluster behind), #42 and #49 Tengu face over Hydra heads, #40 and #51 Hydra face over Tengu, #46 and #64 Tengu cu over Hydra, #62 and #67 Tengu pain face (wing numb) over Hydra heads, #68 behind Hydra, kid reactions #25b and #30 with the 9 heads behind.
+- Villagers: Act 1 elder, woman, torch-bearer at the well (#15-20); ending #78: elder, woman, farmer, child plus curly/braids kids (different faces). Kid = village variant (yukata, lantern). POV sleeve no longer striped (stage.js), villager added to HEADSZ/HEADOFF.
+- validate.js: 0 FAIL, WARN unchanged (shots > 3.2 s at 131.5 and 140.3, intro guardian 9.3 s, no beam, no slow+crash because ramp+crash+impact is used). 180-RULE OK. Preview 13.1 MB, 147.6 s, -14.2 LUFS.
+- Weak points: villagers are small in the ending wide; Tengu's face in layer shots has no back view (fg uses current pose); word timing is the Kokoro estimate.

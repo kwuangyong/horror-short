@@ -42,8 +42,13 @@ tl.actors = {
   hydraF: { kind: 'hydra', x: 560, y: 1230, scale: 0.5, flip: 1, z: 2, rim: '#a6ff4a', rimPx: 6 },
   tengu: { kind: 'karasu-tengu', x: TX0, y: 1100, scale: TS, flip: -1, z: 2, aura: TAURA, rim: '#9fd8ff', rimPx: 8 },
   kid: { kind: 'kid', x: KB[0], y: KB[1], scale: 0.75, flip: -1, z: 3 },
-  kid2: { kind: 'kid', x: 130, y: 1070, scale: 0.55, flip: 1, z: 1 },
-  kid3: { kind: 'kid', x: 1010, y: 1060, scale: 0.5, flip: -1, z: 1 },
+  kid2: { kind: 'kid', variant: 'curly', x: 130, y: 1070, scale: 0.55, flip: 1, z: 1 },
+  kid3: { kind: 'kid', variant: 'braids', x: 1010, y: 1060, scale: 0.5, flip: -1, z: 1 },
+  vElder: { kind: 'villager', variant: 'elder', x: 1500, y: 1100, scale: 0.5, flip: -1, z: 1 },
+  vWoman: { kind: 'villager', variant: 'woman', x: 1300, y: 1125, scale: 0.55, flip: 1, z: 1 },
+  vFarmer: { kind: 'villager', variant: 'farmer', x: 80, y: 1075, scale: 0.55, flip: 1, z: 1 },
+  vChild: { kind: 'villager', variant: 'child', x: 900, y: 1070, scale: 0.5, flip: -1, z: 1 },
+  vTorch: { kind: 'villager', variant: 'torch', x: 700, y: 1080, scale: 0.55, flip: 1, z: 1 },
 };
 // ================================================================ opening (kit)
 const T = kit.opening(tl, {
@@ -58,6 +63,7 @@ tl.actors.hydraF.vis = [[140.2, 147.7]];
 tl.actors.tengu.vis = [[0, 3.0], [D2[1], E3b + 0.1], [STORY, 49.4], [51.9, 129.6]];
 kit.hideDuring(tl, 'kid', [[STORY, 58.2], [113.9, 115.6], [122.2, 124.3], [129.9, 140.3]]);
 tl.actors.kid2.vis = [[134.73, 140.3]]; tl.actors.kid3.vis = [[134.73, 140.3]];
+tl.actors.vElder.vis = [[STORY, 31.2], [134.73, 140.3]]; tl.actors.vWoman.vis = [[STORY, 36.0], [134.73, 140.3]]; tl.actors.vFarmer.vis = [[134.73, 140.3]]; tl.actors.vChild.vis = [[134.73, 140.3]]; tl.actors.vTorch.vis = [[25.5, 28.2]];
 // ---------------------------------------------------------------- props
 const poly = (pts, fill, o) => Object.assign({ k: 'poly', pts, fill }, o || {});
 const ell = (cx, cy, rx, ry, fill, o) => Object.assign({ k: 'ell', cx, cy, rx, ry, fill }, o || {});
@@ -192,7 +198,7 @@ S(36.9, 'crane', { x: 380, cy0: 1250, cy1: 560, z0: 1.15, z1: 0.8, sy0: 0.8, sy1
 FX('shockwave', 37.0, { x: HX, y: WL, r: 800, color: '#7aff9a' }); FX('soil', 37.0, { x: HX, y: WL, n: 40 }); SH(36.9, 1.8, 26); FL(36.95, 0.2, 0.8, '#d8ffd0'); FX('swarm', 37.2, { x: HX, y: WL - 40, x2: HX + 100, y2: WL - 400, n: 36, kind: 'mist', color: '#7aff9a', dur: 1.8 });
 // 24b necks stand
 S(39.87, 'wide', { cx: 520, cy: 600, zoom: 0.55, push: 1.14, pan: [30, -20] }); SH(39.9, 0.8, 8);                                       // 25 epic wide: body = hills
-S(41.5, 'reaction', { actor: 'kid', fill: 0.62, push: 1.16, pan: [-10, -4] });                                                        // 25b kid freezes
+S(41.5, 'reaction', { actor: 'kid', bgActor: 'hydra', side: 'right', fill: 0.62, rack: { bg: 3, fg: 0 }, push: 1.16, pan: [-10, -4] });                                                        // 25b kid freezes
 // ---- FW1: 0.3 s of silence then the eye + jaws slam against the lens
 A('hydra', 'fw-lunge', 43.26, 45.6, { pose: { rise: R9 } });
 S(43.26, 'fw', { actor: 'hydra', fill: 0.3, push: 1.22, fw: true, breath: 0.7, fog: true, crack: 1, crackAt: 0.5, crackX: 560, crackY: 880, drops: true, dx: 30, dy: 0, ...whip(1, 0.12) });
@@ -204,7 +210,7 @@ S(45.5, 'pov', { speed: 0, sweep: 160, cone: 0.24, dark: 0.9, aimX: -40, hand: 4
 S(47.0, 'ots', { side: 'right', cx: 620, cy: 780, zoom: 0.95, push: 1.12, pan: [-24, 0], rack: { fg: 9 } });                         // 28 over the kid's shoulder
 A('hydra', 'strike', 46.9, 48.4, { heads: [4, 3, 5], reach: 860, pose: { rise: R9 } });
 S(48.3, 'povMonster', { target: 'kid', zoom: 1.7, push: 1.08, pan: [-10, 10], vig: 0.85, tint: 0.2 });                                 // 29 monster's POV down on the kid
-S(49.29, 'reaction', { actor: 'kid', fill: 0.66, push: 1.14, pan: [8, 0], dutch: 4 });                                                 // 30 lantern dropped
+S(49.29, 'reaction', { actor: 'kid', bgActor: 'hydra', side: 'right', fill: 0.66, rack: { bg: 3, fg: 0 }, push: 1.14, pan: [8, 0], dutch: 4 });                                                 // 30 lantern dropped
 // ---- beat 5: guardian descends (crane down + cloud tear), lands on the roof, dives, blocks
 S(50.5, 'crane', { x: 900, cy0: 120, cy1: 900, z0: 0.62, z1: 0.8, sy0: 0.9, sy1: 1, dir: 'down', push: 1.04, pan: [10, 0], ...whip(-1, 0.15) });   // 31
 FX('speed', 50.7, { x: 1100, y: 300, n: 18, r: 600 }); FX('swarm', 50.8, { x: 1800, y: -200, x2: 1100, y2: 900, n: 36, kind: 'mist', color: '#d8e0ff', dur: 1.2 }); FL(51.6, 0.15, 0.8, '#d8e0ff'); SH(51.7, 0.4, 10);
@@ -224,20 +230,20 @@ A('hydra', 'sway-necks', 56.4, 61.7, { pose: { rise: R9 } });
 S(58.04, 'wide', { cx: 560, cy: 720, zoom: 0.66, push: 1.1, pan: [30, -8], ...whip(1, 0.2) });                                          // 36 face-off established
 // ---- Beat 1: Tengu dominates (sword combo)
 A('tengu', 'draw-sword', 59.2, 60.3, { x: [TX0, TX0] });
-S(59.2, 'follow', { actor: 'tengu', dx: -290, dy: -300, zoom: 0.95, push: 1.1, pan: [24, 0] });                                         // 37 over Tengu's shoulder, necks left
+S(59.2, 'behind', { fg: { actor: 'tengu', side: 'right' }, bg: { actor: 'hydra', focusAt: 'head', scale: 0.75, heads: true }, push: 1.1, pan: [20, 0] });                                         // 37 over Tengu's shoulder, necks left
 S(60.3, 'cu', { actor: 'tengu', fill: 0.9, dx: 80, dy: 40, push: 1.16, pan: [-20, -6] }); FX('glint', 60.4, { actor: 'tengu', at: 'blade', color: '#ffffff', r: 100, dur: 0.5 });   // 38 blade out
 A('tengu', 'melee-combo', 60.75, 62.05, { x: [TX0, 700], y: [1100, 1090], ease: 'out' }); A('tengu', 'idle', 62.05, 62.8, { x: [700, 880], y: [1090, 1100], arc: 80, pose: { draw: 1, blade: 1 } });
 S(60.7, 'versus', { a: 'hydra', b: 'tengu', cy: 760, zoom: 0.75, push: 1.1, pan: [-40, 0], ...whip(-1, 0.18) });                       // 39 dash + 3 slashes
 FX('melee-combo', 60.95, { x: 640, y: 780, x2: 420, y2: 740, n: 3, r: 220, color: '#e8eef8', color2: '#14141c', hitColor: '#ffffff', stagger: 0.18 }); FX('slash', 61.05, { x: 660, y: 700, x2: 360, y2: 800, r: 200, color: '#dfe6f4' }); SH(61.0, 0.9, 14);
 A('hydra', 'recoil', 61.8, 62.9, { cut: [1, 5, 8], pose: { rise: R9 } });
-S(61.94, 'cu', { actor: 'hydra', fill: 0.7, dx: 160, push: 1.14, pan: [18, 14] }); FL(61.9, 0.12, 0.8, '#d8ffc0'); SH(61.94, 0.5, 18); FX('soil', 62.0, { x: 360, y: 880, n: 24 });   // 40 necks fall
+S(61.94, 'cu', { actor: 'hydra', bgActor: 'tengu', side: 'left', fill: 0.7, rack: { bg: 3, fg: 0 }, push: 1.14, pan: [18, 14] }); FL(61.9, 0.12, 0.8, '#d8ffc0'); SH(61.94, 0.5, 18); FX('soil', 62.0, { x: 360, y: 880, n: 24 });   // 40 necks fall
 A('hydra', 'regrow', 62.95, 64.5, { stumps: [1, 5, 8], pose: { rise: R9 } });
 S(63.15, 'wide', { cx: 460, cy: 760, zoom: 0.72, push: 1.1, pan: [24, -10] });                                                           // 41 regrow doubled
 FX('transform', 63.3, { mode: 'regrow', x: 250, y: 780, r: 200, h: 320, color: '#4a8a3a', color2: '#46382a', dur: 1.3 }); FX('transform', 63.45, { mode: 'regrow', x: 380, y: 760, r: 200, h: 320, color: '#4a8a3a', color2: '#46382a', dur: 1.3 }); FX('swarm', 63.3, { x: 300, y: 1100, x2: 380, y2: 700, n: 24, kind: 'mist', color: '#6a8a3a', dur: 1.4 });
 // ---- Fire-fan chain (orange + wind blue)
 A('hydra', 'sway-necks', 64.5, 66.5, { pose: { rise: R12 } });
 A('tengu', 'fan-sweep', 65.35, 66.65, { x: [TX0, TX0], pose: { draw: 0 } });
-S(64.65, 'low', { x: 800, actor: 'tengu', dx: 0, zoom: 0.9, ground: 0.92, push: 1.12, pan: [-20, 8] });                                  // 42 water-level: fan raised
+S(64.65, 'layer', { fg: { actor: 'tengu', side: 'right', fill: 0.7, at: 'eye' }, bg: { actor: 'hydra', focusAt: 'body', scale: 0.6, heads: 7 }, rack: { bg: 4, fg: 0 }, push: 1.12, pan: [-20, 6] });                                  // 42 water-level: fan raised
 FX('swarm', 64.9, { x: 780, y: 1080, x2: 740, y2: 760, n: 18, kind: 'ember', color: '#ff8a2a', dur: 1.0 });
 S(65.7, 'cu', { actor: 'tengu', fill: 0.95, dx: 0, dy: 20, push: 1.14, pan: [-26, -6] }); FX('gust', 66.0, { x: 720, y: 800, x2: 280, y2: 800, r: 200, color: '#7ad0ff', color2: '#ff8a2a', fcolor: '#12141e', feathers: 8 });   // 43 fan sweep
 S(66.45, 'versus', { a: 'hydra', b: 'tengu', cy: 780, zoom: 0.72, push: 1.1, pan: [30, -6], ...whip(-1, 0.18) });                     // 44 wind-fire licks the stumps
@@ -245,7 +251,7 @@ FX('swarm', 66.5, { x: 680, y: 840, x2: 250, y2: 780, n: 46, kind: 'ember', colo
 A('hydra', 'recoil', 66.7, 67.7, { cut: [9, 10, 11], pose: { rise: R12 } }); A('hydra', 'sway-necks', 67.7, 72.3, { pose: { rise: R_STUMP, cut: CUT_TW } });
 S(67.3, 'ecu', { actor: 'hydra', at: 'body', zoom: 2.4, push: 1.2, pan: [14, -8] }); FX('swarm', 67.4, { x: 330, y: 900, x2: 330, y2: 600, n: 20, kind: 'mist', color: '#9a9a9a', dur: 1.3 }); FX('glint', 67.5, { x: 300, y: 920, color: '#ff9a3a', r: 100, dur: 0.5 });   // 45 burnt stump
 A('tengu', 'talk', 68.14, 70.01, { voice: 'tengu' }); A('tengu', 'talk', 70.33, 72.2, { voice: 'tengu' });
-S(68.14, 'cu', { actor: 'tengu', fill: 0.7, push: 1.14, pan: [-20, -8], dutch: 5 });                                                      // 46 "Nine mouths."
+S(68.14, 'cu', { actor: 'tengu', bgActor: 'hydra', side: 'right', fill: 0.7, rack: { bg: 4, fg: 0 }, push: 1.14, pan: [-20, -8], dutch: 5 });                                                      // 46 "Nine mouths."
 S(70.33, 'low', { actor: 'tengu', dx: -60, zoom: 1.1, ground: 0.9, push: 1.12, pan: [20, -6], dutch: -5 });                              // 46b "One blade."
 // ---- Beat 2: terrain, afterimage, immortal head, poison
 A('hydra', 'coil-rise', 72.3, 74.2, { reach: 560, pose: { rise: R_STUMP, cut: CUT_TW } });
@@ -253,14 +259,14 @@ S(72.44, 'low', { actor: 'hydra', dx: 380, zoom: 0.85, ground: 0.9, push: 1.12, 
 FX('shockwave', 72.5, { x: 640, y: 1150, r: 760, color: '#8a4fd0' }); FX('soil', 72.5, { x: 640, y: 1160, n: 40 }); SH(72.4, 1.5, 24); FX('swarm', 72.6, { x: 500, y: 1130, x2: 900, y2: 900, n: 36, kind: 'mist', color: '#9a6ac8', dur: 1.8 });
 S(73.7, 'wide', { cx: 520, cy: 640, zoom: 0.6, push: 1.1, pan: [24, -16] });                                                             // 48 hills of coils close the space
 A('tengu', 'afterimage', 74.3, 75.5, { x: [TX0, TX0] });
-S(74.3, 'cu', { actor: 'tengu', fill: 1.0, dx: 60, push: 1.1, pan: [30, 0], ...whip(-1, 0.18) });                                         // 49 afterimage
+S(74.3, 'layer', { fg: { actor: 'tengu', side: 'right', fill: 0.7, at: 'eye' }, bg: { actor: 'hydra', focusAt: 'head', scale: 0.7, heads: true }, rack: { bg: 4, fg: 0 }, push: 1.1, pan: [30, 0], ...whip(-1, 0.18) });                                         // 49 afterimage
 FX('transform', 74.6, { mode: 'ghost', actor: 'tengu', offs: [-210, 210], tint: 'white', color: '#e8452a', color2: '#ffffff', dur: 1.2 }); FX('chain', 74.7, { x: 420, y: 760, x2: 640, y2: 780, w: 40, color: '#14261a', color2: '#8a3aa0', arc: 240, hit: false });
 A('tengu', 'melee-combo', 75.6, 76.9, { x: [TX0, 720], y: [1100, 1090], pose: { draw: 1 } }); A('tengu', 'idle', 76.9, 78.5, { x: [720, 880], y: [1090, 1100], arc: 70, pose: { draw: 1 } });
 A('hydra', 'recoil', 76.3, 77.3, { cut: [0, 2, 3, 6, 7, 1], pose: { rise: R12 } }); A('hydra', 'regrow', 77.3, 78.7, { stumps: [1, 5, 8], pose: { rise: R9 } });
 S(75.5, 'orbit', { actor: 'tengu', at: 'body', radius: 380, deg: 360, zoom: 1.0, push: 1.04, pan: [0, -10], dur: 2.8 });               // 50 orbit around the slashing Tengu
 FX('slash', 76.0, { x: 660, y: 680, x2: 380, y2: 780, r: 210, color: '#dfe6f4' }); FX('melee-combo', 76.2, { x: 660, y: 760, x2: 420, y2: 720, n: 3, r: 210, color: '#e8eef8', color2: '#14141c', hitColor: '#fff' }); FX('swarm', 77.0, { x: 720, y: 820, x2: 300, y2: 760, n: 22, kind: 'ember', color: '#ff8a2a', dur: 1.2 });
 A('tengu', 'strike', 78.7, 80.0, { x: [880, 720], y: [1100, 1090], pose: { draw: 1 } }); A('hydra', 'stay', 78.7, 80.3, { pose: { rise: R9 } });
-S(78.55, 'cu', { actor: 'hydra', fill: 0.8, dx: 240, dy: 20, push: 1.14, pan: [-20, 0] }); FX('impact', 79.5, { x: 460, y: 790, r: 150 }); FX('sparks', 79.5, { x: 460, y: 790, n: 26, color: '#ffffff' }); FL(79.5, 0.12, 0.9); SH(79.5, 0.5, 18);   // 51 sword rings off the middle head
+S(78.55, 'cu', { actor: 'hydra', bgActor: 'tengu', side: 'left', fill: 0.8, rack: { bg: 3, fg: 0 }, push: 1.14, pan: [-20, 0] }); FX('impact', 79.5, { x: 460, y: 790, r: 150 }); FX('sparks', 79.5, { x: 460, y: 790, n: 26, color: '#ffffff' }); FL(79.5, 0.12, 0.9); SH(79.5, 0.5, 18);   // 51 sword rings off the middle head
 A('hydra', 'slam', 80.3, 81.9, { reach: 460, pose: { rise: R9 } });
 A('tengu', 'hurt', 80.95, 82.1, { x: [720, 980], y: [1090, 1100], arc: 120, pose: { draw: 1 } }); A('tengu', 'idle', 82.1, 85.5, { x: [980, TX0], y: [1100, 1100], pose: { draw: 1 } });
 S(80.2, 'low', { actor: 'hydra', dx: 340, zoom: 0.78, ground: 0.9, push: 1.12, pan: [-30, 10], dutch: -6 });                                // 52 slam
@@ -275,7 +281,7 @@ S(87.6, 'cu', { actor: 'tengu', fill: 0.85, push: 1.1, pan: [-10, -6], hand: 2 }
 // ---- Beat 3: Hydra adapts
 A('tengu', 'fan-sweep', 90.55, 91.9, { x: [TX0, TX0], pose: { fanScorch: 0.6 } });
 A('hydra', 'submerge', 91.5, 93.1, { x: [HX, HX], clipY: WL + 1, pose: { rise: R9 } });
-S(90.5, 'follow', { actor: 'tengu', dx: -290, dy: -280, zoom: 0.92, push: 1.1, pan: [20, 0] });                                         // 56 over Tengu: fire again, necks dive
+S(90.5, 'behind', { fg: { actor: 'tengu', side: 'right' }, bg: { actor: 'hydra', focusAt: 'head', scale: 0.7, heads: true }, push: 1.1, pan: [20, 0] });                                         // 56 over Tengu: fire again, necks dive
 FX('gust', 91.0, { x: 720, y: 820, x2: 260, y2: 820, r: 200, color: '#7ad0ff', color2: '#ff8a2a', fcolor: '#12141e', feathers: 8 }); FX('swarm', 91.1, { x: 700, y: 860, x2: 250, y2: 860, n: 40, kind: 'ember', color: '#ff7a1a', dur: 1.4 });
 S(92.0, 'low', { x: 520, actor: 'hydra', zoom: 1.0, ground: 0.95, push: 1.1, pan: [-26, 6] }); FX('swarm', 92.2, { x: 420, y: 1130, x2: 520, y2: 1000, n: 20, kind: 'mist', color: '#cfd8d0', dur: 1.4 }); FX('ripple', 92.4, { x: 420, y: 1140, n: 3, r: 160 });   // 57 flames die, ripples
 A('hydra', 'rise-from-water', 92.9, 94.2, { x: [HX, HX], y: [WL, WL], clipY: WL + 1, scale: HS, pose: { rise: R9 } });
@@ -287,11 +293,11 @@ S(95.1, 'versus', { a: 'hydra', b: 'tengu', cy: 780, zoom: 0.72, push: 1.1, pan:
 A('tengu', 'dodge-air', 95.5, 98.0, { x: [TX0, 880], y: [1120, 1120], pose: { draw: 1 } });
 S(96.0, 'high', { actor: 'tengu', zoom: 1.1, sy: 0.74, push: 1.1, pan: [20, 14] });                                                       // 61 top-down: ringed by orbs
 A('tengu', 'hurt-wing', 97.85, 99.2, { x: [880, 880], y: [1120, 1120] });
-S(97.5, 'cu', { actor: 'tengu', fill: 0.95, push: 1.14, pan: [-18, 6] }); FL(97.9, 0.15, 0.9, '#9aff8a'); SH(97.9, 0.6, 20); FX('sparks', 97.9, { x: 700, y: 860, n: 24, color: '#9aff8a' }); FX('swarm', 98.0, { x: 700, y: 860, x2: 720, y2: 700, n: 14, kind: 'mist', color: '#2a2a2a', dur: 1.0 });   // 62 orb bursts on the wing
+S(97.5, 'layer', { fg: { actor: 'tengu', side: 'right', fill: 0.75, at: 'eye' }, bg: { actor: 'hydra', focusAt: 'head', scale: 0.7, heads: 5 }, rack: { bg: 5, fg: 0 }, push: 1.14, pan: [-18, 6] }); FL(97.9, 0.15, 0.9, '#9aff8a'); SH(97.9, 0.6, 20); FX('sparks', 97.9, { x: 700, y: 860, n: 24, color: '#9aff8a' }); FX('swarm', 98.0, { x: 700, y: 860, x2: 720, y2: 700, n: 14, kind: 'mist', color: '#2a2a2a', dur: 1.0 });   // 62 orb bursts on the wing
 A('tengu', 'kneel', 99.2, 101.0, { x: [880, 880], y: [1120, BEAM_Y], arc: -80, ease: 'out' });
 S(98.6, 'wide', { cx: 620, cy: 740, zoom: 0.7, push: 1.1, pan: [-26, -6] });                                                              // 63 tumbles onto the torii beam, kneels
 A('tengu', 'rise-from-kneel', 100.15, 101.5, { x: [880, 880], y: [BEAM_Y, BEAM_Y] });
-S(99.6, 'cu', { actor: 'tengu', fill: 0.9, push: 1.1, pan: [8, -6], hand: 2 });                                                           // 64 BREATH 2
+S(99.6, 'cu', { actor: 'tengu', bgActor: 'hydra', side: 'right', fill: 0.9, rack: { bg: 5, fg: 0 }, push: 1.1, pan: [8, -6] });                                                           // 64 BREATH 2
 // ---- Bait
 A('hydra', 'hurt', 101.3, 102.5, { pose: { rise: R9 } }); A('hydra', 'submerge', 102.5, 104.0, { x: [HX, HX], clipY: WL + 1, pose: { rise: R9 } });
 S(101.01, 'high', { x: 330, y: 1136, zoom: 1.1, sy: 0.74, push: 1.1, pan: [10, 12] });                                                  // 65 bait head on the water
@@ -301,9 +307,9 @@ A('tengu', 'dive-low', 104.43, 106.1, { x: [880, 700], y: [BEAM_Y, 1040], dist: 
 S(104.43, 'follow', { actor: 'tengu', dx: -60, dy: -100, zoom: 0.95, push: 1.14, pan: [-60, 20], ...whip(-1, 0.15) }); FX('speed', 104.6, { x: 760, y: 900, n: 14, r: 480 });   // 66 FPV dive
 FX('ripple', 106.0, { x: 700, y: 1130, n: 4, r: 200 });         // 66b skims the water
 A('tengu', 'wing-numb', 107.3, 109.0, { x: [700, 700], y: [1040, 1070] });
-S(107.47, 'ecu', { actor: 'tengu', at: 'wing', zoom: 2.2, push: 1.18, pan: [-12, 6] }); FX('glint', 107.8, { x: 640, y: 940, color: '#8aff5a', r: 100, dur: 0.5 }); FX('ripple', 108.2, { x: 700, y: 1130, n: 3, r: 160 });   // 67 wings stiffen, fan slips
+S(107.47, 'layer', { fg: { actor: 'tengu', side: 'right', fill: 0.7, at: 'eye' }, bg: { actor: 'hydra', focusAt: 'body', scale: 0.6, heads: 6, dy: -40 }, rack: { bg: 5, fg: 0 }, vignette: 0.7, push: 1.18, pan: [-12, 6] }); FX('glint', 107.8, { x: 640, y: 940, color: '#8aff5a', r: 100, dur: 0.5 }); FX('ripple', 108.2, { x: 700, y: 1130, n: 3, r: 160 });   // 67 wings stiffen, fan slips
 A('hydra', 'rise-from-water', 108.7, 110.0, { x: [HX, HX], y: [WL, WL], clipY: WL + 1, scale: HS, pose: { rise: R9 } });
-S(109.0, 'follow', { actor: 'hydra', dx: 330, dy: -300, zoom: 0.9, push: 1.1, pan: [26, 0] });                                            // 68 over Hydra's shoulder: head snaps up (Tengu in the distance, right)
+S(109.0, 'behind', { fg: { actor: 'hydra', side: 'left' }, bg: { actor: 'tengu', focusAt: 'head', scale: 0.9 }, push: 1.1, pan: [26, 0] });                                            // 68 over Hydra's shoulder: head snaps up (Tengu in the distance, right)
 A('tengu', 'idle', 109.0, 110.9, { x: [700, 700], y: [1070, 1070], pose: { draw: 1, numb: 0.9, fanDrop: 1, wA: -138, wB: 70, spread: 0.25, bodyY: 40 } });
 // ---- Finale
 A('hydra', 'coil-grab', 110.6, 112.5, { reach: 560, pose: { rise: R9 } }); A('hydra', 'grip', 112.5, 119.5, { reach: 560, pose: { rise: R9 } });
@@ -340,6 +346,8 @@ P({ x: 1420, y: 1150, z: 0.7, scene: 'domain-marsh', vis: [[0, 132.0]], shapes: 
 // ---- Ending C4
 A('kid', 'idle-scared', 134.73, 137.6, { x: [610, 610], y: [1160, 1160], scale: 0.8, flip: -1 }); A('kid', 'look-up', 137.6, 140.3, {});
 A('kid2', 'walk', 134.73, 140.3, { x: [130, 700], y: [1070, 1070], scale: 0.55, flip: 1, speed: 0.7 }); A('kid3', 'walk', 134.73, 140.3, { x: [1010, 340], y: [1060, 1060], scale: 0.5, flip: -1, speed: 0.7 });
+A('vElder', 'walk', STORY, 31.2, { x: [1500, 1650], y: [1100, 1100], scale: 0.5, flip: 1, speed: 0.5 }); A('vWoman', 'walk', STORY, 36.0, { x: [1450, 1360], y: [1125, 1125], scale: 0.55, flip: -1, speed: 0.5 }); A('vTorch', 'walk', 25.5, 28.2, { x: [360, 780], y: [1175, 1175], scale: 0.75, flip: 1, speed: 0.7 });
+A('vFarmer', 'walk', 134.73, 140.3, { x: [100, 430], y: [1070, 1070], scale: 0.5, flip: 1, speed: 0.6 }); A('vElder', 'walk', 134.73, 140.3, { x: [1000, 820], y: [1085, 1085], scale: 0.5, flip: -1, speed: 0.5 }); A('vChild', 'walk', 134.73, 140.3, { x: [900, 770], y: [1060, 1060], scale: 0.45, flip: -1, speed: 0.6 }); A('vWoman', 'walk', 134.73, 140.3, { x: [1100, 940], y: [1100, 1100], scale: 0.55, flip: -1, speed: 0.5 });
 S(134.73, 'wide', { scene: 'domain-well', cx: 540, cy: 860, zoom: 0.9, push: 1.12, pan: [0, 14] });                                          // 78 false calm: sunrise, well, feather
 S(137.63, 'insert', { cx: 540, cy: 1000, zoom: 1.6, push: 1.16, pan: [0, 16] }); SH(137.63, 0.3, 5);                                         // 79 grass browns, ring ripples inward
 S(139.0, 'ecu', { cx: 540, cy: 960, zoom: 2.6, push: 1.2, pan: [0, 6] }); FX('glint', 139.4, { x: 540, y: 955, color: '#7aff4a', r: 160, dur: 0.8 });   // 80 nine pairs of eyes

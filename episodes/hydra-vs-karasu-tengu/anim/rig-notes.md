@@ -18,3 +18,9 @@ Sheet: `node episodes/hydra-vs-karasu-tengu/anim/make_rigs_sheet.js` -> anim/rig
 - Hydra: necks fan out (per-neck `bow`/`fw`, outer necks arc sideways, 3 low heads near water), heads x1.4 with ragged teeth + malformed 2nd eye + bold scars, whole rig scaled 1.4 (lift group).
 - Tengu: small tilted tokin with chin strap, suzukake (cross collar, 4 bonbori, grey-brown), wide hakama, wings x1.6 (span > 2x body).
 - stage.js: HEADSZ/HEADOFF, DECOYS, MON_NAMES (hydra), GUA_NAMES (karasu-tengu), LABELS added.
+
+## v3 redesign (user: scarier + aura; new kid/villagers)
+- Hydra: necks x1.42 thicker with scale chevrons, belly scutes, back-spine row, rim light, horns + frill fins + animated whiskers (barbels), uneven teeth + 2 big fangs, violet 2nd/3rd eyes, scale-row torso, 3 coil humps, spine ridge, waterline FOAM (ellipses + wave strip, stays at waterline when sinking), in-rig poison haze (green/violet), drifting wisps and spores. All actions/params/markers unchanged.
+- Karasu-tengu: lacing-red lacquer chest plate (do), kusazuri plates, layered sode pauldrons + kote, shimenawa rope with shide, animated vermilion sash, 3-layer wings (coverts) with glowing wind-blue feather tips, ruff, bigger gold-red eye glow; in-rig aura: vermilion halo (own radialGradient tgRed), wind swirls, drifting feathers. Actions/markers unchanged.
+- kid: `variant` village|curly|buzz|braids|bob|xmas. villager: `variant` elder|woman|torch|child|farmer (actions idle walk run carry point cower talk + kid actions). One builder `buildPerson(cfg)` / table `PCFG` in rigs.js: add a variant by adding a PCFG entry and its name to KID_VARS / VIL_VARS.
+- Not touched (stage.js): no HEADSZ/HEADOFF entry for `villager` (falls back to 250 / marker); add `villager: 150` if cu shots are used. POV hand in stage.js still draws the old striped sleeve.

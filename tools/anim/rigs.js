@@ -576,59 +576,171 @@
     };
     return rig;
   }
-  function buildKid(variant) {
-    if (variant === 'xmas') return buildXmasKid();
-    const rig = newRig(); const root = $('g'); const lift = $('g', {}, root);
-    const skin = rgb(244, 212, 188), skinD = rgb(214, 172, 152), pj = rgb(201, 206, 230), pjS = rgb(143, 152, 200), pjD = rgb(158, 166, 206), shoe = rgb(196, 18, 31), shoeD = rgb(130, 10, 24), ink = rgb(30, 24, 40), scarfC = rgb(196, 18, 31), scarfD = rgb(130, 10, 24), fl = rgb(62, 70, 104), flL = rgb(112, 120, 156), hairC = rgb(42, 34, 58), hairL = rgb(74, 62, 98);
+  // =============================================================== PEOPLE: kid (variants) + villager (variants), one parametric builder
+  // Frontal cutout, origin = feet, +x = facing. Pose params (shared): bodyRot bodyY head lookX lookY aL aR lL lR scarf[a,len] beam wide mouth sleep brow shakeX/Y sx sy hair smile.
+  // kid variants: 'village' (0, default: yukata + straw sandals + paper lantern), 'curly' (1), 'buzz' (2), 'braids' (3), 'bob' (4: glasses). villager variants: 'elder' (0), 'woman' (1), 'torch' (2), 'child' (3), 'farmer' (4).
+  const KID_VARS = ['village', 'curly', 'buzz', 'braids', 'bob'], VIL_VARS = ['elder', 'woman', 'torch', 'child', 'farmer'];
+  const PCFG = {
+    village: { k: 1, hs: 1, skin: [244, 214, 190], hair: '#17141e', hairL: '#3a3450', style: 'bun', outfit: 'yukata', top: '#26397a', topL: '#4a62b0', sleeveW: 40, obi: '#c9503a', cover: -38, shoe: 'waraji', item: 'lantern', lant: '#e8503a', trail: [30, -104], trailCol: '#c9503a', eyeK: 1, iris: [70, 44, 36], blush: 1 },
+    curly: { k: 1, hs: 1, skin: [150, 100, 72], hair: '#120b0a', hairL: '#3a2a24', style: 'curly', outfit: 'hoodie', top: '#d8a028', topL: '#f0c860', sleeveW: 8, cover: -8, bot: '#34466a', shoe: 'sneaker', shoeC: '#e8e8f0', item: 'flash', trail: [34, -190], trailCol: '#d8a028', eyeK: 1, iris: [50, 30, 22], blush: 0.6 },
+    buzz: { k: 1.02, hs: 1.02, skin: [212, 164, 118], hair: '#2a1e18', hairL: '#4a382c', style: 'buzz', outfit: 'overalls', top: '#d04a3a', topL: '#e87a68', bot: '#3c5a8a', sleeveW: 6, cover: -8, shoe: 'boot', shoeC: '#5a3a24', item: 'flash', trail: [34, -190], trailCol: '#e8d8a0', eyeK: 1, iris: [60, 90, 50], blush: 0.8 },
+    braids: { k: 0.98, hs: 1, skin: [250, 224, 206], hair: '#a64a28', hairL: '#d8803c', style: 'braids', outfit: 'dress', top: '#2a8a86', topL: '#58c0b8', sleeveW: 8, cover: -46, shoe: 'shoe', shoeC: '#6a2a2a', item: 'lantern', lant: '#e8c050', trail: [34, -190], trailCol: '#f0e0b0', eyeK: 1, iris: [60, 120, 90], freckles: 1, blush: 1 },
+    bob: { k: 1, hs: 1, skin: [226, 190, 150], hair: '#0e0e16', hairL: '#2a2a40', style: 'bob', outfit: 'sweater', top: '#6a4a9a', topL: '#9a7ad0', sleeveW: 8, cover: -44, bot: '#3a3040', shoe: 'boot', shoeC: '#222230', item: 'flash', glasses: 1, trail: [34, -190], trailCol: '#c8c0e0', eyeK: 1, iris: [60, 50, 40], blush: 0.8 },
+    elder: { k: 1.02, hs: 0.8, skin: [226, 190, 160], hair: '#e8e8ee', hairL: '#ffffff', style: 'elder', outfit: 'kimono', top: '#5a5448', topL: '#8a8270', sleeveW: 34, obi: '#6a3a2a', cover: -30, shoe: 'waraji', item: 'cane', beard: 1, wrinkles: 1, stoop: 13, eyeK: 0.6, iris: [60, 44, 36], noTrail: 1, blush: 0.3 },
+    woman: { k: 1.06, hs: 0.8, skin: [244, 214, 190], hair: '#17141e', hairL: '#3a3450', style: 'bun2', outfit: 'kimono', top: '#8a3a52', topL: '#b86a80', sleeveW: 34, obi: '#e0c070', cover: -30, shoe: 'waraji', item: 'bucket', apron: 1, eyeK: 0.62, iris: [70, 44, 36], noTrail: 1, blush: 1 },
+    torch: { k: 1.16, hs: 0.8, skin: [212, 168, 128], hair: '#1a1410', hairL: '#3a2a20', style: 'short', outfit: 'happi', top: '#2a3a52', topL: '#4a5e80', sleeveW: 12, cover: -8, bot: '#40382e', shoe: 'waraji', item: 'torch', headband: 1, stubble: 1, eyeK: 0.62, iris: [50, 34, 26], noTrail: 1, blush: 0.4 },
+    child: { k: 0.74, hs: 0.98, skin: [240, 204, 172], hair: '#1c1620', hairL: '#3a3048', style: 'bowl', outfit: 'shorts', top: '#c8c0a0', topL: '#e8e0c0', sleeveW: 6, cover: -34, bot: '#4a5a6a', shoe: 'waraji', item: 'none', eyeK: 0.9, iris: [60, 40, 30], noTrail: 1, blush: 1.3, runny: 1 },
+    farmer: { k: 1.12, hs: 0.8, skin: [196, 146, 104], hair: '#2a2018', hairL: '#4a3a2a', style: 'short', outfit: 'mino', top: '#6a5a3a', topL: '#a89258', sleeveW: 10, cover: -8, bot: '#3a4a3a', shoe: 'waraji', item: 'hoe', kasa: 1, stubble: 1, eyeK: 0.6, iris: [50, 34, 26], noTrail: 1, blush: 0.4 },
+  };
+  function buildPerson(cfg) {
+    const rig = newRig(); const root = $('g'); const lift = $('g', { transform: `scale(${cfg.k})` }, root);
+    const skin = rgb(...cfg.skin), skinD = rgb(Math.max(0, cfg.skin[0] - 32), Math.max(0, cfg.skin[1] - 42), Math.max(0, cfg.skin[2] - 36)), ink = rgb(30, 24, 40), hairC = cfg.hair, hairL = cfg.hairL;
+    const top = cfg.top, topL = cfg.topL, topD = G.mixc(top, '#000000', 0.35), bot = cfg.bot || top, botD = G.mixc(bot, '#000000', 0.3);
     const body = joint(lift, 0, -62); rig.body = body; const B = body.c;
-    const stripes = (p, x, y0, y1, w, n, col) => { for (let i = 0; i < n; i++) { const y = y0 + (y1 - y0) * (i + 0.5) / n; poly(p, [[x - w / 2, y - 4], [x + w / 2, y - 4], [x + w / 2, y + 4], [x - w / 2, y + 4]], col); } };
-    rig.legs = [-24, 24].map((hx) => { const j = joint(B, hx, -66); limb(j.c, [hx, -66], [hx, -8], 44, 38, pjD); stripes(j.c, hx, -62, -14, 40, 4, pjS); ell(j.c, hx + 10, -2, 32, 15, shoe); ell(j.c, hx + 12, 6, 30, 6, '#f4f1f8'); ell(j.c, hx + 18, -8, 12, 6, shoeD); return j; });
-    rig.scarf = G.reg($('path', { fill: scarfC }, B), scarfC);
-    const arm = (sx, parent) => { const j = joint(parent, sx, -168); limb(j.c, [sx, -168], [sx, -84], 44, 36, pj); stripes(j.c, sx, -160, -96, 40, 4, pjS); ell(j.c, sx, -84, 21, 20, pjD); ell(j.c, sx, -78, 17, 16, skin); return j; };
-    rig.aL = arm(-56, B);
-    poly(B, [[-64, -196], [64, -196], [80, -58], [-80, -58]], pj); poly(B, [[24, -196], [64, -196], [80, -58], [34, -58]], pjD);
-    for (let i = 0; i < 5; i++) { const y = -176 + i * 26, k0 = (y + 196) / 138, xl = lerp(64, 80, k0), xr = lerp(64, 80, (y + 8 + 196) / 138); poly(B, [[-xl, y], [xl, y], [xr, y + 9], [-xr, y + 9]], pjS); }
-    ell(B, 0, -58, 80, 12, pjD); for (const by of [-170, -134, -98]) ell(B, 0, by, 5, 5, pjS);
-    poly(B, [[-60, -214], [60, -214], [66, -180], [-66, -180]], scarfC); poly(B, [[12, -180], [66, -180], [60, -214], [26, -214]], scarfD);
-    const aR = arm(56, B); rig.aR = aR;
-    rig.beam = $('polygon', { points: '56,44 128,780 -16,780', fill: '#fff0aa', opacity: 0 }, aR.c);
-    limb(aR.c, [56, -128], [56, -4], 42, 44, fl); limb(aR.c, [56, -66], [56, -50], 46, 46, flL); limb(aR.c, [56, -8], [56, 38], 60, 68, fl); limb(aR.c, [56, 34], [56, 44], 58, 58, rgb(255, 238, 170)); limb(aR.c, [56, -34], [56, -26], 45, 45, scarfC);
-    ell(aR.c, 56, -84, 18, 18, skin);
-    // head (no hood): face, ears, big eyes, messy hair that bounces
+    const stoop = cfg.stoop || 0;
+    // legs
+    rig.legs = [-24, 24].map((hx) => { const j = joint(B, hx, -66); const bare = cfg.outfit === 'yukata' || cfg.outfit === 'kimono' || cfg.outfit === 'dress' || cfg.outfit === 'shorts' || cfg.outfit === 'sweater';
+      limb(j.c, [hx, -66], [hx, -8], 40, 34, bare ? skin : botD);
+      if (cfg.outfit === 'yukata' || cfg.outfit === 'kimono') { limb(j.c, [hx, -66], [hx, cfg.cover], 52, 48, topD); poly(j.c, [[hx - 24, cfg.cover - 8], [hx + 24, cfg.cover - 8], [hx + 24, cfg.cover], [hx - 24, cfg.cover]], topL, { opacity: 0.6 }); }
+      else if (cfg.outfit === 'dress' || cfg.outfit === 'sweater') { poly(j.c, [[hx - 26, -66], [hx + 26, -66], [hx + 30, cfg.cover], [hx - 30, cfg.cover]], cfg.outfit === 'dress' ? topD : botD); poly(j.c, [[hx - 30, cfg.cover - 8], [hx + 30, cfg.cover - 8], [hx + 30, cfg.cover], [hx - 30, cfg.cover]], cfg.outfit === 'dress' ? topL : '#8a7aa8'); }
+      else if (cfg.outfit === 'shorts') { limb(j.c, [hx, -66], [hx, cfg.cover], 48, 46, botD); }
+      else if (cfg.outfit === 'overalls' || cfg.outfit === 'hoodie' || cfg.outfit === 'happi' || cfg.outfit === 'mino') { poly(j.c, [[hx - 22, -30], [hx + 14, -30], [hx + 14, -18], [hx - 22, -18]], G.mixc(bot, '#ffffff', 0.18), { opacity: 0.8 }); }
+      if (cfg.shoe === 'waraji') { ell(j.c, hx + 8, -4, 30, 11, '#d8c088'); ell(j.c, hx + 12, -14, 20, 12, rgb(240, 236, 226)); poly(j.c, [[hx + 4, -22], [hx + 12, -22], [hx + 8, -6]], '#a02820'); ell(j.c, hx + 8, 3, 30, 5, '#a08650'); }
+      else if (cfg.shoe === 'sneaker') { ell(j.c, hx + 10, -4, 32, 14, cfg.shoeC); ell(j.c, hx + 12, 5, 32, 5, '#c82838'); ell(j.c, hx + 18, -8, 12, 6, '#b8b8c8'); }
+      else if (cfg.shoe === 'boot') { poly(j.c, [[hx - 18, -40], [hx + 18, -40], [hx + 20, -8], [hx + 40, -2], [hx + 40, 8], [hx - 20, 8]], cfg.shoeC); ell(j.c, hx + 8, 6, 34, 5, G.mixc(cfg.shoeC, '#000000', 0.4)); }
+      else { ell(j.c, hx + 10, -4, 30, 13, cfg.shoeC); ell(j.c, hx + 10, -14, 14, 6, '#f0e8e0'); }
+      return j; });
+    rig.scarf = cfg.noTrail ? null : G.reg($('path', { fill: cfg.trailCol }, B), cfg.trailCol);
+    const sleeveCol = cfg.outfit === 'overalls' ? top : top;
+    const arm = (sx, parent, side) => { const j = joint(parent, sx, -168); const sw = cfg.sleeveW;
+      limb(j.c, [sx, -168], [sx, -84], 40, 30, skin);
+      if (cfg.outfit === 'yukata' || cfg.outfit === 'kimono') { poly(j.c, [[sx - 28, -174], [sx + 28, -174], [sx + 28 + sw * 0.6, -104], [sx - 28 - sw * 0.6, -104]], top); poly(j.c, [[sx - 28 - sw * 0.6, -112], [sx + 28 + sw * 0.6, -112], [sx + 28 + sw * 0.6, -104], [sx - 28 - sw * 0.6, -104]], topL, { opacity: 0.6 }); }
+      else if (cfg.outfit === 'overalls' || cfg.outfit === 'shorts') { limb(j.c, [sx, -170], [sx, -128], 46, 42, top); }
+      else if (cfg.outfit === 'mino') { limb(j.c, [sx, -170], [sx, -110], 46, 42, top); for (let q = 0; q < 5; q++) poly(j.c, [[sx - 24, -170 + q * 14], [sx + 24, -170 + q * 14], [sx + 8, -146 + q * 14]], topL, { opacity: 0.5 }); }
+      else { limb(j.c, [sx, -170], [sx, -100], 48, 40, top); poly(j.c, [[sx - 22, -108], [sx + 22, -108], [sx + 22, -98], [sx - 22, -98]], topL, { opacity: 0.7 }); }
+      ell(j.c, sx, -82, 20, 19, skin); ell(j.c, sx + 6, -78, 8, 8, skinD, { opacity: 0.3 }); return j; };
+    rig.aL = arm(-56, B, -1);
+    rig.finger = poly(rig.aL.c, [[-60, -78], [-52, -78], [-56, -48]], skin, { opacity: 0 });
+    // torso by outfit
+    const T = [[-64, -196], [64, -196], [80, -58], [-80, -58]];
+    poly(B, T, top); poly(B, [[24, -196], [64, -196], [80, -58], [34, -58]], topD, { opacity: 0.55 });
+    if (cfg.outfit === 'yukata' || cfg.outfit === 'kimono') {
+      poly(B, [[-30, -196], [30, -196], [0, -120]], skin); poly(B, [[-34, -196], [-24, -196], [6, -118], [-2, -118]], '#f0ece0'); poly(B, [[34, -196], [24, -196], [-6, -118], [2, -118]], topL);
+      if (cfg.outfit === 'yukata') { for (let r = 0; r < 4; r++) for (let c = -3; c <= 3; c++) { const x = c * 22 + (r % 2) * 11, y = -170 + r * 22; if (Math.abs(x) < 66 - r * 0) $('path', { d: `M${x - 9} ${y}Q${x} ${y - 11} ${x + 9} ${y}M${x - 5} ${y}Q${x} ${y - 6} ${x + 5} ${y}`, stroke: '#cfe0ff', 'stroke-width': 2.4, fill: 'none', opacity: 0.55 }, B); } }
+      else { poly(B, [[-80, -80], [80, -80], [76, -60], [-76, -60]], topD, { opacity: 0.5 }); }
+      if (cfg.apron) poly(B, [[-52, -150], [52, -150], [62, -58], [-62, -58]], '#e8e2d0', { opacity: 0.92 });
+      poly(B, [[-78, -126], [78, -126], [82, -84], [-82, -84]], cfg.obi); poly(B, [[-78, -126], [78, -126], [78, -118], [-78, -118]], G.mixc(cfg.obi, '#ffffff', 0.3), { opacity: 0.7 }); poly(B, [[-18, -126], [18, -126], [18, -84], [-18, -84]], G.mixc(cfg.obi, '#000000', 0.25), { opacity: 0.5 });
+    } else if (cfg.outfit === 'hoodie') {
+      poly(B, [[-60, -200], [60, -200], [70, -170], [-70, -170]], topL, { opacity: 0.6 }); ell(B, 0, -192, 52, 18, topD); poly(B, [[-30, -176], [30, -176], [24, -112], [-24, -112]], topD, { opacity: 0.4 }); poly(B, [[-34, -110], [34, -110], [38, -84], [-38, -84]], topD, { opacity: 0.55 }); for (const x of [-10, 10]) poly(B, [[x - 2, -190], [x + 2, -190], [x + 3, -142], [x - 3, -142]], '#f4efe0');
+    } else if (cfg.outfit === 'overalls') {
+      poly(B, [[-52, -150], [52, -150], [78, -58], [-78, -58]], bot); poly(B, [[-52, -196], [-38, -196], [-38, -148], [-52, -150]], bot); poly(B, [[38, -196], [52, -196], [52, -150], [38, -148]], bot); for (const x of [-45, 45]) ell(B, x, -150, 6, 6, '#e8c860'); poly(B, [[-26, -130], [26, -130], [26, -100], [-26, -100]], G.mixc(bot, '#000000', 0.2));
+    } else if (cfg.outfit === 'dress') {
+      poly(B, [[-64, -196], [64, -196], [60, -128], [-60, -128]], '#f0e8dc'); poly(B, [[-60, -150], [60, -150], [86, -58], [-86, -58]], top); poly(B, [[-60, -150], [60, -150], [60, -140], [-60, -140]], topL, { opacity: 0.7 }); for (let c = -2; c <= 2; c++) ell(B, c * 28, -100, 6, 6, topL, { opacity: 0.7 }); poly(B, [[-60, -196], [-30, -196], [-34, -150], [-60, -150]], top); poly(B, [[30, -196], [60, -196], [60, -150], [34, -150]], top);
+    } else if (cfg.outfit === 'sweater') {
+      for (let q = 0; q < 5; q++) poly(B, [[-66 - q, -184 + q * 26], [66 + q, -184 + q * 26], [67 + q, -178 + q * 26], [-67 - q, -178 + q * 26]], topL, { opacity: 0.45 }); poly(B, [[-60, -200], [60, -200], [56, -176], [-56, -176]], topL, { opacity: 0.75 });
+    } else if (cfg.outfit === 'happi') {
+      poly(B, [[-66, -196], [66, -196], [84, -58], [-84, -58]], top); poly(B, [[-30, -196], [30, -196], [0, -110]], skin); poly(B, [[-34, -196], [-22, -196], [4, -108], [-6, -108]], '#e8e0d0'); poly(B, [[34, -196], [22, -196], [-4, -108], [6, -108]], '#e8e0d0'); poly(B, [[-80, -112], [80, -112], [84, -82], [-84, -82]], '#e8e0d0'); poly(B, [[-80, -102], [80, -102], [80, -92], [-80, -92]], '#c83030');
+    } else if (cfg.outfit === 'mino') {
+      poly(B, [[-66, -196], [66, -196], [84, -58], [-84, -58]], '#5a4a30'); for (let r = 0; r < 7; r++) for (let c = -4; c <= 4; c++) { const x = c * 18 + (r % 2) * 9, y = -190 + r * 20; poly(B, [[x - 9, y], [x + 9, y], [x + 2, y + 34]], r % 2 ? '#a89258' : '#7a6a3c', { opacity: 0.85 }); } poly(B, [[-26, -196], [26, -196], [0, -150]], skin);
+    } else if (cfg.outfit === 'shorts') {
+      poly(B, [[-60, -150], [60, -150], [80, -58], [-80, -58]], bot); poly(B, [[-18, -196], [18, -196], [0, -170]], skin);
+    }
+    ell(B, 0, -58, 80, 12, botD, { opacity: cfg.outfit === 'yukata' || cfg.outfit === 'kimono' ? 0 : 0.8 });
+    // right arm + held item
+    const aR = arm(56, B, 1); rig.aR = aR;
+    rig.itemJ = joint(aR.c, 56, -84); const IJ = rig.itemJ.c; const it = cfg.item; rig.mode = 'none';
+    if (it === 'flash') { rig.beam = $('polygon', { points: '56,44 128,780 -16,780', fill: '#fff0aa', opacity: 0 }, aR.c); const fl = rgb(62, 70, 104), flL = rgb(112, 120, 156);
+      limb(aR.c, [56, -128], [56, -4], 42, 44, fl); limb(aR.c, [56, -66], [56, -50], 46, 46, flL); limb(aR.c, [56, -8], [56, 38], 60, 68, fl); limb(aR.c, [56, 34], [56, 44], 58, 58, rgb(255, 238, 170)); ell(aR.c, 56, -84, 19, 19, skin); }
+    else { rig.beam = null; ell(aR.c, 56, -84, 19, 19, skin); }
+    if (it === 'lantern') { rig.mode = 'hang'; poly(IJ, [[53, -86], [59, -86], [59, -30], [53, -30]], '#6a4a2a'); $('path', { d: 'M56 -30Q76 -30 74 -6', stroke: '#6a4a2a', 'stroke-width': 4, fill: 'none' }, IJ);
+      rig.glow = $('circle', { cx: 56, cy: 6, r: 170, fill: 'url(#gGold)', opacity: 0.6 }, IJ); const lc = cfg.lant;
+      ell(IJ, 56, 8, 36, 46, G.mixc(lc, '#000000', 0.25)); ell(IJ, 56, 8, 31, 41, lc); ell(IJ, 52, 4, 20, 30, G.mixc(lc, '#ffffff', 0.55), { opacity: 0.75 });
+      for (const rr of [14, 26, 36]) $('path', { d: `M${56 - rr} 8Q56 ${-34} ${56 + rr} 8`, stroke: G.mixc(lc, '#000000', 0.45), 'stroke-width': 2, fill: 'none', opacity: 0.6, transform: 'scale(1 1)' }, IJ);
+      poly(IJ, [[28, -36], [84, -36], [76, -26], [36, -26]], '#2a1a14'); poly(IJ, [[32, 52], [80, 52], [72, 62], [40, 62]], '#2a1a14'); poly(IJ, [[53, 62], [59, 62], [56, 84]], lc); rig.mk_lens = [56, 8]; }
+    else if (it === 'cane') { rig.mode = 'up'; poly(IJ, [[51, 4], [61, 4], [58, -110], [54, -110]], '#6a4a2a'); $('path', { d: 'M56 -108Q56 -128 74 -122Q80 -118 74 -108', stroke: '#6a4a2a', 'stroke-width': 8, fill: 'none', 'stroke-linecap': 'round' }, IJ); }
+    else if (it === 'bucket') { rig.mode = 'hang'; $('path', { d: 'M18 -10Q56 -76 94 -10', stroke: '#4a3220', 'stroke-width': 4, fill: 'none' }, IJ); poly(IJ, [[20, -4], [92, -4], [82, 62], [30, 62]], '#9a6a3a'); poly(IJ, [[20, -4], [44, -4], [38, 62], [30, 62]], '#7a5028', { opacity: 0.7 }); for (const y of [8, 46]) poly(IJ, [[21 + (y - 8) * 0.1, y], [91 - (y - 8) * 0.1, y], [90 - (y - 8) * 0.1, y + 7], [22 + (y - 8) * 0.1, y + 7]], '#3a2a1c'); ell(IJ, 56, -4, 36, 8, '#bfe0f0'); rig.mk_lens = [56, 30]; }
+    else if (it === 'torch') { rig.mode = 'up'; poly(IJ, [[50, -80], [62, -80], [60, -250], [52, -250]], '#5a3a20'); poly(IJ, [[46, -250], [66, -250], [70, -290], [42, -290]], '#2a1e16'); rig.glow = $('circle', { cx: 56, cy: -300, r: 220, fill: 'url(#gGold)', opacity: 0.75 }, IJ); rig.fl1 = $('polygon', { fill: '#ff7a1e' }, IJ); rig.fl2 = $('polygon', { fill: '#ffe08a' }, IJ); rig.mk_lens = [56, -300]; }
+    else if (it === 'hoe') { rig.mode = 'fixed'; IJ.parentNode.setAttribute('data-hoe', 1); poly(IJ, [[50, -90], [60, -90], [34, -380], [24, -380]], '#6a4a2a'); poly(IJ, [[10, -386], [60, -380], [66, -352], [38, -350], [38, -366], [14, -366]], '#8a8a96'); }
+    // head
     const hd = joint(B, 0, -200); rig.head = hd; const H = hd.c; const hy = -264;
-    rig.hairBack = ell(H, 0, hy - 30, 72, 60, hairC);
+    const hc = (c) => G.mixc(c, '#000000', 0);
+    const st = cfg.style;
+    rig.locks = [];
+    const lockAt = (j, k) => { j.k = k; rig.locks.push(j); return j; };
+    // back hair
+    if (st === 'bun' || st === 'bun2' || st === 'elder') ell(H, 0, hy - 26, 70, 60, hairC);
+    if (st === 'curly') { ell(H, 0, hy - 24, 72, 56, hairC); }
+    if (st === 'braids') ell(H, 0, hy - 26, 70, 60, hairC);
+    if (st === 'bob') { poly(H, [[-72, hy - 40], [72, hy - 40], [80, hy + 50], [58, hy + 62], [-58, hy + 62], [-80, hy + 50]], hairC); }
+    if (st === 'bowl' || st === 'short') ell(H, 0, hy - 24, 68, 52, hairC);
+    if (st === 'buzz') ell(H, 0, hy - 20, 66, 50, hairC);
     poly(H, [[-22, -204], [22, -204], [20, -226], [-20, -226]], skinD);
     ell(H, -62, hy + 6, 11, 15, skinD); ell(H, 62, hy + 6, 11, 15, skinD); ell(H, 0, hy + 4, 64, 66, skinD); ell(H, -2, hy + 2, 62, 63, skin);
-    rig.locks = [];
-    for (let i = 0; i < 11; i++) { const th = (196 + i * 14.8) * Math.PI / 180, px = 66 * Math.cos(th), py = hy - 20 + 48 * Math.sin(th), len = 34 + 14 * ((i * 7) % 3), w = 12 + (i % 2) * 4, out = Math.atan2(Math.sin(th) * 48 / 66, Math.cos(th)) * 0 + th; const j = joint(H, px, py); const ux = Math.cos(th), uy = Math.sin(th), nx = -uy, ny = ux; poly(j.c, [[px - nx * w, py - ny * w], [px + ux * len, py + uy * len], [px + nx * w, py + ny * w]], i % 3 === 0 ? hairL : hairC); j.baseRot = (th * 180 / Math.PI + 90) * 0; j.k = i; rig.locks.push(j); }
-    ell(H, 0, hy - 30, 56, 38, hairC); ell(H, -8, hy - 40, 40, 20, hairL);
-    for (const [fx, fw, fl_] of [[-34, 14, 12], [-8, 14, 17], [22, 14, 13], [42, 12, 9]]) poly(H, [[fx - fw, hy - 40], [fx + fw, hy - 40], [fx + 2, hy - 40 + fl_]], hairC);   // fringe
-    rig.eyes = [-1, 1].map((s) => { const j = joint(H, s * 24, hy + 2); ell(j.c, s * 24, hy + 2, 17, 21, '#ffffff'); const iris = ell(j.c, s * 24, hy + 4, 11, 14, rgb(92, 62, 48)); const pu = ell(j.c, s * 24, hy + 4, 6.4, 8.4, ink); ell(j.c, s * 24 - 3, hy - 3, 4.6, 4.6, '#ffffff'); ell(j.c, s * 24 + 4, hy + 8, 2.2, 2.2, '#ffffff'); $('path', { d: `M${s * 24 - 18} ${hy - 6} Q${s * 24} ${hy - 26} ${s * 24 + 18} ${hy - 6}`, stroke: ink, 'stroke-width': 4, fill: 'none', 'stroke-linecap': 'round' }, j.c); return { j, s, pu, iris }; });
-    rig.brows = [-1, 1].map((s) => { const j = joint(H, s * 24, hy - 30); poly(j.c, [[s * 38, hy - 30], [s * 10, hy - 26], [s * 10, hy - 32], [s * 38, hy - 38]], hairC); return { j, s }; });
+    if (cfg.freckles) for (const [x, y] of [[-36, 24], [-26, 30], [-42, 32], [36, 24], [26, 30], [42, 32]]) ell(H, x, hy + y, 2.8, 2.8, rgb(190, 110, 70), { opacity: 0.7 });
+    // front hair
+    if (st === 'bun') { const tk = lockAt(joint(H, 0, hy - 70), 0); ell(tk.c, 0, hy - 92, 28, 26, hairC); ell(tk.c, -6, hy - 98, 16, 10, hairL, { opacity: 0.6 }); poly(tk.c, [[-30, hy - 76], [30, hy - 76], [30, hy - 68], [-30, hy - 68]], '#c83030'); poly(tk.c, [[-6, hy - 114], [8, hy - 114], [14, hy - 140], [-2, hy - 128]], hairC);
+      for (const s of [-1, 1]) { const j = lockAt(joint(H, s * 56, hy - 6), 1 + s); poly(j.c, [[s * 50, hy - 10], [s * 66, hy - 10], [s * 62, hy + 62], [s * 54, hy + 54]], hairC); }
+      ell(H, 0, hy - 30, 60, 34, hairC); ell(H, -10, hy - 42, 40, 16, hairL, { opacity: 0.6 }); for (const [fx, fw, fh] of [[-40, 14, 22], [-14, 12, 28], [10, 12, 20], [34, 14, 26]]) poly(H, [[fx - fw, hy - 44], [fx + fw, hy - 44], [fx + 2, hy - 44 + fh]], hairC); }
+    if (st === 'bun2') { const tk = lockAt(joint(H, 0, hy - 70), 0); ell(tk.c, 0, hy - 90, 36, 24, hairC); ell(tk.c, 0, hy - 90, 12, 10, hairL, { opacity: 0.5 }); poly(tk.c, [[22, hy - 100], [60, hy - 124], [64, hy - 118], [28, hy - 92]], '#e0c070'); ell(tk.c, 62, hy - 124, 7, 7, '#d8402a');
+      ell(H, 0, hy - 30, 62, 36, hairC); poly(H, [[-62, hy - 30], [-4, hy - 62], [-4, hy - 20]], hairC); poly(H, [[62, hy - 30], [4, hy - 62], [4, hy - 20]], hairC); ell(H, -12, hy - 46, 40, 14, hairL, { opacity: 0.6 }); for (const s of [-1, 1]) poly(H, [[s * 56, hy - 20], [s * 66, hy - 10], [s * 60, hy + 40], [s * 52, hy + 20]], hairC); }
+    if (st === 'elder') { const tk = lockAt(joint(H, 0, hy - 70), 0); ell(tk.c, 6, hy - 88, 18, 12, '#f0f0f4'); ell(H, 0, hy - 40, 56, 22, '#e8e8ee', { opacity: 0.9 }); for (const s of [-1, 1]) poly(H, [[s * 50, hy - 36], [s * 68, hy - 20], [s * 62, hy + 10], [s * 54, hy - 10]], '#e8e8ee'); }
+    if (st === 'curly') { for (let i = 0; i < 11; i++) { const th = (192 + i * 15.5) * rad, px = 64 * Math.cos(th), py = hy - 14 + 54 * Math.sin(th), r0 = 24 + 9 * ((i * 7) % 3); const j = lockAt(joint(H, px * 0.7, py * 0.9 + 0), i); ell(j.c, px * 1.05, py * 1.05 - 6, r0, r0, i % 3 ? hairC : hairL); ell(j.c, px * 1.05 - 5, py * 1.05 - 12, r0 * 0.5, r0 * 0.4, hairL, { opacity: 0.35 }); }
+      ell(H, 0, hy - 40, 52, 24, hairC); for (const [x, y] of [[-34, -36], [-6, -30], [24, -34], [44, -28]]) ell(H, x, hy + y, 15, 14, hairC); }
+    if (st === 'buzz') { ell(H, 0, hy - 36, 58, 22, hairC); poly(H, [[-56, hy - 30], [56, hy - 30], [50, hy - 18], [-50, hy - 18]], hairC, { opacity: 0.8 }); ell(H, -8, hy - 48, 34, 8, hairL, { opacity: 0.4 }); }
+    if (st === 'braids') { for (const s of [-1, 1]) { const j = lockAt(joint(H, s * 56, hy + 16), s > 0 ? 3 : 1); for (let q = 0; q < 5; q++) ell(j.c, s * (60 + q * 1.5), hy + 30 + q * 24, 15 - q, 17, q % 2 ? hairC : hairL); poly(j.c, [[s * 50, hy + 10], [s * 70, hy + 10], [s * 62, hy + 32]], hairC); ell(j.c, s * 64, hy + 148, 9, 8, '#e8d8a0'); ell(j.c, s * 58, hy + 18, 10, 8, '#d84a4a'); }
+      ell(H, 0, hy - 30, 60, 34, hairC); ell(H, -10, hy - 44, 36, 14, hairL, { opacity: 0.55 }); for (const [fx, fw, fh] of [[-40, 14, 24], [-16, 12, 30], [10, 12, 24], [34, 14, 22]]) poly(H, [[fx - fw, hy - 44], [fx + fw, hy - 44], [fx + 4, hy - 44 + fh]], hairC); }
+    if (st === 'bob') { ell(H, 0, hy - 34, 66, 32, hairC); poly(H, [[-66, hy - 34], [66, hy - 34], [62, hy - 6], [-62, hy - 6]], hairC); ell(H, -12, hy - 46, 40, 12, hairL, { opacity: 0.55 }); for (const s of [-1, 1]) { const j = lockAt(joint(H, s * 60, hy - 4), 1 + s); poly(j.c, [[s * 54, hy - 10], [s * 76, hy - 10], [s * 78, hy + 56], [s * 54, hy + 62]], hairC); } }
+    if (st === 'bowl') { ell(H, 0, hy - 32, 64, 34, hairC); poly(H, [[-64, hy - 32], [64, hy - 32], [60, hy - 12], [-60, hy - 12]], hairC); ell(H, -10, hy - 46, 36, 10, hairL, { opacity: 0.5 }); for (const s of [-1, 1]) { const j = lockAt(joint(H, s * 58, hy - 10), 1 + s); poly(j.c, [[s * 56, hy - 14], [s * 68, hy - 14], [s * 66, hy + 14], [s * 56, hy + 8]], hairC); } }
+    if (st === 'short') { ell(H, 0, hy - 36, 62, 30, hairC); poly(H, [[-62, hy - 36], [62, hy - 36], [58, hy - 14], [-58, hy - 14]], hairC); for (const [x, w] of [[-36, 12], [-10, 14], [18, 12], [40, 12]]) poly(H, [[x - w, hy - 40], [x + w, hy - 40], [x, hy - 40 + 22]], hairC); ell(H, -10, hy - 50, 36, 10, hairL, { opacity: 0.5 }); }
+    // eyes
+    const ek = cfg.eyeK; rig.ek = ek; rig.eyes = [-1, 1].map((s) => { const j = joint(H, s * 24, hy + 2); ell(j.c, s * 24, hy + 2, 17 * ek, 21 * ek, '#ffffff'); const iris = ell(j.c, s * 24, hy + 4, 11 * ek, 14 * ek, rgb(...cfg.iris)); const pu = ell(j.c, s * 24, hy + 4, 6.4 * ek, 8.4 * ek, ink); ell(j.c, s * 24 - 3, hy - 3, 4.6 * ek, 4.6 * ek, '#ffffff'); ell(j.c, s * 24 + 4, hy + 8, 2.2 * ek, 2.2 * ek, '#ffffff'); $('path', { d: `M${s * 24 - 18 * ek} ${hy - 6} Q${s * 24} ${hy - 26 * ek} ${s * 24 + 18 * ek} ${hy - 6}`, stroke: ink, 'stroke-width': 4, fill: 'none', 'stroke-linecap': 'round' }, j.c); return { j, s, pu, iris }; });
+    const bw = cfg.wrinkles ? 1.9 : 1;
+    rig.brows = [-1, 1].map((s) => { const j = joint(H, s * 24, hy - 30); poly(j.c, [[s * 38, hy - 30], [s * 10, hy - 26], [s * 10, hy - 32 - (bw > 1 ? 4 : 0)], [s * 38, hy - 38 - (bw > 1 ? 6 : 0)]], cfg.wrinkles ? '#f2f2f6' : (cfg.style === 'buzz' ? hairC : hairC)); return { j, s }; });
     ell(H, 0, hy + 20, 5, 3.4, skinD);
+    if (cfg.glasses) { for (const s of [-1, 1]) $('circle', { cx: s * 26, cy: hy + 4, r: 26, stroke: '#1a1a24', 'stroke-width': 4, fill: '#ffffff', 'fill-opacity': 0.1 }, H); $('line', { x1: -2, y1: hy + 2, x2: 2, y2: hy + 2, stroke: '#1a1a24', 'stroke-width': 4 }, H); $('path', { d: `M${-26 - 16} ${hy - 10}L${-26 - 26} ${hy - 4}`, stroke: '#7a7aa0', 'stroke-width': 3 }, H); }
     rig.mouth = ell(H, 0, hy + 42, 10, 6, ink); rig.tongue = ell(H, 0, hy + 46, 6, 3, rgb(220, 110, 120), { opacity: 0 });
-    for (const s of [-1, 1]) ell(H, s * 40, hy + 28, 12, 7, rgb(236, 140, 146), { opacity: 0.55 });
+    if (cfg.blush) for (const s of [-1, 1]) ell(H, s * 40, hy + 28, 12, 7, rgb(236, 140, 146), { opacity: 0.5 * cfg.blush });
+    if (cfg.stubble) { $('path', { d: `M-40 ${hy + 34}Q0 ${hy + 90} 40 ${hy + 34}Q0 ${hy + 64} -40 ${hy + 34}Z`, fill: '#2a2018', opacity: 0.4 }, H); }
+    if (cfg.beard) { poly(H, [[-34, hy + 38], [34, hy + 38], [26, hy + 80], [6, hy + 124], [-8, hy + 120], [-28, hy + 76]], '#f0f0f4'); poly(H, [[-24, hy + 40], [-6, hy + 40], [-10, hy + 100], [-22, hy + 70]], '#d8d8e0', { opacity: 0.6 }); poly(H, [[-26, hy + 34], [26, hy + 34], [14, hy + 44], [-14, hy + 44]], '#f0f0f4'); }
+    if (cfg.wrinkles) { $('path', { d: `M-50 ${hy - 56}Q0 ${hy - 70} 50 ${hy - 56}M-50 ${hy - 46}Q0 ${hy - 58} 50 ${hy - 46}M-52 ${hy + 28}Q-44 ${hy + 40} -38 ${hy + 44}M52 ${hy + 28}Q44 ${hy + 40} 38 ${hy + 44}`, stroke: skinD, 'stroke-width': 2.4, fill: 'none', opacity: 0.8 }, H); }
+    if (cfg.runny) { rig.snot = ell(H, 8, hy + 28, 3.4, 8, '#d8ecf4', { opacity: 0.8 }); }
+    if (cfg.headband) { poly(H, [[-62, hy - 36], [62, hy - 36], [60, hy - 18], [-60, hy - 18]], '#f4f0e4'); poly(H, [[-62, hy - 28], [62, hy - 28], [62, hy - 24], [-62, hy - 24]], '#c83030', { opacity: 0.0 }); ell(H, 64, hy - 28, 10, 10, '#f4f0e4'); poly(H, [[64, hy - 30], [96, hy - 6], [88, hy + 2]], '#f4f0e4'); poly(H, [[64, hy - 26], [90, hy + 22], [80, hy + 24]], '#d8d4c4'); }
+    if (cfg.kasa) { poly(H, [[-120, hy - 22], [0, hy - 118], [120, hy - 22], [92, hy - 12], [0, hy - 70], [-92, hy - 12]], '#c8aa62'); poly(H, [[-120, hy - 22], [0, hy - 118], [0, hy - 70], [-92, hy - 12]], '#a88a46', { opacity: 0.7 }); for (let q = 1; q < 6; q++) $('path', { d: `M${-120 + q * 20} ${hy - 22 + q * 3}L0 ${hy - 118}`, stroke: '#8a6a30', 'stroke-width': 2, opacity: 0.6 }, H); $('path', { d: `M-58 ${hy - 14}Q-66 ${hy + 50} -34 ${hy + 66}M58 ${hy - 14}Q66 ${hy + 50} 34 ${hy + 66}`, stroke: '#3a2a1a', 'stroke-width': 3, fill: 'none' }, H); }
     rig.mk = {}; const mk = (n, p, x, y) => { rig.mk[n] = $('circle', { cx: x, cy: y, r: 1, fill: 'none' }, p); };
-    mk('head', H, 0, hy); mk('eye', H, 0, hy + 2); mk('body', B, 0, -130); mk('lens', aR.c, 56, 44);
+    mk('head', H, 0, hy); mk('eye', H, 0, hy + 2); mk('body', B, 0, -130); mk('lens', rig.itemJ.c, ...(rig.mk_lens || [56, 44])); mk('hand', aR.c, 56, -84); mk('handL', rig.aL.c, -56, -84);
     rig.root = root;
-    rig.N = { bodyRot: 0, bodyY: 0, head: 0, lookX: 0, lookY: 0, aL: -14, aR: 95, lL: -6, lR: 6, scarf: [150, 130], beam: 0, beamOn: 0, wide: 0.3, mouth: 0.2, sleep: 0, brow: 0.5, shakeX: 0, shakeY: 0, sx: 1, sy: 1, hair: 0.15, smile: 0 };
+    rig.N = { bodyRot: 0, bodyY: 0, head: 0, lookX: 0, lookY: 0, aL: -14, aR: 95, lL: -6, lR: 6, scarf: [150, 130], beam: 0, beamOn: 0, wide: 0.3, mouth: 0.2, sleep: 0, brow: 0.5, shakeX: 0, shakeY: 0, sx: 1, sy: 1, hair: 0.15, smile: 0, point: 0 };
+    const hs = cfg.hs;
     rig.apply = (P, t) => {
-      body.set(P.bodyRot, P.sx, P.sy, P.shakeX, P.bodyY + P.shakeY);
+      body.set(P.bodyRot + stoop, P.sx, P.sy, P.shakeX, P.bodyY + P.shakeY);
       rig.legs[0].set(-P.lL); rig.legs[1].set(-P.lR); rig.aL.set(-P.aL); aR.set(-P.aR);
-      hd.set(P.head);
-      const bl = P.sleep > 0.5 ? 0.08 : Math.max(0.1, 1 - blink(t, 3.6));
-      rig.eyes.forEach((E) => { E.j.set(0, 1 + P.wide * 0.18, Math.max(0.06, bl * (1 + P.wide * 0.16) * (1 - P.sleep))); E.pu.setAttribute('cx', E.s * 24 + P.lookX * 6); E.iris.setAttribute('cx', E.s * 24 + P.lookX * 6); E.pu.setAttribute('cy', hy + 4 + P.lookY * 6); E.iris.setAttribute('cy', hy + 4 + P.lookY * 6); const k = 1 - P.wide * 0.18; E.pu.setAttribute('rx', 6.4 * k); E.pu.setAttribute('ry', 8.4 * k); });
+      hd.set(P.head - stoop * 0.6, hs, hs);
+      rig.finger.setAttribute('opacity', P.point > 0.3 ? 1 : 0);
+      const itj = rig.itemJ; if (rig.mode === 'hang') itj.set(P.aR - P.bodyRot - stoop + 6 * Math.sin(t * 3.1) * (0.4 + Math.abs(P.lL) / 30) + P.shakeX * 3); else if (rig.mode === 'up') itj.set(P.aR - P.bodyRot - stoop + 1.5 * Math.sin(t * 2.3)); else itj.set(0);
+      if (rig.glow) rig.glow.setAttribute('opacity', f2(cfg.item === 'torch' ? 0.65 + 0.15 * Math.sin(t * 17) : 0.35 + 0.45 * P.beam + 0.08 * Math.sin(t * 9)));
+      if (rig.fl1) { const fx = 56, fy = -290, w = 8 * Math.sin(t * 19), h = 54 + 12 * Math.sin(t * 23); rig.fl1.setAttribute('points', `${fx - 26},${fy} ${fx - 12 + w},${fy - h * 0.7} ${fx + w},${fy - h - 14} ${fx + 14 + w},${fy - h * 0.6} ${fx + 26},${fy}`); rig.fl2.setAttribute('points', `${fx - 13},${fy} ${fx + w * 0.6},${fy - h * 0.62} ${fx + 13},${fy}`); }
+      const bl = P.sleep > 0.5 ? 0.08 : Math.max(0.1, 1 - blink(t, 3.6)), ek2 = rig.ek;
+      rig.eyes.forEach((E) => { E.j.set(0, 1 + P.wide * 0.18, Math.max(0.06, bl * (1 + P.wide * 0.16) * (1 - P.sleep))); E.pu.setAttribute('cx', E.s * 24 + P.lookX * 6); E.iris.setAttribute('cx', E.s * 24 + P.lookX * 6); E.pu.setAttribute('cy', hy + 4 + P.lookY * 6); E.iris.setAttribute('cy', hy + 4 + P.lookY * 6); const k = 1 - P.wide * 0.18; E.pu.setAttribute('rx', 6.4 * ek2 * k); E.pu.setAttribute('ry', 8.4 * ek2 * k); });
       rig.brows.forEach((E) => E.j.set(E.s * (P.brow - 0.5) * -22, 1, 1, 0, -P.wide * 9));
       const mo = clamp(P.mouth, 0, 1.2); rig.mouth.setAttribute('rx', 8 + mo * 5 + P.smile * 5); rig.mouth.setAttribute('ry', 3.4 + mo * 13); rig.tongue.setAttribute('opacity', mo > 0.5 ? 0.9 : 0); rig.tongue.setAttribute('cy', hy + 42 + mo * 7);
-      rig.beam.setAttribute('opacity', 0.32 * P.beam);
+      if (rig.beam) rig.beam.setAttribute('opacity', 0.32 * P.beam);
       const hairAmp = clamp(Math.abs(P.lL) / 24 + P.hair, 0, 2.2);
-      rig.locks.forEach((j) => j.set(hairAmp * 9 * Math.sin(t * 13 + j.k * 1.7) + 3 * Math.sin(t * 1.9 + j.k) + P.bodyRot * -0.3, 1, 1));
-      const ta = P.scarf[0] + 12 * Math.sin(t * 2.5), tl = P.scarf[1], pl = [], pr = [];
-      for (let i = 0; i <= 10; i++) { const u = i / 10, d = [Math.sin(ta * rad), Math.cos(ta * rad)], wv = 18 * Math.sin(u * 6.9 + t * 4) * u, px = 34 + d[0] * tl * u - d[1] * wv, py = -190 + d[1] * tl * u + d[0] * wv, wd = 28 - 10 * u;
-        pl.push([px - d[1] * wd / 2, py + d[0] * wd / 2]); pr.push([px + d[1] * wd / 2, py - d[0] * wd / 2]); }
-      rig.scarf.setAttribute('d', 'M' + pl.concat(pr.reverse()).map((q) => f2(q[0]) + ' ' + f2(q[1])).join('L') + 'Z');
+      rig.locks.forEach((j) => j.set(hairAmp * 8 * Math.sin(t * 13 + j.k * 1.7) + 3 * Math.sin(t * 1.9 + j.k) + P.bodyRot * -0.3, 1, 1));
+      if (rig.scarf) { const ta = P.scarf[0] + 12 * Math.sin(t * 2.5), tl = P.scarf[1], pl = [], pr = [], ax = cfg.trail[0], ay = cfg.trail[1];
+        for (let i = 0; i <= 10; i++) { const u = i / 10, d = [Math.sin(ta * rad), Math.cos(ta * rad)], wv = 18 * Math.sin(u * 6.9 + t * 4) * u, px = ax + d[0] * tl * u - d[1] * wv, py = ay + d[1] * tl * u + d[0] * wv, wd = 28 - 10 * u;
+          pl.push([px - d[1] * wd / 2, py + d[0] * wd / 2]); pr.push([px + d[1] * wd / 2, py - d[0] * wd / 2]); }
+        rig.scarf.setAttribute('d', 'M' + pl.concat(pr.reverse()).map((q) => f2(q[0]) + ' ' + f2(q[1])).join('L') + 'Z'); }
     };
     return rig;
+  }
+  function buildKid(variant) {
+    if (variant === 'xmas') return buildXmasKid();
+    const v = typeof variant === 'number' ? KID_VARS[variant % KID_VARS.length] : (KID_VARS.includes(variant) ? variant : 'village');
+    return buildPerson(PCFG[v]);
+  }
+  function buildVillager(variant) {
+    const v = typeof variant === 'number' ? VIL_VARS[variant % VIL_VARS.length] : (VIL_VARS.includes(variant) ? variant : 'elder');
+    return buildPerson(PCFG[v]);
   }
   const KID = {
     'idle-scared': (c) => { const tr = Math.sin(c.t * 22); return { bodyY: 2 * Math.sin(c.t * 2.4), shakeX: 0.8 * tr, head: 3 * Math.sin(c.t * 1.8), wide: 0.9, mouth: 0.5, brow: 1, aL: -24 + 6 * Math.sin(c.t * 3), aR: 70, lookX: Math.sin(c.t * 1.1), lookY: 0.2, beam: 1, scarf: [140, 120] }; },
@@ -655,6 +767,19 @@
   KID['hand-drift'] = (c) => { const u = EASE.inOut(clamp(c.u)); return { bodyRot: 2 * u, bodyY: 1 * Math.sin(c.t * 1.4), head: -3 * u, lookX: 0, lookY: 0, wide: 0.0, brow: 0.5, mouth: 0.08, aL: -14, aR: 40 + 70 * u, fx: 0, beam: 0.35 * (1 - u), scarf: [150, 100], hair: 0.1, shakeX: 0.4 * Math.sin(c.lt * 24) * u }; };
   KID['snap-awake'] = (c) => { const e = EASE.outCubic(clamp(c.lt / 0.15)); return { bodyRot: -8 * e, head: -8 * e, wide: 1, mouth: 0.7 * e, brow: 1, aL: -60 * e, aR: 110 - 70 * e, beam: 0.6, scarf: [160, 100], shakeX: 1.6 * Math.sin(c.lt * 40) * e, lookX: 0.6 }; };
   KID.idle = KID['idle-scared'];
+
+  const VILL = Object.assign({}, KID);
+  const vSway = (c) => 2 * Math.sin(c.t * 1.4);
+  Object.assign(VILL, {
+    idle: (c) => ({ bodyY: 1.5 * Math.sin(c.t * 1.9), bodyRot: vSway(c) * 0.5, head: 3 * Math.sin(c.t * 1.2), lookX: Math.sin(c.t * 0.8), wide: 0.3, mouth: 0.12, brow: 0.5, aL: -12 + 3 * Math.sin(c.t * 1.6), aR: 20 + 3 * Math.sin(c.t * 1.3), hair: 0.1, beam: 0.6, scarf: [150, 100] }),
+    walk: (c) => { const f = 2 * Math.PI * (c.p.speed || 1.3) * c.lt; return { bodyY: 3 * Math.abs(Math.sin(f)), bodyRot: 2, lL: 20 * Math.sin(f), lR: -20 * Math.sin(f), aL: -22 * Math.sin(f), aR: 22 + 14 * Math.sin(f * 0.5), head: 2 * Math.sin(f * 0.5), lookX: 0.4, wide: 0.3, mouth: 0.15, beam: 0.8, scarf: [130, 120] }; },
+    run: (c) => { const f = 2 * Math.PI * (c.p.speed || 2.7) * c.lt; return { bodyY: 6 * Math.abs(Math.sin(f)) - 4, bodyRot: 15, lL: 46 * Math.sin(f), lR: -46 * Math.sin(f), aL: -70 * Math.sin(f), aR: 40 + 30 * Math.sin(f), head: 3, wide: 1, mouth: 0.8, brow: 1, beam: 1, scarf: [95, 230], lookX: -0.6, hair: 0.6 }; },
+    carry: (c) => { const f = 2 * Math.PI * (c.p.speed || 1.0) * c.lt; return { bodyY: 2.5 * Math.abs(Math.sin(f)), bodyRot: -3, lL: 16 * Math.sin(f), lR: -16 * Math.sin(f), aL: -16 * Math.sin(f) + 6, aR: 38 + 4 * Math.sin(f * 2), head: 2, lookX: 0.3, wide: 0.2, mouth: 0.1, brow: 0.5, beam: 0.8, scarf: [140, 100] }; },
+    point: (c) => { const e = env(c.lt, 0.2); return { point: 1, bodyRot: 3 * e, bodyY: -2 * e, aL: -14 + 134 * e, aR: 30, lL: -6, lR: 8, head: -4 * e, lookX: 0.9, wide: 0.9 * e + 0.2, mouth: 0.4 + 0.5 * Math.max(0, Math.sin(c.t * 9)) * e, brow: 1, shakeX: 0.8 * Math.sin(c.lt * 24) * e, beam: 0.8, scarf: [140, 110], hair: 0.4 }; },
+    cower: (c) => { const e = env(c.lt, 0.3), tr = Math.sin(c.lt * 26) * e; return { bodyY: 92 * e, bodyRot: 14 * e, head: 30 * e, aL: 168 * e - 14 * (1 - e), aR: 160 * e + 30 * (1 - e), lL: -78 * e, lR: -70 * e, shakeX: 2.4 * tr, shakeY: 0.8 * Math.sin(c.lt * 31) * e, wide: 1, mouth: 0.8, brow: 1, beam: 0.2, scarf: [160, 70], lookX: -0.4 }; },
+    talk: (c) => ({ bodyY: 1.5 * Math.sin(c.t * 2.2), head: 3 * Math.sin(c.t * 1.7) + 2, mouth: 0.08 + 0.85 * (c.amp || 0), wide: 0.4 + 0.3 * (c.amp || 0), brow: 0.6, aL: -14 + 10 * Math.sin(c.t * 3) * (c.amp || 0.3), aR: c.p.aR === undefined ? 24 : c.p.aR, beam: 0.8, smile: 0.1, lookX: c.p.look === undefined ? 0.4 : c.p.look, scarf: [150, 120] }),
+  });
+  VILL.fade = VILL.idle;
 
   // =============================================================== APEP (Egyptian chaos serpent, ep #003 monster, screen-LEFT, faces +x)
   // Local origin = ground point where the raised neck leaves the sand. The body is 17 spine joints (tail tip = 0 ... head = 16) following
@@ -5538,7 +5663,7 @@
   };
   TENGU.recoil = (c) => TENGU['hurt-wing'](c); TENGU.hurt = TENGU['hurt-wing']; TENGU.fade = TENGU.idle;
 
-  const ACTIONS = { grim: GRIM, vry: VRY, kid: KID, fisherman: FISHERMAN, cerberus: CERB, bec: BEC, apep: APEP, thor: THOR, typhon: TYPHON, cthulhu: CTHULHU, scp682: SCP682, pegasus: PEGASUS, zeus: ZEUS, scp096: SCP096, medusa: MEDUSA, soldier: SOLDIER, koschei: KOSCHEI, valkyrie: VALKYRIE, krampus: KRAMPUS, tomte: TOMTE, dullahan: DULLAHAN, hydra: HYDRA, 'karasu-tengu': TENGU };
-  const RIGS = { grim: buildGrim, vry: buildVry, kid: buildKid, fisherman: buildFisherman, cerberus: buildCerberus, bec: buildBec, apep: APEP ? buildApep : buildApep, thor: buildThor, typhon: buildTyphon, cthulhu: buildCthulhu, scp682: buildScp682, pegasus: buildPegasus, zeus: buildZeus, scp096: buildScp096, medusa: buildMedusa, soldier: buildSoldier, koschei: buildKoschei, valkyrie: buildValkyrie, krampus: buildKrampus, tomte: buildTomte, dullahan: buildDullahan, hydra: buildHydra, 'karasu-tengu': buildTengu };
+  const ACTIONS = { grim: GRIM, vry: VRY, kid: KID, villager: VILL, fisherman: FISHERMAN, cerberus: CERB, bec: BEC, apep: APEP, thor: THOR, typhon: TYPHON, cthulhu: CTHULHU, scp682: SCP682, pegasus: PEGASUS, zeus: ZEUS, scp096: SCP096, medusa: MEDUSA, soldier: SOLDIER, koschei: KOSCHEI, valkyrie: VALKYRIE, krampus: KRAMPUS, tomte: TOMTE, dullahan: DULLAHAN, hydra: HYDRA, 'karasu-tengu': TENGU };
+  const RIGS = { grim: buildGrim, vry: buildVry, kid: buildKid, villager: buildVillager, fisherman: buildFisherman, cerberus: buildCerberus, bec: buildBec, apep: APEP ? buildApep : buildApep, thor: buildThor, typhon: buildTyphon, cthulhu: buildCthulhu, scp682: buildScp682, pegasus: buildPegasus, zeus: buildZeus, scp096: buildScp096, medusa: buildMedusa, soldier: buildSoldier, koschei: buildKoschei, valkyrie: buildValkyrie, krampus: buildKrampus, tomte: buildTomte, dullahan: buildDullahan, hydra: buildHydra, 'karasu-tengu': buildTengu };
   Object.assign(G, { ACTIONS, RIGS });
 })(window);

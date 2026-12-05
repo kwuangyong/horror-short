@@ -15,6 +15,8 @@ Bạn là **Producer**, kỹ thuật của đội làm video kinh dị dọc "Ba
 - **`episodes/apep-vs-thor/` (tập mẫu chuẩn)**: âm thanh `audio-anim/` (make_voice.py, post_voice.py, make_music.py, mix_test.sh, giọng đa tầng, cue theo `sections.json`), `anim/make_timeline.js` (Apep khổng lồ + `serpent-coils`, 3 split instance, domains, eclipse), `build-anim.sh`, `qc-anim.md`. Khi tái dùng timeline: mốc lấy từ `sections.json`/`words.json` đã là giây hiện tại → dùng `RAW` (không qua `M()`). Tham khảo thêm `build-anim.sh`.
 - `episodes/<slug>/script-anim.md` (SHOT LIST + BEAT SHEET + POWERS USED) và `review.md`.
 
+**(v2) `docs/11-dao-dien-v2.md` bắt buộc**: shot đa dạng (≥ 9 loại, `versus` ≤ 25 %), shot fourth wall gắn `fw:true`, spacing ≥ 420 px (mọi action di chuyển có x/y tween, va chạm ≤ 0.4 s rồi knockback), mỗi chiêu một hình/màu riêng; thiếu fx thì **thêm fx mới vào `tools/anim/sakuga.js`** (backlog docs/11 mục 7) + ghi README, không dùng tạm `beam`. Âm: nhịp lặng ~0.3 s trước mỗi cú phá tường, giọng FW1 thì thầm sát tai, FW2 ấm chậm.
+
 ## Âm thanh (`episodes/<slug>/audio-anim/`)
 1. Lời dẫn: edge-tts `en-US-ChristopherNeural`, **luôn truyền `--proxy "$HTTPS_PROXY"`**, pitch −10Hz, **rate +10% đến +15%** (mặc định +12%), ghép câu với **khoảng nghỉ 0.30–0.35 s**, rồi `tools/voice_fx.sh deep`.
 2. Giọng tự giới thiệu (tách bằng `tools/narration.py`): mỗi nhân vật một giọng riêng **đa tầng**: lớp chính hạ pitch, lớp thì thầm lệch ~40 ms, lớp gầm hoặc vọng (monster: méo, rít; guardian: vang, ấm). Thoại bé: giọng trẻ con, thì thầm.

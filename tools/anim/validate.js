@@ -47,6 +47,15 @@ tl.sides && tl.sides.left && tl.sides.right ? R('PASS', `sides: monster LEFT = $
 const storyT = splits.length ? Math.max(...splits.map((s) => Math.min(s.end, s.shatter))) : 0;
 const storyScenes = new Set(shots.filter((s) => s.t >= storyT && s.scene).map((s) => s.scene));
 R(storyScenes.size <= 3 ? 'PASS' : 'WARN', `story scenes after ${storyT.toFixed(1)} s: ${[...storyScenes].join(', ') || '(inherited)'} (one battlefield; extra scenes only for opening/cliffhanger)`);
+// ---- 4b. docs/11 director rules v2 (all WARN: Boss decides at Gate 3)
+const st = shots.filter((s) => s.t >= storyT && !placeholders.includes(s));
+const kinds = new Set(st.map((s) => s.type)); kinds.size >= 9 ? R('PASS', `${kinds.size} camera types: ${[...kinds].join(', ')}`) : R('WARN', `only ${kinds.size} camera types in the story (docs/11: >= 9): ${[...kinds].join(', ')}`);
+const vsN = st.filter((s) => s.type === 'versus').length; st.length && vsN / st.length <= 0.25 ? R('PASS', `versus ${vsN}/${st.length} shots (<= 25%)`) : R('WARN', `versus is ${vsN}/${st.length} of story shots (docs/11: <= 25%, no fighting-game side view)`);
+let run = 0, maxRun = 0; st.forEach((s) => { run = s.type === 'versus' ? run + 1 : 0; maxRun = Math.max(maxRun, run); }); maxRun <= 2 ? R('PASS', 'no more than 2 versus shots in a row') : R('WARN', `${maxRun} versus shots in a row (docs/11: <= 2)`);
+const fw = shots.filter((s) => s.fw).length; fw >= 2 ? R('PASS', `${fw} fourth-wall shots (fw:true)`) : R('WARN', `${fw} fourth-wall shot(s) (docs/11: monster lunge at lens + guardian advice, mark shots with fw:true)`);
+const beams = fx.filter((f) => (f.type === 'beam' || f.type === 'beam-clash') && f.t0 >= storyT).length; beams <= 2 ? R('PASS', `${beams} beam/beam-clash (<= 2)`) : R('WARN', `${beams} beam/beam-clash in the story (docs/11: <= 2; use weapon/melee/summon/swarm instead)`);
+const fxKinds = new Set(fx.filter((f) => f.t0 >= storyT && !['dust', 'soil', 'smoke', 'powder', 'speed', 'impact', 'sparks', 'ripple', 'glint'].includes(f.type)).map((f) => f.type)); fxKinds.size >= 5 ? R('PASS', `${fxKinds.size} power fx kinds: ${[...fxKinds].join(', ')}`) : R('WARN', `only ${fxKinds.size} power fx kinds (docs/11: >= 5): ${[...fxKinds].join(', ')}`);
+const act1 = shots.filter((s) => s.t >= storyT && s.t < storyT + 28); ['pov', 'high'].forEach((k) => act1.some((s) => s.type === k) ? R('PASS', `Act 1 has a ${k} shot`) : R('WARN', `Act 1 (first 28 s of story) has no ${k} shot (docs/11 section 1)`));
 // ---- 5. sakuga fx
 const need = ['beam', 'beam-clash', 'orbs', 'slash', 'pillar']; const have = need.filter((k) => fx.some((f) => f.type === k && f.t0 >= storyT));
 have.length === need.length ? R('PASS', `story fx: ${have.join(', ')}`) : R('WARN', `story fx missing: ${need.filter((k) => !have.includes(k)).join(', ')}`);

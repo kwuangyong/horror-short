@@ -1,5 +1,7 @@
 # 07 · Kinh thánh "Battle Spin": Monster vs Guardian
 
+**⚠ Từ 2026-12-05 áp dụng thêm [docs/11 · Luật Đạo diễn v2](11-dao-dien-v2.md) (Act 1 có đầu có đuôi, máy quay đa dạng như anime, chiêu đúng nguyên tác đa màu, giãn cách + chuyển động, phá tường thứ tư); khi mâu thuẫn, docs/11 thắng.**
+
 Luật **bắt buộc** cho mọi tập chính thức (bản đầy đủ 2026-11-26). Brief từng tập chỉ ghi phần riêng: cặp đấu, tổ hợp biến thể ([docs/08](08-he-thong-bien-the.md)), sức mạnh có nguồn. Nhân vật lấy từ [docs/09](09-kho-nhan-vat.md). Tập mẫu chuẩn: **`episodes/apep-vs-thor/`**.
 
 Mục lục: 1 Engine · 2 Nhịp tập theo giây · 3 Mở đầu & intro · 4 Cốt truyện guardian vs monster · 5 THE KID · 6 Thoại nhân vật · 7 Kết lửng · 8 Tạo hình · 9 Animation · 10 Hoạt họa sức mạnh · 11 Camera & continuity · 12 Âm thanh & tempo · 13 Phụ đề & chữ · 14 Kiểm tra tự động · 15 Phạm vi nhân vật · 16 Tập tham chiếu
@@ -18,7 +20,7 @@ Mục lục: 1 Engine · 2 Nhịp tập theo giây · 3 Mở đầu & intro · 4
 | **Split-Roll + intro Monster** | 3 – ~11 | Quay roulette → khóa MONSTER → zoom xuyên thẻ → lãnh địa Monster, tự giới thiệu ~5–6.5 s | 4–5 |
 | **Intro Guardian** | ~11 – ~19.5 | Quay ra → khóa GUARDIAN → zoom xuyên thẻ → lãnh địa Guardian, tự giới thiệu ~5–6.5 s | 4–5 |
 | **VS** | ~19.5 – 21 | VS + "WHO WINS? COMMENT" → nổ tung vào truyện | 1 |
-| **Mở truyện & Bối cảnh (E)** | 21 – ~36 | Xây dựng bối cảnh vì sao xảy ra cuộc chiến (cứu đứa bé, bảo vệ người dân, lạc vào khu rừng / đền cấm…), monster xuất hiện áp đảo, tấn công mục tiêu | 8–10 |
+| **Mở truyện & Bối cảnh (E)** (v2: 14–18 cảnh, 5 nhịp, xem docs/11 mục 1) | 21 – ~46 | Xây dựng bối cảnh vì sao xảy ra cuộc chiến (cứu đứa bé, bảo vệ người dân, lạc vào khu rừng / đền cấm…), monster xuất hiện áp đảo, tấn công mục tiêu | 8–10 |
 | **Guardian chắn + giải phóng sân** | ~36 – ~43 | Guardian giáng xuống chắn đòn đầu → **cảnh riêng bé/người dân chạy ra khỏi khung** → cảnh rộng định vị đối đầu | 4–5 |
 | **Trận 1v1 mở rộng (A)** | ~43 – ~102 | 3–4 nhịp theo ô A (mục 4); mỗi bên phô **≥ 4–5 sức mạnh nguyên tác**, mỗi lần là chuỗi 2–4 cảnh kết hợp 4 góc máy "Thần thánh & Áp đảo", chuyển động camera theo pha skill, Match Cut / Whip Pan / Impact Frame / Speed Ramp; địa hình monster trồi lên; 1–2 lần cắt về chỗ nấp khi có biến cố (B) | 34–42 |
 | **Đòn kết** | ~102 – ~112 | Mẹo lore + đòn quyết định (`beam-clash` thắng, Speed Ramp 1.5x → 0.3x slow-mo + Impact Frame đen trắng đảo màu + Bass drop + crash-zoom) | 4–5 |
@@ -125,6 +127,8 @@ Mỗi sức mạnh có nguồn = 1 chuỗi **chuẩn bị → kích hoạt → t
 Quy tắc: whip-pan **bám hướng bay**; mỗi chuỗi ≥ 1 cảnh cận và ≥ 1 cảnh rộng; letterbox + embers bật trong hành động; `pillar` trong truyện ≤ 0.8 s trừ cảnh thức tỉnh lớn.
 
 ## 11. Camera, Chuyển động, Chuyển cảnh & Continuity
+
+> docs/11 mục 2: ngoài 4 góc dưới đây phải có thêm POV, top-down, ground-level, orbit, crane, ots hai chiều…; `versus` ≤ 25 %.
 
 ### 11.1 4 Góc Camera tạo cảm giác "Thần thánh & Áp đảo" (luân phiên trong trận)
 | Góc máy | Tác dụng & Thời điểm dùng | Từ khóa / Ghi chú đạo diễn |

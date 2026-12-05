@@ -61,8 +61,8 @@ Hook, split-roll lock L, Hydra intro (low/cu/ecu/wide, pillar 0.75 s), Tengu int
 Spacing: Hydra x 260 (necks reach ~300 px), Tengu x 880 at rest (gap 620 > 420); dash targets 700-720 for <= 1 s then back; pinned Tengu x 700 after the coil grab (gap 440).
 
 ## Weak points
-1. FW lines are on screen twice (captions + overlay text at 43.6, 124.55, 142.85): remove the three TX() overlays in make_timeline.js and re-render if Boss dislikes it.
-2. Kid POV (#27) is the forest-pov engine: dark flashlight cone, the nine pairs of eyes are not drawn in it (the next OTS shot shows the heads).
+1. (fixed) FW overlay texts removed, captions only. Re-rendered, preview 13.1 MB, 147.6 s, -14.2 LUFS.
+2. (fixed) Kid POV (#27) now shows nine pairs of glowing green eyes (screen-space text overlays 45.7-47.0).
 3. Hydra poses are reused: stumps and twin necks use pose overrides (rise/cut arrays), regrow after the 2nd cut is approximated.
 4. Kid2/kid3 (village children, ending) reuse the kid rig (same face).
 5. Intro guardian cards: Tengu card is small; hydra card silhouette is the rig itself.

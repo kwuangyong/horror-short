@@ -18,11 +18,13 @@ def blend(spec):
         n, w = p.split(":"); w = float(w); s = K.get_voice_style(n) * w; v = s if v is None else v + s; tw += w
     return (v / tw).astype(np.float32)
 #            voice blend                        speed factor (x global)
-VOICES = {"narrator": ("am_onyx:0.6,bm_george:0.4", 1.0),
+VOICES = {"hydra_intro": (None, 0.84), "tengu_intro": (None, 0.82), "narrator": ("am_onyx:0.6,bm_george:0.4", 1.0),
           "hydra": ("bm_george:0.7,am_onyx:0.3", 0.84), "hydra_whisper": ("bm_george:1.0", 0.78),
           "tengu": ("bm_lewis:0.5,am_onyx:0.5", 0.82), "tengu_hoarse": ("bm_lewis:1.0", 0.78),
           "kid": ("af_nicole:0.6,af_sky:0.4", 0.85)}
-VS = {k: blend(v[0]) for k, v in VOICES.items()}
+VS = {k: blend(v[0]) for k, v in VOICES.items() if v[0]}
+VS["hydra_intro"] = VS["tengu_intro"] = blend("am_onyx:0.6,bm_george:0.4")   # clean blend, no distortion
+OLD = {u["text"]: u["dur"] for u in json.load(open(f"{HERE}/units.json"))} if os.path.exists(f"{HERE}/units.json") else {}
 SR = 24000
 # ---- parse script: shot times, dialogue lines ----
 shots = {}; items = []; sec = -1; started = False; last_shot = None
@@ -37,6 +39,7 @@ for line in open(SCRIPT, encoding="utf-8"):
         elif "tengu" in notes: spk = "tengu_hoarse" if "hoarse" in notes else "tengu"
         elif "kid" in notes: spk = "kid"
         else: spk = "narrator"
+        if sec == 1 and spk in ("hydra", "tengu"): spk += "_intro"
         if body: items.append({"section": sec, "text": body, "speaker": spk, "prev": last_shot})
 # next-shot lookup: narration line anchors on the next [SHOT]; voice lines on the shot just above them (+ offset)
 lines = open(SCRIPT, encoding="utf-8").read().splitlines(); nxt = {}; cur = None
@@ -75,13 +78,26 @@ def align(text, d):
 def char_fx(spk, raw, out):
     d = dur(raw)
     if spk == "narrator": subprocess.run(["bash", f"{ROOT}/tools/voice_fx.sh", raw, out, "deep"], check=True)
+    elif spk == "hydra_intro":   # clean: -3 st, soft whisper layer +40 ms, very light gurgle + damp echo
+        ff("-i", raw, "-f", "lavfi", "-t", f"{d+0.3:.2f}", "-i", "anoisesrc=c=brown:r=48000:a=0.9", "-filter_complex",
+           "[0:a]aresample=48000,asplit=2[a][b];"
+           "[a]rubberband=pitch=0.84:formant=preserved,equalizer=f=110:t=q:w=1:g=3,acompressor=threshold=-22dB:ratio=3:makeup=3[l0];"
+           "[b]rubberband=pitch=0.93,highpass=f=1800,lowpass=f=6000,adelay=40:all=1,volume=0.35[l1];"
+           f"[1:a]bandpass=f=420:width_type=h:w=500,tremolo=f=9:d=0.9,volume=0.5,afade=t=in:d=0.1,afade=t=out:st={max(d-0.1,0):.2f}:d=0.3[g];"
+           "[l0][l1][g]amix=inputs=3:normalize=0:duration=first,aecho=0.8:0.5:60|120:0.18|0.1,alimiter=limit=0.89", "-ar", "48000", out)
+    elif spk == "tengu_intro":   # clean: -3 st, soft whisper layer +40 ms, light hall
+        ff("-i", raw, "-filter_complex",
+           "[0:a]aresample=48000,asplit=2[a][b];"
+           "[a]rubberband=pitch=0.84:formant=preserved,equalizer=f=100:t=q:w=1:g=4,acompressor=threshold=-22dB:ratio=3:makeup=3[l0];"
+           "[b]rubberband=pitch=0.93,highpass=f=1800,lowpass=f=6000,adelay=40:all=1,volume=0.3[l1];"
+           "[l0][l1]amix=inputs=2:normalize=0:duration=first,aecho=0.85:0.7:90|210|380:0.3|0.2|0.12,alimiter=limit=0.89", "-ar", "48000", out)
     elif spk == "hydra":
         # main -3.5st + whisper layer +40 ms + hiss/rasp + -7st shadow + water gurgle (bandpassed noise, 9 Hz bubbling) + wet echo
         ff("-i", raw, "-f", "lavfi", "-t", f"{d+0.3:.2f}", "-i", "anoisesrc=c=brown:r=48000:a=0.9", "-filter_complex",
            "[0:a]aresample=48000,asplit=4[a][b][c][e];"
            "[a]rubberband=pitch=0.8165:formant=preserved,equalizer=f=110:t=q:w=1:g=4,acompressor=threshold=-22dB:ratio=4:makeup=4[l0];"
            "[b]rubberband=pitch=0.93,highpass=f=2200,adelay=40:all=1,volume=0.9[l1];"
-           "[c]highpass=f=5200,acrusher=bits=6:mix=0.35,equalizer=f=7000:t=q:w=1:g=8,adelay=22:all=1,volume=1.5[l2];"
+           "[c]highpass=f=5200,acrusher=bits=8:mix=0.1,equalizer=f=7000:t=q:w=1:g=3,adelay=22:all=1,volume=0.8[l2];"
            "[e]rubberband=pitch=0.6674,lowpass=f=900,volume=0.6[l3];"
            "[1:a]bandpass=f=420:width_type=h:w=500,tremolo=f=9:d=0.95,volume=3.2,afade=t=in:d=0.1,afade=t=out:st="
            f"{max(d-0.1,0):.2f}:d=0.3[g];"
@@ -90,11 +106,11 @@ def char_fx(spk, raw, out):
         ff("-i", raw, "-filter_complex",
            "[0:a]aresample=48000,asplit=2[a][b];"
            "[a]rubberband=pitch=0.9,highpass=f=140,equalizer=f=6500:t=q:w=1:g=7,acompressor=threshold=-26dB:ratio=3:makeup=5[l0];"
-           "[b]highpass=f=5000,acrusher=bits=7:mix=0.3,adelay=40:all=1,volume=1.4[l1];"
+           "[b]highpass=f=5000,acrusher=bits=8:mix=0.1,adelay=40:all=1,volume=0.9[l1];"
            "[l0][l1]amix=inputs=2:normalize=0:duration=first,volume=2.6,alimiter=limit=0.85", "-ar", "48000", out)
     elif spk in ("tengu", "tengu_hoarse"):
         h = spk == "tengu_hoarse"
-        grit = "acrusher=bits=7:mix=0.22,highpass=f=100," if h else ""
+        grit = "acrusher=bits=8:mix=0.08,highpass=f=100," if h else ""
         hall = "aecho=0.8:0.75:80|190|330:0.35|0.25|0.15" if h else "aecho=0.85:0.9:90|210|380|620:0.5|0.38|0.28|0.18"
         ff("-i", raw, "-af", f"aresample=48000,rubberband=pitch={'0.89' if h else '0.8409'}:formant=preserved,equalizer=f=100:t=q:w=1:g=5,equalizer=f=2800:t=q:w=1:g=-2,"
            f"{grit}acompressor=threshold=-22dB:ratio=4:makeup=5,{hall},volume=1.1,alimiter=limit=0.89", "-ar", "48000", out)
@@ -105,6 +121,8 @@ for i, u in enumerate(units):
     raw = f"{CL}/u_{i:02d}_raw.wav"; fx = f"{CL}/u_{i:02d}.wav"
     audio, _ = K.create(u["text"], voice=VS[u["speaker"]], speed=a.speed * VOICES[u["speaker"]][1] * (1.35 if u["section"] == 1 else 1.12 if u["speaker"] == "narrator" else 1.08), lang="en-us")
     x = trim(audio); wr(raw, x); char_fx(u["speaker"], raw, fx)
+    if u["text"] in OLD and abs(dur(fx) - OLD[u["text"]]) > 0.03 and u["speaker"].endswith(("intro",)):
+        r = dur(fx) / OLD[u["text"]]; ff("-i", fx, "-af", f"atempo={r:.4f}", "-ar", "48000", fx + ".t.wav"); os.replace(fx + ".t.wav", fx)
     d = dur(fx); u.update(file=os.path.basename(fx), dur=d, words=align(u["text"], d))
     print(i, u["speaker"], round(d, 2), u["anchor"], u["text"][:40], flush=True)
 json.dump(units, open(f"{HERE}/units.json", "w"), indent=1, ensure_ascii=False)

@@ -627,7 +627,7 @@
   function setupActors() {
     for (const name in TL.actors) {
       const d = TL.actors[name], rig = RIGS[d.kind](d.variant || 0); const wrap = $('g', {}, layers.actors); wrap.__z = d.z || 0; wrap.appendChild(rig.root);
-      d.rig = rig; d.wrap = wrap; d.cues = TL.cues.filter((c) => c.actor === name).sort((a, b) => a.t0 - b.t0);
+      d.rig = rig; d.wrap = wrap; wrap.id = 'aw_' + name.replace(/[^a-z0-9_-]/gi, '_'); d.cues = TL.cues.filter((c) => c.actor === name).sort((a, b) => a.t0 - b.t0);
       if (G.SAKUGA) G.SAKUGA.setupActor(d);
     }
   }
@@ -895,13 +895,44 @@
   }
 
   // ------------------------------------------------------------------ SHOT SYSTEM (hard cuts between camera set-ups)
-  let povLamp = null, povFogL = [], povRev = null, povBeamG = null, povGrp = [], povG = null, povW = null, povHand = null, povTrees = [], povFlies = [], povBeam = null, povCone = [], povDark = null, povFog = [], otsG = null, crashG = null, curShot = null;
+  let fgG = null, fgIn = null, fgVig = null, fgWrap = null, echoes = [], povLamp = null, povFogL = [], povRev = null, povBeamG = null, povGrp = [], povG = null, povW = null, povHand = null, povTrees = [], povFlies = [], povBeam = null, povCone = [], povDark = null, povFog = [], otsG = null, crashG = null, curShot = null;
   const HEADSZ = { vry: 150, grim: 250, kid: 150, fisherman: 165, bec: 120, cerberus: 340, apep: 400, thor: 230, typhon: 280, cthulhu: 250, scp682: 260, pegasus: 220, zeus: 230, scp096: 185, medusa: 210, soldier: 148, koschei: 210, valkyrie: 200, krampus: 220, tomte: 180, dullahan: 220, hydra: 520, 'karasu-tengu': 230 }, HEADOFF = { vry: [0, -425], grim: [222, -288], kid: [0, -262], fisherman: [0, -295], bec: [0, -262], cerberus: [424, -405], apep: [330, -250], thor: [8, -500], typhon: [12, -524], cthulhu: [8, -520], scp682: [238, -278], pegasus: [174, -394], zeus: [8, -485], scp096: [10, -520], medusa: [6, -460], soldier: [4, -348], koschei: [0, -176], valkyrie: [0, -168], krampus: [4, -176], tomte: [0, -124], dullahan: [-65, -420], hydra: [380, -960], 'karasu-tengu': [40, -450] };
   function markerWorld(actor, name) {
     const d = TL.actors[actor]; if (!d || !d.rig || !d.rig.mk || !d.rig.mk[name]) return null;
     const m = d.rig.mk[name], c1 = m.getCTM(), c2 = layers.actors.getCTM(); if (!c1 || !c2) return null;
     const M = c2.inverse().multiply(c1), x = +m.getAttribute('cx'), y = +m.getAttribute('cy');
     return { x: M.a * x + M.c * y + M.e, y: M.b * x + M.d * y + M.f };
+  }
+  // ---- layered close-ups: type 'layer' | 'behind' | cu/reaction with bgActor. See README "Layered close-ups".
+  const isLayerShot = (s) => s.type === 'layer' || s.type === 'behind' || ((s.type === 'cu' || s.type === 'reaction') && !!s.bgActor);
+  function layerSpec(s) {
+    const beh = s.type === 'behind', cu = s.type === 'cu' || s.type === 'reaction';
+    const fg = Object.assign({ actor: s.actor, side: s.side || 'left', fill: beh ? 0.95 : 0.65, at: 'head' }, s.fg || {}), bg = Object.assign({ actor: s.bgActor, focusAt: 'head', scale: 1 }, s.bg || {});
+    if (cu && s.fill && !(s.fg && s.fg.fill)) fg.fill = s.fill; if (cu && s.dx !== undefined && (!s.fg || s.fg.dx === undefined)) fg.dx = s.dx; if (cu && s.dy !== undefined && (!s.fg || s.fg.dy === undefined)) fg.dy = s.dy;
+    const rack = s.rack || { bg: cu ? 4 : 3, fg: beh ? 5 : 0 };
+    return { fg, bg, rack, beh, sil: s.sil !== undefined ? s.sil : (beh ? 0.88 : 0), vignette: s.vignette === undefined ? (beh ? 0.75 : 0.55) : s.vignette };
+  }
+  function fgRestore() { if (fgWrap) { layers.actors.appendChild(fgWrap.w); fgWrap = null; } }
+  function updateFg(t, info, sk) {
+    const s = info && info.s, on = !!(s && isLayerShot(s)); fgG.setAttribute('display', on ? 'inline' : 'none'); fgVig.setAttribute('opacity', 0); echoes.forEach((e) => e.setAttribute('display', 'none'));
+    if (!on) return;
+    const L = layerSpec(s), f = L.fg, d = TL.actors[f.actor], P = d && d.pos; if (!d || !P || d.wrap.getAttribute('display') === 'none') { fgG.setAttribute('display', 'none'); return; }
+    // bg echoes: `bg.heads` = n extra copies of the bg actor (offset, scaled, dimmed, swaying) so a many-headed monster fills the frame
+    const bd = TL.actors[L.bg.actor];
+    if (bd && bd.pos && L.bg.heads && bd.wrap.getAttribute('display') !== 'none') {
+      const n = L.bg.heads === true ? 5 : Math.min(8, L.bg.heads), hs = (HEADSZ[bd.kind] || 250) * bd.pos.sc, OX = [-1.1, 0.9, -0.5, 1.5, 0.3, -1.7, 1.2, -0.2], OY = [0.3, 0.1, -0.5, -0.4, 0.9, -0.2, 0.7, -0.9], ES = [0.8, 0.9, 0.65, 0.75, 0.6, 0.85, 0.7, 0.95], bp = bd.pos;
+      for (let i = 0; i < n; i++) { const e = echoes[i] || (echoes[i] = $('use', {}, null)); e.setAttribute('href', '#' + bd.wrap.id); e.setAttributeNS('http://www.w3.org/1999/xlink', 'href', '#' + bd.wrap.id); layers.actors.insertBefore(e, bd.wrap); e.setAttribute('display', 'inline'); e.style.filter = `brightness(${0.5 + 0.08 * (i % 3)}) blur(${1 + (i % 3)}px)`;
+        e.setAttribute('transform', `translate(${f2(OX[i] * hs * (L.bg.spread || 1))} ${f2(OY[i] * hs * (L.bg.spread || 1))}) translate(${f2(bp.x)} ${f2(bp.y)}) rotate(${f2(4 * Math.sin(t * 0.9 + i * 1.7))}) scale(${ES[i]}) translate(${f2(-bp.x)} ${f2(-bp.y)})`); }
+    }
+    const o = HEADOFF[d.kind] || [0, -300], mk = markerWorld(f.actor, f.at === 'eye' ? 'eye' : 'head') || { x: P.x + o[0] * P.flip * P.sc, y: P.y + o[1] * P.sc };
+    const e = ease('inOut', info.u), pz = s.push ? 1 + (s.push - 1) * e : 1, k = (f.fill * 1080 / ((HEADSZ[d.kind] || 250) * P.sc)) * pz;
+    const sx = (f.side === 'right' ? 810 : 270) + (f.dx || 0) + (s.pan ? -1.6 * s.pan[0] * e : 0) + sk[0] * 1.3, sy = (s.type === 'behind' ? 1380 : 1040) + (f.dy || 0) + (s.pan ? -1.6 * s.pan[1] * e : 0) + sk[1] * 1.3;
+    const want = f.side === 'right' ? -1 : 1, m = (P.flip === want ? 1 : -1) * (f.flip ? -1 : 1), br = 5 * Math.sin(2 * Math.PI * 0.3 * t);
+    fgWrap = { w: d.wrap }; fgIn.appendChild(d.wrap);
+    fgIn.setAttribute('transform', `translate(${f2(sx)} ${f2(sy + br)}) rotate(${f2((s.fgTilt === undefined ? (f.side === 'right' ? 4 : -4) : s.fgTilt))}) scale(${f2(m * k)} ${f2(k)}) translate(${f2(-mk.x)} ${f2(-mk.y)})`);
+    if (L.sil > 0) setSil(d.rig, L.sil, '#07040a');
+    const fb = L.rack.fg || 0; fgG.style.filter = fb > 0.3 ? `blur(${fb}px)` : '';
+    fgVig.setAttribute('opacity', L.vignette);
   }
   function shotInfo(t) {
     const L = TL.shots; if (!L || !L.length) return null; let i = -1; for (let k = 0; k < L.length; k++) if (L[k].t <= t) i = k; if (TL.__force !== undefined) i = TL.__force; if (i < 0) return null;
@@ -913,7 +944,7 @@
     switch (s.type) {
       case 'versus': { const a = TL.actors[s.a].pos, b = TL.actors[s.b].pos; if (a && b) { const ha = a.x + HEADOFF[TL.actors[s.a].kind][0] * a.flip * a.sc, hb = b.x + HEADOFF[TL.actors[s.b].kind][0] * b.flip * b.sc; cx = (ha + hb) / 2 + (s.dx || 0); const span = Math.abs(ha - hb) + (s.margin || 340); zoom = s.zoom || Math.min(s.maxZoom || 1.7, Math.max(s.minZoom || 1.2, 980 / span)); cy = s.cy || 960; } break; }
       case 'follow': { if (P) { cx = P.x + (s.dx || 0); cy = P.y + (s.dy === undefined ? -150 : s.dy); } break; }
-      case 'cu': case 'reaction': case 'fw': { if (P) { const o = HEADOFF[A.kind] || [0, -300], sc = P.sc; cx = P.x + o[0] * P.flip * sc + (s.dx || 0); cy = P.y + o[1] * sc + (s.dy || 0); if (A.rig && A.rig.dynHead) { const hm = markerWorld(s.actor, 'head'); if (hm) { cx = hm.x + (s.dx || 0); cy = hm.y + (s.dy || 0); } } zoom = s.zoom || ((s.fill || (s.type === 'fw' ? 1.7 : 0.6)) * 1080 / ((HEADSZ[A.kind] || 250) * sc)); } break; }
+      case 'cu': case 'reaction': case 'fw': { if (s.bgActor && s.type !== 'fw') return shotCam(t, Object.assign({}, info, { s: Object.assign({}, s, { type: 'layer' }) })); if (P) { const o = HEADOFF[A.kind] || [0, -300], sc = P.sc; cx = P.x + o[0] * P.flip * sc + (s.dx || 0); cy = P.y + o[1] * sc + (s.dy || 0); if (A.rig && A.rig.dynHead) { const hm = markerWorld(s.actor, 'head'); if (hm) { cx = hm.x + (s.dx || 0); cy = hm.y + (s.dy || 0); } } zoom = s.zoom || ((s.fill || (s.type === 'fw' ? 1.7 : 0.6)) * 1080 / ((HEADSZ[A.kind] || 250) * sc)); } break; }
       case 'ecu': { const mk = markerWorld(s.actor, s.at || 'eye'); if (mk) { cx = mk.x + (s.dx || 0); cy = mk.y + (s.dy || 0); } zoom = s.zoom || 5; break; }
       case 'low': { const x = s.x !== undefined ? s.x : (P ? P.x : 540), feet = P ? P.y : 1080; cx = x + (s.dx || 0); zoom = s.zoom || 1.6; cy = feet - ((s.ground || 0.88) * 1920 - 960) / zoom; sy = s.sy || 1.12; break; }
       case 'high': { const x = s.x !== undefined ? s.x : (P ? P.x : 540), feet = P ? P.y : 1080; cx = x + (s.dx || 0); zoom = s.zoom || 1.5; sy = s.sy || 0.74; cy = feet - ((s.ground || 0.62) * 1920 - 960) / (zoom * sy) ; break; }
@@ -926,6 +957,12 @@
       case 'povMonster': {  // monster's-eye view looking DOWN at the prey (target actor or x,y); red-green vignette overlay (sakuga.js)
         const T = s.target && TL.actors[s.target] && TL.actors[s.target].pos, x = s.x !== undefined ? s.x : (T ? T.x : 540), feet = s.y !== undefined ? s.y : (T ? T.y : 1080);
         cx = x + (s.dx || 0); zoom = s.zoom || 1.7; sy = s.sy || 0.7; cy = feet - ((s.ground || 0.58) * 1920 - 960) / (zoom * sy) - 120; rot = (s.dutch === undefined ? 4 : 0); break; }
+      case 'layer': case 'behind': {   // layered close-up: camera frames the BG actor (telephoto: display shift only, world coords untouched); the FG actor is drawn separately by updateFg
+        const L = layerSpec(s), b = L.bg, bd = TL.actors[b.actor], bp = bd && bd.pos; let m = null;
+        if (b.actor && bd) { m = markerWorld(b.actor, b.focusAt === 'body' ? 'body' : 'head'); if (!m && bp) { const o = HEADOFF[bd.kind] || [0, -300]; m = b.focusAt === 'body' ? { x: bp.x, y: bp.y - 0.5 * (HEADSZ[bd.kind] || 250) * bp.sc } : { x: bp.x + o[0] * bp.flip * bp.sc, y: bp.y + o[1] * bp.sc }; } }
+        zoom = b.scale || s.zoom || 1; const ddx = b.dx === undefined ? (L.fg.side === 'left' ? 170 : -170) : b.dx, ddy = b.dy || 0;
+        if (m) { cx = m.x - ddx / zoom; cy = m.y - ddy / zoom; } else { cx = (b.x === undefined ? 540 : b.x) - ddx / zoom; cy = (b.y === undefined ? 900 : b.y) - ddy / zoom; }
+        if (s.tilt !== undefined) rot = s.tilt; sy = s.sy || 1; break; }
       default: break;     // wide / establish / insert / ots / versus fallbacks use cx,cy,zoom
     }
     if (s.push) zoom *= 1 + (s.push - 1) * ease(s.pushEase || 'inOut', u);
@@ -935,7 +972,7 @@
     if (s.hand) { const a = s.hand; cx += a * (Math.sin(t * 1.9) + 0.5 * Math.sin(t * 4.3 + 1)); cy += a * (Math.sin(t * 1.3 + 2) + 0.5 * Math.sin(t * 3.7)); rot += a * 0.05 * Math.sin(t * 1.1 + 1); }
     let crash = 0;
     if (s.crash) { const q = clamp((t - s.crash.at) / (s.crash.dur || 0.12)); if (t >= s.crash.at) { zoom *= 1 + (s.crash.k - 1) * EASE.outCubic(q); crash = clamp(1 - (t - s.crash.at) / 0.4) * 1; } }
-    return { cx, cy, zoom, rot, sy, crash, whip: s.whip && lt < s.whip ? 1 - lt / s.whip : 0, whipDir: s.whipDir || 1, rack: s.rack || null };
+    return { cx, cy, zoom, rot, sy, crash, whip: s.whip && lt < s.whip ? 1 - lt / s.whip : 0, whipDir: s.whipDir || 1, rack: s.rack || (isLayerShot(s) ? layerSpec(s).rack : null) };
   }
   // ---- POV-KID: first-person forest walk with a flashlight cone (screen space, deterministic)
   function buildPov(cfg) {
@@ -1101,6 +1138,7 @@
     TL.scenes.sort((a, b) => a.t0 - b.t0);
     for (const s of (TL.splits || (TL.split ? [TL.split] : []))) buildSplit(s);
     buildOts(); crashG = $('g', { display: 'none' }, svg); for (let i = 0; i < 30; i++) { const a = i / 30 * 6.283 + 0.1; $('polygon', { points: `${540 + Math.cos(a) * 200},${960 + Math.sin(a) * 200} ${540 + Math.cos(a + 0.012) * 1500},${960 + Math.sin(a + 0.012) * 1500} ${540 + Math.cos(a - 0.012) * 1500},${960 + Math.sin(a - 0.012) * 1500}`, fill: '#fff' }, crashG); }
+    fgWrap = null; echoes = []; fgG = $('g', { display: 'none' }, svg); fgIn = $('g', {}, fgG); fgVig = $('rect', { x: 0, y: 0, width: W, height: H, fill: 'url(#gVig)', opacity: 0 }, svg); svg.insertBefore(fgVig, null); svg.insertBefore(fgG, fgVig);
     buildText();   // no HUD / HP bars (docs/07): a `hud` key in old timelines is ignored
     $('rect', { x: 0, y: 0, width: W, height: H, fill: 'url(#gVig)' }, svg); vigEl = svg.lastChild;
     if (G.SAKUGA) G.SAKUGA.buildOverlay();
@@ -1119,7 +1157,7 @@
     const isPov = info && info.s.type === 'pov' && povG, isPG = info && info.s.type === 'povgate' && pgG;
     const sc = sceneVis(t);
     arena.setAttribute('display', sceneOn && !isPov && !isPG ? 'inline' : 'none'); if (pgG) { pgG.setAttribute('display', isPG ? 'inline' : 'none'); if (isPG) updatePovGate(t, info); }
-    if (sceneOn) updateActors(t, ta);
+    fgRestore(); if (sceneOn) updateActors(t, ta);
     let cam = stateTrack(TL.cam || [], t, TL.camInit || { cx: 540, cy: 960, zoom: 1 }), shotX = null;
     if (info && !isPov && !isPG) { shotX = shotCam(t, info); cam = shotX; }
     curShot = shotX;
@@ -1136,7 +1174,7 @@
     const bl = (shotX && shotX.whip ? 16 * shotX.whip : 0) + (shotX && shotX.rack && shotX.rack.bg ? shotX.rack.bg : 0) + trs.blur;
     arena.style.filter = bl > 0.3 ? `blur(${f2(bl)}px)` : '';
     if (povG) { povG.setAttribute('display', isPov ? 'inline' : 'none'); if (isPov) { updatePov(t, info); const wb = (info.s.whip && info.lt < info.s.whip ? 12 * (1 - info.lt / info.s.whip) : 0) + trs.blur * 0.75; povG.style.filter = wb > 0.3 ? `blur(${f2(wb)}px)` : ''; } }
-    updateOts(t, info || { s: {} }); updateCrash(shotX);
+    updateFg(t, sceneOn && !isPov && !isPG ? info : null, sk); updateOts(t, info || { s: {} }); updateCrash(shotX);
     splits.forEach((s) => updateSplit(s, t));
     updateText(t); updateOverlay(t, trs.dip); if (G.SAKUGA) G.SAKUGA.updateOverlay(t, info && info.s);
     let imp = null; for (const w of (TL.impact || [])) if (t >= w.t0 && t < w.t0 + (w.dur || 0.1)) imp = w;     // Impact Frame: 1-3 frames of B&W / inverted high-contrast (pair with a bass drop)

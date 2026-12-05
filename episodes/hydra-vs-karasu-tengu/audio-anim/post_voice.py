@@ -24,7 +24,7 @@ for u in U:
     prev_end = start + len(x)/SR
 end = prev_end + 0.5
 out = out[: int(end*SR)]
-subprocess.run(["ffmpeg","-v","error","-y","-f","f32le","-ar",str(SR),"-ac","1","-i","pipe:0","-af","alimiter=limit=0.89","voice_dark.wav"], input=out.tobytes(), check=True, cwd=H)
+subprocess.run(["ffmpeg","-v","error","-y","-f","f32le","-ar",str(SR),"-ac","1","-i","pipe:0","-af","alimiter=limit=0.89:level=0","voice_dark.wav"], input=out.tobytes(), check=True, cwd=H)
 json.dump(words, open(f"{H}/words.json","w"), ensure_ascii=False, indent=1)
 def first(p): return [s for s in sents if s["text"].startswith(p)][0]
 secs = [{"section": 0, "name": "hook", "start": 0.0}, {"section": 1, "name": "split_roll", "start": 3.0},

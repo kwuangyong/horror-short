@@ -57,5 +57,15 @@ S(24.6, 'fw', { actor: 'gua', fill: 1.5, push: 1.08, fw: true, fog: false, drops
 S(26.2, 'versus', { a: 'mon', b: 'gua', ramp: [1.5, 0.3, 1.5], slow: undefined, crash: { at: 27.2, k: 1.6, dur: 0.12 }, impact: { at: 27.0, dur: 0.12, mode: 'flicker' }, push: 1.1, pan: [0, -10] });
 FX('slash', 26.4, { x: GX, y: FY - 300, x2: MX + 80, y2: FY - 300, color: '#fff', r: 240 }); SH(27.0, 0.5, 26); tl.flash.push({ t0: 27.0, dur: 0.2, amp: 0.8 });
 S(28.0, 'cu', { actor: 'gua', fill: 0.7, push: 1.1, pan: [0, -10] });
+// layered close-ups (30 -> 40 s): hero big in the foreground, giant monster behind; behind-the-shoulder; cu + bgActor
+tl.actors.hyd = { kind: 'hydra', x: 300, y: FY, scale: 1, flip: 1, z: 1 }; A('hyd', 'growl', 0, 44, { x: [300, 300] });
+tl.actors.ten = { kind: 'karasu-tengu', x: 800, y: FY, scale: 1, flip: -1, z: 2 }; A('ten', 'growl', 0, 44, { x: [800, 800] });
+tl.duration = tl.cinema[0][1] = tl.embers[0][1] = 44;
+S(30.0, 'layer', { fg: { actor: 'gua', side: 'left', fill: 0.7, dy: 40 }, bg: { actor: 'hyd', focusAt: 'head', scale: 0.8, heads: true }, rack: { bg: 4, fg: 0 }, dutch: -4, push: 1.1, pan: [-20, 0] });
+S(32.0, 'behind', { fg: { actor: 'ten', side: 'right' }, bg: { actor: 'mon', focusAt: 'head', scale: 1.0 }, push: 1.08, pan: [10, 0], tr: { type: 'whip', dir: 1 } });
+S(34.0, 'layer', { fg: { actor: 'ten', side: 'right', fill: 0.62, at: 'eye' }, bg: { actor: 'hyd', focusAt: 'body', scale: 0.55, heads: 7, dy: -60 }, rack: { bg: 5, fg: 0 }, vignette: 0.8, push: 1.12 });
+S(36.0, 'cu', { actor: 'kid', bgActor: 'mon', side: 'left', fill: 0.7, push: 1.1, pan: [0, -10] }); tl.actors.kid.vis.push([35.8, 38.2]); A('kid', 'cower', 36.0, 38.0, {});
+S(38.0, 'reaction', { actor: 'gua', bgActor: 'hyd', side: 'right', fill: 0.62, bg: { heads: 4, scale: 0.7 }, push: 1.08, pan: [-10, 5] });
+S(40.0, 'wide', { cx: 540, cy: 900, zoom: 1.0, push: 1.1, pan: [0, -10] });
 tl.shots = tl.shots.map((s) => { if (s.slow === undefined) delete s.slow; return s; });
 fs.writeFileSync(path.join(__dirname, 'director_v2_demo.json'), JSON.stringify(tl)); console.log('wrote director_v2_demo.json', tl.shots.length, 'shots');

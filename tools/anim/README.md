@@ -125,3 +125,16 @@ Fx are simple (no real particles beyond dust/soil/impact/speed lines). Silhouett
 - Timeline tip (`episodes/apep-vs-thor/anim/make_timeline.js`): the helper `M(t)` remaps v1 seconds to v2 audio; times taken from `sections.json` / `words.json` are already current, so wrap those shots in `RAW = true … RAW = false`.
 - Scale guide for colossal monsters: apep scale ~2.8 with thor scale 0.8 (Thor ≈ 1/4.5 of Apep's reared height); establishing shots zoom ~0.55–0.62, low angles `ground 0.84`.
 
+
+## Director v2 additions (docs/11 section 7; demo: `demo/director_v2_demo.js`)
+All deterministic, world coordinates, follow camera + 180-degree mirror; `dur` has a default. Colours are parameters.
+- `gust {t0,dur=1.1,x,y,[x2,y2],r=170,color,color2,feathers=14,fcolor,streaks=9}`: wind streaks + tumbling feathers A->B; without `x2,y2` = flat landing ring with radial feathers.
+- `melee-combo {t0,x,y,x2,y2,n=3,stagger=0.14,r=210,color,color2,hitColor,hit}`: n tapered curved blade trails (alternating arcs, 2 colours) + hit-spark burst on each cut.
+- `swarm {t0,dur=1.6,x,y,[x2,y2],n=40,kind:'ember'|'mist',color,color2,size,spread=220,turb=1}`: wind-carried embers/sparks or soft mist.
+- `chain {t0,dur=1,x,y,x2,y2,w=34,color,color2,arc=260,lash=0.28,hold=0.25,link:false,hit}`: neck/whip/iron-link lash along an arc (extend, crack wave, hold, retract) + burst on target.
+- `transform {t0,dur=1.2,mode:'crack'|'regrow'|'ghost'}`: crack = fracture lines + flying shards (`x,y,r,color,shard`); regrow = stump bulge + 2 stalks (`x,y,r,h,color,color2`); ghost = translucent clones of `actor` peeling off (`offs:[-150,150], tint:'white'|'dark', color, color2`).
+- `shockwave {t0,dur=0.9,x,y,r=720,color,n=3,w=18}`: ground rings + dust spokes + dome flash. `summon {t0,dur=1.5,x,y,r=230,color,n=7}`: rune circle, light columns, rising motes.
+- Shots: `orbit {actor|x,y, at?, radius=340, deg=360, zoom, depth, tilt, start}` (fake 360: camera sweeps around the point, parallax + roll + zoom breathing, no true back view); `crane {x, cy0, cy1 (or dir:'up'|'down'), z0, z1, sy0, sy1}`; `povMonster {target:actor | x,y, zoom, sy=0.7, vig, tint}` (looks down at prey + red-green vignette); `fw {actor, fill=1.7, push, fog, breath, fogX/Y, crack 0..1, crackAt, crackX/Y, drops}` (face at the lens: breath fog pulse, glass crack, droplets; set `fw:true` for validate). `high` (top-down) already existed.
+- Impact Frame: `impact:[{t0,dur=0.1,mode:'invert'|'bw'|'flicker'}]` or per shot `impact:{at,dur,mode}` (high-contrast B&W / inverted whole frame; pair with a bass drop). Speed ramp: per shot `ramp:[1.5,0.3,2]` (piecewise-linear actor-time rate across the shot, then exp catch-up; actors/fx-time only, camera and audio unaffected). `slow` + `crash` unchanged.
+- validate.js: warns on unknown fx types, requires Impact Frame / ramp (WARN), orbit/crane exempt from the no-static check.
+- Limits: ghost clones the actor DOM each frame (slow-ish, keep < 1.5 s); orbit is a 2D illusion; fw crack is drawn at a fixed screen point.

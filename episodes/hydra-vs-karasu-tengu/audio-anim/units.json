@@ -1,0 +1,2220 @@
+[
+ {
+  "section": 1,
+  "text": "I am the Lernaean Hydra.",
+  "speaker": "hydra",
+  "line_first": true,
+  "anchor": 4.4,
+  "file": "u_00.wav",
+  "dur": 2.587063,
+  "words": [
+   {
+    "word": "I",
+    "start": 0,
+    "end": 0.27950425745098034
+   },
+   {
+    "word": "am",
+    "start": 0.2942150078431372,
+    "end": 0.5962081135947712
+   },
+   {
+    "word": "the",
+    "start": 0.6121024875816994,
+    "end": 0.9365844416339869
+   },
+   {
+    "word": "Lernaean",
+    "start": 0.9536624392156863,
+    "end": 1.6476040439215687
+   },
+   {
+    "word": "Hydra",
+    "start": 1.68412728627451,
+    "end": 2.4516226429411767
+   }
+  ]
+ },
+ {
+  "section": 1,
+  "text": "Cut one head, and two return.",
+  "speaker": "hydra",
+  "line_first": false,
+  "anchor": null,
+  "file": "u_01.wav",
+  "dur": 2.664646,
+  "words": [
+   {
+    "word": "Cut",
+    "start": 0,
+    "end": 0.27257226407249463
+   },
+   {
+    "word": "one",
+    "start": 0.2869181727078891,
+    "end": 0.7753892598081024
+   },
+   {
+    "word": "head",
+    "start": 0.8010982643923241,
+    "end": 1.235736684434968
+   },
+   {
+    "word": "and",
+    "start": 1.3124375820895522,
+    "end": 1.5850098461620468
+   },
+   {
+    "word": "two",
+    "start": 1.5993557547974413,
+    "end": 1.8719280188699359
+   },
+   {
+    "word": "return",
+    "start": 1.8862739275053304,
+    "end": 2.5478901891257992
+   }
+  ]
+ },
+ {
+  "section": 1,
+  "text": "Tonight, the marsh drinks you.",
+  "speaker": "hydra",
+  "line_first": false,
+  "anchor": null,
+  "file": "u_02.wav",
+  "dur": 2.389813,
+  "words": [
+   {
+    "word": "Tonight",
+    "start": 0,
+    "end": 0.720715700820707
+   },
+   {
+    "word": "the",
+    "start": 0.8479008244949494,
+    "end": 1.137424255492424
+   },
+   {
+    "word": "marsh",
+    "start": 1.1526623308080808,
+    "end": 1.4823177225378787
+   },
+   {
+    "word": "drinks",
+    "start": 1.4996680063131314,
+    "end": 1.849389378409091
+   },
+   {
+    "word": "you",
+    "start": 1.8677957664141416,
+    "end": 2.3115104149621213
+   }
+  ]
+ },
+ {
+  "section": 1,
+  "text": "I am Karasu-tengu of Mount Kurama.",
+  "speaker": "tengu",
+  "line_first": true,
+  "anchor": 11.0,
+  "file": "u_03.wav",
+  "dur": 3.758958,
+  "words": [
+   {
+    "word": "I",
+    "start": 0,
+    "end": 0.2544454371007371
+   },
+   {
+    "word": "am",
+    "start": 0.2678373022113022,
+    "end": 0.5427553606879607
+   },
+   {
+    "word": "Karasu-tengu",
+    "start": 0.5572247321867322,
+    "end": 1.9522876459459462
+   },
+   {
+    "word": "of",
+    "start": 2.02571200982801,
+    "end": 2.3006300683046685
+   },
+   {
+    "word": "Mount",
+    "start": 2.31509943980344,
+    "end": 2.6514353624078626
+   },
+   {
+    "word": "Kurama",
+    "start": 2.669137253071253,
+    "end": 3.595484887960688
+   }
+  ]
+ },
+ {
+  "section": 1,
+  "text": "I trained beside Yoshitsune.",
+  "speaker": "tengu",
+  "line_first": false,
+  "anchor": null,
+  "file": "u_04.wav",
+  "dur": 3.101542,
+  "words": [
+   {
+    "word": "I",
+    "start": 0,
+    "end": 0.2464831214423076
+   },
+   {
+    "word": "trained",
+    "start": 0.25945591730769224,
+    "end": 0.8515820366346153
+   },
+   {
+    "word": "beside",
+    "start": 0.8827465692307691,
+    "end": 1.6816918594230768
+   },
+   {
+    "word": "Yoshitsune",
+    "start": 1.7237416115384614,
+    "end": 2.894871941730769
+   }
+  ]
+ },
+ {
+  "section": 1,
+  "text": "Nine heads?",
+  "speaker": "tengu",
+  "line_first": false,
+  "anchor": null,
+  "file": "u_05.wav",
+  "dur": 1.918125,
+  "words": [
+   {
+    "word": "Nine",
+    "start": 0,
+    "end": 0.9135390000000001
+   },
+   {
+    "word": "heads",
+    "start": 0.9616200000000001,
+    "end": 1.7746492500000002
+   }
+  ]
+ },
+ {
+  "section": 1,
+  "text": "Nine breaths.",
+  "speaker": "tengu",
+  "line_first": false,
+  "anchor": null,
+  "file": "u_06.wav",
+  "dur": 1.957833,
+  "words": [
+   {
+    "word": "Nine",
+    "start": 0,
+    "end": 0.8988919634961439
+   },
+   {
+    "word": "breaths",
+    "start": 0.9462020668380462,
+    "end": 1.806088360025707
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "At dusk, a kid carried a lantern to the marsh for water.",
+  "speaker": "narrator",
+  "line_first": true,
+  "anchor": 17.2,
+  "file": "u_07.wav",
+  "dur": 3.488229,
+  "words": [
+   {
+    "word": "At",
+    "start": 0,
+    "end": 0.18936100285714286
+   },
+   {
+    "word": "dusk",
+    "start": 0.19932737142857143,
+    "end": 0.5237644759878419
+   },
+   {
+    "word": "a",
+    "start": 0.5810180826747721,
+    "end": 0.7562777342553192
+   },
+   {
+    "word": "kid",
+    "start": 0.765501926443769,
+    "end": 0.9689642805775076
+   },
+   {
+    "word": "carried",
+    "start": 0.9796728255319149,
+    "end": 1.4006988850759878
+   },
+   {
+    "word": "a",
+    "start": 1.4228581513677812,
+    "end": 1.5981178029483283
+   },
+   {
+    "word": "lantern",
+    "start": 1.6073419951367782,
+    "end": 2.0283680546808514
+   },
+   {
+    "word": "to",
+    "start": 2.0505273209726447,
+    "end": 2.2398883238297875
+   },
+   {
+    "word": "the",
+    "start": 2.249854692401216,
+    "end": 2.4533170465349547
+   },
+   {
+    "word": "marsh",
+    "start": 2.464025591489362,
+    "end": 2.695690648176292
+   },
+   {
+    "word": "for",
+    "start": 2.7078835458966566,
+    "end": 2.911345900030395
+   },
+   {
+    "word": "water",
+    "start": 2.9220544449848025,
+    "end": 3.4033028167477206
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "The village well drank from that marsh.",
+  "speaker": "narrator",
+  "line_first": true,
+  "anchor": 20.7,
+  "file": "u_08.wav",
+  "dur": 2.486604,
+  "words": [
+   {
+    "word": "The",
+    "start": 0,
+    "end": 0.23483233641732282
+   },
+   {
+    "word": "village",
+    "start": 0.24719193307086612,
+    "end": 0.9191379253937006
+   },
+   {
+    "word": "well",
+    "start": 0.9545035039370078,
+    "end": 1.2056113488188975
+   },
+   {
+    "word": "drank",
+    "start": 1.2188275511811022,
+    "end": 1.4862109045275589
+   },
+   {
+    "word": "from",
+    "start": 1.500283712598425,
+    "end": 1.7513915574803147
+   },
+   {
+    "word": "that",
+    "start": 1.7646077598425194,
+    "end": 2.0157156047244094
+   },
+   {
+    "word": "marsh",
+    "start": 2.028931807086614,
+    "end": 2.417953171062992
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "Above, a crow-beaked spirit kept watch.",
+  "speaker": "narrator",
+  "line_first": true,
+  "anchor": 22.4,
+  "file": "u_09.wav",
+  "dur": 2.812271,
+  "words": [
+   {
+    "word": "Above",
+    "start": 0,
+    "end": 0.6683959157534247
+   },
+   {
+    "word": "a",
+    "start": 0.7863481361804997,
+    "end": 0.9736440251007253
+   },
+   {
+    "word": "crow-beaked",
+    "start": 0.9835017034649477,
+    "end": 1.6508778593875908
+   },
+   {
+    "word": "spirit",
+    "start": 1.6860029202256246,
+    "end": 2.1208738347300566
+   },
+   {
+    "word": "kept",
+    "start": 2.143761777598711,
+    "end": 2.3762670190169217
+   },
+   {
+    "word": "watch",
+    "start": 2.3885041369863016,
+    "end": 2.7487059705479453
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "But fish floated dead, and a feather melted.",
+  "speaker": "narrator",
+  "line_first": true,
+  "anchor": 24.1,
+  "file": "u_10.wav",
+  "dur": 2.926396,
+  "words": [
+   {
+    "word": "But",
+    "start": 0,
+    "end": 0.2212669000788022
+   },
+   {
+    "word": "fish",
+    "start": 0.23291252639873916,
+    "end": 0.4695147561859732
+   },
+   {
+    "word": "floated",
+    "start": 0.4819675051221435,
+    "end": 0.9398366349881797
+   },
+   {
+    "word": "dead",
+    "start": 0.963935010244287,
+    "end": 1.3167628967691096
+   },
+   {
+    "word": "and",
+    "start": 1.3790266414499608,
+    "end": 1.600293541528763
+   },
+   {
+    "word": "a",
+    "start": 1.6119391678486998,
+    "end": 1.8025354085106384
+   },
+   {
+    "word": "feather",
+    "start": 1.8125667895981088,
+    "end": 2.270435919464145
+   },
+   {
+    "word": "melted",
+    "start": 2.2945342947202523,
+    "end": 2.8316167442080378
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "Then the marsh went silent.",
+  "speaker": "narrator",
+  "line_first": true,
+  "anchor": 28.6,
+  "file": "u_11.wav",
+  "dur": 1.837125,
+  "words": [
+   {
+    "word": "Then",
+    "start": 0,
+    "end": 0.2669816218130312
+   },
+   {
+    "word": "the",
+    "start": 0.2810332861189802,
+    "end": 0.5307105435552408
+   },
+   {
+    "word": "marsh",
+    "start": 0.5438514518413597,
+    "end": 0.8281374380311615
+   },
+   {
+    "word": "went",
+    "start": 0.8430998583569405,
+    "end": 1.1100814801699717
+   },
+   {
+    "word": "silent",
+    "start": 1.1241331444759206,
+    "end": 1.730176221671388
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "The water exploded, and nine necks rose.",
+  "speaker": "narrator",
+  "line_first": true,
+  "anchor": 31.8,
+  "file": "u_12.wav",
+  "dur": 2.798854,
+  "words": [
+   {
+    "word": "The",
+    "start": 0,
+    "end": 0.2022214166415662
+   },
+   {
+    "word": "water",
+    "start": 0.2128646490963855,
+    "end": 0.6032921366716867
+   },
+   {
+    "word": "exploded",
+    "start": 0.6238409518072289,
+    "end": 1.283089092771084
+   },
+   {
+    "word": "and",
+    "start": 1.3994269999999998,
+    "end": 1.6016484166415659
+   },
+   {
+    "word": "nine",
+    "start": 1.6122916490963852,
+    "end": 1.988703790963855
+   },
+   {
+    "word": "necks",
+    "start": 2.0085149563253006,
+    "end": 2.2387670643825297
+   },
+   {
+    "word": "rose",
+    "start": 2.2508855963855416,
+    "end": 2.7166587394578308
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "Its body coiled into the marsh, vast as a hill.",
+  "speaker": "narrator",
+  "line_first": true,
+  "anchor": 33.6,
+  "file": "u_13.wav",
+  "dur": 3.233813,
+  "words": [
+   {
+    "word": "Its",
+    "start": 0,
+    "end": 0.21607545776462397
+   },
+   {
+    "word": "body",
+    "start": 0.22744785027855155,
+    "end": 0.6296477122562675
+   },
+   {
+    "word": "coiled",
+    "start": 0.6508161260445683,
+    "end": 1.0829670415738162
+   },
+   {
+    "word": "into",
+    "start": 1.1057118266016714,
+    "end": 1.5079116885793873
+   },
+   {
+    "word": "the",
+    "start": 1.529080102367688,
+    "end": 1.745155560132312
+   },
+   {
+    "word": "marsh",
+    "start": 1.7565279526462396,
+    "end": 2.114476821970752
+   },
+   {
+    "word": "vast",
+    "start": 2.1776442694986073,
+    "end": 2.408695254038997
+   },
+   {
+    "word": "as",
+    "start": 2.4208558321727023,
+    "end": 2.6219557631615604
+   },
+   {
+    "word": "a",
+    "start": 2.632539970055711,
+    "end": 2.8186643742688027
+   },
+   {
+    "word": "hill",
+    "start": 2.828460395543176,
+    "end": 3.173010109331477
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "I see you watching.",
+  "speaker": "hydra_whisper",
+  "line_first": true,
+  "anchor": 36.05,
+  "file": "u_14.wav",
+  "dur": 1.904125,
+  "words": [
+   {
+    "word": "I",
+    "start": 0,
+    "end": 0.27274858102253025
+   },
+   {
+    "word": "see",
+    "start": 0.2871037694974003,
+    "end": 0.6037429267764297
+   },
+   {
+    "word": "you",
+    "start": 0.6204081455805892,
+    "end": 0.9370473028596187
+   },
+   {
+    "word": "watching",
+    "start": 0.9537125216637781,
+    "end": 1.7615631282495667
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "The kid raised the lantern and saw nine pairs of eyes.",
+  "speaker": "narrator",
+  "line_first": true,
+  "anchor": 37.2,
+  "file": "u_15.wav",
+  "dur": 3.577313,
+  "words": [
+   {
+    "word": "The",
+    "start": 0,
+    "end": 0.22990166265907566
+   },
+   {
+    "word": "kid",
+    "start": 0.24200175016744807,
+    "end": 0.4719034128265237
+   },
+   {
+    "word": "raised",
+    "start": 0.48400350033489614,
+    "end": 0.9438068256530474
+   },
+   {
+    "word": "the",
+    "start": 0.9680070006697923,
+    "end": 1.197908663328868
+   },
+   {
+    "word": "lantern",
+    "start": 1.2100087508372404,
+    "end": 1.6857458547555255
+   },
+   {
+    "word": "and",
+    "start": 1.7107846496985932,
+    "end": 1.940686312357669
+   },
+   {
+    "word": "saw",
+    "start": 1.9527863998660413,
+    "end": 2.182688062525117
+   },
+   {
+    "word": "nine",
+    "start": 2.1947881500334896,
+    "end": 2.622723918151373
+   },
+   {
+    "word": "pairs",
+    "start": 2.6452468533154723,
+    "end": 2.907016073174816
+   },
+   {
+    "word": "of",
+    "start": 2.920793400535834,
+    "end": 3.134761284594776
+   },
+   {
+    "word": "eyes",
+    "start": 3.146022752176825,
+    "end": 3.5126194628265237
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "But a black shadow tore through the clouds.",
+  "speaker": "narrator",
+  "line_first": true,
+  "anchor": 41.7,
+  "file": "u_16.wav",
+  "dur": 2.509667,
+  "words": [
+   {
+    "word": "But",
+    "start": 0,
+    "end": 0.21557972126230976
+   },
+   {
+    "word": "a",
+    "start": 0.2269260223813787,
+    "end": 0.41262340604297226
+   },
+   {
+    "word": "black",
+    "start": 0.4223969525514772,
+    "end": 0.6678590114145032
+   },
+   {
+    "word": "shadow",
+    "start": 0.6807780671441361,
+    "end": 1.1119375096687556
+   },
+   {
+    "word": "tore",
+    "start": 1.1346301119068936,
+    "end": 1.5359072168307968
+   },
+   {
+    "word": "through",
+    "start": 1.5570270644583708,
+    "end": 1.832371460922113
+   },
+   {
+    "word": "the",
+    "start": 1.8468632712623099,
+    "end": 2.0624429925246197
+   },
+   {
+    "word": "clouds",
+    "start": 2.0737892936436886,
+    "end": 2.4442853440465533
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "Karasu-tengu landed on the roof, and the water bent.",
+  "speaker": "narrator",
+  "line_first": true,
+  "anchor": 44.8,
+  "file": "u_17.wav",
+  "dur": 3.488417,
+  "words": [
+   {
+    "word": "Karasu-tengu",
+    "start": 0,
+    "end": 0.9692067219803802
+   },
+   {
+    "word": "landed",
+    "start": 1.0202176020846108,
+    "end": 1.430657345984059
+   },
+   {
+    "word": "on",
+    "start": 1.4522594377682405,
+    "end": 1.6432561502759047
+   },
+   {
+    "word": "the",
+    "start": 1.6533086088289395,
+    "end": 1.8585284807786635
+   },
+   {
+    "word": "roof",
+    "start": 1.8693295266707544,
+    "end": 2.196569134886573
+   },
+   {
+    "word": "and",
+    "start": 2.2543173010423057,
+    "end": 2.4595371729920297
+   },
+   {
+    "word": "the",
+    "start": 2.4703382188841205,
+    "end": 2.6755580908338445
+   },
+   {
+    "word": "water",
+    "start": 2.6863591367259354,
+    "end": 3.0825757211833236
+   },
+   {
+    "word": "bent",
+    "start": 3.103429225628449,
+    "end": 3.4306688338442677
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "Steel met fangs, so the kid ran.",
+  "speaker": "narrator",
+  "line_first": true,
+  "anchor": 47.9,
+  "file": "u_18.wav",
+  "dur": 2.409208,
+  "words": [
+   {
+    "word": "Steel",
+    "start": 0,
+    "end": 0.3018417133027523
+   },
+   {
+    "word": "met",
+    "start": 0.31772811926605504,
+    "end": 0.5828238848623852
+   },
+   {
+    "word": "fangs",
+    "start": 0.5967762935779817,
+    "end": 1.03593181146789
+   },
+   {
+    "word": "so",
+    "start": 1.1134298440366972,
+    "end": 1.3601526357798164
+   },
+   {
+    "word": "the",
+    "start": 1.3731380458715596,
+    "end": 1.6382338114678898
+   },
+   {
+    "word": "kid",
+    "start": 1.6521862201834863,
+    "end": 1.9172819857798165
+   },
+   {
+    "word": "ran",
+    "start": 1.931234394495413,
+    "end": 2.337511959174312
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "Tengu struck first, because one blade beats nine mouths.",
+  "speaker": "narrator",
+  "line_first": true,
+  "anchor": 52.8,
+  "file": "u_19.wav",
+  "dur": 3.720229,
+  "words": [
+   {
+    "word": "Tengu",
+    "start": 0,
+    "end": 0.4136689209183673
+   },
+   {
+    "word": "struck",
+    "start": 0.4354409693877551,
+    "end": 0.6942492173469388
+   },
+   {
+    "word": "first",
+    "start": 0.7078707040816326,
+    "end": 1.062810919897959
+   },
+   {
+    "word": "because",
+    "start": 1.1254474285714284,
+    "end": 1.7385259831632651
+   },
+   {
+    "word": "one",
+    "start": 1.7707932755102038,
+    "end": 2.1547628892857142
+   },
+   {
+    "word": "blade",
+    "start": 2.1749718163265306,
+    "end": 2.588640737244898
+   },
+   {
+    "word": "beats",
+    "start": 2.610412785714286,
+    "end": 2.854371380102041
+   },
+   {
+    "word": "nine",
+    "start": 2.867211306122449,
+    "end": 3.2660305734693877
+   },
+   {
+    "word": "mouths",
+    "start": 3.2870210612244897,
+    "end": 3.655247809183673
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "Three heads fell, but two grew from each stump.",
+  "speaker": "narrator",
+  "line_first": true,
+  "anchor": 59.2,
+  "file": "u_20.wav",
+  "dur": 2.656292,
+  "words": [
+   {
+    "word": "Three",
+    "start": 0,
+    "end": 0.2584148717720392
+   },
+   {
+    "word": "heads",
+    "start": 0.27201565449688336,
+    "end": 0.5304305262689226
+   },
+   {
+    "word": "fell",
+    "start": 0.5440313089937667,
+    "end": 0.9059303971504898
+   },
+   {
+    "word": "but",
+    "start": 0.9697949421193233,
+    "end": 1.1967506121104186
+   },
+   {
+    "word": "two",
+    "start": 1.2086956473731079,
+    "end": 1.4356513173642032
+   },
+   {
+    "word": "grew",
+    "start": 1.4475963526268925,
+    "end": 1.6902816235084597
+   },
+   {
+    "word": "from",
+    "start": 1.7030545325022264,
+    "end": 1.9457398033837936
+   },
+   {
+    "word": "each",
+    "start": 1.9585127123775603,
+    "end": 2.2011979832591275
+   },
+   {
+    "word": "stump",
+    "start": 2.2139708922528945,
+    "end": 2.5899438338379346
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "He fanned fire across the stumps, and nothing grew back.",
+  "speaker": "narrator",
+  "line_first": true,
+  "anchor": 61.0,
+  "file": "u_21.wav",
+  "dur": 3.373542,
+  "words": [
+   {
+    "word": "He",
+    "start": 0,
+    "end": 0.19078993071564282
+   },
+   {
+    "word": "fanned",
+    "start": 0.20083150601646613,
+    "end": 0.6108268890436985
+   },
+   {
+    "word": "fire",
+    "start": 0.6324055934135528,
+    "end": 1.0139854548448386
+   },
+   {
+    "word": "across",
+    "start": 1.0340686054464852,
+    "end": 1.4440639884737174
+   },
+   {
+    "word": "the",
+    "start": 1.465642692843572,
+    "end": 1.6706403843571882
+   },
+   {
+    "word": "stumps",
+    "start": 1.6814297365421154,
+    "end": 2.0337394742241925
+   },
+   {
+    "word": "and",
+    "start": 2.095911780873971,
+    "end": 2.300909472387587
+   },
+   {
+    "word": "nothing",
+    "start": 2.311698824572514,
+    "end": 2.73590196839772
+   },
+   {
+    "word": "grew",
+    "start": 2.758228449651678,
+    "end": 2.9774339019632676
+   },
+   {
+    "word": "back",
+    "start": 2.9889710310322988,
+    "end": 3.3158563546548447
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "Nine mouths.",
+  "speaker": "tengu",
+  "line_first": true,
+  "anchor": 67.65,
+  "file": "u_22.wav",
+  "dur": 2.049958,
+  "words": [
+   {
+    "word": "Nine",
+    "start": 0,
+    "end": 0.9584358607329843
+   },
+   {
+    "word": "mouths",
+    "start": 1.0088798534031413,
+    "end": 1.8937962780104711
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "One blade.",
+  "speaker": "tengu",
+  "line_first": false,
+  "anchor": null,
+  "file": "u_23.wav",
+  "dur": 1.867208,
+  "words": [
+   {
+    "word": "One",
+    "start": 0,
+    "end": 0.71666610625
+   },
+   {
+    "word": "blade",
+    "start": 0.7543853750000001,
+    "end": 1.70028460625
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "Then the marsh itself rose against him.",
+  "speaker": "narrator",
+  "line_first": true,
+  "anchor": 69.2,
+  "file": "u_24.wav",
+  "dur": 2.653,
+  "words": [
+   {
+    "word": "Then",
+    "start": 0,
+    "end": 0.24835565693430658
+   },
+   {
+    "word": "the",
+    "start": 0.2614270072992701,
+    "end": 0.4936855383211679
+   },
+   {
+    "word": "marsh",
+    "start": 0.5059096715328468,
+    "end": 0.7703624543795622
+   },
+   {
+    "word": "itself",
+    "start": 0.7842810218978103,
+    "end": 1.248798083941606
+   },
+   {
+    "word": "rose",
+    "start": 1.2732463503649636,
+    "end": 1.7055691605839418
+   },
+   {
+    "word": "against",
+    "start": 1.72832299270073,
+    "end": 2.2089371806569345
+   },
+   {
+    "word": "him",
+    "start": 2.2342326642335766,
+    "end": 2.5901848996350365
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "But pride made him sloppy, so he cut more than he burned.",
+  "speaker": "narrator",
+  "line_first": true,
+  "anchor": 74.3,
+  "file": "u_25.wav",
+  "dur": 3.296833,
+  "words": [
+   {
+    "word": "But",
+    "start": 0,
+    "end": 0.17457567679359823
+   },
+   {
+    "word": "pride",
+    "start": 0.18376387030905078,
+    "end": 0.5208159195640176
+   },
+   {
+    "word": "made",
+    "start": 0.5385555011037528,
+    "end": 0.8635082460264901
+   },
+   {
+    "word": "him",
+    "start": 0.8806110220750553,
+    "end": 1.0551866988686536
+   },
+   {
+    "word": "sloppy",
+    "start": 1.064374892384106,
+    "end": 1.4881234606512141
+   },
+   {
+    "word": "so",
+    "start": 1.5629026197571745,
+    "end": 1.7253789922185432
+   },
+   {
+    "word": "he",
+    "start": 1.7339303802428256,
+    "end": 1.8964067527041943
+   },
+   {
+    "word": "cut",
+    "start": 1.9049581407284768,
+    "end": 2.079533817522075
+   },
+   {
+    "word": "more",
+    "start": 2.0887220110375275,
+    "end": 2.413674755960265
+   },
+   {
+    "word": "than",
+    "start": 2.43077753200883,
+    "end": 2.6174525131346575
+   },
+   {
+    "word": "he",
+    "start": 2.6272775121412804,
+    "end": 2.789753884602649
+   },
+   {
+    "word": "burned",
+    "start": 2.7983052726269317,
+    "end": 3.22205384089404
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "His blade rang off the middle head, which could not die.",
+  "speaker": "narrator",
+  "line_first": true,
+  "anchor": 76.2,
+  "file": "u_26.wav",
+  "dur": 3.406646,
+  "words": [
+   {
+    "word": "His",
+    "start": 0,
+    "end": 0.21908021695710453
+   },
+   {
+    "word": "blade",
+    "start": 0.23061075469168898,
+    "end": 0.6535874111930295
+   },
+   {
+    "word": "rang",
+    "start": 0.6758493404825737,
+    "end": 0.910113334852547
+   },
+   {
+    "word": "off",
+    "start": 0.922443018766756,
+    "end": 1.1415232357238605
+   },
+   {
+    "word": "the",
+    "start": 1.153053773458445,
+    "end": 1.3721339904155494
+   },
+   {
+    "word": "middle",
+    "start": 1.3836645281501339,
+    "end": 1.821824962064343
+   },
+   {
+    "word": "head",
+    "start": 1.8448860375335119,
+    "end": 2.1942270817694367
+   },
+   {
+    "word": "which",
+    "start": 2.2558755013404825,
+    "end": 2.5053232731233246
+   },
+   {
+    "word": "could",
+    "start": 2.5184521032171583,
+    "end": 2.7678998750000003
+   },
+   {
+    "word": "not",
+    "start": 2.781028705093834,
+    "end": 3.0001089220509387
+   },
+   {
+    "word": "die",
+    "start": 3.011639459785523,
+    "end": 3.3473950189678288
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "Cut more.",
+  "speaker": "hydra",
+  "line_first": true,
+  "anchor": 79.9,
+  "file": "u_27.wav",
+  "dur": 1.435833,
+  "words": [
+   {
+    "word": "Cut",
+    "start": 0,
+    "end": 0.38162929736842094
+   },
+   {
+    "word": "more",
+    "start": 0.40171504986149575,
+    "end": 1.2807153074792241
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "Grow more.",
+  "speaker": "hydra",
+  "line_first": false,
+  "anchor": null,
+  "file": "u_28.wav",
+  "dur": 1.51725,
+  "words": [
+   {
+    "word": "Grow",
+    "start": 0,
+    "end": 0.4230158967391305
+   },
+   {
+    "word": "more",
+    "start": 0.4452798913043479,
+    "end": 1.3564544836956525
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "Poison splashed his fan, and the feathers began to curl.",
+  "speaker": "narrator",
+  "line_first": true,
+  "anchor": 81.2,
+  "file": "u_29.wav",
+  "dur": 3.557813,
+  "words": [
+   {
+    "word": "Poison",
+    "start": 0,
+    "end": 0.4323903196326789
+   },
+   {
+    "word": "splashed",
+    "start": 0.4551477048765041,
+    "end": 0.9175056704243192
+   },
+   {
+    "word": "his",
+    "start": 0.9418403001899937,
+    "end": 1.1580354600063332
+   },
+   {
+    "word": "fan",
+    "start": 1.1694141526282458,
+    "end": 1.500748162539582
+   },
+   {
+    "word": "and",
+    "start": 1.5592188701709944,
+    "end": 1.7754140299873338
+   },
+   {
+    "word": "the",
+    "start": 1.7867927226092464,
+    "end": 2.002987882425586
+   },
+   {
+    "word": "feathers",
+    "start": 2.0143665750474984,
+    "end": 2.4767245405953133
+   },
+   {
+    "word": "began",
+    "start": 2.501059170360988,
+    "end": 2.918465667036099
+   },
+   {
+    "word": "to",
+    "start": 2.9404344300189997,
+    "end": 3.141645766877771
+   },
+   {
+    "word": "curl",
+    "start": 3.152235837238759,
+    "end": 3.496976425585814
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "He lit another fire, but the necks had learned to dive.",
+  "speaker": "narrator",
+  "line_first": true,
+  "anchor": 84.3,
+  "file": "u_30.wav",
+  "dur": 3.274146,
+  "words": [
+   {
+    "word": "He",
+    "start": 0,
+    "end": 0.16949636973913043
+   },
+   {
+    "word": "lit",
+    "start": 0.17841723130434783,
+    "end": 0.3605356711304348
+   },
+   {
+    "word": "another",
+    "start": 0.37012085217391305,
+    "end": 0.8912320314782609
+   },
+   {
+    "word": "fire",
+    "start": 0.9186589356521739,
+    "end": 1.3381292347826088
+   },
+   {
+    "word": "but",
+    "start": 1.4121534052173914,
+    "end": 1.5942718450434783
+   },
+   {
+    "word": "the",
+    "start": 1.6038570260869567,
+    "end": 1.7859754659130436
+   },
+   {
+    "word": "necks",
+    "start": 1.795560646956522,
+    "end": 2.002923226956522
+   },
+   {
+    "word": "had",
+    "start": 2.013837046956522,
+    "end": 2.195955486782609
+   },
+   {
+    "word": "learned",
+    "start": 2.205540667826087,
+    "end": 2.5823996175652173
+   },
+   {
+    "word": "to",
+    "start": 2.602234299130435,
+    "end": 2.7717306688695653
+   },
+   {
+    "word": "dive",
+    "start": 2.7806515304347825,
+    "end": 3.200121829565217
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "Then poison orbs swelled from the lowest heads.",
+  "speaker": "narrator",
+  "line_first": true,
+  "anchor": 89.0,
+  "file": "u_31.wav",
+  "dur": 2.986458,
+  "words": [
+   {
+    "word": "Then",
+    "start": 0,
+    "end": 0.2501310945306122
+   },
+   {
+    "word": "poison",
+    "start": 0.26329588897959183,
+    "end": 0.731133676897959
+   },
+   {
+    "word": "orbs",
+    "start": 0.7557567183673468,
+    "end": 1.0058878128979591
+   },
+   {
+    "word": "swelled",
+    "start": 1.0190526073469386,
+    "end": 1.5031025958367343
+   },
+   {
+    "word": "from",
+    "start": 1.528578911020408,
+    "end": 1.7787100055510203
+   },
+   {
+    "word": "the",
+    "start": 1.7918747999999998,
+    "end": 2.0257936939591836
+   },
+   {
+    "word": "lowest",
+    "start": 2.038105214693877,
+    "end": 2.5059430026122445
+   },
+   {
+    "word": "heads",
+    "start": 2.530566044081632,
+    "end": 2.918074206612244
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "One orb burst on his wing, and he fell.",
+  "speaker": "narrator",
+  "line_first": true,
+  "anchor": 94.0,
+  "file": "u_32.wav",
+  "dur": 2.557417,
+  "words": [
+   {
+    "word": "One",
+    "start": 0,
+    "end": 0.38338958426329556
+   },
+   {
+    "word": "orb",
+    "start": 0.40356798343504796,
+    "end": 0.6175036078029642
+   },
+   {
+    "word": "burst",
+    "start": 0.6287633775065388,
+    "end": 0.8723534448561464
+   },
+   {
+    "word": "on",
+    "start": 0.885173974716652,
+    "end": 1.0842823775937227
+   },
+   {
+    "word": "his",
+    "start": 1.0947617672188317,
+    "end": 1.308697391586748
+   },
+   {
+    "word": "wing",
+    "start": 1.3199571612903225,
+    "end": 1.6610947384481254
+   },
+   {
+    "word": "and",
+    "start": 1.721295487358326,
+    "end": 1.9352311117262422
+   },
+   {
+    "word": "he",
+    "start": 1.9464908814298167,
+    "end": 2.145599284306887
+   },
+   {
+    "word": "fell",
+    "start": 2.1560786739319964,
+    "end": 2.4972162510897995
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "So it feigned weakness, leaving a wounded head as bait.",
+  "speaker": "narrator",
+  "line_first": true,
+  "anchor": 98.9,
+  "file": "u_33.wav",
+  "dur": 3.389292,
+  "words": [
+   {
+    "word": "So",
+    "start": 0,
+    "end": 0.19253420839694657
+   },
+   {
+    "word": "it",
+    "start": 0.20266758778625957,
+    "end": 0.39520179618320617
+   },
+   {
+    "word": "feigned",
+    "start": 0.40533517557251914,
+    "end": 0.8334165538167939
+   },
+   {
+    "word": "weakness",
+    "start": 0.8559471526717558,
+    "end": 1.3837452961832062
+   },
+   {
+    "word": "leaving",
+    "start": 1.476886145038168,
+    "end": 1.9049675232824428
+   },
+   {
+    "word": "a",
+    "start": 1.9274981221374048,
+    "end": 2.1056946767175573
+   },
+   {
+    "word": "wounded",
+    "start": 2.1150734427480917,
+    "end": 2.5431548209923664
+   },
+   {
+    "word": "head",
+    "start": 2.5656854198473282,
+    "end": 2.7868949358778625
+   },
+   {
+    "word": "as",
+    "start": 2.7985375419847327,
+    "end": 2.9910717503816793
+   },
+   {
+    "word": "bait",
+    "start": 3.0012051297709923,
+    "end": 3.331078969465649
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "Proud Tengu dove for the kill, skimming low.",
+  "speaker": "narrator",
+  "line_first": true,
+  "anchor": 100.6,
+  "file": "u_34.wav",
+  "dur": 2.869438,
+  "words": [
+   {
+    "word": "Proud",
+    "start": 0,
+    "end": 0.2470339649330181
+   },
+   {
+    "word": "Tengu",
+    "start": 0.2600357525610717,
+    "end": 0.6789194322301024
+   },
+   {
+    "word": "dove",
+    "start": 0.7009659416863672,
+    "end": 1.1048127713159968
+   },
+   {
+    "word": "for",
+    "start": 1.126067867612293,
+    "end": 1.343028132466509
+   },
+   {
+    "word": "the",
+    "start": 1.3544470937746256,
+    "end": 1.5714073586288415
+   },
+   {
+    "word": "kill",
+    "start": 1.582826319936958,
+    "end": 1.928786929866036
+   },
+   {
+    "word": "skimming",
+    "start": 1.9898388022064617,
+    "end": 2.4538330319936956
+   },
+   {
+    "word": "low",
+    "start": 2.478253780929866,
+    "end": 2.81076036713948
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "But poison water soaked his wings, and they stiffened.",
+  "speaker": "narrator",
+  "line_first": true,
+  "anchor": 102.3,
+  "file": "u_35.wav",
+  "dur": 3.333271,
+  "words": [
+   {
+    "word": "But",
+    "start": 0,
+    "end": 0.20345251428117045
+   },
+   {
+    "word": "poison",
+    "start": 0.2141605413486005,
+    "end": 0.6210655699109414
+   },
+   {
+    "word": "water",
+    "start": 0.6424816240458014,
+    "end": 1.0352859833015267
+   },
+   {
+    "word": "soaked",
+    "start": 1.055959896946565,
+    "end": 1.4628649255089057
+   },
+   {
+    "word": "his",
+    "start": 1.484280979643766,
+    "end": 1.6877334939249364
+   },
+   {
+    "word": "wings",
+    "start": 1.6984415209923664,
+    "end": 2.035479323441476
+   },
+   {
+    "word": "and",
+    "start": 2.094956582697201,
+    "end": 2.2984090969783715
+   },
+   {
+    "word": "they",
+    "start": 2.3091171240458013,
+    "end": 2.5266703076335877
+   },
+   {
+    "word": "stiffened",
+    "start": 2.5381204751908393,
+    "end": 3.2139984212786255
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "Then coils burst up and dragged him down.",
+  "speaker": "narrator",
+  "line_first": true,
+  "anchor": 105.4,
+  "file": "u_36.wav",
+  "dur": 2.886208,
+  "words": [
+   {
+    "word": "Then",
+    "start": 0,
+    "end": 0.2894671953079179
+   },
+   {
+    "word": "coils",
+    "start": 0.3047023108504399,
+    "end": 0.6129312688172044
+   },
+   {
+    "word": "burst",
+    "start": 0.6291538455522971,
+    "end": 0.9373828035190616
+   },
+   {
+    "word": "up",
+    "start": 0.9536053802541544,
+    "end": 1.2055490502443793
+   },
+   {
+    "word": "and",
+    "start": 1.2188092434017594,
+    "end": 1.4895146760508309
+   },
+   {
+    "word": "dragged",
+    "start": 1.5037623304007819,
+    "end": 2.063934958357771
+   },
+   {
+    "word": "him",
+    "start": 2.093417728250244,
+    "end": 2.3641231608993154
+   },
+   {
+    "word": "down",
+    "start": 2.3783708152492666,
+    "end": 2.8100324222873896
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "Poison mist drifted toward the rocks where the kid hid.",
+  "speaker": "narrator",
+  "line_first": true,
+  "anchor": 107.2,
+  "file": "u_37.wav",
+  "dur": 3.436542,
+  "words": [
+   {
+    "word": "Poison",
+    "start": 0,
+    "end": 0.43760611134704713
+   },
+   {
+    "word": "mist",
+    "start": 0.4606380119442602,
+    "end": 0.6946056358327805
+   },
+   {
+    "word": "drifted",
+    "start": 0.7069197213005973,
+    "end": 1.1596904008626412
+   },
+   {
+    "word": "toward",
+    "start": 1.1835204366290646,
+    "end": 1.6211265479761117
+   },
+   {
+    "word": "the",
+    "start": 1.6441584485733247,
+    "end": 1.8629615042468484
+   },
+   {
+    "word": "rocks",
+    "start": 1.8744774545454548,
+    "end": 2.123609646648972
+   },
+   {
+    "word": "where",
+    "start": 2.136721867285999,
+    "end": 2.5591634104180496
+   },
+   {
+    "word": "the",
+    "start": 2.5813971758460523,
+    "end": 2.8002002315195758
+   },
+   {
+    "word": "kid",
+    "start": 2.8117161818181824,
+    "end": 3.030519237491706
+   },
+   {
+    "word": "hid",
+    "start": 3.0420351877903125,
+    "end": 3.3773659781685472
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "So Tengu snapped his sword, and gave the marsh nothing.",
+  "speaker": "narrator",
+  "line_first": true,
+  "anchor": 108.8,
+  "file": "u_38.wav",
+  "dur": 3.437917,
+  "words": [
+   {
+    "word": "So",
+    "start": 0,
+    "end": 0.19529643008905856
+   },
+   {
+    "word": "Tengu",
+    "start": 0.20557518956743007,
+    "end": 0.610711400922392
+   },
+   {
+    "word": "snapped",
+    "start": 0.6320343594147584,
+    "end": 1.0662572731234097
+   },
+   {
+    "word": "his",
+    "start": 1.089111110687023,
+    "end": 1.2989508919529262
+   },
+   {
+    "word": "sword",
+    "start": 1.3099950909669213,
+    "end": 1.6576139886450385
+   },
+   {
+    "word": "and",
+    "start": 1.7189585000000003,
+    "end": 1.9287982812659035
+   },
+   {
+    "word": "gave",
+    "start": 1.9398424802798986,
+    "end": 2.3304353404580156
+   },
+   {
+    "word": "the",
+    "start": 2.3509928594147587,
+    "end": 2.560832640680662
+   },
+   {
+    "word": "marsh",
+    "start": 2.571876839694657,
+    "end": 2.81080332331425
+   },
+   {
+    "word": "nothing",
+    "start": 2.8233784013994914,
+    "end": 3.3457362102099237
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "One last gust carried the kid out of the poison.",
+  "speaker": "narrator",
+  "line_first": true,
+  "anchor": 110.4,
+  "file": "u_39.wav",
+  "dur": 3.063,
+  "words": [
+   {
+    "word": "One",
+    "start": 0,
+    "end": 0.3822081640058055
+   },
+   {
+    "word": "last",
+    "start": 0.4023243831640058,
+    "end": 0.6303822931785196
+   },
+   {
+    "word": "gust",
+    "start": 0.6423853410740203,
+    "end": 0.8704432510885342
+   },
+   {
+    "word": "carried",
+    "start": 0.8824462989840349,
+    "end": 1.3237805878084181
+   },
+   {
+    "word": "the",
+    "start": 1.3470087082728592,
+    "end": 1.5602850870827285
+   },
+   {
+    "word": "kid",
+    "start": 1.5715101596516692,
+    "end": 1.7847865384615385
+   },
+   {
+    "word": "out",
+    "start": 1.7960116110304791,
+    "end": 2.0092879898403484
+   },
+   {
+    "word": "of",
+    "start": 2.020513062409289,
+    "end": 2.219007910014514
+   },
+   {
+    "word": "the",
+    "start": 2.2294550072568944,
+    "end": 2.4427313860667637
+   },
+   {
+    "word": "poison",
+    "start": 2.4539564586357043,
+    "end": 2.9716434687953557
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "Never drink from the marsh.",
+  "speaker": "tengu_hoarse",
+  "line_first": true,
+  "anchor": 115.25,
+  "file": "u_40.wav",
+  "dur": 2.61825,
+  "words": [
+   {
+    "word": "Never",
+    "start": 0,
+    "end": 0.6870124822946176
+   },
+   {
+    "word": "drink",
+    "start": 0.7231710339943344,
+    "end": 1.1283322415014165
+   },
+   {
+    "word": "from",
+    "start": 1.1496565155807366,
+    "end": 1.5301557365439094
+   },
+   {
+    "word": "the",
+    "start": 1.5501820113314448,
+    "end": 1.9060192457507084
+   },
+   {
+    "word": "marsh",
+    "start": 1.924747521246459,
+    "end": 2.514224628186969
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "Then the marsh closed over him, and the Hydra won.",
+  "speaker": "narrator",
+  "line_first": true,
+  "anchor": 116.7,
+  "file": "u_41.wav",
+  "dur": 3.075771,
+  "words": [
+   {
+    "word": "Then",
+    "start": 0,
+    "end": 0.21659169842141388
+   },
+   {
+    "word": "the",
+    "start": 0.22799126149622514,
+    "end": 0.4305446090940288
+   },
+   {
+    "word": "marsh",
+    "start": 0.4412053115991764,
+    "end": 0.6718353608442005
+   },
+   {
+    "word": "closed",
+    "start": 0.6839737844886754,
+    "end": 1.0890804796842828
+   },
+   {
+    "word": "over",
+    "start": 1.110401884694578,
+    "end": 1.4874318782429652
+   },
+   {
+    "word": "him",
+    "start": 1.5072755621139329,
+    "end": 1.8177025528826358
+   },
+   {
+    "word": "and",
+    "start": 1.872483786547701,
+    "end": 2.075037134145505
+   },
+   {
+    "word": "the",
+    "start": 2.0856978366506524,
+    "end": 2.2882511842484563
+   },
+   {
+    "word": "Hydra",
+    "start": 2.298911886753604,
+    "end": 2.689980231125601
+   },
+   {
+    "word": "won",
+    "start": 2.7105627755662325,
+    "end": 3.020989766334935
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "...Thank you.",
+  "speaker": "kid",
+  "line_first": true,
+  "anchor": 120.7,
+  "file": "u_42.wav",
+  "dur": 1.117333,
+  "words": [
+   {
+    "word": "Thank",
+    "start": 0,
+    "end": 0.4238494105902777
+   },
+   {
+    "word": "you",
+    "start": 0.4461572743055555,
+    "end": 1.016656641145833
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "The kid took one black feather and walked home.",
+  "speaker": "narrator",
+  "line_first": true,
+  "anchor": 121.4,
+  "file": "u_43.wav",
+  "dur": 2.933479,
+  "words": [
+   {
+    "word": "The",
+    "start": 0,
+    "end": 0.2042578447387518
+   },
+   {
+    "word": "kid",
+    "start": 0.21500825761973874,
+    "end": 0.41926610235849054
+   },
+   {
+    "word": "took",
+    "start": 0.4300165152394775,
+    "end": 0.6484308442670537
+   },
+   {
+    "word": "one",
+    "start": 0.6599263352685051,
+    "end": 1.0259725718795356
+   },
+   {
+    "word": "black",
+    "start": 1.0452381632801162,
+    "end": 1.2778089765965168
+   },
+   {
+    "word": "feather",
+    "start": 1.2900495457184327,
+    "end": 1.7127217194847606
+   },
+   {
+    "word": "and",
+    "start": 1.734967623367199,
+    "end": 1.9392254681059506
+   },
+   {
+    "word": "walked",
+    "start": 1.9499758809869376,
+    "end": 2.3584915704644414
+   },
+   {
+    "word": "home",
+    "start": 2.379992396226415,
+    "end": 2.850456009433962
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "At sunrise, the village believed it was over.",
+  "speaker": "narrator",
+  "line_first": true,
+  "anchor": 122.6,
+  "file": "u_44.wav",
+  "dur": 2.79275,
+  "words": [
+   {
+    "word": "At",
+    "start": 0,
+    "end": 0.1562610119047619
+   },
+   {
+    "word": "sunrise",
+    "start": 0.16448527568922308,
+    "end": 0.7014247102130327
+   },
+   {
+    "word": "the",
+    "start": 0.7961787280701755,
+    "end": 0.9640761983082707
+   },
+   {
+    "word": "village",
+    "start": 0.9729129072681705,
+    "end": 1.4533324013157896
+   },
+   {
+    "word": "believed",
+    "start": 1.4786176378446116,
+    "end": 1.970673590225564
+   },
+   {
+    "word": "it",
+    "start": 1.9965712719298248,
+    "end": 2.1528322838345866
+   },
+   {
+    "word": "was",
+    "start": 2.1610565476190478,
+    "end": 2.328954017857143
+   },
+   {
+    "word": "over",
+    "start": 2.3377907268170426,
+    "end": 2.724506109022556
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "But the grass around the well began to brown.",
+  "speaker": "narrator",
+  "line_first": true,
+  "anchor": 124.6,
+  "file": "u_45.wav",
+  "dur": 2.758083,
+  "words": [
+   {
+    "word": "But",
+    "start": 0,
+    "end": 0.21979905635382058
+   },
+   {
+    "word": "the",
+    "start": 0.23136742774086377,
+    "end": 0.45116648409468435
+   },
+   {
+    "word": "grass",
+    "start": 0.46273485548172755,
+    "end": 0.7130011077657807
+   },
+   {
+    "word": "around",
+    "start": 0.7261730157807309,
+    "end": 1.165771128488372
+   },
+   {
+    "word": "the",
+    "start": 1.1889078712624586,
+    "end": 1.4087069276162791
+   },
+   {
+    "word": "well",
+    "start": 1.4202752990033223,
+    "end": 1.6553079533222592
+   },
+   {
+    "word": "began",
+    "start": 1.6676780930232558,
+    "end": 2.0920426077657805
+   },
+   {
+    "word": "to",
+    "start": 2.1143775822259134,
+    "end": 2.318943040614618
+   },
+   {
+    "word": "brown",
+    "start": 2.3297096436877074,
+    "end": 2.693826996553156
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "Thirsty?",
+  "speaker": "hydra_whisper",
+  "line_first": true,
+  "anchor": 132.5,
+  "file": "u_46.wav",
+  "dur": 1.141,
+  "words": [
+   {
+    "word": "Thirsty",
+    "start": 0,
+    "end": 0.96985
+   }
+  ]
+ },
+ {
+  "section": 2,
+  "text": "Drink.",
+  "speaker": "hydra_whisper",
+  "line_first": false,
+  "anchor": null,
+  "file": "u_47.wav",
+  "dur": 0.933042,
+  "words": [
+   {
+    "word": "Drink",
+    "start": 0,
+    "end": 0.7930857
+   }
+  ]
+ }
+]

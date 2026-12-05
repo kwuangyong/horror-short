@@ -51,6 +51,11 @@
       const L = (1 - w.rate) * (w.t1 - w.t0);
       if (t >= w.t0 && t < w.t1) ta -= (1 - w.rate) * (t - w.t0); else if (t >= w.t1) ta -= L * Math.exp(-(t - w.t1) * 7);
     }
+    for (const w of (TL.ramp || [])) {            // speed ramp: actor time follows piecewise-linear rate curve w.rates over [t0,t1] (e.g. [1.5,0.3,2]); lag decays after t1
+      const rt = (x) => { const r = w.rates, k = clamp((x - w.t0) / (w.t1 - w.t0)) * (r.length - 1), i = Math.min(r.length - 2, Math.floor(k)); return lerp(r[i], r[i + 1], k - i); };
+      const up = Math.min(t, w.t1); let lag = 0; if (up > w.t0) { const N = 24, h = (up - w.t0) / N; for (let q = 0; q < N; q++) lag += (1 - rt(w.t0 + (q + 0.5) * h)) * h; }
+      ta -= t >= w.t1 ? lag * Math.exp(-(t - w.t1) * 7) : lag;
+    }
     return ta;
   }
 
@@ -906,10 +911,19 @@
     switch (s.type) {
       case 'versus': { const a = TL.actors[s.a].pos, b = TL.actors[s.b].pos; if (a && b) { const ha = a.x + HEADOFF[TL.actors[s.a].kind][0] * a.flip * a.sc, hb = b.x + HEADOFF[TL.actors[s.b].kind][0] * b.flip * b.sc; cx = (ha + hb) / 2 + (s.dx || 0); const span = Math.abs(ha - hb) + (s.margin || 340); zoom = s.zoom || Math.min(s.maxZoom || 1.7, Math.max(s.minZoom || 1.2, 980 / span)); cy = s.cy || 960; } break; }
       case 'follow': { if (P) { cx = P.x + (s.dx || 0); cy = P.y + (s.dy === undefined ? -150 : s.dy); } break; }
-      case 'cu': case 'reaction': { if (P) { const o = HEADOFF[A.kind], sc = P.sc; cx = P.x + o[0] * P.flip * sc + (s.dx || 0); cy = P.y + o[1] * sc + (s.dy || 0); if (A.rig && A.rig.dynHead) { const hm = markerWorld(s.actor, 'head'); if (hm) { cx = hm.x + (s.dx || 0); cy = hm.y + (s.dy || 0); } } zoom = s.zoom || ((s.fill || 0.6) * 1080 / (HEADSZ[A.kind] * sc)); } break; }
+      case 'cu': case 'reaction': case 'fw': { if (P) { const o = HEADOFF[A.kind] || [0, -300], sc = P.sc; cx = P.x + o[0] * P.flip * sc + (s.dx || 0); cy = P.y + o[1] * sc + (s.dy || 0); if (A.rig && A.rig.dynHead) { const hm = markerWorld(s.actor, 'head'); if (hm) { cx = hm.x + (s.dx || 0); cy = hm.y + (s.dy || 0); } } zoom = s.zoom || ((s.fill || (s.type === 'fw' ? 1.7 : 0.6)) * 1080 / ((HEADSZ[A.kind] || 250) * sc)); } break; }
       case 'ecu': { const mk = markerWorld(s.actor, s.at || 'eye'); if (mk) { cx = mk.x + (s.dx || 0); cy = mk.y + (s.dy || 0); } zoom = s.zoom || 5; break; }
       case 'low': { const x = s.x !== undefined ? s.x : (P ? P.x : 540), feet = P ? P.y : 1080; cx = x + (s.dx || 0); zoom = s.zoom || 1.6; cy = feet - ((s.ground || 0.88) * 1920 - 960) / zoom; sy = s.sy || 1.12; break; }
       case 'high': { const x = s.x !== undefined ? s.x : (P ? P.x : 540), feet = P ? P.y : 1080; cx = x + (s.dx || 0); zoom = s.zoom || 1.5; sy = s.sy || 0.74; cy = feet - ((s.ground || 0.62) * 1920 - 960) / (zoom * sy) ; break; }
+      case 'orbit': {   // fake 360-degree orbit around a point/actor: camera sweeps `deg` degrees (default 360) around it; parallax layers + roll + breathing zoom sell the rotation
+        const mk = s.at && s.actor ? markerWorld(s.actor, s.at) : null, ox = mk ? mk.x : (s.x !== undefined ? s.x : (P ? P.x : 540)), oy = mk ? mk.y : (s.y !== undefined ? s.y : (P ? P.y - 220 : 860)), R = s.radius || 340, th = (s.deg === undefined ? 360 : s.deg) * Math.PI / 180 * ease(s.orbitEase || 'inOut', u) + (s.start || 0) * Math.PI / 180;
+        cx = ox + Math.sin(th) * R; cy = oy + (s.dy || 0) - Math.cos(th) * R * 0.12; zoom = (s.zoom || 1.5) * (1 + (s.depth === undefined ? 0.18 : s.depth) * (1 - Math.cos(th)) / 2); rot = (s.tilt === undefined ? 5 : s.tilt) * Math.sin(th); sy = s.sy || 1; break; }
+      case 'crane': {   // vertical crane: camera rises (dir 'up') or descends ('down') between cy0 and cy1 while zoom eases z0 -> z1; use sy for a tilt-down feel
+        const x = s.x !== undefined ? s.x : (P ? P.x : 540), c0 = s.cy0 !== undefined ? s.cy0 : (s.dir === 'down' ? 380 : 900), c1 = s.cy1 !== undefined ? s.cy1 : (s.dir === 'down' ? 900 : 380), e = ease(s.craneEase || 'inOut', u);
+        cx = x + (s.dx || 0); cy = lerp(c0, c1, e); zoom = lerp(s.z0 || s.zoom || 1.1, s.z1 || s.zoom || 1.1, e); sy = lerp(s.sy0 || 1, s.sy1 || s.sy0 || 1, e); break; }
+      case 'povMonster': {  // monster's-eye view looking DOWN at the prey (target actor or x,y); red-green vignette overlay (sakuga.js)
+        const T = s.target && TL.actors[s.target] && TL.actors[s.target].pos, x = s.x !== undefined ? s.x : (T ? T.x : 540), feet = s.y !== undefined ? s.y : (T ? T.y : 1080);
+        cx = x + (s.dx || 0); zoom = s.zoom || 1.7; sy = s.sy || 0.7; cy = feet - ((s.ground || 0.58) * 1920 - 960) / (zoom * sy) - 120; rot = (s.dutch === undefined ? 4 : 0); break; }
       default: break;     // wide / establish / insert / ots / versus fallbacks use cx,cy,zoom
     }
     if (s.push) zoom *= 1 + (s.push - 1) * ease(s.pushEase || 'inOut', u);
@@ -1080,8 +1094,8 @@
     if (G.SAKUGA) { G.SAKUGA.init({ TL, svg, defs, arena, layers, PAR, SCN_VIS, trk, track, markerWorld, sceneAt }); G.SAKUGA.buildDomains(); }
     SCN_VIS['domain-christmas-church'] = ['xmasSky', 'xmasChurch', 'actors', 'fx', 'xmasFg'];
     setupActors(); buildProps(); buildFx();
-    TL.shots = (TL.shots || []).slice().sort((a, b) => a.t - b.t); TL.scenes = TL.scenes || []; TL.slow = (TL.slow || []).slice();
-    TL.shots.forEach((sh, i) => { if (sh.scene) TL.scenes.push({ t0: sh.t, s: sh.scene }); if (sh.slow) TL.slow.push({ t0: sh.t, t1: i + 1 < TL.shots.length ? TL.shots[i + 1].t : TL.duration, rate: sh.slow }); if (sh.type === 'pov' && !povG) buildPov(sh); if (sh.type === 'povgate' && !pgG) buildPovGate(); });
+    TL.shots = (TL.shots || []).slice().sort((a, b) => a.t - b.t); TL.scenes = TL.scenes || []; TL.slow = (TL.slow || []).slice(); TL.ramp = (TL.ramp || []).slice(); TL.impact = (TL.impact || []).slice();
+    TL.shots.forEach((sh, i) => { if (sh.scene) TL.scenes.push({ t0: sh.t, s: sh.scene }); if (sh.ramp) TL.ramp.push({ t0: sh.t, t1: i + 1 < TL.shots.length ? TL.shots[i + 1].t : TL.duration, rates: sh.ramp }); if (sh.impact) TL.impact.push({ t0: sh.impact.at !== undefined ? sh.impact.at : sh.t, dur: sh.impact.dur || 0.1, mode: sh.impact.mode || 'invert' }); if (sh.slow) TL.slow.push({ t0: sh.t, t1: i + 1 < TL.shots.length ? TL.shots[i + 1].t : TL.duration, rate: sh.slow }); if (sh.type === 'pov' && !povG) buildPov(sh); if (sh.type === 'povgate' && !pgG) buildPovGate(); });
     TL.scenes.sort((a, b) => a.t0 - b.t0);
     for (const s of (TL.splits || (TL.split ? [TL.split] : []))) buildSplit(s);
     buildOts(); crashG = $('g', { display: 'none' }, svg); for (let i = 0; i < 30; i++) { const a = i / 30 * 6.283 + 0.1; $('polygon', { points: `${540 + Math.cos(a) * 200},${960 + Math.sin(a) * 200} ${540 + Math.cos(a + 0.012) * 1500},${960 + Math.sin(a + 0.012) * 1500} ${540 + Math.cos(a - 0.012) * 1500},${960 + Math.sin(a - 0.012) * 1500}`, fill: '#fff' }, crashG); }
@@ -1122,7 +1136,10 @@
     if (povG) { povG.setAttribute('display', isPov ? 'inline' : 'none'); if (isPov) { updatePov(t, info); const wb = (info.s.whip && info.lt < info.s.whip ? 12 * (1 - info.lt / info.s.whip) : 0) + trs.blur * 0.75; povG.style.filter = wb > 0.3 ? `blur(${f2(wb)}px)` : ''; } }
     updateOts(t, info || { s: {} }); updateCrash(shotX);
     splits.forEach((s) => updateSplit(s, t));
-    updateText(t); updateOverlay(t, trs.dip); if (G.SAKUGA) G.SAKUGA.updateOverlay(t);
+    updateText(t); updateOverlay(t, trs.dip); if (G.SAKUGA) G.SAKUGA.updateOverlay(t, info && info.s);
+    let imp = null; for (const w of (TL.impact || [])) if (t >= w.t0 && t < w.t0 + (w.dur || 0.1)) imp = w;     // Impact Frame: 1-3 frames of B&W / inverted high-contrast (pair with a bass drop)
+    const ifl = imp ? ((imp.mode === 'flicker' ? Math.floor((t - imp.t0) * 30) % 2 : imp.mode === 'bw' ? 1 : 0) ? 'grayscale(1) contrast(2.6) brightness(1.1)' : 'grayscale(1) contrast(2.6) invert(1)') : '';
+    if (svg.style.filter !== ifl) svg.style.filter = ifl;
     return true;
   };
   // crossfade-capable frame renderer (async): the outgoing shot is rendered, rasterised to a canvas and faded out over the new shot

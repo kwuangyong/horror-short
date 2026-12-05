@@ -480,6 +480,154 @@
           s.setAttribute('points', P([[px - tx / L * bw, py - ty / L * bw], [px + tx / L * bw, py + ty / L * bw], [px + nx * up * hs - tx / L * bw * 0.6, py + ny * up * hs - ty / L * bw * 0.6]])); });
         e.g.setAttribute('display', r <= 0.002 ? 'none' : 'inline'); e.m1.setAttribute('display', r <= 0.002 ? 'none' : 'inline'); e.m2.setAttribute('display', r <= 0.002 ? 'none' : 'inline'); e.shadow.setAttribute('opacity', f2(0.28 * r)); }); } };
 
+  // ================================================================ DIRECTOR v2 fx (docs/11 section 7)
+  const setA = (e, o) => { for (const k in o) e.setAttribute(k, typeof o[k] === 'number' ? f2(o[k]) : o[k]); };
+  const hid = (e, on) => e.setAttribute('display', on ? 'inline' : 'none');
+  const bez = (A, Cc, B, s) => [(1 - s) * (1 - s) * A[0] + 2 * (1 - s) * s * Cc[0] + s * s * B[0], (1 - s) * (1 - s) * A[1] + 2 * (1 - s) * s * Cc[1] + s * s * B[1]];
+  const ribbon = (pts, w0, w1) => { const L = [], R = []; pts.forEach((p, i) => { const a = pts[Math.max(0, i - 1)], b = pts[Math.min(pts.length - 1, i + 1)], dx = b[0] - a[0], dy = b[1] - a[1], l = Math.hypot(dx, dy) || 1, w = lerp(w0, w1, i / (pts.length - 1)) / 2; L.push([p[0] - dy / l * w, p[1] + dx / l * w]); R.push([p[0] + dy / l * w, p[1] - dx / l * w]); }); return P(L.concat(R.reverse())); };
+  const soft = (c) => radial(c, [[0, 0.8], [0.5, 0.3], [1, 0]]);
+  const feather = (rr) => P([[-rr, 0], [-rr * 0.2, -rr * 0.22], [rr, 0], [-rr * 0.2, rr * 0.22]]);
+
+  // gust {t0,dur=1.1, x,y [-> x2,y2], r=170, color='#9fdcff', color2='#ffffff', feathers=14, fcolor='#15151c', streaks=9}
+  // Wind streaks flowing A->B + feathers tumbling along. Without x2,y2 = LANDING RING: flat expanding wind rings + radial feathers.
+  FX.gust = {
+    build(it) {
+      const f = it.f, g = it.grp; f.dur = f.dur || 1.1; const n = f.streaks || 9, nf = f.feathers === undefined ? 14 : f.feathers;
+      it.ring = f.x2 === undefined;
+      it.st = Array.from({ length: n }, (_, i) => ({ e: $('polyline', { fill: 'none', stroke: i % 3 ? (f.color || '#9fdcff') : (f.color2 || '#fff'), 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }, g), d: hash(i * 3.7) * 0.35, o: (hash(i * 5.1 + 1) - 0.5) * 2, ph: hash(i * 8.3) * 6.28, w: 4 + hash(i * 2.2) * 7 }));
+      it.rg = [0, 1, 2].map((i) => $('ellipse', { fill: 'none', stroke: i ? (f.color || '#9fdcff') : (f.color2 || '#fff'), 'stroke-linecap': 'round' }, g));
+      it.fe = Array.from({ length: nf }, (_, i) => ({ e: $('polygon', { fill: f.fcolor || '#15151c', stroke: f.fedge || '#ffffff33', 'stroke-width': 1 }, g), s: 0.6 + hash(i * 6.1) * 0.7, ph: hash(i * 9.9) * 6.28, d: hash(i * 1.3) * 0.3, o: hash(i * 4.4) - 0.5, a: hash(i * 7.7) * 6.28 }));
+    },
+    update(it, t) {
+      const f = it.f, lt = t - f.t0, u = clamp(lt / f.dur), R = f.r || 170, A = [f.x, f.y], B = it.ring ? A : [f.x2, f.y2], dx = B[0] - A[0], dy = B[1] - A[1], L = Math.hypot(dx, dy) || 1, nx = -dy / L, ny = dx / L;
+      const fade = clamp((1 - u) / 0.3);
+      it.st.forEach((s) => { const q = clamp((u - s.d) / 0.6), vis = !it.ring && q > 0 && q < 1; hid(s.e, vis); if (!vis) return; const hs = EASE.outCubic(q), ts = Math.max(0, hs - 0.3), pts = [], N = 12;
+        for (let k = 0; k <= N; k++) { const z = lerp(ts, hs, k / N), wob = Math.sin(z * 11 + s.ph + t * 6) * R * 0.18 * (0.4 + z); pts.push([A[0] + dx * z + nx * (s.o * R * 0.9 + wob), A[1] + dy * z + ny * (s.o * R * 0.9 + wob)]); }
+        s.e.setAttribute('points', P(pts)); s.e.setAttribute('stroke-width', f2(s.w * (1 - q * 0.6))); s.e.setAttribute('opacity', f2(Math.sin(Math.PI * q) * fade)); });
+      it.rg.forEach((e, i) => { const q = clamp((u - i * 0.1) / 0.7), vis = it.ring && q > 0 && q < 1; hid(e, vis); if (!vis) return; const rr = R * (0.4 + 3.2 * EASE.outCubic(q)); setA(e, { cx: A[0], cy: A[1], rx: rr, ry: rr * 0.2, 'stroke-width': 3 + 14 * (1 - q) * (i ? 0.6 : 1), opacity: (1 - q) * 0.9 }); });
+      it.fe.forEach((s) => { const q = clamp((u - s.d) / 0.85), vis = q > 0 && q < 1; hid(s.e, vis); if (!vis) return; let x, y; const e = EASE.outCubic(q);
+        if (it.ring) { x = A[0] + Math.cos(s.a) * R * 3 * e; y = A[1] - 40 + Math.sin(s.a) * R * 0.7 * e - 160 * Math.sin(q * 3.14) * s.s; }
+        else { x = A[0] + dx * e + nx * (s.o * R * 1.4 + Math.sin(q * 9 + s.ph) * R * 0.3); y = A[1] + dy * e + ny * (s.o * R * 1.4 + Math.sin(q * 9 + s.ph) * R * 0.3) + 70 * q * q; }
+        s.e.setAttribute('points', feather(34 * s.s)); s.e.setAttribute('transform', `translate(${f2(x)} ${f2(y)}) rotate(${f2(s.ph * 57 + q * 540 * (s.o > 0 ? 1 : -1))}) scale(1 ${f2(Math.cos(q * 14 + s.ph))})`); s.e.setAttribute('opacity', f2(Math.sin(Math.PI * Math.min(1, q * 1.2)) * fade)); });
+    },
+  };
+
+  // melee-combo {t0,dur, x,y -> x2,y2, n=3, color='#e8f4ff', color2='#14141c', stagger=0.14, r=210, hitColor='#ffd890'}
+  // n tapered curved blade trails (alternating arcs, 2 colours) along the path + hit-spark burst on each cut.
+  FX['melee-combo'] = {
+    build(it) {
+      const f = it.f, g = it.grp, n = f.n || 3; f.dur = f.dur || ((n - 1) * (f.stagger || 0.14) + 0.7);
+      it.cuts = Array.from({ length: n }, (_, i) => ({ glow: $('polygon', { fill: f.color || '#e8f4ff', opacity: 0.35 }, g), dark: $('polygon', { fill: f.color2 || '#14141c' }, g), main: $('polygon', { fill: f.color || '#e8f4ff' }, g), burst: mkBurst(g, f.hitColor || '#ffd890', 8), sp: Array.from({ length: 8 }, () => $('line', { stroke: f.hitColor || '#ffd890', 'stroke-linecap': 'round' }, g)) }));
+    },
+    update(it, t) {
+      const f = it.f, lt = t - f.t0, n = it.cuts.length, R = f.r || 210, A = [f.x, f.y], B = [f.x2, f.y2], dx = B[0] - A[0], dy = B[1] - A[1], L = Math.hypot(dx, dy) || 1, ux = dx / L, uy = dy / L, nx = -uy, ny = ux;
+      it.cuts.forEach((c, i) => {
+        const s0 = (i + 0.5) / n, cx = A[0] + dx * s0, cy = A[1] + dy * s0, side = i % 2 ? -1 : 1, tilt = (i % 2 ? 1 : -1) * 0.55 + (hash(i * 3.3) - 0.5) * 0.4, ca = Math.cos(tilt), sa = Math.sin(tilt);
+        const q = (lt - i * (f.stagger || 0.14)) / 0.36, on = q >= 0 && q < 1.6, grow = EASE.outCubic(clamp(q / 0.5)), fade = clamp(1.6 - q) ;
+        const dirv = [ux * ca - uy * sa, ux * sa + uy * ca], nv = [-dirv[1], dirv[0]], half = R * (0.35 + 0.65 * grow), pts = [], pts2 = [];
+        for (let k = 0; k <= 14; k++) { const z = k / 14 * 2 - 1, bow = (1 - z * z) * R * 0.28 * side, w = (1 - Math.abs(z) ** 1.6); const px = cx + dirv[0] * z * half + nv[0] * bow, py = cy + dirv[1] * z * half + nv[1] * bow; pts.push([px, py, w]); }
+        const rib = (k0, k1) => { const Lp = [], Rp = []; pts.forEach((p) => { Lp.push([p[0] + nv[0] * p[2] * k0, p[1] + nv[1] * p[2] * k0]); Rp.push([p[0] - nv[0] * p[2] * k0 * k1, p[1] - nv[1] * p[2] * k0 * k1]); }); return P(Lp.concat(Rp.reverse())); };
+        c.glow.setAttribute('points', rib(26, 1)); c.dark.setAttribute('points', rib(16, 1.4)); c.main.setAttribute('points', rib(8, 1));
+        [c.glow, c.dark, c.main].forEach((e, k) => e.setAttribute('opacity', on ? f2([0.35, 0.75, 1][k] * fade) : 0));
+        const bu = (q - 0.45) / 0.55; setBurst(c.burst, cx, cy, 70 + R * 0.1, bu, f.hit !== false);
+        c.sp.forEach((e, k) => { const a = Math.atan2(uy, ux) + (k / 8 - 0.5) * 3.2 + (hash(i * 9 + k) - 0.5), sp = 90 + hash(k * 7.7 + i) * 160, z = clamp(bu), vis = f.hit !== false && bu > 0 && bu < 1; e.setAttribute('opacity', vis ? 1 - z : 0); if (vis) setA(e, { x1: cx + Math.cos(a) * sp * z, y1: cy + Math.sin(a) * sp * z + 60 * z * z, x2: cx + Math.cos(a) * sp * z * 1.35, y2: cy + Math.sin(a) * sp * z * 1.35 + 80 * z * z, 'stroke-width': 4 * (1 - z) + 1 }); });
+      });
+    },
+  };
+
+  // swarm {t0,dur=1.6, x,y -> x2,y2, n=40, kind:'ember'|'mist'|'spark', color='#ff8a2a', color2='#ffd890', size=7, spread=220, turb=1}
+  // Particles/mist carried by wind from region A to B (deterministic loop per particle).
+  FX.swarm = {
+    build(it) {
+      const f = it.f, g = it.grp; f.dur = f.dur || 1.6; const mist = f.kind === 'mist', n = f.n || (mist ? 14 : 40);
+      const col = f.color || (mist ? '#bfe6c8' : '#ff8a2a'), g1 = mist ? soft(col) : null;
+      it.p = Array.from({ length: n }, (_, i) => ({ e: mist ? $('circle', { fill: g1 }, g) : $('circle', { fill: i % 3 ? col : (f.color2 || '#ffd890') }, g), halo: mist ? null : $('circle', { fill: soft(col) }, g), ph: hash(i * 3.17), o: hash(i * 5.3 + 2) - 0.5, z: hash(i * 7.1 + 4), sz: 0.5 + hash(i * 1.9 + 8) }));
+    },
+    update(it, t) {
+      const f = it.f, lt = t - f.t0, u = clamp(lt / f.dur), mist = f.kind === 'mist', A = [f.x, f.y], B = f.x2 === undefined ? [f.x + 400, f.y - 120] : [f.x2, f.y2], dx = B[0] - A[0], dy = B[1] - A[1], L = Math.hypot(dx, dy) || 1, nx = -dy / L, ny = dx / L, S = f.spread || 220, sz = f.size || (mist ? 110 : 7), tb = f.turb === undefined ? 1 : f.turb, env = Math.min(clamp(lt / 0.25), clamp((f.dur - lt) / 0.4));
+      it.p.forEach((p) => { const q = (lt * (mist ? 0.5 : 0.9) + p.ph) % 1, e = mist ? q : EASE.inCubic(q) * 0.4 + q * 0.6, w = Math.sin(q * 9 + p.ph * 40 + t * 2) * S * 0.2 * tb;
+        const x = A[0] + dx * e + nx * (p.o * S * 2 + w) + (mist ? 0 : Math.sin(q * 20 + p.z * 9) * 14 * tb), y = A[1] + dy * e + ny * (p.o * S * 2 + w) - (mist ? 0 : 90 * q * p.z), a = Math.sin(Math.PI * q) * env * (mist ? 0.45 : 1), r = sz * p.sz * (mist ? 0.7 + q : 1 - q * 0.5);
+        setA(p.e, { cx: x, cy: y, r, opacity: a }); if (p.halo) setA(p.halo, { cx: x, cy: y, r: r * 4, opacity: a * 0.8 }); });
+    },
+  };
+
+  // chain {t0,dur=1.0, x,y -> x2,y2, w=34, color='#1d2b24', color2='#8a4fd0', arc=260, lash=0.28, hold=0.25, link:false, tip:true, hit:true}
+  // Neck / whip / chain lashing along an arc from A to B (extends, cracks with a travelling wave, holds, retracts). link:true draws iron links.
+  FX.chain = {
+    build(it) {
+      const f = it.f, g = it.grp; f.dur = f.dur || 1.0;
+      it.rim = $('polygon', { fill: f.color2 || '#8a4fd0', opacity: 0.55 }, g); it.body = $('polygon', { fill: f.color || '#1d2b24' }, g); it.hl = $('polyline', { fill: 'none', stroke: f.color2 || '#8a4fd0', 'stroke-width': 4, 'stroke-linecap': 'round', opacity: 0.8 }, g);
+      it.links = f.link ? Array.from({ length: 16 }, () => $('ellipse', { fill: 'none', stroke: f.color || '#8a8f9a', 'stroke-width': 7 }, g)) : [];
+      it.tip = $('circle', { fill: soft(f.color2 || '#8a4fd0') }, g); it.burst = mkBurst(g, f.color2 || '#8a4fd0', 10);
+    },
+    update(it, t) {
+      const f = it.f, lt = t - f.t0, A = [f.x, f.y], B = [f.x2, f.y2], dx = B[0] - A[0], dy = B[1] - A[1], L = Math.hypot(dx, dy) || 1, nx = -dy / L, ny = dx / L, lash = f.lash || 0.28, hold = f.hold || 0.25, W = f.w || 34;
+      const ext = EASE.outCubic(clamp(lt / lash)), ret = EASE.inCubic(clamp((lt - lash - hold) / Math.max(0.1, f.dur - lash - hold))), s = ext * (1 - ret), arc = (f.arc === undefined ? 260 : f.arc) * (1 - ext * 0.65 + 0.15 * Math.sin(lt * 18) * (1 - ext));
+      const Cc = [(A[0] + B[0]) / 2 + nx * arc, (A[1] + B[1]) / 2 + ny * arc], N = 18, pts = [];
+      for (let k = 0; k <= N; k++) { const z = k / N * s; const p = bez(A, Cc, B, z); const wav = Math.sin(z * 14 - lt * 24) * 16 * (1 - ext * 0.8) * z; pts.push([p[0] + nx * wav, p[1] + ny * wav]); }
+      const vis = s > 0.01; [it.rim, it.body, it.hl, it.tip].forEach((e) => hid(e, vis));
+      if (vis) { it.rim.setAttribute('points', ribbon(pts, W * 1.3, W * 0.45)); it.body.setAttribute('points', ribbon(pts, W, W * 0.3)); it.hl.setAttribute('points', P(pts.map((p, i) => [p[0] + nx * W * 0.18 * (1 - i / N), p[1] + ny * W * 0.18 * (1 - i / N)]))); const e = pts[pts.length - 1]; setA(it.tip, { cx: e[0], cy: e[1], r: W * 1.6, opacity: f.tip === false ? 0 : 0.8 * s });
+        it.links.forEach((e2, i) => { const p = pts[Math.min(N, Math.round(i / 15 * N))], q = pts[Math.min(N, Math.round(i / 15 * N) + 1)], a = Math.atan2(q[1] - p[1], q[0] - p[0]) * 57.3; setA(e2, { cx: 0, cy: 0, rx: W * 0.55, ry: W * 0.3, opacity: 1 }); e2.setAttribute('transform', `translate(${f2(p[0])} ${f2(p[1])}) rotate(${f2(a + (i % 2 ? 90 : 0))})`); }); }
+      setBurst(it.burst, B[0], B[1], f.r || 110, (lt - lash) / 0.5, f.hit !== false);
+    },
+  };
+
+  // transform {t0,dur=1.2, mode:'crack'|'regrow'|'ghost', x,y, color='#7aff9a', r=200, h=320}
+  //   crack: glowing fracture lines + flying shards (sever / shatter) | regrow: stump bulge + 2 new stalks screwing upward + ring pulse
+  //   ghost: {actor, offs:[-150,150], tint:'white'|'dark', color} translucent clones of the actor peel off and fade (afterimage / shadow clones)
+  FX.transform = {
+    build(it) {
+      const f = it.f, g = it.grp; f.dur = f.dur || (f.mode === 'ghost' ? 1.2 : 1.2); const col = f.color || '#7aff9a', mode = f.mode || 'crack'; it.mode = mode;
+      if (mode === 'crack') { it.glow = $('circle', { fill: soft(col) }, g); it.cr = Array.from({ length: 9 }, () => $('polyline', { fill: 'none', stroke: col, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }, g)); it.cw = Array.from({ length: 9 }, () => $('polyline', { fill: 'none', stroke: '#fff', 'stroke-width': 3, 'stroke-linejoin': 'round' }, g)); it.sh = Array.from({ length: 12 }, (_, i) => ({ e: $('polygon', { fill: f.shard || '#20262a' }, g), a: hash(i * 3.9) * 6.28, v: 200 + hash(i * 7.1) * 420, sz: 12 + hash(i * 2.3) * 22 })); }
+      if (mode === 'regrow') { it.glow = $('circle', { fill: soft(col) }, g); it.ring = $('ellipse', { fill: 'none', stroke: col, 'stroke-width': 8 }, g); it.bulge = $('ellipse', { fill: f.color2 || '#5a4a30' }, g); it.stalk = [0, 1].map(() => ({ body: $('polygon', { fill: f.color2 || '#5a4a30' }, g), hl: $('polyline', { fill: 'none', stroke: col, 'stroke-width': 5, 'stroke-linecap': 'round', opacity: 0.8 }, g), head: $('circle', { fill: col }, g) })); }
+      if (mode === 'ghost') { it.gh = (f.offs || [-150, 150]).map(() => $('g', {}, g)); }
+    },
+    update(it, t) {
+      const f = it.f, lt = t - f.t0, u = clamp(lt / f.dur), X = f.x, Y = f.y, R = f.r || 200, H_ = f.h || 320, col = f.color || '#7aff9a';
+      if (it.mode === 'crack') {
+        const e = EASE.outCubic(clamp(u * 3)), fade = clamp((1 - u) / 0.5);
+        setA(it.glow, { cx: X, cy: Y, r: R * (0.5 + e), opacity: fade * 0.9 });
+        it.cr.forEach((l, i) => { const a = i / 9 * 6.283 + hash(i * 1.7) * 0.6, len = R * (0.5 + hash(i * 4.1)) * e, pts = [[X, Y]]; for (let k = 1; k <= 6; k++) { const z = k / 6; pts.push([X + Math.cos(a + (hash(i * 9 + k) - 0.5) * 0.7) * len * z, Y + Math.sin(a + (hash(i * 9 + k) - 0.5) * 0.7) * len * z]); } [l, it.cw[i]].forEach((e2) => e2.setAttribute('points', P(pts))); l.setAttribute('stroke-width', f2(10 * (1 - u))); l.setAttribute('opacity', f2(fade)); it.cw[i].setAttribute('opacity', f2(fade)); });
+        it.sh.forEach((s) => { const q = clamp((u - 0.12) / 0.88), x = X + Math.cos(s.a) * s.v * q, y = Y + Math.sin(s.a) * s.v * q + 700 * q * q, vis = q > 0; hid(s.e, vis); if (!vis) return; s.e.setAttribute('points', P([[-s.sz, 0], [0, -s.sz * 0.7], [s.sz * 0.8, s.sz * 0.3]])); s.e.setAttribute('transform', `translate(${f2(x)} ${f2(y)}) rotate(${f2(q * 600 * (s.a > 3 ? 1 : -1))})`); s.e.setAttribute('opacity', f2(1 - q * q)); });
+      } else if (it.mode === 'regrow') {
+        const bu = EASE.outCubic(clamp(u * 2.5)), fade = clamp((1 - u) / 0.3);
+        setA(it.glow, { cx: X, cy: Y - 40, r: R * (0.6 + 0.5 * Math.sin(Math.PI * clamp(u * 1.5))), opacity: 0.8 * fade });
+        setA(it.bulge, { cx: X, cy: Y - 20 * bu, rx: 52 * (0.6 + bu * 0.7 + 0.12 * Math.sin(lt * 30)), ry: 36 * (0.5 + bu), opacity: 1 });
+        const rq = clamp(u * 1.4); setA(it.ring, { cx: X, cy: Y, rx: R * 0.3 + R * 1.3 * EASE.outCubic(rq), ry: (R * 0.3 + R * 1.3 * EASE.outCubic(rq)) * 0.22, opacity: (1 - rq) * 0.9 });
+        it.stalk.forEach((s, i) => { const q = EASE.outCubic(clamp((u - 0.2 - i * 0.12) / 0.55)), side = i ? 1 : -1, pts = []; for (let k = 0; k <= 12; k++) { const z = k / 12 * q, sw = Math.sin(z * 9 - lt * 10 + i * 2) * 18 * z; pts.push([X + side * (24 + 70 * z) + sw + (i ? 0 : 0), Y - H_ * z * (1 + 0.1 * i)]); }
+          hid(s.body, q > 0.01); hid(s.hl, q > 0.01); hid(s.head, q > 0.01); if (q <= 0.01) return; s.body.setAttribute('points', ribbon(pts, 50, 26)); s.hl.setAttribute('points', P(pts.map((p) => [p[0] - 8, p[1]]))); const e2 = pts[pts.length - 1]; setA(s.head, { cx: e2[0], cy: e2[1], r: 34, opacity: 0.55 * (1 - clamp((u - 0.8) / 0.2)) }); });
+      } else {
+        const d = C.TL.actors[f.actor]; (it.gh || []).forEach((gg, i) => { while (gg.firstChild) gg.removeChild(gg.firstChild); const q = clamp((u - i * 0.06) / 0.35), vis = d && d.wrap && lt >= 0 && u < 1; hid(gg, vis); if (!vis) return;
+          const cl = d.wrap.cloneNode(true); const off = (f.offs || [-150, 150])[i] * EASE.outCubic(q); cl.style.filter = f.tint === 'dark' ? `brightness(0) drop-shadow(0 0 10px ${i ? col : (f.color2 || '#fff')})` : `brightness(0) invert(1) drop-shadow(0 0 12px ${i ? col : (f.color2 || '#ff4a2a')})`; gg.appendChild(cl);
+          gg.setAttribute('transform', `translate(${f2(off)} ${f2(-30 * q)})`); gg.setAttribute('opacity', f2(0.55 * clamp((1 - u) / 0.6) * (1 - 0.3 * Math.sin(lt * 40 + i)))); });
+      }
+    },
+  };
+
+  // shockwave {t0,dur=0.9, x,y (ground), r=720, color='#cfd8ff', n=3, w=18}   flat ground ring(s) + dust spokes + dome flash
+  FX.shockwave = {
+    build(it) { const f = it.f, g = it.grp, col = f.color || '#cfd8ff'; f.dur = f.dur || 0.9; it.glow = $('ellipse', { fill: soft(col) }, g); it.dome = $('ellipse', { fill: col, opacity: 0 }, g); it.rg = Array.from({ length: f.n || 3 }, (_, i) => $('ellipse', { fill: 'none', stroke: i ? col : '#fff', 'stroke-linecap': 'round' }, g)); it.sp = Array.from({ length: 16 }, () => $('polygon', { fill: col }, g)); },
+    update(it, t) {
+      const f = it.f, lt = t - f.t0, u = clamp(lt / f.dur), R = f.r || 720, X = f.x, Y = f.y;
+      setA(it.glow, { cx: X, cy: Y, rx: R * 0.9 * EASE.outCubic(clamp(u * 2)), ry: R * 0.22 * EASE.outCubic(clamp(u * 2)), opacity: clamp(1 - u * 1.6) });
+      setA(it.dome, { cx: X, cy: Y - 20, rx: R * 0.35 * EASE.outCubic(clamp(u * 4)), ry: R * 0.2 * EASE.outCubic(clamp(u * 4)), opacity: 0.55 * clamp(1 - u * 4) });
+      it.rg.forEach((e, i) => { const q = clamp((u - i * 0.07) / 0.85), rr = R * EASE.outCubic(q); setA(e, { cx: X, cy: Y, rx: Math.max(1, rr), ry: Math.max(1, rr * 0.2), 'stroke-width': (f.w || 18) * (1 - q) * (i ? 0.6 : 1) + 1, opacity: q > 0 && q < 1 ? 1 - q * q : 0 }); });
+      it.sp.forEach((e, i) => { const a = i / 16 * 6.283, q = EASE.outCubic(clamp(u * 1.3)), d0 = R * 0.15 + R * 0.75 * q, d1 = d0 + R * 0.2 * (1 - q) + 20, w = 10 * (1 - u); e.setAttribute('points', P([[X + Math.cos(a) * d0, Y + Math.sin(a) * d0 * 0.2 - w], [X + Math.cos(a) * d1, Y + Math.sin(a) * d1 * 0.2], [X + Math.cos(a) * d0, Y + Math.sin(a) * d0 * 0.2 + w]])); e.setAttribute('opacity', f2(clamp(1 - u * 1.3) * 0.7)); });
+    },
+  };
+
+  // summon {t0,dur=1.5, x,y (ground), r=230, color='#b48cff', n=7}   rune circle on the ground, light columns + motes rising, flash at the end
+  FX.summon = {
+    build(it) { const f = it.f, g = it.grp, col = f.color || '#b48cff'; f.dur = f.dur || 1.5; it.glow = $('ellipse', { fill: soft(col) }, g); it.c1 = $('ellipse', { fill: 'none', stroke: col, 'stroke-width': 6, 'stroke-dasharray': '36 18' }, g); it.c2 = $('ellipse', { fill: 'none', stroke: '#fff', 'stroke-width': 3 }, g); it.star = $('polygon', { fill: 'none', stroke: col, 'stroke-width': 5, 'stroke-linejoin': 'round' }, g); it.col = Array.from({ length: f.n || 7 }, () => $('rect', { fill: col }, g)); it.mo = Array.from({ length: 16 }, (_, i) => ({ e: $('circle', { fill: i % 2 ? col : '#fff' }, g), ph: hash(i * 4.4), x: hash(i * 6.6) - 0.5 })); },
+    update(it, t) {
+      const f = it.f, lt = t - f.t0, u = clamp(lt / f.dur), R = f.r || 230, X = f.x, Y = f.y, a = Math.min(clamp(lt / 0.3), clamp((1 - u) / 0.25)), rot = lt * 1.6, st = [], n = it.col.length;
+      setA(it.glow, { cx: X, cy: Y, rx: R * 1.3, ry: R * 0.32, opacity: a }); setA(it.c1, { cx: X, cy: Y, rx: R, ry: R * 0.24, opacity: a }); setA(it.c2, { cx: X, cy: Y, rx: R * 0.7, ry: R * 0.17, opacity: a });
+      for (let i = 0; i < 5; i++) { const an = rot + i * 2.513 * 2 / 2; st.push([X + Math.cos(an) * R * 0.95, Y + Math.sin(an) * R * 0.23]); } it.star.setAttribute('points', P([st[0], st[2], st[4], st[1], st[3]])); it.star.setAttribute('opacity', f2(a));
+      it.col.forEach((e, i) => { const q = clamp((u - 0.25 - i * 0.04) / 0.5), an = i / n * 6.283, w = 22 * (1 - q * 0.5), h = 900 * EASE.outCubic(q); setA(e, { x: X + Math.cos(an) * R * 0.8 - w / 2, y: Y + Math.sin(an) * R * 0.19 - h, width: w, height: h, opacity: q > 0 ? 0.55 * (1 - clamp((u - 0.8) / 0.2)) : 0 }); });
+      it.mo.forEach((m) => { const q = (lt * 0.8 + m.ph) % 1; setA(m.e, { cx: X + m.x * R * 1.5, cy: Y - q * 520, r: 4 + 3 * (1 - q), opacity: Math.sin(Math.PI * q) * a }); });
+    },
+  };
+
   // ---------------------------------------------------------------- actor aura + rim light
   // actor { aura:{colors:[outer..inner], r=230, h=190 (center height above feet), motes:true}, rim:'#ffe39a', rimPx=7 }  cue param aura:[a,b] scales it.
   function setupActor(d) {
@@ -502,9 +650,22 @@
   // embers:[[t0,t1,color?]]  cinema:[[t0,t1]] (bars 150 px, slide in/out 0.25 s)
   function buildOverlay() {
     const s = C.svg; C.emb = $('g', { display: 'none' }, s); C.embP = Array.from({ length: 44 }, (_, i) => ({ e: $('circle', { r: 2 + (i % 4) * 1.5, fill: '#ffb04a' }, C.emb), x: hash(i * 2.1 + 5) * W, ph: hash(i * 4.4), sp: 0.12 + hash(i * 9.7) * 0.2, sw: 20 + hash(i) * 50 }));
+    // director v2 lens overlays: povMonster vignette (red-green), fw breath fog + glass crack + droplets
+    C.pm = $('g', { display: 'none' }, s); { const id = gid('sgPM'); const rg = $('radialGradient', { id, cx: 0.5, cy: 0.5, r: 0.75 }, C.defs); [[0.35, '#000000', 0], [0.75, '#7a0c10', 0.55], [1, '#0a2a10', 0.95]].forEach(([o, c, a]) => $('stop', { offset: o, 'stop-color': c, 'stop-opacity': a }, rg)); C.pmV = $('rect', { x: 0, y: 0, width: W, height: H, fill: 'url(#' + id + ')' }, C.pm); C.pmT = $('rect', { x: 0, y: 0, width: W, height: H, fill: '#2aff6a', opacity: 0, style: 'mix-blend-mode:multiply' }, C.pm); }
+    C.fw = $('g', { display: 'none' }, s); C.fwFog = Array.from({ length: 6 }, (_, i) => $('circle', { fill: radial('#e8f0ff', [[0, 0.55], [0.6, 0.25], [1, 0]]) }, C.fw)); C.fwCr = $('g', {}, C.fw);
+    C.fwDr = Array.from({ length: 9 }, (_, i) => ({ e: $('ellipse', { rx: 9 + hash(i * 3.1) * 8, ry: 14 + hash(i * 4.2) * 12, fill: '#cfe4ff', opacity: 0.35 }, C.fw), x: 80 + hash(i * 5.5) * 920, y: 200 + hash(i * 6.6) * 1300, v: 30 + hash(i * 8.8) * 90 }));
     C.bars = $('g', { display: 'none' }, s); C.barT = $('rect', { x: 0, y: 0, width: W, height: 150, fill: '#000' }, C.bars); C.barB = $('rect', { x: 0, y: H - 150, width: W, height: 150, fill: '#000' }, C.bars);
   }
-  function updateOverlay(t) {
+  function updateOverlay(t, sh) {
+    const pm = sh && sh.type === 'povMonster'; C.pm.setAttribute('display', pm ? 'inline' : 'none');
+    if (pm) { C.pmV.setAttribute('opacity', f2((sh.vig === undefined ? 0.85 : sh.vig) * (0.9 + 0.1 * Math.sin(t * 5.5)))); C.pmT.setAttribute('opacity', f2((sh.tint === undefined ? 0.18 : sh.tint) * (0.6 + 0.4 * Math.sin(t * 2.3)))); }
+    const fw = sh && sh.type === 'fw'; C.fw.setAttribute('display', fw ? 'inline' : 'none');
+    if (fw) { const lt = t - sh.t, br = 0.5 + 0.5 * Math.sin(2 * Math.PI * (sh.breath || 0.55) * lt), fo = sh.fog === false ? 0 : (sh.fog === undefined ? 1 : sh.fog), cx = 540 + (sh.fogX || 0), cy = 1000 + (sh.fogY || 0);
+      C.fwFog.forEach((e, i) => { const r = (260 + i * 70) * (0.8 + 0.5 * br); e.setAttribute('cx', f2(cx + (i - 2.5) * 70)); e.setAttribute('cy', f2(cy + Math.sin(lt * 1.3 + i) * 50)); e.setAttribute('r', f2(r)); e.setAttribute('opacity', f2(fo * br * 0.75)); });
+      const ca = sh.crack === undefined ? 0 : sh.crack, at = sh.crackAt || 0.5; if (!C.fwCrDone || C.fwCrDone !== (sh.t + ':' + (sh.crackX || 540))) { C.fwCrDone = sh.t + ':' + (sh.crackX || 540); while (C.fwCr.firstChild) C.fwCr.removeChild(C.fwCr.firstChild); const X0 = sh.crackX || 540, Y0 = sh.crackY || 900; for (let i = 0; i < 11; i++) { const a = i / 11 * 6.283 + hash(i) * 0.5, pts = [[X0, Y0]]; let L2 = 0; const len = 260 + hash(i * 3.3) * 700; for (let k = 1; k <= 8; k++) { L2 = len * k / 8; const aa = a + (hash(i * 7 + k) - 0.5) * 0.5; pts.push([X0 + Math.cos(aa) * L2, Y0 + Math.sin(aa) * L2]); } $('polyline', { points: P(pts), fill: 'none', stroke: '#fff', 'stroke-width': 3 + hash(i) * 3, 'stroke-linejoin': 'round', opacity: 0.8 }, C.fwCr); $('polyline', { points: P(pts.map((q) => [q[0] + 4, q[1] + 3])), fill: 'none', stroke: '#9ab', 'stroke-width': 2, opacity: 0.6 }, C.fwCr); } $('circle', { cx: X0, cy: Y0, r: 34, fill: 'none', stroke: '#fff', 'stroke-width': 5, opacity: 0.9 }, C.fwCr); }
+      C.fwCr.setAttribute('opacity', f2(ca * (lt >= at ? 1 : 0)));
+      C.fwDr.forEach((d) => { const q = ((lt * d.v) % 600); setA(d.e, { cx: d.x, cy: d.y + q * 0.4, opacity: sh.drops === false ? 0 : 0.35 }); }); }
+
     let ew = null; for (const w of (C.TL.embers || [])) if (t >= w[0] && t < w[1]) ew = w;
     C.emb.setAttribute('display', ew ? 'inline' : 'none'); if (ew) C.embP.forEach((p) => { const q = (t * p.sp + p.ph) % 1; p.e.setAttribute('cx', f2(p.x + p.sw * Math.sin(t * 1.7 + p.ph * 9))); p.e.setAttribute('cy', f2(H + 40 - q * (H + 120))); p.e.setAttribute('fill', ew[2] || '#ffb04a'); p.e.setAttribute('opacity', f2(Math.sin(q * Math.PI) * (0.5 + 0.5 * Math.sin(t * 7 + p.ph * 20)))); });
     let k = 0; for (const w of (C.TL.cinema || [])) if (t >= w[0] && t < w[1]) k = Math.max(k, Math.min(clamp((t - w[0]) / 0.25), clamp((w[1] - t) / 0.25)));

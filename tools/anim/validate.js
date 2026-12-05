@@ -24,7 +24,7 @@ const realShots = shots.length - placeholders.length;
 (realShots >= 70 && realShots <= 85) ? R('PASS', `${realShots} shots (+${placeholders.length} under split-roll)`) : R('WARN', `${realShots} shots outside 70-85 (+${placeholders.length} under split-roll)`);
 const lens = shots.map((s, i) => (i + 1 < shots.length ? shots[i + 1].t : D) - s.t), longs = shots.filter((s, i) => lens[i] > 3.2 && !placeholders.includes(s));
 longs.length ? R('WARN', `shots longer than 3.2 s at ${longs.map((s) => s.t.toFixed(1)).join(', ')}`) : R('PASS', 'no shot longer than 3.2 s');
-const still = shots.filter((s) => !placeholders.includes(s) && !['pov', 'povgate'].includes(s.type) && !(s.push && s.push !== 1) && !s.pan && !s.follow && s.type !== 'follow');
+const still = shots.filter((s) => !placeholders.includes(s) && !['pov', 'povgate', 'orbit', 'crane'].includes(s.type) && !(s.push && s.push !== 1) && !s.pan && !s.follow && s.type !== 'follow');
 still.length ? R('WARN', `${still.length} shot(s) without push/pan (no static frames): ${still.map((s) => s.t.toFixed(1)).join(', ')}`) : R('PASS', 'every shot has push/pan');
 // ---- 3. opening: hook, split-roll with 2 dives + emerges, VS
 const hook = texts.find((x) => /WHO SURVIVES/i.test(x.text) && x.t0 < 3.5);
@@ -56,6 +56,12 @@ const fw = shots.filter((s) => s.fw).length; fw >= 2 ? R('PASS', `${fw} fourth-w
 const beams = fx.filter((f) => (f.type === 'beam' || f.type === 'beam-clash') && f.t0 >= storyT).length; beams <= 2 ? R('PASS', `${beams} beam/beam-clash (<= 2)`) : R('WARN', `${beams} beam/beam-clash in the story (docs/11: <= 2; use weapon/melee/summon/swarm instead)`);
 const fxKinds = new Set(fx.filter((f) => f.t0 >= storyT && !['dust', 'soil', 'smoke', 'powder', 'speed', 'impact', 'sparks', 'ripple', 'glint'].includes(f.type)).map((f) => f.type)); fxKinds.size >= 5 ? R('PASS', `${fxKinds.size} power fx kinds: ${[...fxKinds].join(', ')}`) : R('WARN', `only ${fxKinds.size} power fx kinds (docs/11: >= 5): ${[...fxKinds].join(', ')}`);
 const act1 = shots.filter((s) => s.t >= storyT && s.t < storyT + 28); ['pov', 'high'].forEach((k) => act1.some((s) => s.type === k) ? R('PASS', `Act 1 has a ${k} shot`) : R('WARN', `Act 1 (first 28 s of story) has no ${k} shot (docs/11 section 1)`));
+// ---- 4c. Director v2 additions: known fx types, impact frame, speed ramp
+const KNOWN = ['beam', 'beam-clash', 'orbs', 'slash', 'pillar', 'glint', 'lightning', 'spikes', 'gust', 'melee-combo', 'swarm', 'chain', 'transform', 'shockwave', 'summon', 'dust', 'soil', 'smoke', 'powder', 'speed', 'impact', 'sparks', 'ripple', 'drool', 'notes', 'flame'];
+const unk = [...new Set(fx.map((f) => f.type).filter((k) => !KNOWN.includes(k)))]; unk.length ? R('WARN', `unknown fx type(s): ${unk.join(', ')} (typo? engine would ignore them)`) : R('PASS', 'all fx types known');
+const v2fx = ['gust', 'melee-combo', 'swarm', 'chain', 'transform', 'shockwave', 'summon'].filter((k) => fx.some((f) => f.type === k)); if (v2fx.length) R('PASS', `Director v2 fx used: ${v2fx.join(', ')}`);
+((tl.impact || []).length || shots.some((s) => s.impact)) ? R('PASS', 'Impact Frame (B&W/invert) present') : R('WARN', 'no Impact Frame (`impact` window or shot.impact) for the climax');
+((tl.ramp || []).length || shots.some((s) => s.ramp || s.slow)) ? R('PASS', 'speed ramp / slow-mo present') : R('WARN', 'no speed ramp (shot.ramp) or slow-mo');
 // ---- 5. sakuga fx
 const need = ['beam', 'beam-clash', 'orbs', 'slash', 'pillar']; const have = need.filter((k) => fx.some((f) => f.type === k && f.t0 >= storyT));
 have.length === need.length ? R('PASS', `story fx: ${have.join(', ')}`) : R('WARN', `story fx missing: ${need.filter((k) => !have.includes(k)).join(', ')}`);

@@ -103,7 +103,7 @@ def char_fx(spk, raw, out):
            "acompressor=threshold=-24dB:ratio=3:makeup=5,aecho=0.8:0.5:55:0.12,volume=2.2,alimiter=limit=0.8", "-ar", "48000", out)
 for i, u in enumerate(units):
     raw = f"{CL}/u_{i:02d}_raw.wav"; fx = f"{CL}/u_{i:02d}.wav"
-    audio, _ = K.create(u["text"], voice=VS[u["speaker"]], speed=a.speed * VOICES[u["speaker"]][1] * (1.22 if u["section"] == 1 else 1.0), lang="en-us")
+    audio, _ = K.create(u["text"], voice=VS[u["speaker"]], speed=a.speed * VOICES[u["speaker"]][1] * (1.35 if u["section"] == 1 else 1.12 if u["speaker"] == "narrator" else 1.08), lang="en-us")
     x = trim(audio); wr(raw, x); char_fx(u["speaker"], raw, fx)
     d = dur(fx); u.update(file=os.path.basename(fx), dur=d, words=align(u["text"], d))
     print(i, u["speaker"], round(d, 2), u["anchor"], u["text"][:40], flush=True)

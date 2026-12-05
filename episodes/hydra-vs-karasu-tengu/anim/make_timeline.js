@@ -197,9 +197,10 @@ S(41.5, 'reaction', { actor: 'kid', fill: 0.62, push: 1.16, pan: [-10, -4] });  
 A('hydra', 'fw-lunge', 43.26, 45.6, { pose: { rise: R9 } });
 S(43.26, 'fw', { actor: 'hydra', fill: 0.3, push: 1.22, fw: true, breath: 0.7, fog: true, crack: 1, crackAt: 0.5, crackX: 560, crackY: 880, drops: true, dx: 30, dy: 0, ...whip(1, 0.12) });
 FL(43.3, 0.18, 1, '#ffffff'); SH(43.3, 0.7, 28); FL(45.3, 0.12, 0.9, '#ffffff');
-TX(43.6, 45.3, 'I see you watching.', 540, 1560, 70, { anim: 'pop', color: '#b8ff9a', shadow: '#05100a' });
 // ---- beat 4: the kid sees nine pairs of eyes
 S(45.5, 'pov', { speed: 0, sweep: 160, cone: 0.24, dark: 0.9, aimX: -40, hand: 4 });                                                   // 27 kid's POV (forest pov engine, lantern cone)
+// nine pairs of eyes in the kid's POV (#27): screen-space glowing text, staggered
+[[250,700],[470,560],[700,640],[860,780],[360,900],[600,820],[780,980],[200,1000],[520,1060]].forEach(([x,y],i)=>TX(45.7+i*0.12,47.0,'\u25CF  \u25CF',x,y,34+(i%3)*8,{anim:'fade',color:'#9aff4a',glow:'#6aff5a',shadow:'#2aff6a'}));
 S(47.0, 'ots', { side: 'right', cx: 620, cy: 780, zoom: 0.95, push: 1.12, pan: [-24, 0], rack: { fg: 9 } });                         // 28 over the kid's shoulder
 A('hydra', 'strike', 46.9, 48.4, { heads: [4, 3, 5], reach: 860, pose: { rise: R9 } });
 S(48.3, 'povMonster', { target: 'kid', zoom: 1.7, push: 1.08, pan: [-10, 10], vig: 0.85, tint: 0.2 });                                 // 29 monster's POV down on the kid
@@ -328,7 +329,6 @@ S(122.4, 'insert', { cx: 1560, cy: 1040, zoom: 1.4, push: 1.1, pan: [-30, 10], .
 // ---- Aftermath + FW2
 A('tengu', 'talk-fw', 124.2, 127.0, { voice: 'tengu', x: [700, 700], y: [1110, 1110], clipY: 1190, flip: -1 });
 S(124.2, 'fw', { actor: 'tengu', fill: 1.35, push: 1.08, fw: true, fog: false, drops: false, dx: -70, dy: 20, pan: [0, 8], tr: { type: 'fade', dur: 0.3 } }); FX('glint', 124.55, { actor: 'tengu', at: 'eye', color: '#ffe0a0', r: 80, dur: 0.8 }); FL(126.8, 0.2, 0.8, '#ffffff');
-TX(124.55, 126.8, 'Never drink from the marsh.', 540, 1560, 62, { anim: 'pop', color: '#ffe0a0', shadow: '#05060e' });
 A('tengu', 'kneel', 127.08, 129.5, { x: [700, 700], y: [1110, 1400], clipY: 1190, ease: 'in' }); A('hydra', 'sway-necks', 124.0, 128.0, { pose: { rise: R9 } }); A('hydra', 'submerge', 128.0, 129.8, { x: [HX, HX], clipY: WL + 1, pose: { rise: R9 } });
 S(127.08, 'crane', { x: 620, cy0: 1000, cy1: 340, z0: 1.2, z1: 0.65, sy0: 0.9, sy1: 1, push: 1.04, pan: [0, -10], tr: { type: 'fade', dur: 0.3 } });   // 75 crane up: the marsh closes
 FX('gust', 127.6, { x: 620, y: 1130, r: 300, color: '#9fdcff', color2: '#ffffff', fcolor: '#12141e', feathers: 22 }); FX('ripple', 127.8, { x: 620, y: 1135, n: 5, r: 260 }); FX('ripple', 128.6, { x: 640, y: 1135, n: 4, r: 360 }); FX('swarm', 128.4, { x: 400, y: 1100, x2: 600, y2: 700, n: 30, kind: 'mist', color: '#9a7ac0', dur: 1.8 });
@@ -347,7 +347,6 @@ A('hydraF', 'rise-from-water', 140.25, 142.0, { x: [540, 540], y: [1215, 1215], 
 A('hydraF', 'fw-lunge', 142.0, 147.7, { clipY: 1216, pose: { rise: R9, sink: 0.62 } });
 S(140.25, 'fw', { actor: 'hydraF', fill: 0.4, push: 1.1, fw: true, fog: true, breath: 0.5, crack: 0, drops: true, dx: 0, dy: 40, pan: [0, 6] });     // 81 FW4: the head breaks the water at the lens
 FL(140.3, 0.15, 0.6, '#9aff7a'); SH(140.3, 0.4, 8);
-TX(142.85, 145.2, 'Thirsty? Drink.', 540, 1560, 74, { anim: 'pop', color: '#b8ff9a', shadow: '#05100a' });
 S(145.2, 'ecu', { actor: 'hydraF', at: 'eye', zoom: 1.6, push: 1.22, pan: [0, 0] }); FX('glint', 145.4, { actor: 'hydraF', at: 'eye', color: '#8aff5a', r: 160, dur: 1.2 });   // 82 slow dolly into the green eye
 TX(145.7, 147.4, 'WOULD YOU LET IT IN?', 540, 1330, 78, { anim: 'blink', color: '#b8ff9a', shadow: '#000' });
 tl.tints.push({ t0: 146.6, t1: DUR, a: 1, color: '#000000', fadeIn: 0.9 });

@@ -27,7 +27,7 @@ Làng hạ nguồn núi Kurama lấy nước từ đầm sương. Bé (the kid) 
 
 ## Intro
 - Hydra (giọng đa tầng rít + gầm nước): *"I am the Lernaean Hydra. Cut one head, and two return. Tonight, the marsh drinks you."*
-- Tengu (giọng trầm vọng, đọc chậm): *"I am Karasu-tengu of Mount Kurama. My blade taught Yoshitsune. Nine heads? Nine breaths."*
+- Tengu (giọng trầm vọng, đọc chậm): *"I am Karasu-tengu of Mount Kurama. I trained beside Yoshitsune. Nine heads? Nine breaths."* (sửa theo scout: Sōjōbō mới là thầy Yoshitsune, Karasu-tengu là bạn luyện kiếm/cấp dưới; dùng "truyền thuyết Kurama", không viện dẫn Gikeiki. Không vẽ chùa Kurama-dera thật: chỉ miếu nhỏ vô danh ven đầm)
 
 ## Hook (E6, 0–3 s)
 `orbs` độc xanh lục bủa vây Tengu giữa không trung (cu → ecu → low) + "WHO SURVIVES?" + tua ngược glitch.

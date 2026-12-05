@@ -1,5 +1,5 @@
 {
- "duration": 145.61293749999987,
+ "duration": 145.61449999999985,
  "sections": [
   {
    "section": 0,
@@ -88,17 +88,17 @@
   },
   {
    "name": "ending",
-   "start": 134.73
+   "start": 134.74
   },
   {
    "name": "fw4",
-   "start": 142.85
+   "start": 142.86
   }
  ],
  "dialogue": [
   {
    "section": 1,
-   "speaker": "hydra",
+   "speaker": "hydra_intro",
    "text": "I am the Lernaean Hydra.",
    "start": 4.4,
    "end": 6.39,
@@ -107,7 +107,7 @@
   },
   {
    "section": 1,
-   "speaker": "hydra",
+   "speaker": "hydra_intro",
    "text": "Cut one head, and two return.",
    "start": 6.59,
    "end": 8.81,
@@ -116,7 +116,7 @@
   },
   {
    "section": 1,
-   "speaker": "hydra",
+   "speaker": "hydra_intro",
    "text": "Tonight, the marsh drinks you.",
    "start": 9.01,
    "end": 10.94,
@@ -125,7 +125,7 @@
   },
   {
    "section": 1,
-   "speaker": "tengu",
+   "speaker": "tengu_intro",
    "text": "I am Karasu-tengu of Mount Kurama.",
    "start": 11.14,
    "end": 14.25,
@@ -134,7 +134,7 @@
   },
   {
    "section": 1,
-   "speaker": "tengu",
+   "speaker": "tengu_intro",
    "text": "I trained beside Yoshitsune.",
    "start": 14.45,
    "end": 16.97,
@@ -143,7 +143,7 @@
   },
   {
    "section": 1,
-   "speaker": "tengu",
+   "speaker": "tengu_intro",
    "text": "Nine heads?",
    "start": 17.17,
    "end": 18.79,
@@ -152,7 +152,7 @@
   },
   {
    "section": 1,
-   "speaker": "tengu",
+   "speaker": "tengu_intro",
    "text": "Nine breaths.",
    "start": 18.99,
    "end": 20.64,
@@ -200,7 +200,7 @@
    "speaker": "hydra",
    "text": "Grow more.",
    "start": 83.93,
-   "end": 85.31,
+   "end": 85.32,
    "anchor": null,
    "late": null
   },
@@ -226,10 +226,10 @@
    "section": 2,
    "speaker": "hydra_whisper",
    "text": "Thirsty?",
-   "start": 142.85,
+   "start": 142.86,
    "end": 143.93,
    "anchor": 132.5,
-   "late": 10.35
+   "late": 10.36
   },
   {
    "section": 2,
@@ -244,7 +244,7 @@
  "sentences": [
   {
    "section": 1,
-   "speaker": "hydra",
+   "speaker": "hydra_intro",
    "text": "I am the Lernaean Hydra.",
    "start": 4.4,
    "end": 6.39,
@@ -253,7 +253,7 @@
   },
   {
    "section": 1,
-   "speaker": "hydra",
+   "speaker": "hydra_intro",
    "text": "Cut one head, and two return.",
    "start": 6.59,
    "end": 8.81,
@@ -262,7 +262,7 @@
   },
   {
    "section": 1,
-   "speaker": "hydra",
+   "speaker": "hydra_intro",
    "text": "Tonight, the marsh drinks you.",
    "start": 9.01,
    "end": 10.94,
@@ -271,7 +271,7 @@
   },
   {
    "section": 1,
-   "speaker": "tengu",
+   "speaker": "tengu_intro",
    "text": "I am Karasu-tengu of Mount Kurama.",
    "start": 11.14,
    "end": 14.25,
@@ -280,7 +280,7 @@
   },
   {
    "section": 1,
-   "speaker": "tengu",
+   "speaker": "tengu_intro",
    "text": "I trained beside Yoshitsune.",
    "start": 14.45,
    "end": 16.97,
@@ -289,7 +289,7 @@
   },
   {
    "section": 1,
-   "speaker": "tengu",
+   "speaker": "tengu_intro",
    "text": "Nine heads?",
    "start": 17.17,
    "end": 18.79,
@@ -298,7 +298,7 @@
   },
   {
    "section": 1,
-   "speaker": "tengu",
+   "speaker": "tengu_intro",
    "text": "Nine breaths.",
    "start": 18.99,
    "end": 20.64,
@@ -499,7 +499,7 @@
    "speaker": "hydra",
    "text": "Grow more.",
    "start": 83.93,
-   "end": 85.31,
+   "end": 85.32,
    "anchor": null,
    "late": null
   },
@@ -507,10 +507,10 @@
    "section": 2,
    "speaker": "narrator",
    "text": "Poison splashed his fan, and the feathers began to curl.",
-   "start": 85.63,
+   "start": 85.64,
    "end": 89.0,
    "anchor": 81.2,
-   "late": 4.43
+   "late": 4.44
   },
   {
    "section": 2,
@@ -634,7 +634,7 @@
    "speaker": "narrator",
    "text": "The kid took one black feather and walked home.",
    "start": 131.67,
-   "end": 134.41,
+   "end": 134.42,
    "anchor": 121.4,
    "late": 10.27
   },
@@ -642,17 +642,17 @@
    "section": 2,
    "speaker": "narrator",
    "text": "At sunrise, the village believed it was over.",
-   "start": 134.73,
+   "start": 134.74,
    "end": 137.35,
    "anchor": 122.6,
-   "late": 12.13
+   "late": 12.14
   },
   {
    "section": 2,
    "speaker": "narrator",
    "text": "But the grass around the well began to brown.",
    "start": 137.67,
-   "end": 140.25,
+   "end": 140.26,
    "anchor": 124.6,
    "late": 13.07
   },
@@ -660,10 +660,10 @@
    "section": 2,
    "speaker": "hydra_whisper",
    "text": "Thirsty?",
-   "start": 142.85,
+   "start": 142.86,
    "end": 143.93,
    "anchor": 132.5,
-   "late": 10.35
+   "late": 10.36
   },
   {
    "section": 2,

@@ -21,3 +21,6 @@ Word times are a syllable-proportional estimate inside each clip (Kokoro has no 
 cd episodes/hydra-vs-karasu-tengu/audio-anim && python3 make_voice.py && python3 post_voice.py && python3 make_music.py && bash mix_test.sh
 cd .. && python3 ../../tools/make_captions.py audio-anim/words.json --script script-anim.md --font "Bebas Neue" --size 92 --max-words 4 --max-chars 22 -o audio-anim/captions.ass
 Needs: kokoro-onnx, soundfile, numpy, scipy, ffmpeg with rubberband. captions_dyn.py --cut is for the timeline step (not done here).
+
+## Fix v2 (user: intro voices raspy)
+Hydra and Tengu intros now use the Kokoro blend 60% am_onyx + 40% bm_george, -3 st, no distortion/hiss layer; only a soft +40 ms whisper layer (low-passed, vol 0.3-0.35) plus: Hydra = very light water gurgle + damp short echo, Tengu = light hall echo. Other character voices: bit-crusher cut (rasp layer bits 8 mix 0.1, whisper layer mix 0.1, hoarse mix 0.08). Every clip is time-fitted (atempo + pad) to its previous duration, so words/sections/cues are unchanged within 0.01 s. Mix -14.2 LUFS, 147.65 s.

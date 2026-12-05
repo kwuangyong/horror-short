@@ -121,8 +121,8 @@ for i, u in enumerate(units):
     raw = f"{CL}/u_{i:02d}_raw.wav"; fx = f"{CL}/u_{i:02d}.wav"
     audio, _ = K.create(u["text"], voice=VS[u["speaker"]], speed=a.speed * VOICES[u["speaker"]][1] * (1.35 if u["section"] == 1 else 1.12 if u["speaker"] == "narrator" else 1.08), lang="en-us")
     x = trim(audio); wr(raw, x); char_fx(u["speaker"], raw, fx)
-    if u["text"] in OLD and abs(dur(fx) - OLD[u["text"]]) > 0.03 and u["speaker"].endswith(("intro",)):
-        r = dur(fx) / OLD[u["text"]]; ff("-i", fx, "-af", f"atempo={r:.4f}", "-ar", "48000", fx + ".t.wav"); os.replace(fx + ".t.wav", fx)
+    if u["text"] in OLD and abs(dur(fx) - OLD[u["text"]]) > 0.003:
+        r = dur(fx) / OLD[u["text"]]; ff("-i", fx, "-af", f"atempo={r:.4f},apad=whole_dur={OLD[u['text']]:.4f},atrim=0:{OLD[u['text']]:.4f}", "-ar", "48000", fx + ".t.wav"); os.replace(fx + ".t.wav", fx)
     d = dur(fx); u.update(file=os.path.basename(fx), dur=d, words=align(u["text"], d))
     print(i, u["speaker"], round(d, 2), u["anchor"], u["text"][:40], flush=True)
 json.dump(units, open(f"{HERE}/units.json", "w"), indent=1, ensure_ascii=False)

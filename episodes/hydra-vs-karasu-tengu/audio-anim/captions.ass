@@ -120,6 +120,6 @@ Dialogue: 0,0:02:15.48,0:02:16.60,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,
 Dialogue: 0,0:02:16.60,0:02:17.67,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}IT WAS {\c&H002F26E3&}OVER{\c&H00EBF2F5&}
 Dialogue: 0,0:02:17.67,0:02:18.35,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BUT THE GRASS
 Dialogue: 0,0:02:18.35,0:02:19.23,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AROUND THE WELL
-Dialogue: 0,0:02:19.23,0:02:20.57,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BEGAN TO {\c&H002F26E3&}BROWN{\c&H00EBF2F5&}
-Dialogue: 0,0:02:20.57,0:02:21.97,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}THIRSTY
-Dialogue: 0,0:02:21.97,0:02:23.20,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}DRINK
+Dialogue: 0,0:02:19.23,0:02:20.79,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BEGAN TO {\c&H002F26E3&}BROWN{\c&H00EBF2F5&}
+Dialogue: 0,0:02:22.85,0:02:24.25,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}THIRSTY
+Dialogue: 0,0:02:24.25,0:02:25.48,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}DRINK

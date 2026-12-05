@@ -1,4 +1,4 @@
-# HYDRA vs KARASU-TENGU · script-anim (Battle Spin, sakuga v4 + docs/11 v2) · Episode #010
+# HYDRA vs KARASU-TENGU · script-anim (Battle Spin, sakuga v4 + docs/07 (hợp nhất v2)) · Episode #010
 
 Word count (all `>` lines): about 337 (narration ~286 + intros 30 + FW1 4 + Tengu 4 + Hydra 4 + FW2 5 + kid 2 + whisper 2). Shots: 82. Estimated length: about 137 s (rate +12%).
 Combo: A1 (Tengu dominates first, Hydra wins by adapting) · B1 (kid safe) · C4 (village well) · E6 (orbs hook) · F dusk marsh fog · D (domain-hydra / domain-tengu intros, one battlefield: Kurama marsh).

@@ -21,7 +21,7 @@ const round = texts.filter((x) => /\bROUND\b/i.test(x.text)); round.length ? R('
 (D >= 120 && D <= 150) ? R('PASS', `duration ${D.toFixed(1)} s (120-150)`) : R('WARN', `duration ${D.toFixed(1)} s outside 120-150`);
 const placeholders = shots.filter((s) => splits.some((p) => s.t >= (p.t0 || 0) - 0.01 && s.t < Math.min(p.end, p.shatter) - 0.05));
 const realShots = shots.length - placeholders.length;
-(realShots >= 70 && realShots <= 85) ? R('PASS', `${realShots} shots (+${placeholders.length} under split-roll)`) : R('WARN', `${realShots} shots outside 70-85 (+${placeholders.length} under split-roll)`);
+(realShots >= 74 && realShots <= 85) ? R('PASS', `${realShots} shots (+${placeholders.length} under split-roll)`) : R('WARN', `${realShots} shots outside 74-85 (+${placeholders.length} under split-roll)`);
 const lens = shots.map((s, i) => (i + 1 < shots.length ? shots[i + 1].t : D) - s.t), longs = shots.filter((s, i) => lens[i] > 3.2 && !placeholders.includes(s));
 longs.length ? R('WARN', `shots longer than 3.2 s at ${longs.map((s) => s.t.toFixed(1)).join(', ')}`) : R('PASS', 'no shot longer than 3.2 s');
 const still = shots.filter((s) => !placeholders.includes(s) && !['pov', 'povgate', 'orbit', 'crane'].includes(s.type) && !(s.push && s.push !== 1) && !s.pan && !s.follow && s.type !== 'follow');
@@ -47,15 +47,15 @@ tl.sides && tl.sides.left && tl.sides.right ? R('PASS', `sides: monster LEFT = $
 const storyT = splits.length ? Math.max(...splits.map((s) => Math.min(s.end, s.shatter))) : 0;
 const storyScenes = new Set(shots.filter((s) => s.t >= storyT && s.scene).map((s) => s.scene));
 R(storyScenes.size <= 3 ? 'PASS' : 'WARN', `story scenes after ${storyT.toFixed(1)} s: ${[...storyScenes].join(', ') || '(inherited)'} (one battlefield; extra scenes only for opening/cliffhanger)`);
-// ---- 4b. docs/11 director rules v2 (all WARN: Boss decides at Gate 3)
+// ---- 4b. docs/07 director rules v2 (mục 4.1, 10, 11.1, 17) (all WARN: Boss decides at Gate 3)
 const st = shots.filter((s) => s.t >= storyT && !placeholders.includes(s));
-const kinds = new Set(st.map((s) => s.type)); kinds.size >= 9 ? R('PASS', `${kinds.size} camera types: ${[...kinds].join(', ')}`) : R('WARN', `only ${kinds.size} camera types in the story (docs/11: >= 9): ${[...kinds].join(', ')}`);
-const vsN = st.filter((s) => s.type === 'versus').length; st.length && vsN / st.length <= 0.25 ? R('PASS', `versus ${vsN}/${st.length} shots (<= 25%)`) : R('WARN', `versus is ${vsN}/${st.length} of story shots (docs/11: <= 25%, no fighting-game side view)`);
-let run = 0, maxRun = 0; st.forEach((s) => { run = s.type === 'versus' ? run + 1 : 0; maxRun = Math.max(maxRun, run); }); maxRun <= 2 ? R('PASS', 'no more than 2 versus shots in a row') : R('WARN', `${maxRun} versus shots in a row (docs/11: <= 2)`);
-const fw = shots.filter((s) => s.fw).length; fw >= 2 ? R('PASS', `${fw} fourth-wall shots (fw:true)`) : R('WARN', `${fw} fourth-wall shot(s) (docs/11: monster lunge at lens + guardian advice, mark shots with fw:true)`);
-const beams = fx.filter((f) => (f.type === 'beam' || f.type === 'beam-clash') && f.t0 >= storyT).length; beams <= 2 ? R('PASS', `${beams} beam/beam-clash (<= 2)`) : R('WARN', `${beams} beam/beam-clash in the story (docs/11: <= 2; use weapon/melee/summon/swarm instead)`);
-const fxKinds = new Set(fx.filter((f) => f.t0 >= storyT && !['dust', 'soil', 'smoke', 'powder', 'speed', 'impact', 'sparks', 'ripple', 'glint'].includes(f.type)).map((f) => f.type)); fxKinds.size >= 5 ? R('PASS', `${fxKinds.size} power fx kinds: ${[...fxKinds].join(', ')}`) : R('WARN', `only ${fxKinds.size} power fx kinds (docs/11: >= 5): ${[...fxKinds].join(', ')}`);
-const act1 = shots.filter((s) => s.t >= storyT && s.t < storyT + 28); ['pov', 'high'].forEach((k) => act1.some((s) => s.type === k) ? R('PASS', `Act 1 has a ${k} shot`) : R('WARN', `Act 1 (first 28 s of story) has no ${k} shot (docs/11 section 1)`));
+const kinds = new Set(st.map((s) => s.type)); kinds.size >= 9 ? R('PASS', `${kinds.size} camera types: ${[...kinds].join(', ')}`) : R('WARN', `only ${kinds.size} camera types in the story (docs/07: >= 9): ${[...kinds].join(', ')}`);
+const vsN = st.filter((s) => s.type === 'versus').length; st.length && vsN / st.length <= 0.25 ? R('PASS', `versus ${vsN}/${st.length} shots (<= 25%)`) : R('WARN', `versus is ${vsN}/${st.length} of story shots (docs/07: <= 25%, no fighting-game side view)`);
+let run = 0, maxRun = 0; st.forEach((s) => { run = s.type === 'versus' ? run + 1 : 0; maxRun = Math.max(maxRun, run); }); maxRun <= 2 ? R('PASS', 'no more than 2 versus shots in a row') : R('WARN', `${maxRun} versus shots in a row (docs/07: <= 2)`);
+const fw = shots.filter((s) => s.fw).length; fw >= 2 ? R('PASS', `${fw} fourth-wall shots (fw:true)`) : R('WARN', `${fw} fourth-wall shot(s) (docs/07: monster lunge at lens + guardian advice, mark shots with fw:true)`);
+const beams = fx.filter((f) => (f.type === 'beam' || f.type === 'beam-clash') && f.t0 >= storyT).length; beams <= 2 ? R('PASS', `${beams} beam/beam-clash (<= 2)`) : R('WARN', `${beams} beam/beam-clash in the story (docs/07: <= 2; use weapon/melee/summon/swarm instead)`);
+const fxKinds = new Set(fx.filter((f) => f.t0 >= storyT && !['dust', 'soil', 'smoke', 'powder', 'speed', 'impact', 'sparks', 'ripple', 'glint'].includes(f.type)).map((f) => f.type)); fxKinds.size >= 5 ? R('PASS', `${fxKinds.size} power fx kinds: ${[...fxKinds].join(', ')}`) : R('WARN', `only ${fxKinds.size} power fx kinds (docs/07: >= 5): ${[...fxKinds].join(', ')}`);
+const act1 = shots.filter((s) => s.t >= storyT && s.t < storyT + 28); ['pov', 'high'].forEach((k) => act1.some((s) => s.type === k) ? R('PASS', `Act 1 has a ${k} shot`) : R('WARN', `Act 1 (first 28 s of story) has no ${k} shot (docs/07 mục 4.1)`));
 // ---- 4c. Director v2 additions: known fx types, impact frame, speed ramp
 const KNOWN = ['beam', 'beam-clash', 'orbs', 'slash', 'pillar', 'glint', 'lightning', 'spikes', 'gust', 'melee-combo', 'swarm', 'chain', 'transform', 'shockwave', 'summon', 'dust', 'soil', 'smoke', 'powder', 'speed', 'impact', 'sparks', 'ripple', 'drool', 'notes', 'flame'];
 const unk = [...new Set(fx.map((f) => f.type).filter((k) => !KNOWN.includes(k)))]; unk.length ? R('WARN', `unknown fx type(s): ${unk.join(', ')} (typo? engine would ignore them)`) : R('PASS', 'all fx types known');

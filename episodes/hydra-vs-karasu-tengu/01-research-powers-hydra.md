@@ -2,7 +2,7 @@
 
 Scout · 2026-12-05 · "(story)" = chi tiết bịa để dẫn chuyện, không trình bày như dân gian. Link lấy từ kết quả tìm kiếm, xem chi tiết ở `01-research-hydra.md` mục 9.
 
-Quy ước Power Signature: hình thái · bảng màu (≤ 2 màu, mỗi chiêu khác nhau) · chuyển động · âm thanh · mẫu hoạt họa (docs/07 mục 10 hoặc fx mới của docs/11 mục 3). Không có `beam` nào trong bảng; tối đa 1 chiêu có dạng tia (không có).
+Quy ước Power Signature: hình thái · bảng màu (≤ 2 màu, mỗi chiêu khác nhau) · chuyển động · âm thanh · mẫu hoạt họa (docs/07 mục 10 hoặc fx mới của docs/07 mục 10). Không có `beam` nào trong bảng; tối đa 1 chiêu có dạng tia (không có).
 
 | # | Sức mạnh | Nguồn + link | Power Signature | Giới hạn |
 |---|---|---|---|---|
@@ -17,7 +17,7 @@ Quy ước Power Signature: hình thái · bảng màu (≤ 2 màu, mỗi chiêu
 - Bảng màu mỗi chiêu khác nhau (H1 lục+nâu, H2 xám+tím sẫm, H3 lục phát quang+trắng, H4 đen lục+tím, H5 xám bạc+nâu, H6 tím+xám). Hai chiêu liền kề không trùng cả màu lẫn fx.
 - Chiêu `beam`: không có. Dùng vật thể/biến đổi/địa hình để đạt ≥ 5 loại fx (`transform`, `orbs`, `rise`, `shockwave`, `pillar`, `summon`, `melee-combo`, `swarm`).
 
-## Gợi ý monster entrance (trồi từ đầm, docs/11 mục 1.1)
+## Gợi ý monster entrance (trồi từ đầm, docs/07 mục 4.1a)
 - **Chọn kiểu**: "nổi lên từ mặt nước" (đã có trong danh sách 1.1).
 - **Trình tự**: (1) mặt đầm phẳng lặng, nhạc tắt; (2) một bọt khí lớn nổi lên, sương tím cuộn; (3) mặt nước nổ tung, cổ đầu tiên trồi sát mắt bé (`ecu` mắt lục); (4) các cổ còn lại trồi lần lượt, từ xa đến gần; (5) đầu giữa, to nhất, thẳng đứng, ngửa lên nhìn trăng.
 - **Camera**: `low` ngước nhìn từ mặt nước; `pov` bé thấy cổ đầu tiên; `high` từ mái đền thấy cả đầm nổ tung.

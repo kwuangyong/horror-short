@@ -1,4 +1,4 @@
-// director_v2_demo.js - proves every Director v2 fx + shot type (docs/11 section 7). Silent, 30 s, vry (monster LEFT), grim (guardian RIGHT), kid.
+// director_v2_demo.js - proves every Director v2 fx + shot type (tools/anim/README.md "Director v2 additions"). Silent, 30 s, vry (monster LEFT), grim (guardian RIGHT), kid.
 //   node tools/anim/demo/director_v2_demo.js && node tools/anim/render.js --timeline tools/anim/demo/director_v2_demo.json --check
 const fs = require('fs'), path = require('path');
 const DUR = 30, FY = 1080, MX = 250, GX = 860;

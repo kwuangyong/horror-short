@@ -480,7 +480,7 @@
           s.setAttribute('points', P([[px - tx / L * bw, py - ty / L * bw], [px + tx / L * bw, py + ty / L * bw], [px + nx * up * hs - tx / L * bw * 0.6, py + ny * up * hs - ty / L * bw * 0.6]])); });
         e.g.setAttribute('display', r <= 0.002 ? 'none' : 'inline'); e.m1.setAttribute('display', r <= 0.002 ? 'none' : 'inline'); e.m2.setAttribute('display', r <= 0.002 ? 'none' : 'inline'); e.shadow.setAttribute('opacity', f2(0.28 * r)); }); } };
 
-  // ================================================================ DIRECTOR v2 fx (docs/11 section 7)
+  // ================================================================ DIRECTOR v2 fx (tools/anim/README.md "Director v2 additions")
   const setA = (e, o) => { for (const k in o) e.setAttribute(k, typeof o[k] === 'number' ? f2(o[k]) : o[k]); };
   const hid = (e, on) => e.setAttribute('display', on ? 'inline' : 'none');
   const bez = (A, Cc, B, s) => [(1 - s) * (1 - s) * A[0] + 2 * (1 - s) * s * Cc[0] + s * s * B[0], (1 - s) * (1 - s) * A[1] + 2 * (1 - s) * s * Cc[1] + s * s * B[1]];

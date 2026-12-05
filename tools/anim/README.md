@@ -126,7 +126,7 @@ Fx are simple (no real particles beyond dust/soil/impact/speed lines). Silhouett
 - Scale guide for colossal monsters: apep scale ~2.8 with thor scale 0.8 (Thor ≈ 1/4.5 of Apep's reared height); establishing shots zoom ~0.55–0.62, low angles `ground 0.84`.
 
 
-## Director v2 additions (docs/11 section 7; demo: `demo/director_v2_demo.js`)
+## Director v2 additions (tools/anim/README.md "Director v2 additions"; demo: `demo/director_v2_demo.js`)
 All deterministic, world coordinates, follow camera + 180-degree mirror; `dur` has a default. Colours are parameters.
 - `gust {t0,dur=1.1,x,y,[x2,y2],r=170,color,color2,feathers=14,fcolor,streaks=9}`: wind streaks + tumbling feathers A->B; without `x2,y2` = flat landing ring with radial feathers.
 - `melee-combo {t0,x,y,x2,y2,n=3,stagger=0.14,r=210,color,color2,hitColor,hit}`: n tapered curved blade trails (alternating arcs, 2 colours) + hit-spark burst on each cut.

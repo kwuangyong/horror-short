@@ -4,7 +4,7 @@
 
 ## Bảng sức mạnh (5 sức mạnh có nguồn + power signature)
 
-| # | Tên sức mạnh | Nguồn + link | Hình thái | Bảng màu (≤2) | Chuyển động | Âm thanh | Mẫu fx (docs/07 mục 10 / docs/11 backlog) | Giới hạn |
+| # | Tên sức mạnh | Nguồn + link | Hình thái | Bảng màu (≤2) | Chuyển động | Âm thanh | Mẫu fx (docs/07 mục 10 / docs/07 backlog) | Giới hạn |
 |---|---|---|---|---|---|---|---|---|
 | 1 | **Kiếm thuật Kurama** (cận chiến, chém vòng cung) | Noh *Kurama-tengu* thế kỷ 15 (S7 https://wwwres.meijigakuin.ac.jp/~pmjs/biblio/genpei-noh.html); truyền thống Yoshitsune học kiếm ở Kurama (S2, S4) | Cận chiến | Đen tuyền + bạc lưỡi kiếm | Lướt ngang 3 nhát chém liên hoàn, kết bằng chém chéo; lưỡi kiếm vẽ vòng cung | Tiếng kiếm rít xé gió, rồi tiếng "keng" khi đỡ | `melee-combo` + `slash` | Gãy kiếm khi đỡ đòn nặng `(story)`; khinh địch khi chỉ dùng kiếm |
 | 2 | **Quạt lông gọi gió** (hauchiwa) | Tengu cầm quạt lông phép, gió từ quạt (S1, S4 "magical fan"); Karasu-tengu cầm quạt (S5 `CHƯA XÁC MINH` chi tiết quạt quạ) | Vật thể + sóng (luồng gió) | Xanh gió nhạt + trắng lông | Quạt vung ngang một cú → luồng gió cong, cuốn lông đen xoáy theo, lật mặt nước | Tiếng vù gió trầm, dài | **`shockwave` gió** (cần fx mới `gust`, producer thêm vào `sakuga.js`, không dùng `beam`) | Quạt là vật phép: mất quạt → mất gió `(suy luận từ S4)`; quạt gió không thổi xa quá một vòng đầm `(story)` |
@@ -24,8 +24,8 @@ Ghi chú: #5 nối #2 để tạo "gió quạt thổi lửa đốt cổ" trong n
 Hydra: xem `01-research-powers.md` của tập hoặc scout khác. Hydra không dùng đòn "gió" → Tengu có tầm nhìn từ trên cao, Hydra có tầm gần và độc.
 
 ## Gợi ý kịch bản (cho writer, không phải thoại chính thức)
-### Guardian entrance (docs/11 mục 1.2, chọn "bay từ trời xuống")
-Mây đen dày trên đầm, một vệt đen xé mây từ trên cao rơi xuống. Cánh xòe ra, quạt gió làm mặt nước dạt, rồi Tengu đáp trên mái đền cong (cảnh `high` → `low`). Đứng nhìn xuống bé vài giây, rồi nhảy xuống chắn đòn đầu của Hydra. (Khớp docs/11 bảng 1.2.) Không dùng sấm sét để tránh trùng tập trước (nếu tập trước dùng sấm).
+### Guardian entrance (docs/07 mục 4.1b, chọn "bay từ trời xuống")
+Mây đen dày trên đầm, một vệt đen xé mây từ trên cao rơi xuống. Cánh xòe ra, quạt gió làm mặt nước dạt, rồi Tengu đáp trên mái đền cong (cảnh `high` → `low`). Đứng nhìn xuống bé vài giây, rồi nhảy xuống chắn đòn đầu của Hydra. (Khớp docs/07 bảng 1.2.) Không dùng sấm sét để tránh trùng tập trước (nếu tập trước dùng sấm).
 
 ### FW2 (Tengu, quay mặt nhìn ống kính, ≤ 8 từ)
 - Chính: **"Never drink from the marsh."** (5 từ) — khuyên tránh nước đầm. `(story)` về nội dung nước đầm, nhưng khớp "đừng tin bề ngoài" của lore tengu.

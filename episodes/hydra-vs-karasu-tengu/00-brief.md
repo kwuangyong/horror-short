@@ -1,13 +1,13 @@
 # Brief #010: Hydra vs Karasu-tengu (Hydra THẮNG)
 
-**Format**: sakuga v4 · luật docs/07 + **docs/11 v2** · 120–150 s, 70–85 cảnh.
+**Format**: sakuga v4 · luật docs/07 + **docs/07 (hợp nhất v2)** · 120–150 s, 70–85 cảnh.
 **Lý do ghép (1 câu)**: Hydra mọc lại đầu mỗi lần bị chặt, chỉ chịu lửa đốt cổ; Tengu có kiếm + quạt gió (thổi lửa) nên khắc Hydra, nhưng kiêu ngạo và chủ quan, còn độc Hydra phá vũ khí/cánh của y.
 **Tổ hợp**: A1 · B1 · C4 · E6 · F sương mù dày chạng vạng · D (dưới). Ghi `_registry.md` #010.
 
 ## Câu chuyện
 Làng hạ nguồn núi Kurama lấy nước từ đầm sương. Bé (the kid) xách đèn lồng ra đầm lấy nước. Tengu đang canh gác trên mái đền nhỏ ven đầm. Hydra trồi lên từ lòng đầm nhắm vào bé; Tengu bay xuống chắn đòn → bé chạy ra khỏi khung, nấp sau đá/torii xa. Tengu áp đảo bằng kiếm + gió lửa đốt cổ (nhịp 1), nhưng kiêu ngạo chặt nhiều không đốt hết (nhịp 2), máu độc làm cháy xém lông quạt và bào mòn cánh (cài từ Act 1, "story"), Hydra học né lửa, dụ Tengu bay thấp (nhịp 3). Đòn quyết định: cánh/quạt tê liệt, Hydra quấn Tengu xuống nước. Tengu bẻ gãy kiếm, dùng luồng gió cuối thổi bé ra khỏi vùng độc rồi gục (thua có danh dự), quay nhìn camera dặn người xem (FW2). Bé sống (B1).
 
-## docs/11 bắt buộc
+## Luật Đạo diễn v2 (docs/07) bắt buộc
 - **Monster entrance**: trồi từ lòng đầm (mặt nước nổ tung, các cổ trồi lần lượt).
 - **Guardian entrance**: bay xuyên mây → đáp mái đền → nhảy xuống chắn đòn đầu.
 - **Act 1 (14–18 cảnh, 5 nhịp)**: (1) bé xách đèn ra đầm, giếng làng (insert gài cú lửng), Tengu ngồi mái đền nhìn xuống; (2) điềm báo: nước sủi, cá chết, cỏ úa; (3) Hydra trồi lên; (4) POV bé: đèn soi thấy chín đôi mắt (`pov` + `ots` nhìn thẳng Hydra); (5) Tengu giáng lâm chắn đòn đầu → bé chạy khỏi khung.

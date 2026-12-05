@@ -6,7 +6,7 @@ argument-hint: <monster> vs <guardian> [--until script|audio|render]
 
 Bạn là **Boss**. Làm một tập Battle Spin cho: **$ARGUMENTS**
 
-Đọc trước (bắt buộc): **`docs/11-dao-dien-v2.md` (luật v2, thắng docs/07 khi mâu thuẫn; brief phải ghi monster entrance, guardian entrance, Power Signature mỗi chiêu, vị trí FW1/FW2)**, `docs/07-format-battle-spin.md` (luật nền), `docs/08-he-thong-bien-the.md` (tổ hợp biến thể, sức mạnh có nguồn, tạo hình), `docs/09-kho-nhan-vat.md` (phạm vi nhân vật), `episodes/_registry.md`, `docs/research/anime-power-techniques.md`, `CLAUDE.md` (3 cổng), `tools/anim/README.md`. **Tập mẫu chuẩn: `episodes/apep-vs-thor/`** (brief, research, kịch bản, âm thanh, timeline, build, review). Cấu trúc tối giản: `tools/anim/demo/sakuga_demo.js`.
+Đọc trước (bắt buộc): **`docs/07-format-battle-spin.md` mục 4.1, 9–11, 17 (luật Đạo diễn v2; brief phải ghi monster entrance, guardian entrance, Power Signature mỗi chiêu, vị trí FW1/FW2)**, `docs/07-format-battle-spin.md` (luật nền), `docs/08-he-thong-bien-the.md` (tổ hợp biến thể, sức mạnh có nguồn, tạo hình), `docs/09-kho-nhan-vat.md` (phạm vi nhân vật), `episodes/_registry.md`, `docs/research/anime-power-techniques.md`, `CLAUDE.md` (3 cổng), `tools/anim/README.md`. **Tập mẫu chuẩn: `episodes/apep-vs-thor/`** (brief, research, kịch bản, âm thanh, timeline, build, review). Cấu trúc tối giản: `tools/anim/demo/sakuga_demo.js`.
 
 ## 0. Chọn cặp
 - Cả hai nhân vật phải nằm trong `docs/09` (thần thoại / truyền thuyết / truyền thuyết đô thị phương Tây, Ai Cập cổ, Lưỡng Hà + Nhật Bản). Nhân vật ngoài phạm vi (Việt Nam, châu Á khác, có bản quyền, tín ngưỡng sống) → từ chối và đề xuất cặp trong docs/09 mục 4.
@@ -34,7 +34,7 @@ Gửi `mix-test.mp3` cho người dùng nghe. Dừng ở đây nếu `--until au
 
 ## 5. Dựng hoạt hình
 Giao `producer`: rig mới nếu thiếu (turnaround cho Boss duyệt trước) → `episodes/<slug>/anim/make_timeline.js` (theo `sakuga_demo.js`) → `--check` = `180-RULE OK` → `node tools/anim/validate.js episodes/<slug>/anim/timeline.json --script episodes/<slug>/script-anim.md` = 0 FAIL → `build-anim.sh` → `preview/<slug>.mp4` (< 15 MB), `preview/<slug>-sheet.jpg`, `qc-anim.md`.
-**Cổng 3**: xem các mốc trong bảng "Cổng 3" của `CLAUDE.md`. Thời lượng 120–150 s (> 2 phút), 70–85 cảnh. Lỗi hình → producer; lỗi nội dung → writer.
+**Cổng 3**: xem các mốc trong bảng "Cổng 3" của `CLAUDE.md`. Thời lượng 120–150 s (> 2 phút), 74–85 cảnh. Lỗi hình → producer; lỗi nội dung → writer.
 
 ## 6. Chốt
 Commit + push lên nhánh làm việc. Gửi `preview/<slug>.mp4` cho người dùng bằng SendUserFile. Báo (≤ 15 dòng): thời lượng, LUFS, số cảnh, tổ hợp A–F, điểm Cổng 2, điểm còn yếu, lệnh dựng lại.

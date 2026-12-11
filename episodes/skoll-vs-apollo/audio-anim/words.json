@@ -1,0 +1,2018 @@
+[
+  {
+    "word": "I",
+    "start": 4.85,
+    "end": 4.896,
+    "spk": "skoll"
+  },
+  {
+    "word": "am",
+    "start": 4.911,
+    "end": 5.09,
+    "spk": "skoll"
+  },
+  {
+    "word": "Skoll",
+    "start": 5.105,
+    "end": 5.643,
+    "spk": "skoll"
+  },
+  {
+    "word": "wolf",
+    "start": 5.867,
+    "end": 6.166,
+    "spk": "skoll"
+  },
+  {
+    "word": "of",
+    "start": 6.181,
+    "end": 6.3,
+    "spk": "skoll"
+  },
+  {
+    "word": "Ragnarok",
+    "start": 6.315,
+    "end": 7.211,
+    "spk": "skoll"
+  },
+  {
+    "word": "I",
+    "start": 7.603,
+    "end": 7.643,
+    "spk": "skoll"
+  },
+  {
+    "word": "hunt",
+    "start": 7.647,
+    "end": 7.922,
+    "spk": "skoll"
+  },
+  {
+    "word": "the",
+    "start": 7.937,
+    "end": 8.028,
+    "spk": "skoll"
+  },
+  {
+    "word": "sun",
+    "start": 8.044,
+    "end": 8.318,
+    "spk": "skoll"
+  },
+  {
+    "word": "across",
+    "start": 8.333,
+    "end": 8.745,
+    "spk": "skoll"
+  },
+  {
+    "word": "the",
+    "start": 8.761,
+    "end": 8.867,
+    "spk": "skoll"
+  },
+  {
+    "word": "sky",
+    "start": 8.883,
+    "end": 9.569,
+    "spk": "skoll"
+  },
+  {
+    "word": "Tonight",
+    "start": 9.929,
+    "end": 10.483,
+    "spk": "skoll"
+  },
+  {
+    "word": "I",
+    "start": 10.725,
+    "end": 10.846,
+    "spk": "skoll"
+  },
+  {
+    "word": "devour",
+    "start": 10.861,
+    "end": 11.389,
+    "spk": "skoll"
+  },
+  {
+    "word": "you",
+    "start": 11.404,
+    "end": 11.797,
+    "spk": "skoll"
+  },
+  {
+    "word": "I",
+    "start": 13.72,
+    "end": 13.813,
+    "spk": "apollo"
+  },
+  {
+    "word": "am",
+    "start": 13.842,
+    "end": 13.955,
+    "spk": "apollo"
+  },
+  {
+    "word": "Apollo",
+    "start": 13.983,
+    "end": 14.449,
+    "spk": "apollo"
+  },
+  {
+    "word": "lord",
+    "start": 14.675,
+    "end": 14.929,
+    "spk": "apollo"
+  },
+  {
+    "word": "of",
+    "start": 14.943,
+    "end": 15.042,
+    "spk": "apollo"
+  },
+  {
+    "word": "light",
+    "start": 15.071,
+    "end": 15.339,
+    "spk": "apollo"
+  },
+  {
+    "word": "and",
+    "start": 15.353,
+    "end": 15.452,
+    "spk": "apollo"
+  },
+  {
+    "word": "Delphi",
+    "start": 15.48,
+    "end": 16.13,
+    "spk": "apollo"
+  },
+  {
+    "word": "I",
+    "start": 16.534,
+    "end": 16.638,
+    "spk": "apollo"
+  },
+  {
+    "word": "slew",
+    "start": 16.652,
+    "end": 17.012,
+    "spk": "apollo"
+  },
+  {
+    "word": "the",
+    "start": 17.026,
+    "end": 17.156,
+    "spk": "apollo"
+  },
+  {
+    "word": "great",
+    "start": 17.184,
+    "end": 17.487,
+    "spk": "apollo"
+  },
+  {
+    "word": "Python",
+    "start": 17.515,
+    "end": 18.148,
+    "spk": "apollo"
+  },
+  {
+    "word": "Begone",
+    "start": 18.579,
+    "end": 19.067,
+    "spk": "apollo"
+  },
+  {
+    "word": "shadow",
+    "start": 19.315,
+    "end": 19.737,
+    "spk": "apollo"
+  },
+  {
+    "word": "beast",
+    "start": 19.767,
+    "end": 20.32,
+    "spk": "apollo"
+  },
+  {
+    "word": "At",
+    "start": 22.31,
+    "end": 22.419,
+    "spk": "narrator"
+  },
+  {
+    "word": "blood",
+    "start": 22.43,
+    "end": 22.697,
+    "spk": "narrator"
+  },
+  {
+    "word": "dusk",
+    "start": 22.708,
+    "end": 23.075,
+    "spk": "narrator"
+  },
+  {
+    "word": "a",
+    "start": 23.286,
+    "end": 23.326,
+    "spk": "narrator"
+  },
+  {
+    "word": "lost",
+    "start": 23.331,
+    "end": 23.664,
+    "spk": "narrator"
+  },
+  {
+    "word": "kid",
+    "start": 23.675,
+    "end": 23.842,
+    "spk": "narrator"
+  },
+  {
+    "word": "wandered",
+    "start": 23.853,
+    "end": 24.187,
+    "spk": "narrator"
+  },
+  {
+    "word": "into",
+    "start": 24.198,
+    "end": 24.375,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 24.387,
+    "end": 24.487,
+    "spk": "narrator"
+  },
+  {
+    "word": "ancient",
+    "start": 24.498,
+    "end": 24.853,
+    "spk": "narrator"
+  },
+  {
+    "word": "ruins",
+    "start": 24.864,
+    "end": 25.198,
+    "spk": "narrator"
+  },
+  {
+    "word": "of",
+    "start": 25.209,
+    "end": 25.298,
+    "spk": "narrator"
+  },
+  {
+    "word": "Delphi",
+    "start": 25.309,
+    "end": 25.765,
+    "spk": "narrator"
+  },
+  {
+    "word": "as",
+    "start": 25.776,
+    "end": 25.92,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 25.931,
+    "end": 26.02,
+    "spk": "narrator"
+  },
+  {
+    "word": "sunset",
+    "start": 26.031,
+    "end": 26.487,
+    "spk": "narrator"
+  },
+  {
+    "word": "suddenly",
+    "start": 26.498,
+    "end": 26.887,
+    "spk": "narrator"
+  },
+  {
+    "word": "froze",
+    "start": 26.898,
+    "end": 27.454,
+    "spk": "narrator"
+  },
+  {
+    "word": "Something",
+    "start": 28.374,
+    "end": 28.731,
+    "spk": "narrator"
+  },
+  {
+    "word": "massive",
+    "start": 28.742,
+    "end": 29.095,
+    "spk": "narrator"
+  },
+  {
+    "word": "dropped",
+    "start": 29.106,
+    "end": 29.426,
+    "spk": "narrator"
+  },
+  {
+    "word": "out",
+    "start": 29.437,
+    "end": 29.569,
+    "spk": "narrator"
+  },
+  {
+    "word": "of",
+    "start": 29.58,
+    "end": 29.635,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 29.646,
+    "end": 29.735,
+    "spk": "narrator"
+  },
+  {
+    "word": "dying",
+    "start": 29.746,
+    "end": 30.088,
+    "spk": "narrator"
+  },
+  {
+    "word": "sky",
+    "start": 30.099,
+    "end": 30.507,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 30.76,
+    "end": 30.838,
+    "spk": "narrator"
+  },
+  {
+    "word": "Norse",
+    "start": 30.849,
+    "end": 31.135,
+    "spk": "narrator"
+  },
+  {
+    "word": "wolf",
+    "start": 31.146,
+    "end": 31.389,
+    "spk": "narrator"
+  },
+  {
+    "word": "fated",
+    "start": 31.4,
+    "end": 31.698,
+    "spk": "narrator"
+  },
+  {
+    "word": "to",
+    "start": 31.709,
+    "end": 31.775,
+    "spk": "narrator"
+  },
+  {
+    "word": "swallow",
+    "start": 31.786,
+    "end": 32.172,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 32.183,
+    "end": 32.282,
+    "spk": "narrator"
+  },
+  {
+    "word": "sun",
+    "start": 32.294,
+    "end": 32.657,
+    "spk": "narrator"
+  },
+  {
+    "word": "every",
+    "start": 32.669,
+    "end": 32.9,
+    "spk": "narrator"
+  },
+  {
+    "word": "day",
+    "start": 32.911,
+    "end": 33.187,
+    "spk": "narrator"
+  },
+  {
+    "word": "until",
+    "start": 33.198,
+    "end": 33.485,
+    "spk": "narrator"
+  },
+  {
+    "word": "Ragnarok",
+    "start": 33.496,
+    "end": 34.124,
+    "spk": "narrator"
+  },
+  {
+    "word": "Hungry",
+    "start": 35.036,
+    "end": 35.336,
+    "spk": "narrator"
+  },
+  {
+    "word": "for",
+    "start": 35.347,
+    "end": 35.536,
+    "spk": "narrator"
+  },
+  {
+    "word": "every",
+    "start": 35.547,
+    "end": 35.758,
+    "spk": "narrator"
+  },
+  {
+    "word": "spark",
+    "start": 35.769,
+    "end": 36.091,
+    "spk": "narrator"
+  },
+  {
+    "word": "of",
+    "start": 36.102,
+    "end": 36.18,
+    "spk": "narrator"
+  },
+  {
+    "word": "light",
+    "start": 36.191,
+    "end": 36.435,
+    "spk": "narrator"
+  },
+  {
+    "word": "Skoll",
+    "start": 36.668,
+    "end": 37.023,
+    "spk": "narrator"
+  },
+  {
+    "word": "lunged",
+    "start": 37.034,
+    "end": 37.333,
+    "spk": "narrator"
+  },
+  {
+    "word": "to",
+    "start": 37.344,
+    "end": 37.444,
+    "spk": "narrator"
+  },
+  {
+    "word": "erase",
+    "start": 37.455,
+    "end": 37.81,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 37.822,
+    "end": 37.91,
+    "spk": "narrator"
+  },
+  {
+    "word": "child",
+    "start": 37.921,
+    "end": 38.287,
+    "spk": "narrator"
+  },
+  {
+    "word": "before",
+    "start": 38.299,
+    "end": 38.587,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 38.598,
+    "end": 38.654,
+    "spk": "narrator"
+  },
+  {
+    "word": "mountain",
+    "start": 38.665,
+    "end": 38.998,
+    "spk": "narrator"
+  },
+  {
+    "word": "went",
+    "start": 39.009,
+    "end": 39.175,
+    "spk": "narrator"
+  },
+  {
+    "word": "dark",
+    "start": 39.186,
+    "end": 39.597,
+    "spk": "narrator"
+  },
+  {
+    "word": "But",
+    "start": 40.503,
+    "end": 40.565,
+    "spk": "narrator"
+  },
+  {
+    "word": "a",
+    "start": 40.576,
+    "end": 40.631,
+    "spk": "narrator"
+  },
+  {
+    "word": "pillar",
+    "start": 40.642,
+    "end": 40.994,
+    "spk": "narrator"
+  },
+  {
+    "word": "of",
+    "start": 41.005,
+    "end": 41.104,
+    "spk": "narrator"
+  },
+  {
+    "word": "golden",
+    "start": 41.115,
+    "end": 41.434,
+    "spk": "narrator"
+  },
+  {
+    "word": "sunlight",
+    "start": 41.444,
+    "end": 41.862,
+    "spk": "narrator"
+  },
+  {
+    "word": "shattered",
+    "start": 41.873,
+    "end": 42.247,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 42.258,
+    "end": 42.335,
+    "spk": "narrator"
+  },
+  {
+    "word": "gloom",
+    "start": 42.346,
+    "end": 42.676,
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 42.907,
+    "end": 42.984,
+    "spk": "narrator"
+  },
+  {
+    "word": "Apollo",
+    "start": 42.995,
+    "end": 43.347,
+    "spk": "narrator"
+  },
+  {
+    "word": "descended",
+    "start": 43.358,
+    "end": 43.753,
+    "spk": "narrator"
+  },
+  {
+    "word": "to",
+    "start": 43.764,
+    "end": 43.841,
+    "spk": "narrator"
+  },
+  {
+    "word": "block",
+    "start": 43.852,
+    "end": 44.16,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 44.171,
+    "end": 44.237,
+    "spk": "narrator"
+  },
+  {
+    "word": "monster's",
+    "start": 44.248,
+    "end": 44.688,
+    "spk": "narrator"
+  },
+  {
+    "word": "claws",
+    "start": 44.699,
+    "end": 45.238,
+    "spk": "narrator"
+  },
+  {
+    "word": "The",
+    "start": 46.14,
+    "end": 46.196,
+    "spk": "narrator"
+  },
+  {
+    "word": "kid",
+    "start": 46.207,
+    "end": 46.426,
+    "spk": "narrator"
+  },
+  {
+    "word": "sprinted",
+    "start": 46.437,
+    "end": 46.809,
+    "spk": "narrator"
+  },
+  {
+    "word": "behind",
+    "start": 46.82,
+    "end": 47.116,
+    "spk": "narrator"
+  },
+  {
+    "word": "a",
+    "start": 47.127,
+    "end": 47.17,
+    "spk": "narrator"
+  },
+  {
+    "word": "fallen",
+    "start": 47.181,
+    "end": 47.521,
+    "spk": "narrator"
+  },
+  {
+    "word": "pillar",
+    "start": 47.532,
+    "end": 47.838,
+    "spk": "narrator"
+  },
+  {
+    "word": "leaving",
+    "start": 48.09,
+    "end": 48.32,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 48.331,
+    "end": 48.408,
+    "spk": "narrator"
+  },
+  {
+    "word": "god",
+    "start": 48.419,
+    "end": 48.66,
+    "spk": "narrator"
+  },
+  {
+    "word": "of",
+    "start": 48.671,
+    "end": 48.758,
+    "spk": "narrator"
+  },
+  {
+    "word": "Delphi",
+    "start": 48.769,
+    "end": 49.164,
+    "spk": "narrator"
+  },
+  {
+    "word": "alone",
+    "start": 49.175,
+    "end": 49.547,
+    "spk": "narrator"
+  },
+  {
+    "word": "with",
+    "start": 49.558,
+    "end": 49.667,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 49.678,
+    "end": 49.766,
+    "spk": "narrator"
+  },
+  {
+    "word": "sun-eater",
+    "start": 49.777,
+    "end": 50.303,
+    "spk": "narrator"
+  },
+  {
+    "word": "Apollo",
+    "start": 51.181,
+    "end": 51.556,
+    "spk": "narrator"
+  },
+  {
+    "word": "drew",
+    "start": 51.567,
+    "end": 51.779,
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 51.79,
+    "end": 51.946,
+    "spk": "narrator"
+  },
+  {
+    "word": "silver",
+    "start": 51.957,
+    "end": 52.269,
+    "spk": "narrator"
+  },
+  {
+    "word": "bow",
+    "start": 52.28,
+    "end": 52.558,
+    "spk": "narrator"
+  },
+  {
+    "word": "master",
+    "start": 52.803,
+    "end": 53.148,
+    "spk": "narrator"
+  },
+  {
+    "word": "of",
+    "start": 53.159,
+    "end": 53.237,
+    "spk": "narrator"
+  },
+  {
+    "word": "sun",
+    "start": 53.249,
+    "end": 53.56,
+    "spk": "narrator"
+  },
+  {
+    "word": "music",
+    "start": 53.772,
+    "end": 54.139,
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 54.306,
+    "end": 54.406,
+    "spk": "narrator"
+  },
+  {
+    "word": "plague",
+    "start": 54.418,
+    "end": 54.796,
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 55.086,
+    "end": 55.23,
+    "spk": "narrator"
+  },
+  {
+    "word": "rained",
+    "start": 55.241,
+    "end": 55.486,
+    "spk": "narrator"
+  },
+  {
+    "word": "solar",
+    "start": 55.498,
+    "end": 55.898,
+    "spk": "narrator"
+  },
+  {
+    "word": "arrows",
+    "start": 55.91,
+    "end": 56.199,
+    "spk": "narrator"
+  },
+  {
+    "word": "across",
+    "start": 56.21,
+    "end": 56.566,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 56.578,
+    "end": 56.667,
+    "spk": "narrator"
+  },
+  {
+    "word": "wolf's",
+    "start": 56.678,
+    "end": 56.956,
+    "spk": "narrator"
+  },
+  {
+    "word": "hide",
+    "start": 56.967,
+    "end": 57.357,
+    "spk": "narrator"
+  },
+  {
+    "word": "Skoll",
+    "start": 58.269,
+    "end": 58.604,
+    "spk": "narrator"
+  },
+  {
+    "word": "blurred",
+    "start": 58.615,
+    "end": 58.88,
+    "spk": "narrator"
+  },
+  {
+    "word": "at",
+    "start": 58.891,
+    "end": 58.968,
+    "spk": "narrator"
+  },
+  {
+    "word": "sky-chase",
+    "start": 58.979,
+    "end": 59.509,
+    "spk": "narrator"
+  },
+  {
+    "word": "speed",
+    "start": 59.52,
+    "end": 59.873,
+    "spk": "narrator"
+  },
+  {
+    "word": "yet",
+    "start": 60.127,
+    "end": 60.248,
+    "spk": "narrator"
+  },
+  {
+    "word": "Apollo's",
+    "start": 60.259,
+    "end": 60.678,
+    "spk": "narrator"
+  },
+  {
+    "word": "Delphic",
+    "start": 60.689,
+    "end": 61.031,
+    "spk": "narrator"
+  },
+  {
+    "word": "prophecy",
+    "start": 61.042,
+    "end": 61.506,
+    "spk": "narrator"
+  },
+  {
+    "word": "read",
+    "start": 61.517,
+    "end": 61.759,
+    "spk": "narrator"
+  },
+  {
+    "word": "every",
+    "start": 61.77,
+    "end": 61.969,
+    "spk": "narrator"
+  },
+  {
+    "word": "lunge",
+    "start": 61.98,
+    "end": 62.3,
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 62.311,
+    "end": 62.432,
+    "spk": "narrator"
+  },
+  {
+    "word": "slashed",
+    "start": 62.443,
+    "end": 62.785,
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 62.796,
+    "end": 62.907,
+    "spk": "narrator"
+  },
+  {
+    "word": "flank",
+    "start": 62.918,
+    "end": 63.237,
+    "spk": "narrator"
+  },
+  {
+    "word": "open",
+    "start": 63.249,
+    "end": 63.613,
+    "spk": "narrator"
+  },
+  {
+    "word": "So",
+    "start": 64.504,
+    "end": 64.717,
+    "spk": "narrator"
+  },
+  {
+    "word": "Skoll",
+    "start": 64.728,
+    "end": 65.082,
+    "spk": "narrator"
+  },
+  {
+    "word": "slammed",
+    "start": 65.094,
+    "end": 65.437,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 65.448,
+    "end": 65.525,
+    "spk": "narrator"
+  },
+  {
+    "word": "stone",
+    "start": 65.536,
+    "end": 65.935,
+    "spk": "narrator"
+  },
+  {
+    "word": "dragging",
+    "start": 66.156,
+    "end": 66.555,
+    "spk": "narrator"
+  },
+  {
+    "word": "jagged",
+    "start": 66.566,
+    "end": 66.931,
+    "spk": "narrator"
+  },
+  {
+    "word": "black",
+    "start": 66.942,
+    "end": 67.197,
+    "spk": "narrator"
+  },
+  {
+    "word": "spires",
+    "start": 67.208,
+    "end": 67.629,
+    "spk": "narrator"
+  },
+  {
+    "word": "of",
+    "start": 67.64,
+    "end": 67.729,
+    "spk": "narrator"
+  },
+  {
+    "word": "Norse",
+    "start": 67.74,
+    "end": 68.039,
+    "spk": "narrator"
+  },
+  {
+    "word": "Ironwood",
+    "start": 68.05,
+    "end": 68.47,
+    "spk": "narrator"
+  },
+  {
+    "word": "straight",
+    "start": 68.481,
+    "end": 68.802,
+    "spk": "narrator"
+  },
+  {
+    "word": "through",
+    "start": 68.814,
+    "end": 68.957,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 68.969,
+    "end": 69.057,
+    "spk": "narrator"
+  },
+  {
+    "word": "Greek",
+    "start": 69.068,
+    "end": 69.312,
+    "spk": "narrator"
+  },
+  {
+    "word": "temple",
+    "start": 69.323,
+    "end": 69.6,
+    "spk": "narrator"
+  },
+  {
+    "word": "floor",
+    "start": 69.611,
+    "end": 70.031,
+    "spk": "narrator"
+  },
+  {
+    "word": "His",
+    "start": 70.91,
+    "end": 71.025,
+    "spk": "narrator"
+  },
+  {
+    "word": "howl",
+    "start": 71.036,
+    "end": 71.256,
+    "spk": "narrator"
+  },
+  {
+    "word": "stained",
+    "start": 71.267,
+    "end": 71.563,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 71.574,
+    "end": 71.618,
+    "spk": "narrator"
+  },
+  {
+    "word": "heavens",
+    "start": 71.629,
+    "end": 71.992,
+    "spk": "narrator"
+  },
+  {
+    "word": "crimson",
+    "start": 72.002,
+    "end": 72.431,
+    "spk": "narrator"
+  },
+  {
+    "word": "hurling",
+    "start": 72.694,
+    "end": 72.969,
+    "spk": "narrator"
+  },
+  {
+    "word": "blazing",
+    "start": 72.98,
+    "end": 73.331,
+    "spk": "narrator"
+  },
+  {
+    "word": "eclipse",
+    "start": 73.342,
+    "end": 73.705,
+    "spk": "narrator"
+  },
+  {
+    "word": "orbs",
+    "start": 73.716,
+    "end": 74.001,
+    "spk": "narrator"
+  },
+  {
+    "word": "that",
+    "start": 74.012,
+    "end": 74.155,
+    "spk": "narrator"
+  },
+  {
+    "word": "forced",
+    "start": 74.166,
+    "end": 74.484,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 74.495,
+    "end": 74.561,
+    "spk": "narrator"
+  },
+  {
+    "word": "radiant",
+    "start": 74.572,
+    "end": 74.924,
+    "spk": "narrator"
+  },
+  {
+    "word": "god",
+    "start": 74.935,
+    "end": 75.231,
+    "spk": "narrator"
+  },
+  {
+    "word": "onto",
+    "start": 75.242,
+    "end": 75.451,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 75.462,
+    "end": 75.539,
+    "spk": "narrator"
+  },
+  {
+    "word": "defensive",
+    "start": 75.55,
+    "end": 76.132,
+    "spk": "narrator"
+  },
+  {
+    "word": "Feed",
+    "start": 77.109,
+    "end": 77.355,
+    "spk": "skoll"
+  },
+  {
+    "word": "me",
+    "start": 77.371,
+    "end": 77.481,
+    "spk": "skoll"
+  },
+  {
+    "word": "your",
+    "start": 77.496,
+    "end": 77.685,
+    "spk": "skoll"
+  },
+  {
+    "word": "light",
+    "start": 77.701,
+    "end": 78.345,
+    "spk": "skoll"
+  },
+  {
+    "word": "Apollo",
+    "start": 79.303,
+    "end": 79.675,
+    "spk": "narrator"
+  },
+  {
+    "word": "fired",
+    "start": 79.686,
+    "end": 80.064,
+    "spk": "narrator"
+  },
+  {
+    "word": "pure",
+    "start": 80.075,
+    "end": 80.331,
+    "spk": "narrator"
+  },
+  {
+    "word": "sunlight",
+    "start": 80.342,
+    "end": 80.809,
+    "spk": "narrator"
+  },
+  {
+    "word": "but",
+    "start": 80.998,
+    "end": 81.131,
+    "spk": "narrator"
+  },
+  {
+    "word": "Skoll",
+    "start": 81.142,
+    "end": 81.498,
+    "spk": "narrator"
+  },
+  {
+    "word": "only",
+    "start": 81.509,
+    "end": 81.776,
+    "spk": "narrator"
+  },
+  {
+    "word": "opened",
+    "start": 81.787,
+    "end": 82.054,
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 82.065,
+    "end": 82.209,
+    "spk": "narrator"
+  },
+  {
+    "word": "jaws",
+    "start": 82.22,
+    "end": 82.587,
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 82.598,
+    "end": 82.676,
+    "spk": "narrator"
+  },
+  {
+    "word": "drank",
+    "start": 82.687,
+    "end": 82.954,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 82.965,
+    "end": 83.043,
+    "spk": "narrator"
+  },
+  {
+    "word": "beam",
+    "start": 83.054,
+    "end": 83.388,
+    "spk": "narrator"
+  },
+  {
+    "word": "pulling",
+    "start": 83.654,
+    "end": 83.932,
+    "spk": "narrator"
+  },
+  {
+    "word": "a",
+    "start": 83.943,
+    "end": 83.999,
+    "spk": "narrator"
+  },
+  {
+    "word": "total",
+    "start": 84.01,
+    "end": 84.321,
+    "spk": "narrator"
+  },
+  {
+    "word": "eclipse",
+    "start": 84.332,
+    "end": 84.677,
+    "spk": "narrator"
+  },
+  {
+    "word": "down",
+    "start": 84.688,
+    "end": 85.055,
+    "spk": "narrator"
+  },
+  {
+    "word": "Pure",
+    "start": 85.965,
+    "end": 86.177,
+    "spk": "narrator"
+  },
+  {
+    "word": "light",
+    "start": 86.188,
+    "end": 86.42,
+    "spk": "narrator"
+  },
+  {
+    "word": "only",
+    "start": 86.431,
+    "end": 86.641,
+    "spk": "narrator"
+  },
+  {
+    "word": "fed",
+    "start": 86.652,
+    "end": 86.873,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 86.884,
+    "end": 86.961,
+    "spk": "narrator"
+  },
+  {
+    "word": "sun-eater",
+    "start": 86.972,
+    "end": 87.436,
+    "spk": "narrator"
+  },
+  {
+    "word": "slamming",
+    "start": 87.679,
+    "end": 88.066,
+    "spk": "narrator"
+  },
+  {
+    "word": "Apollo",
+    "start": 88.077,
+    "end": 88.463,
+    "spk": "narrator"
+  },
+  {
+    "word": "to",
+    "start": 88.474,
+    "end": 88.574,
+    "spk": "narrator"
+  },
+  {
+    "word": "one",
+    "start": 88.585,
+    "end": 88.806,
+    "spk": "narrator"
+  },
+  {
+    "word": "knee",
+    "start": 88.817,
+    "end": 88.982,
+    "spk": "narrator"
+  },
+  {
+    "word": "while",
+    "start": 88.993,
+    "end": 89.159,
+    "spk": "narrator"
+  },
+  {
+    "word": "freezing",
+    "start": 89.17,
+    "end": 89.579,
+    "spk": "narrator"
+  },
+  {
+    "word": "darkness",
+    "start": 89.59,
+    "end": 90.02,
+    "spk": "narrator"
+  },
+  {
+    "word": "closed",
+    "start": 90.031,
+    "end": 90.385,
+    "spk": "narrator"
+  },
+  {
+    "word": "around",
+    "start": 90.396,
+    "end": 90.628,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 90.639,
+    "end": 90.683,
+    "spk": "narrator"
+  },
+  {
+    "word": "hiding",
+    "start": 90.694,
+    "end": 91.025,
+    "spk": "narrator"
+  },
+  {
+    "word": "child",
+    "start": 91.036,
+    "end": 91.555,
+    "spk": "narrator"
+  },
+  {
+    "word": "Then",
+    "start": 92.456,
+    "end": 92.611,
+    "spk": "narrator"
+  },
+  {
+    "word": "Apollo",
+    "start": 92.622,
+    "end": 93.001,
+    "spk": "narrator"
+  },
+  {
+    "word": "stopped",
+    "start": 93.012,
+    "end": 93.345,
+    "spk": "narrator"
+  },
+  {
+    "word": "fighting",
+    "start": 93.357,
+    "end": 93.679,
+    "spk": "narrator"
+  },
+  {
+    "word": "with",
+    "start": 93.69,
+    "end": 93.802,
+    "spk": "narrator"
+  },
+  {
+    "word": "light",
+    "start": 93.813,
+    "end": 94.135,
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 94.358,
+    "end": 94.492,
+    "spk": "narrator"
+  },
+  {
+    "word": "struck",
+    "start": 94.503,
+    "end": 94.781,
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 94.792,
+    "end": 94.926,
+    "spk": "narrator"
+  },
+  {
+    "word": "golden",
+    "start": 94.937,
+    "end": 95.248,
+    "spk": "narrator"
+  },
+  {
+    "word": "lyre",
+    "start": 95.259,
+    "end": 95.571,
+    "spk": "narrator"
+  },
+  {
+    "word": "shattering",
+    "start": 95.838,
+    "end": 96.25,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 96.261,
+    "end": 96.35,
+    "spk": "narrator"
+  },
+  {
+    "word": "Ironwood",
+    "start": 96.361,
+    "end": 96.839,
+    "spk": "narrator"
+  },
+  {
+    "word": "spires",
+    "start": 96.85,
+    "end": 97.284,
+    "spk": "narrator"
+  },
+  {
+    "word": "with",
+    "start": 97.296,
+    "end": 97.418,
+    "spk": "narrator"
+  },
+  {
+    "word": "divine",
+    "start": 97.429,
+    "end": 97.819,
+    "spk": "narrator"
+  },
+  {
+    "word": "sound",
+    "start": 97.83,
+    "end": 98.308,
+    "spk": "narrator"
+  },
+  {
+    "word": "Taste",
+    "start": 99.253,
+    "end": 99.559,
+    "spk": "apollo"
+  },
+  {
+    "word": "the",
+    "start": 99.588,
+    "end": 99.704,
+    "spk": "apollo"
+  },
+  {
+    "word": "plague",
+    "start": 99.719,
+    "end": 100.068,
+    "spk": "apollo"
+  },
+  {
+    "word": "of",
+    "start": 100.083,
+    "end": 100.199,
+    "spk": "apollo"
+  },
+  {
+    "word": "Delphi",
+    "start": 100.229,
+    "end": 100.884,
+    "spk": "apollo"
+  },
+  {
+    "word": "Stunned",
+    "start": 101.848,
+    "end": 102.168,
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 102.179,
+    "end": 102.268,
+    "spk": "narrator"
+  },
+  {
+    "word": "furious",
+    "start": 102.279,
+    "end": 102.831,
+    "spk": "narrator"
+  },
+  {
+    "word": "Skoll",
+    "start": 103.03,
+    "end": 103.405,
+    "spk": "narrator"
+  },
+  {
+    "word": "unleashed",
+    "start": 103.416,
+    "end": 103.825,
+    "spk": "narrator"
+  },
+  {
+    "word": "Ragnarok's",
+    "start": 103.836,
+    "end": 104.377,
+    "spk": "narrator"
+  },
+  {
+    "word": "eclipse",
+    "start": 104.388,
+    "end": 104.753,
+    "spk": "narrator"
+  },
+  {
+    "word": "beam",
+    "start": 104.764,
+    "end": 105.095,
+    "spk": "narrator"
+  },
+  {
+    "word": "clashing",
+    "start": 105.371,
+    "end": 105.78,
+    "spk": "narrator"
+  },
+  {
+    "word": "head-on",
+    "start": 105.791,
+    "end": 106.122,
+    "spk": "narrator"
+  },
+  {
+    "word": "against",
+    "start": 106.133,
+    "end": 106.42,
+    "spk": "narrator"
+  },
+  {
+    "word": "Apollo's",
+    "start": 106.431,
+    "end": 106.862,
+    "spk": "narrator"
+  },
+  {
+    "word": "ancient",
+    "start": 106.873,
+    "end": 107.194,
+    "spk": "narrator"
+  },
+  {
+    "word": "arrows",
+    "start": 107.205,
+    "end": 107.514,
+    "spk": "narrator"
+  },
+  {
+    "word": "of",
+    "start": 107.525,
+    "end": 107.602,
+    "spk": "narrator"
+  },
+  {
+    "word": "plague",
+    "start": 107.613,
+    "end": 108.011,
+    "spk": "narrator"
+  },
+  {
+    "word": "A",
+    "start": 109.486,
+    "end": 109.536,
+    "spk": "narrator"
+  },
+  {
+    "word": "wolf",
+    "start": 109.548,
+    "end": 109.876,
+    "spk": "narrator"
+  },
+  {
+    "word": "built",
+    "start": 109.887,
+    "end": 110.102,
+    "spk": "narrator"
+  },
+  {
+    "word": "to",
+    "start": 110.114,
+    "end": 110.215,
+    "spk": "narrator"
+  },
+  {
+    "word": "eat",
+    "start": 110.227,
+    "end": 110.419,
+    "spk": "narrator"
+  },
+  {
+    "word": "sunlight",
+    "start": 110.43,
+    "end": 110.917,
+    "spk": "narrator"
+  },
+  {
+    "word": "cannot",
+    "start": 110.928,
+    "end": 111.245,
+    "spk": "narrator"
+  },
+  {
+    "word": "swallow",
+    "start": 111.256,
+    "end": 111.63,
+    "spk": "narrator"
+  },
+  {
+    "word": "pestilence",
+    "start": 111.641,
+    "end": 112.286,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 112.558,
+    "end": 112.682,
+    "spk": "narrator"
+  },
+  {
+    "word": "cursed",
+    "start": 112.694,
+    "end": 112.988,
+    "spk": "narrator"
+  },
+  {
+    "word": "shaft",
+    "start": 112.999,
+    "end": 113.418,
+    "spk": "narrator"
+  },
+  {
+    "word": "burst",
+    "start": 113.429,
+    "end": 113.723,
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 113.735,
+    "end": 113.87,
+    "spk": "narrator"
+  },
+  {
+    "word": "throat",
+    "start": 113.882,
+    "end": 114.176,
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 114.187,
+    "end": 114.289,
+    "spk": "narrator"
+  },
+  {
+    "word": "freed",
+    "start": 114.301,
+    "end": 114.583,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 114.595,
+    "end": 114.674,
+    "spk": "narrator"
+  },
+  {
+    "word": "sun.",
+    "start": 114.685,
+    "end": 115.07,
+    "spk": "narrator"
+  },
+  {
+    "word": "Warm",
+    "start": 115.977,
+    "end": 116.189,
+    "spk": "narrator"
+  },
+  {
+    "word": "morning",
+    "start": 116.2,
+    "end": 116.51,
+    "spk": "narrator"
+  },
+  {
+    "word": "light",
+    "start": 116.521,
+    "end": 116.743,
+    "spk": "narrator"
+  },
+  {
+    "word": "washed",
+    "start": 116.754,
+    "end": 117.108,
+    "spk": "narrator"
+  },
+  {
+    "word": "over",
+    "start": 117.119,
+    "end": 117.297,
+    "spk": "narrator"
+  },
+  {
+    "word": "Delphi",
+    "start": 117.308,
+    "end": 117.806,
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 118.027,
+    "end": 118.138,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 118.149,
+    "end": 118.227,
+    "spk": "narrator"
+  },
+  {
+    "word": "kid",
+    "start": 118.238,
+    "end": 118.47,
+    "spk": "narrator"
+  },
+  {
+    "word": "stepped",
+    "start": 118.481,
+    "end": 118.792,
+    "spk": "narrator"
+  },
+  {
+    "word": "out",
+    "start": 118.803,
+    "end": 119.002,
+    "spk": "narrator"
+  },
+  {
+    "word": "unharmed",
+    "start": 119.013,
+    "end": 119.511,
+    "spk": "narrator"
+  },
+  {
+    "word": "beside",
+    "start": 119.522,
+    "end": 119.866,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 119.877,
+    "end": 119.943,
+    "spk": "narrator"
+  },
+  {
+    "word": "weary",
+    "start": 119.954,
+    "end": 120.22,
+    "spk": "narrator"
+  },
+  {
+    "word": "sun",
+    "start": 120.231,
+    "end": 120.486,
+    "spk": "narrator"
+  },
+  {
+    "word": "god",
+    "start": 120.497,
+    "end": 120.884,
+    "spk": "narrator"
+  },
+  {
+    "word": "Go",
+    "start": 122.036,
+    "end": 122.17,
+    "spk": "apollo"
+  },
+  {
+    "word": "home",
+    "start": 122.184,
+    "end": 122.569,
+    "spk": "apollo"
+  },
+  {
+    "word": "child",
+    "start": 122.798,
+    "end": 123.397,
+    "spk": "apollo"
+  },
+  {
+    "word": "Never",
+    "start": 123.74,
+    "end": 124.035,
+    "spk": "apollo"
+  },
+  {
+    "word": "trust",
+    "start": 124.05,
+    "end": 124.434,
+    "spk": "apollo"
+  },
+  {
+    "word": "a",
+    "start": 124.462,
+    "end": 124.534,
+    "spk": "apollo"
+  },
+  {
+    "word": "quiet",
+    "start": 124.562,
+    "end": 124.975,
+    "spk": "apollo"
+  },
+  {
+    "word": "dawn",
+    "start": 125.003,
+    "end": 125.444,
+    "spk": "apollo"
+  },
+  {
+    "word": "Okay",
+    "start": 126.12,
+    "end": 126.609,
+    "spk": "kid"
+  },
+  {
+    "word": "The",
+    "start": 128.158,
+    "end": 128.198,
+    "spk": "narrator"
+  },
+  {
+    "word": "next",
+    "start": 128.205,
+    "end": 128.471,
+    "spk": "narrator"
+  },
+  {
+    "word": "morning",
+    "start": 128.482,
+    "end": 128.825,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 129.046,
+    "end": 129.146,
+    "spk": "narrator"
+  },
+  {
+    "word": "sun",
+    "start": 129.157,
+    "end": 129.5,
+    "spk": "narrator"
+  },
+  {
+    "word": "rose",
+    "start": 129.511,
+    "end": 129.754,
+    "spk": "narrator"
+  },
+  {
+    "word": "clear",
+    "start": 129.765,
+    "end": 130.086,
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 130.097,
+    "end": 130.197,
+    "spk": "narrator"
+  },
+  {
+    "word": "bright",
+    "start": 130.208,
+    "end": 130.54,
+    "spk": "narrator"
+  },
+  {
+    "word": "over",
+    "start": 130.551,
+    "end": 130.706,
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 130.717,
+    "end": 130.794,
+    "spk": "narrator"
+  },
+  {
+    "word": "quiet",
+    "start": 130.805,
+    "end": 131.149,
+    "spk": "narrator"
+  },
+  {
+    "word": "mountain",
+    "start": 131.16,
+    "end": 131.613,
+    "spk": "narrator"
+  },
+  {
+    "word": "The",
+    "start": 136.165,
+    "end": 136.205,
+    "spk": "skoll_whisper"
+  },
+  {
+    "word": "hunt",
+    "start": 136.178,
+    "end": 136.546,
+    "spk": "skoll_whisper"
+  },
+  {
+    "word": "never",
+    "start": 136.564,
+    "end": 137.002,
+    "spk": "skoll_whisper"
+  },
+  {
+    "word": "ends",
+    "start": 137.02,
+    "end": 137.722,
+    "spk": "skoll_whisper"
+  }
+]

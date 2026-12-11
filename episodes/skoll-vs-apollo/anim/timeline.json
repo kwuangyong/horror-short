@@ -1,0 +1,3553 @@
+{
+  "fps": 30,
+  "duration": 142.64,
+  "sides": {
+    "left": "skoll",
+    "right": "apollo"
+  },
+  "voices": {
+    "skoll": {
+      "words": [
+        [
+          4.85,
+          4.896
+        ],
+        [
+          4.911,
+          5.09
+        ],
+        [
+          5.105,
+          5.643
+        ],
+        [
+          5.867,
+          6.166
+        ],
+        [
+          6.181,
+          6.3
+        ],
+        [
+          6.315,
+          7.211
+        ],
+        [
+          7.603,
+          7.643
+        ],
+        [
+          7.647,
+          7.922
+        ],
+        [
+          7.937,
+          8.028
+        ],
+        [
+          8.044,
+          8.318
+        ],
+        [
+          8.333,
+          8.745
+        ],
+        [
+          8.761,
+          8.867
+        ],
+        [
+          8.883,
+          9.569
+        ],
+        [
+          9.929,
+          10.483
+        ],
+        [
+          10.725,
+          10.846
+        ],
+        [
+          10.861,
+          11.389
+        ],
+        [
+          11.404,
+          11.797
+        ],
+        [
+          77.109,
+          77.355
+        ],
+        [
+          77.371,
+          77.481
+        ],
+        [
+          77.496,
+          77.685
+        ],
+        [
+          77.701,
+          78.345
+        ]
+      ]
+    },
+    "skoll_whisper": {
+      "words": [
+        [
+          136.165,
+          136.205
+        ],
+        [
+          136.178,
+          136.546
+        ],
+        [
+          136.564,
+          137.002
+        ],
+        [
+          137.02,
+          137.722
+        ]
+      ]
+    },
+    "apollo": {
+      "words": [
+        [
+          13.72,
+          13.813
+        ],
+        [
+          13.842,
+          13.955
+        ],
+        [
+          13.983,
+          14.449
+        ],
+        [
+          14.675,
+          14.929
+        ],
+        [
+          14.943,
+          15.042
+        ],
+        [
+          15.071,
+          15.339
+        ],
+        [
+          15.353,
+          15.452
+        ],
+        [
+          15.48,
+          16.13
+        ],
+        [
+          16.534,
+          16.638
+        ],
+        [
+          16.652,
+          17.012
+        ],
+        [
+          17.026,
+          17.156
+        ],
+        [
+          17.184,
+          17.487
+        ],
+        [
+          17.515,
+          18.148
+        ],
+        [
+          18.579,
+          19.067
+        ],
+        [
+          19.315,
+          19.737
+        ],
+        [
+          19.767,
+          20.32
+        ],
+        [
+          99.253,
+          99.559
+        ],
+        [
+          99.588,
+          99.704
+        ],
+        [
+          99.719,
+          100.068
+        ],
+        [
+          100.083,
+          100.199
+        ],
+        [
+          100.229,
+          100.884
+        ],
+        [
+          122.036,
+          122.17
+        ],
+        [
+          122.184,
+          122.569
+        ],
+        [
+          122.798,
+          123.397
+        ],
+        [
+          123.74,
+          124.035
+        ],
+        [
+          124.05,
+          124.434
+        ],
+        [
+          124.462,
+          124.534
+        ],
+        [
+          124.562,
+          124.975
+        ],
+        [
+          125.003,
+          125.444
+        ]
+      ]
+    },
+    "kid": {
+      "words": [
+        [
+          126.12,
+          126.609
+        ]
+      ]
+    }
+  },
+  "domains": {
+    "ironwood": {
+      "sky": [
+        "#10040a",
+        "#3b0c16"
+      ],
+      "glow": "#ff3422",
+      "floor": [
+        "#180b10",
+        "#090407"
+      ],
+      "motif": "spires",
+      "rock": "#201018",
+      "sigil": "#ff3824",
+      "motes": "#ff6e36",
+      "mist": "#3a0c16",
+      "horizon": 900
+    },
+    "olympus": {
+      "sky": [
+        "#16142a",
+        "#754e20"
+      ],
+      "glow": "#ffe484",
+      "floor": [
+        "#382f26",
+        "#18130f"
+      ],
+      "motif": "columns",
+      "rock": "#dfd4be",
+      "sigil": "#ffd966",
+      "motes": "#fff2b0",
+      "mist": "#5a4324",
+      "horizon": 900
+    },
+    "delphi": {
+      "sky": [
+        "#221428",
+        "#8a3c28"
+      ],
+      "glow": "#ff9444",
+      "floor": [
+        "#3b312a",
+        "#181210"
+      ],
+      "motif": "columns",
+      "rock": "#d4c9b2",
+      "sigil": "#ffd268",
+      "motes": "#ffbd66",
+      "mist": "#482422",
+      "horizon": 900,
+      "eclipse": {
+        "x": 540,
+        "y": 400,
+        "r": 122,
+        "track": "eclipse",
+        "dir": 1,
+        "sun": "#ffe384",
+        "moon": "#08060e",
+        "corona": "#ff4222",
+        "dark": 0.78
+      }
+    }
+  },
+  "tracks": {
+    "eclipse": [
+      {
+        "t0": 0,
+        "t1": 0,
+        "v": 0.85
+      },
+      {
+        "t0": 3,
+        "t1": 3.1,
+        "v": 0
+      },
+      {
+        "t0": 22.31,
+        "t1": 25.509999999999998,
+        "v": 0
+      },
+      {
+        "t0": 25.509999999999998,
+        "t1": 29.374,
+        "v": 0.36,
+        "ease": "inOut"
+      },
+      {
+        "t0": 70.91,
+        "t1": 77.109,
+        "v": 0.55,
+        "ease": "inOut"
+      },
+      {
+        "t0": 79.303,
+        "t1": 83.503,
+        "v": 1,
+        "ease": "inOut"
+      },
+      {
+        "t0": 111.286,
+        "t1": 116.477,
+        "v": 0,
+        "ease": "outCubic"
+      },
+      {
+        "t0": 128.158,
+        "t1": 132.015,
+        "v": 0
+      },
+      {
+        "t0": 132.015,
+        "t1": 142.64,
+        "v": 0.62,
+        "ease": "inOut"
+      }
+    ],
+    "ironRise": [
+      {
+        "t0": 0,
+        "t1": 0,
+        "v": 0
+      },
+      {
+        "t0": 65.004,
+        "t1": 66.504,
+        "v": 1,
+        "ease": "outCubic"
+      },
+      {
+        "t0": 95.256,
+        "t1": 96.156,
+        "v": 0,
+        "ease": "inCubic"
+      }
+    ],
+    "jawsOp": [
+      {
+        "t0": 0,
+        "t1": 0,
+        "v": 0
+      },
+      {
+        "t0": 132.61499999999998,
+        "t1": 135.61499999999998,
+        "v": 1,
+        "ease": "inOut"
+      }
+    ],
+    "jawsUpperY": [
+      {
+        "t0": 0,
+        "t1": 0,
+        "v": -85
+      },
+      {
+        "t0": 132.61499999999998,
+        "t1": 142.64,
+        "v": 8,
+        "ease": "inOut"
+      }
+    ],
+    "jawsLowerY": [
+      {
+        "t0": 0,
+        "t1": 0,
+        "v": 85
+      },
+      {
+        "t0": 132.61499999999998,
+        "t1": 142.64,
+        "v": -8,
+        "ease": "inOut"
+      }
+    ]
+  },
+  "props": [
+    {
+      "type": "spire",
+      "x": 60,
+      "y": 1120,
+      "scale": 1.05,
+      "h": 460,
+      "w": 120,
+      "tilt": 12,
+      "color": "#ff3422",
+      "rock": "#18101a",
+      "track": "ironRise",
+      "scene": "domain-delphi",
+      "z": 2
+    },
+    {
+      "type": "monolith",
+      "x": 420,
+      "y": 1090,
+      "scale": 0.9,
+      "h": 380,
+      "w": 110,
+      "tilt": -8,
+      "color": "#ff4824",
+      "rock": "#160f18",
+      "track": "ironRise",
+      "scene": "domain-delphi",
+      "z": 1
+    },
+    {
+      "type": "spire",
+      "x": 680,
+      "y": 1110,
+      "scale": 0.95,
+      "h": 420,
+      "w": 115,
+      "tilt": 9,
+      "color": "#ff3422",
+      "rock": "#18101a",
+      "track": "ironRise",
+      "scene": "domain-delphi",
+      "z": 2
+    },
+    {
+      "type": "spire",
+      "x": 1060,
+      "y": 1130,
+      "scale": 1,
+      "h": 450,
+      "w": 120,
+      "tilt": -14,
+      "color": "#ff4824",
+      "rock": "#160f18",
+      "track": "ironRise",
+      "scene": "domain-delphi",
+      "z": 2
+    },
+    {
+      "type": "shape",
+      "x": 1650,
+      "y": 1175,
+      "scale": 1.05,
+      "z": 8,
+      "scene": "domain-delphi",
+      "shapes": [
+        {
+          "k": "poly",
+          "pts": [
+            [
+              -110,
+              0
+            ],
+            [
+              -98,
+              -110
+            ],
+            [
+              88,
+              -116
+            ],
+            [
+              108,
+              0
+            ]
+          ],
+          "fill": "#c8beaa",
+          "stroke": "#8c806c",
+          "sw": 3
+        },
+        {
+          "k": "poly",
+          "pts": [
+            [
+              -98,
+              -110
+            ],
+            [
+              -82,
+              -124
+            ],
+            [
+              94,
+              -128
+            ],
+            [
+              88,
+              -116
+            ]
+          ],
+          "fill": "#e6decb"
+        },
+        {
+          "k": "poly",
+          "pts": [
+            [
+              -56,
+              -106
+            ],
+            [
+              -46,
+              -106
+            ],
+            [
+              -52,
+              -8
+            ],
+            [
+              -62,
+              -8
+            ]
+          ],
+          "fill": "#9c907a",
+          "opacity": 0.65
+        },
+        {
+          "k": "poly",
+          "pts": [
+            [
+              -4,
+              -108
+            ],
+            [
+              6,
+              -108
+            ],
+            [
+              0,
+              -8
+            ],
+            [
+              -10,
+              -8
+            ]
+          ],
+          "fill": "#9c907a",
+          "opacity": 0.65
+        },
+        {
+          "k": "poly",
+          "pts": [
+            [
+              44,
+              -110
+            ],
+            [
+              54,
+              -110
+            ],
+            [
+              48,
+              -8
+            ],
+            [
+              38,
+              -8
+            ]
+          ],
+          "fill": "#9c907a",
+          "opacity": 0.65
+        }
+      ]
+    },
+    {
+      "type": "shape",
+      "x": 540,
+      "y": 400,
+      "scale": 1.12,
+      "z": 14,
+      "scene": "domain-delphi",
+      "shapes": [
+        {
+          "k": "glow",
+          "cx": 0,
+          "cy": 0,
+          "r": 245,
+          "color": "#ff281e",
+          "track": "jawsOp"
+        },
+        {
+          "k": "poly",
+          "pts": [
+            [
+              -260,
+              -180
+            ],
+            [
+              -140,
+              -250
+            ],
+            [
+              20,
+              -240
+            ],
+            [
+              180,
+              -185
+            ],
+            [
+              240,
+              -110
+            ],
+            [
+              160,
+              -90
+            ],
+            [
+              120,
+              -135
+            ],
+            [
+              70,
+              -85
+            ],
+            [
+              20,
+              -130
+            ],
+            [
+              -40,
+              -85
+            ],
+            [
+              -100,
+              -132
+            ],
+            [
+              -180,
+              -95
+            ]
+          ],
+          "fill": "#07060d",
+          "stroke": "#ff3426",
+          "sw": 3,
+          "track": "jawsOp",
+          "tyTrack": "jawsUpperY"
+        },
+        {
+          "k": "poly",
+          "pts": [
+            [
+              -130,
+              -108
+            ],
+            [
+              -102,
+              -46
+            ],
+            [
+              -76,
+              -112
+            ]
+          ],
+          "fill": "#ede4d2",
+          "track": "jawsOp",
+          "tyTrack": "jawsUpperY"
+        },
+        {
+          "k": "poly",
+          "pts": [
+            [
+              -22,
+              -118
+            ],
+            [
+              8,
+              -42
+            ],
+            [
+              36,
+              -118
+            ]
+          ],
+          "fill": "#ede4d2",
+          "track": "jawsOp",
+          "tyTrack": "jawsUpperY"
+        },
+        {
+          "k": "poly",
+          "pts": [
+            [
+              92,
+              -110
+            ],
+            [
+              122,
+              -48
+            ],
+            [
+              148,
+              -106
+            ]
+          ],
+          "fill": "#ede4d2",
+          "track": "jawsOp",
+          "tyTrack": "jawsUpperY"
+        },
+        {
+          "k": "poly",
+          "pts": [
+            [
+              -230,
+              140
+            ],
+            [
+              -110,
+              210
+            ],
+            [
+              60,
+              215
+            ],
+            [
+              210,
+              150
+            ],
+            [
+              230,
+              95
+            ],
+            [
+              130,
+              128
+            ],
+            [
+              60,
+              92
+            ],
+            [
+              -10,
+              130
+            ],
+            [
+              -90,
+              94
+            ],
+            [
+              -180,
+              122
+            ]
+          ],
+          "fill": "#07060d",
+          "stroke": "#ff3426",
+          "sw": 3,
+          "track": "jawsOp",
+          "tyTrack": "jawsLowerY"
+        },
+        {
+          "k": "poly",
+          "pts": [
+            [
+              -118,
+              114
+            ],
+            [
+              -94,
+              58
+            ],
+            [
+              -68,
+              116
+            ]
+          ],
+          "fill": "#ede4d2",
+          "track": "jawsOp",
+          "tyTrack": "jawsLowerY"
+        },
+        {
+          "k": "poly",
+          "pts": [
+            [
+              16,
+              118
+            ],
+            [
+              44,
+              54
+            ],
+            [
+              72,
+              118
+            ]
+          ],
+          "fill": "#ede4d2",
+          "track": "jawsOp",
+          "tyTrack": "jawsLowerY"
+        },
+        {
+          "k": "glow",
+          "cx": -86,
+          "cy": -178,
+          "r": 44,
+          "color": "#ff2430",
+          "track": "jawsOp",
+          "tyTrack": "jawsUpperY"
+        },
+        {
+          "k": "glow",
+          "cx": 86,
+          "cy": -178,
+          "r": 44,
+          "color": "#ff2430",
+          "track": "jawsOp",
+          "tyTrack": "jawsUpperY"
+        },
+        {
+          "k": "ell",
+          "cx": -86,
+          "cy": -178,
+          "rx": 18,
+          "ry": 9,
+          "fill": "#ff2430",
+          "track": "jawsOp",
+          "tyTrack": "jawsUpperY"
+        },
+        {
+          "k": "ell",
+          "cx": 86,
+          "cy": -178,
+          "rx": 18,
+          "ry": 9,
+          "fill": "#ff2430",
+          "track": "jawsOp",
+          "tyTrack": "jawsUpperY"
+        },
+        {
+          "k": "ell",
+          "cx": -86,
+          "cy": -178,
+          "rx": 4,
+          "ry": 8,
+          "fill": "#fff4c2",
+          "track": "jawsOp",
+          "tyTrack": "jawsUpperY"
+        },
+        {
+          "k": "ell",
+          "cx": 86,
+          "cy": -178,
+          "rx": 4,
+          "ry": 8,
+          "fill": "#fff4c2",
+          "track": "jawsOp",
+          "tyTrack": "jawsUpperY"
+        }
+      ]
+    }
+  ],
+  "actors": {
+    "skoll": {
+      "kind": "skoll",
+      "x": 125,
+      "y": 1155,
+      "scale": 1.18,
+      "flip": 1,
+      "z": 5,
+      "rim": "#ff4428",
+      "rimPx": 7,
+      "aura": {
+        "colors": [
+          "#5e0610",
+          "#ff3420",
+          "#ff9e38"
+        ],
+        "r": 300,
+        "h": 250,
+        "motes": true
+      },
+      "vis": [
+        [
+          0,
+          3.05
+        ],
+        [
+          4.65,
+          12.1
+        ],
+        [
+          28.174,
+          115.87700000000001
+        ]
+      ]
+    },
+    "apollo": {
+      "kind": "apollo",
+      "x": 945,
+      "y": 1165,
+      "scale": 0.92,
+      "flip": -1,
+      "z": 6,
+      "rim": "#ffe888",
+      "rimPx": 7,
+      "aura": {
+        "colors": [
+          "#ff9c28",
+          "#ffe478",
+          "#ffffff"
+        ],
+        "r": 230,
+        "h": 260,
+        "motes": true
+      },
+      "vis": [
+        [
+          0,
+          3.05
+        ],
+        [
+          13.5,
+          20.7
+        ],
+        [
+          40.403,
+          128.058
+        ]
+      ]
+    },
+    "kid": {
+      "kind": "kid",
+      "x": 860,
+      "y": 1150,
+      "scale": 0.8,
+      "flip": -1,
+      "z": 7,
+      "vis": [
+        [
+          22.11,
+          47.42
+        ],
+        [
+          88.765,
+          90.965
+        ],
+        [
+          115.87700000000001,
+          128.058
+        ]
+      ]
+    }
+  },
+  "cues": [
+    {
+      "actor": "skoll",
+      "action": "beam-breath",
+      "t0": 0,
+      "t1": 3.05,
+      "params": {
+        "x": 125,
+        "y": 1155,
+        "scale": 1.18,
+        "flip": 1
+      }
+    },
+    {
+      "actor": "apollo",
+      "action": "ultimate-shot",
+      "t0": 0,
+      "t1": 3.05,
+      "params": {
+        "x": 945,
+        "y": 1165,
+        "scale": 0.92,
+        "flip": -1
+      }
+    },
+    {
+      "actor": "skoll",
+      "action": "roar",
+      "t0": 4.75,
+      "t1": 5.55,
+      "params": {
+        "x": 420,
+        "y": 1155,
+        "scale": 1.32,
+        "flip": 1
+      }
+    },
+    {
+      "actor": "skoll",
+      "action": "talk",
+      "t0": 5.55,
+      "t1": 11.95,
+      "params": {
+        "x": 420,
+        "y": 1155,
+        "scale": 1.32,
+        "flip": 1,
+        "voice": "skoll"
+      }
+    },
+    {
+      "actor": "apollo",
+      "action": "power-up",
+      "t0": 13.6,
+      "t1": 14.35,
+      "params": {
+        "x": 560,
+        "y": 1165,
+        "scale": 1.02,
+        "flip": 1
+      }
+    },
+    {
+      "actor": "apollo",
+      "action": "talk",
+      "t0": 14.35,
+      "t1": 20.5,
+      "params": {
+        "x": 560,
+        "y": 1165,
+        "scale": 1.02,
+        "flip": 1,
+        "voice": "apollo"
+      }
+    },
+    {
+      "actor": "kid",
+      "action": "walk",
+      "t0": 22.11,
+      "t1": 28.273999999999997,
+      "params": {
+        "x": [
+          700,
+          880
+        ],
+        "y": 1150,
+        "scale": 0.8,
+        "flip": 1,
+        "speed": 1.3
+      }
+    },
+    {
+      "actor": "kid",
+      "action": "idle-scared",
+      "t0": 28.273999999999997,
+      "t1": 36.536,
+      "params": {
+        "x": 880,
+        "y": 1150,
+        "scale": 0.8,
+        "flip": -1
+      }
+    },
+    {
+      "actor": "kid",
+      "action": "cower",
+      "t0": 36.536,
+      "t1": 46.14,
+      "params": {
+        "x": 960,
+        "y": 1150,
+        "scale": 0.8,
+        "flip": -1
+      }
+    },
+    {
+      "actor": "skoll",
+      "action": "lunge",
+      "t0": 28.273999999999997,
+      "t1": 29.974,
+      "params": {
+        "x": [
+          60,
+          175
+        ],
+        "y": [
+          820,
+          1155
+        ],
+        "arc": 120,
+        "scale": 1.22,
+        "flip": 1
+      }
+    },
+    {
+      "actor": "skoll",
+      "action": "prowl",
+      "t0": 29.974,
+      "t1": 35.036,
+      "params": {
+        "x": [
+          175,
+          220
+        ],
+        "y": 1155,
+        "scale": 1.22,
+        "flip": 1
+      }
+    },
+    {
+      "actor": "skoll",
+      "action": "claw-slash",
+      "t0": 35.036,
+      "t1": 40.503,
+      "params": {
+        "x": [
+          220,
+          280
+        ],
+        "y": 1155,
+        "scale": 1.22,
+        "flip": 1
+      }
+    },
+    {
+      "actor": "apollo",
+      "action": "land-hero",
+      "t0": 40.403,
+      "t1": 42.303,
+      "params": {
+        "x": 860,
+        "y": [
+          680,
+          1165
+        ],
+        "scale": 0.92,
+        "flip": -1
+      }
+    },
+    {
+      "actor": "apollo",
+      "action": "block",
+      "t0": 42.303,
+      "t1": 46.94,
+      "params": {
+        "x": 860,
+        "y": 1165,
+        "scale": 0.92,
+        "flip": -1
+      }
+    },
+    {
+      "actor": "skoll",
+      "action": "hurt",
+      "t0": 42.403,
+      "t1": 46.74,
+      "params": {
+        "x": [
+          280,
+          125
+        ],
+        "y": 1155,
+        "scale": 1.2,
+        "flip": 1
+      }
+    },
+    {
+      "actor": "kid",
+      "action": "run",
+      "t0": 46.14,
+      "t1": 47.39,
+      "params": {
+        "x": [
+          960,
+          1580
+        ],
+        "y": [
+          1150,
+          1150
+        ],
+        "scale": 0.8,
+        "flip": 1,
+        "speed": 2.6
+      }
+    },
+    {
+      "actor": "kid",
+      "action": "peek",
+      "t0": 47.39,
+      "t1": 115.87700000000001,
+      "params": {
+        "x": 1590,
+        "y": 1120,
+        "scale": 0.82,
+        "flip": -1
+      }
+    },
+    {
+      "actor": "skoll",
+      "action": "idle",
+      "t0": 46.94,
+      "t1": 53.181,
+      "params": {
+        "x": 125,
+        "y": 1155,
+        "scale": 1.2,
+        "flip": 1
+      }
+    },
+    {
+      "actor": "apollo",
+      "action": "idle",
+      "t0": 46.94,
+      "t1": 51.181,
+      "params": {
+        "x": 945,
+        "y": 1165,
+        "scale": 0.92,
+        "flip": -1
+      }
+    },
+    {
+      "actor": "apollo",
+      "action": "bow-draw",
+      "t0": 51.181,
+      "t1": 53.281,
+      "params": {
+        "x": 945,
+        "y": 1165,
+        "scale": 0.92,
+        "flip": -1
+      }
+    },
+    {
+      "actor": "apollo",
+      "action": "bow-shoot",
+      "t0": 53.281,
+      "t1": 55.381,
+      "params": {
+        "x": 945,
+        "y": 1165,
+        "scale": 0.92,
+        "flip": -1
+      }
+    },
+    {
+      "actor": "skoll",
+      "action": "hurt",
+      "t0": 53.881,
+      "t1": 56.381,
+      "params": {
+        "x": [
+          125,
+          80
+        ],
+        "y": 1155,
+        "scale": 1.2,
+        "flip": 1
+      }
+    },
+    {
+      "actor": "skoll",
+      "action": "lunge",
+      "t0": 58.269,
+      "t1": 60.669,
+      "params": {
+        "x": [
+          80,
+          310
+        ],
+        "y": 1155,
+        "scale": 1.22,
+        "flip": 1
+      }
+    },
+    {
+      "actor": "skoll",
+      "action": "hurt",
+      "t0": 61.068999999999996,
+      "t1": 64.504,
+      "params": {
+        "x": [
+          310,
+          125
+        ],
+        "y": 1155,
+        "scale": 1.22,
+        "flip": 1
+      }
+    },
+    {
+      "actor": "apollo",
+      "action": "dodge-slash",
+      "t0": 60.068999999999996,
+      "t1": 64.504,
+      "params": {
+        "x": [
+          945,
+          890
+        ],
+        "y": 1165,
+        "scale": 0.92,
+        "flip": -1
+      }
+    },
+    {
+      "actor": "skoll",
+      "action": "howl-summon",
+      "t0": 64.504,
+      "t1": 70.91,
+      "params": {
+        "x": 125,
+        "y": 1155,
+        "scale": 1.24,
+        "flip": 1
+      }
+    },
+    {
+      "actor": "apollo",
+      "action": "block",
+      "t0": 65.90400000000001,
+      "t1": 70.91,
+      "params": {
+        "x": [
+          890,
+          965
+        ],
+        "y": 1165,
+        "scale": 0.92,
+        "flip": -1
+      }
+    },
+    {
+      "actor": "skoll",
+      "action": "roar",
+      "t0": 70.91,
+      "t1": 77.109,
+      "params": {
+        "x": 125,
+        "y": 1155,
+        "scale": 1.28,
+        "flip": 1
+      }
+    },
+    {
+      "actor": "apollo",
+      "action": "bow-shoot",
+      "t0": 72.71,
+      "t1": 77.109,
+      "params": {
+        "x": 965,
+        "y": 1165,
+        "scale": 0.92,
+        "flip": -1
+      }
+    },
+    {
+      "actor": "skoll",
+      "action": "talk",
+      "t0": 77.109,
+      "t1": 79.303,
+      "params": {
+        "x": 125,
+        "y": 1155,
+        "scale": 1.3,
+        "flip": 1,
+        "voice": "skoll"
+      }
+    },
+    {
+      "actor": "apollo",
+      "action": "bow-draw",
+      "t0": 77.109,
+      "t1": 80.203,
+      "params": {
+        "x": 945,
+        "y": 1165,
+        "scale": 0.92,
+        "flip": -1
+      }
+    },
+    {
+      "actor": "apollo",
+      "action": "bow-shoot",
+      "t0": 80.203,
+      "t1": 82.703,
+      "params": {
+        "x": 945,
+        "y": 1165,
+        "scale": 0.92,
+        "flip": -1
+      }
+    },
+    {
+      "actor": "skoll",
+      "action": "devour",
+      "t0": 79.803,
+      "t1": 85.965,
+      "params": {
+        "x": 125,
+        "y": 1155,
+        "scale": [
+          1.3,
+          1.46
+        ],
+        "flip": 1
+      }
+    },
+    {
+      "actor": "skoll",
+      "action": "beam-breath",
+      "t0": 85.86500000000001,
+      "t1": 92.456,
+      "params": {
+        "x": 125,
+        "y": 1155,
+        "scale": 1.46,
+        "flip": 1
+      }
+    },
+    {
+      "actor": "apollo",
+      "action": "hurt",
+      "t0": 86.465,
+      "t1": 87.765,
+      "params": {
+        "x": [
+          945,
+          1000
+        ],
+        "y": 1165,
+        "scale": 0.92,
+        "flip": -1
+      }
+    },
+    {
+      "actor": "apollo",
+      "action": "kneel",
+      "t0": 87.765,
+      "t1": 92.456,
+      "params": {
+        "x": 1000,
+        "y": 1165,
+        "scale": 0.92,
+        "flip": -1,
+        "pose": {
+          "sun": 0.15,
+          "eyeGlow": 0.45
+        }
+      }
+    },
+    {
+      "actor": "apollo",
+      "action": "lyre-play",
+      "t0": 92.456,
+      "t1": 99.253,
+      "params": {
+        "x": 945,
+        "y": 1165,
+        "scale": 0.94,
+        "flip": -1
+      }
+    },
+    {
+      "actor": "skoll",
+      "action": "stunned",
+      "t0": 94.85600000000001,
+      "t1": 100.253,
+      "params": {
+        "x": [
+          125,
+          80
+        ],
+        "y": 1155,
+        "scale": 1.42,
+        "flip": 1
+      }
+    },
+    {
+      "actor": "apollo",
+      "action": "talk",
+      "t0": 99.253,
+      "t1": 101.848,
+      "params": {
+        "x": 945,
+        "y": 1165,
+        "scale": 0.94,
+        "flip": -1,
+        "voice": "apollo",
+        "pose": {
+          "plague": 1,
+          "eyeGlow": 2.1
+        }
+      }
+    },
+    {
+      "actor": "apollo",
+      "action": "plague-draw",
+      "t0": 101.848,
+      "t1": 103.848,
+      "params": {
+        "x": 945,
+        "y": 1165,
+        "scale": 0.95,
+        "flip": -1
+      }
+    },
+    {
+      "actor": "apollo",
+      "action": "ultimate-shot",
+      "t0": 103.848,
+      "t1": 115.87700000000001,
+      "params": {
+        "x": 945,
+        "y": 1165,
+        "scale": 0.96,
+        "flip": -1
+      }
+    },
+    {
+      "actor": "skoll",
+      "action": "beam-breath",
+      "t0": 102.448,
+      "t1": 111.286,
+      "params": {
+        "x": 125,
+        "y": 1155,
+        "scale": 1.4,
+        "flip": 1
+      }
+    },
+    {
+      "actor": "skoll",
+      "action": "defeat",
+      "t0": 111.286,
+      "t1": 115.87700000000001,
+      "params": {
+        "x": [
+          125,
+          45
+        ],
+        "y": 1155,
+        "scale": [
+          1.4,
+          1.2
+        ],
+        "alpha": [
+          1,
+          0
+        ],
+        "flip": 1
+      }
+    },
+    {
+      "actor": "apollo",
+      "action": "idle",
+      "t0": 115.87700000000001,
+      "t1": 122.036,
+      "params": {
+        "x": 640,
+        "y": 1165,
+        "scale": 0.92,
+        "flip": 1,
+        "pose": {
+          "sun": 0.75,
+          "plague": 0
+        }
+      }
+    },
+    {
+      "actor": "apollo",
+      "action": "talk",
+      "t0": 122.036,
+      "t1": 126.02000000000001,
+      "params": {
+        "x": 640,
+        "y": 1165,
+        "scale": 0.92,
+        "flip": 1,
+        "voice": "apollo",
+        "pose": {
+          "sun": 0.65,
+          "plague": 0
+        }
+      }
+    },
+    {
+      "actor": "apollo",
+      "action": "idle",
+      "t0": 126.02000000000001,
+      "t1": 128.158,
+      "params": {
+        "x": 640,
+        "y": 1165,
+        "scale": 0.92,
+        "flip": 1,
+        "pose": {
+          "sun": 0.55,
+          "plague": 0
+        }
+      }
+    },
+    {
+      "actor": "kid",
+      "action": "walk",
+      "t0": 115.87700000000001,
+      "t1": 118.37700000000001,
+      "params": {
+        "x": [
+          1080,
+          860
+        ],
+        "y": 1150,
+        "scale": 0.8,
+        "flip": -1,
+        "speed": 1.2
+      }
+    },
+    {
+      "actor": "kid",
+      "action": "look-up",
+      "t0": 118.37700000000001,
+      "t1": 126.12,
+      "params": {
+        "x": 860,
+        "y": 1150,
+        "scale": 0.8,
+        "flip": -1
+      }
+    },
+    {
+      "actor": "kid",
+      "action": "talk",
+      "t0": 126.12,
+      "t1": 128.158,
+      "params": {
+        "x": 860,
+        "y": 1150,
+        "scale": 0.8,
+        "flip": -1,
+        "voice": "kid"
+      }
+    }
+  ],
+  "shots": [
+    {
+      "t": 0,
+      "type": "wide",
+      "scene": "domain-delphi",
+      "cx": 540,
+      "cy": 840,
+      "zoom": 0.86,
+      "push": 1.16,
+      "pan": [
+        20,
+        -15
+      ]
+    },
+    {
+      "t": 1.12,
+      "type": "wide",
+      "scene": "domain-delphi",
+      "cx": 540,
+      "cy": 840,
+      "zoom": 0.88,
+      "push": 1.14,
+      "pan": [
+        -18,
+        -22
+      ],
+      "crash": {
+        "at": 1.15,
+        "dur": 0.14,
+        "k": 1.18
+      }
+    },
+    {
+      "t": 2.15,
+      "type": "cu",
+      "actor": "skoll",
+      "scene": "domain-delphi",
+      "zoom": 1.25,
+      "push": 1.15,
+      "pan": [
+        24,
+        0
+      ]
+    },
+    {
+      "t": 3,
+      "type": "wide",
+      "scene": "domain-ironwood",
+      "cx": 540,
+      "cy": 900,
+      "zoom": 1,
+      "push": 1.02
+    },
+    {
+      "t": 4.75,
+      "type": "low",
+      "actor": "skoll",
+      "scene": "domain-ironwood",
+      "zoom": 1.18,
+      "ground": 0.84,
+      "push": 1.12,
+      "pan": [
+        25,
+        -18
+      ]
+    },
+    {
+      "t": 6.75,
+      "type": "cu",
+      "actor": "skoll",
+      "scene": "domain-ironwood",
+      "zoom": 1.45,
+      "push": 1.12,
+      "pan": [
+        18,
+        -10
+      ]
+    },
+    {
+      "t": 8.85,
+      "type": "ecu",
+      "actor": "skoll",
+      "at": "eye",
+      "scene": "domain-ironwood",
+      "zoom": 2.9,
+      "push": 1.16,
+      "pan": [
+        14,
+        -6
+      ]
+    },
+    {
+      "t": 10.45,
+      "type": "wide",
+      "scene": "domain-ironwood",
+      "cx": 520,
+      "cy": 860,
+      "zoom": 0.95,
+      "push": 1.12,
+      "pan": [
+        28,
+        -14
+      ]
+    },
+    {
+      "t": 11.95,
+      "type": "wide",
+      "scene": "domain-olympus",
+      "cx": 540,
+      "cy": 900,
+      "zoom": 1,
+      "push": 1.02
+    },
+    {
+      "t": 13.6,
+      "type": "low",
+      "actor": "apollo",
+      "scene": "domain-olympus",
+      "zoom": 1.35,
+      "ground": 0.86,
+      "push": 1.12,
+      "pan": [
+        -18,
+        -20
+      ]
+    },
+    {
+      "t": 15.55,
+      "type": "cu",
+      "actor": "apollo",
+      "scene": "domain-olympus",
+      "zoom": 2,
+      "push": 1.12,
+      "pan": [
+        14,
+        -8
+      ]
+    },
+    {
+      "t": 17.45,
+      "type": "ecu",
+      "actor": "apollo",
+      "at": "eye",
+      "scene": "domain-olympus",
+      "zoom": 3.4,
+      "push": 1.15,
+      "pan": [
+        -10,
+        -4
+      ]
+    },
+    {
+      "t": 19,
+      "type": "wide",
+      "scene": "domain-olympus",
+      "cx": 560,
+      "cy": 860,
+      "zoom": 1.02,
+      "push": 1.12,
+      "pan": [
+        -20,
+        -16
+      ]
+    },
+    {
+      "t": 20.5,
+      "type": "wide",
+      "scene": "domain-delphi",
+      "cx": 540,
+      "cy": 900,
+      "zoom": 1,
+      "push": 1.02
+    },
+    {
+      "t": 22.1,
+      "type": "wide",
+      "scene": "domain-delphi",
+      "cx": 660,
+      "cy": 820,
+      "zoom": 0.88,
+      "push": 1.1,
+      "pan": [
+        38,
+        -20
+      ]
+    },
+    {
+      "t": 24.4,
+      "type": "follow",
+      "actor": "kid",
+      "scene": "domain-delphi",
+      "dy": -210,
+      "zoom": 1.45,
+      "push": 1.1,
+      "pan": [
+        30,
+        -12
+      ]
+    },
+    {
+      "t": 26.5,
+      "type": "insert",
+      "scene": "domain-delphi",
+      "cx": 540,
+      "cy": 410,
+      "zoom": 1.85,
+      "push": 1.16,
+      "pan": [
+        0,
+        -15
+      ]
+    },
+    {
+      "t": 28.35,
+      "type": "low",
+      "actor": "skoll",
+      "scene": "domain-delphi",
+      "zoom": 1.05,
+      "ground": 0.85,
+      "push": 1.15,
+      "pan": [
+        30,
+        -25
+      ]
+    },
+    {
+      "t": 30.4,
+      "type": "wide",
+      "scene": "domain-delphi",
+      "cx": 540,
+      "cy": 880,
+      "zoom": 0.82,
+      "push": 1.1,
+      "pan": [
+        -26,
+        -12
+      ]
+    },
+    {
+      "t": 32.5,
+      "type": "ots",
+      "side": "right",
+      "scene": "domain-delphi",
+      "cx": 430,
+      "cy": 860,
+      "zoom": 1.24,
+      "push": 1.14,
+      "pan": [
+        -20,
+        -18
+      ]
+    },
+    {
+      "t": 34.9,
+      "type": "ecu",
+      "actor": "skoll",
+      "at": "eye",
+      "scene": "domain-delphi",
+      "zoom": 2.8,
+      "push": 1.15,
+      "pan": [
+        18,
+        0
+      ]
+    },
+    {
+      "t": 36.85,
+      "type": "reaction",
+      "actor": "kid",
+      "scene": "domain-delphi",
+      "zoom": 2.1,
+      "push": 1.12,
+      "pan": [
+        -12,
+        -10
+      ]
+    },
+    {
+      "t": 38.65,
+      "type": "low",
+      "actor": "skoll",
+      "scene": "domain-delphi",
+      "zoom": 1.14,
+      "ground": 0.85,
+      "push": 1.16,
+      "pan": [
+        40,
+        -14
+      ],
+      "tr": {
+        "type": "whip",
+        "dur": 0.18,
+        "dir": 1
+      }
+    },
+    {
+      "t": 40.45,
+      "type": "wide",
+      "scene": "domain-delphi",
+      "cx": 560,
+      "cy": 860,
+      "zoom": 0.82,
+      "push": 1.12,
+      "pan": [
+        28,
+        -22
+      ]
+    },
+    {
+      "t": 42.35,
+      "type": "cu",
+      "actor": "apollo",
+      "scene": "domain-delphi",
+      "zoom": 1.85,
+      "push": 1.12,
+      "pan": [
+        -24,
+        -8
+      ],
+      "tr": {
+        "type": "whip",
+        "dur": 0.18,
+        "dir": -1
+      }
+    },
+    {
+      "t": 44.2,
+      "type": "versus",
+      "a": "skoll",
+      "b": "apollo",
+      "scene": "domain-delphi",
+      "cy": 880,
+      "zoom": 0.88,
+      "push": 1.1,
+      "pan": [
+        -18,
+        -10
+      ]
+    },
+    {
+      "t": 46.14,
+      "type": "follow",
+      "actor": "kid",
+      "dx": 120,
+      "dy": -200,
+      "zoom": 1.4,
+      "push": 1.08,
+      "pan": [
+        60,
+        0
+      ],
+      "tr": {
+        "type": "whip",
+        "dur": 0.2,
+        "dir": 1
+      }
+    },
+    {
+      "t": 47.45,
+      "type": "wide",
+      "scene": "domain-delphi",
+      "cx": 540,
+      "cy": 860,
+      "zoom": 0.78,
+      "push": 1.08,
+      "pan": [
+        24,
+        -12
+      ]
+    },
+    {
+      "t": 49.3,
+      "type": "low",
+      "actor": "apollo",
+      "scene": "domain-delphi",
+      "zoom": 1.35,
+      "ground": 0.86,
+      "push": 1.1,
+      "pan": [
+        -16,
+        -18
+      ]
+    },
+    {
+      "t": 51.18,
+      "type": "ecu",
+      "actor": "apollo",
+      "at": "bow",
+      "scene": "domain-delphi",
+      "zoom": 2.6,
+      "push": 1.15,
+      "pan": [
+        -18,
+        -6
+      ]
+    },
+    {
+      "t": 53.05,
+      "type": "wide",
+      "scene": "domain-delphi",
+      "cx": 540,
+      "cy": 860,
+      "zoom": 0.82,
+      "push": 1.12,
+      "pan": [
+        -42,
+        0
+      ],
+      "tr": {
+        "type": "whip",
+        "dur": 0.18,
+        "dir": -1
+      }
+    },
+    {
+      "t": 54.85,
+      "type": "cu",
+      "actor": "skoll",
+      "scene": "domain-delphi",
+      "zoom": 1.35,
+      "push": 1.12,
+      "pan": [
+        -26,
+        10
+      ]
+    },
+    {
+      "t": 56.55,
+      "type": "wide",
+      "scene": "domain-delphi",
+      "cx": 540,
+      "cy": 860,
+      "zoom": 0.78,
+      "push": 1.08,
+      "pan": [
+        22,
+        -14
+      ]
+    },
+    {
+      "t": 58.25,
+      "type": "follow",
+      "actor": "skoll",
+      "scene": "domain-delphi",
+      "dx": 180,
+      "dy": -220,
+      "zoom": 1.12,
+      "push": 1.18,
+      "pan": [
+        60,
+        -10
+      ],
+      "tr": {
+        "type": "whip",
+        "dur": 0.16,
+        "dir": 1
+      }
+    },
+    {
+      "t": 59.95,
+      "type": "ecu",
+      "actor": "apollo",
+      "at": "eye",
+      "scene": "domain-delphi",
+      "zoom": 3.3,
+      "push": 1.16,
+      "pan": [
+        -14,
+        0
+      ]
+    },
+    {
+      "t": 61.35,
+      "type": "versus",
+      "a": "skoll",
+      "b": "apollo",
+      "scene": "domain-delphi",
+      "cy": 870,
+      "zoom": 0.86,
+      "push": 1.12,
+      "pan": [
+        -32,
+        -8
+      ],
+      "tr": {
+        "type": "whip",
+        "dur": 0.16,
+        "dir": -1
+      }
+    },
+    {
+      "t": 62.95,
+      "type": "cu",
+      "actor": "skoll",
+      "scene": "domain-delphi",
+      "zoom": 1.4,
+      "push": 1.1,
+      "pan": [
+        -20,
+        12
+      ]
+    },
+    {
+      "t": 64.5,
+      "type": "low",
+      "actor": "skoll",
+      "scene": "domain-delphi",
+      "zoom": 1.08,
+      "ground": 0.84,
+      "dutch": -5,
+      "dutchTo": 3,
+      "push": 1.14,
+      "pan": [
+        20,
+        -24
+      ]
+    },
+    {
+      "t": 66.2,
+      "type": "wide",
+      "scene": "domain-delphi",
+      "cx": 540,
+      "cy": 850,
+      "zoom": 0.74,
+      "push": 1.12,
+      "pan": [
+        0,
+        -28
+      ]
+    },
+    {
+      "t": 68.1,
+      "type": "cu",
+      "actor": "apollo",
+      "scene": "domain-delphi",
+      "zoom": 1.75,
+      "push": 1.12,
+      "pan": [
+        24,
+        -14
+      ],
+      "tr": {
+        "type": "whip",
+        "dur": 0.18,
+        "dir": 1
+      }
+    },
+    {
+      "t": 69.5,
+      "type": "wide",
+      "scene": "domain-delphi",
+      "cx": 540,
+      "cy": 840,
+      "zoom": 0.78,
+      "push": 1.1,
+      "pan": [
+        -28,
+        -10
+      ]
+    },
+    {
+      "t": 70.9,
+      "type": "low",
+      "actor": "skoll",
+      "scene": "domain-delphi",
+      "zoom": 1.15,
+      "ground": 0.84,
+      "push": 1.14,
+      "pan": [
+        26,
+        -24
+      ]
+    },
+    {
+      "t": 72.5,
+      "type": "wide",
+      "scene": "domain-delphi",
+      "cx": 540,
+      "cy": 840,
+      "zoom": 0.8,
+      "push": 1.12,
+      "pan": [
+        44,
+        -12
+      ],
+      "tr": {
+        "type": "whip",
+        "dur": 0.18,
+        "dir": 1
+      }
+    },
+    {
+      "t": 74.15,
+      "type": "ots",
+      "side": "right",
+      "scene": "domain-delphi",
+      "cx": 540,
+      "cy": 840,
+      "zoom": 1.2,
+      "push": 1.14,
+      "pan": [
+        -28,
+        -14
+      ]
+    },
+    {
+      "t": 75.7,
+      "type": "cu",
+      "actor": "apollo",
+      "scene": "domain-delphi",
+      "zoom": 1.85,
+      "push": 1.12,
+      "pan": [
+        18,
+        -8
+      ]
+    },
+    {
+      "t": 77.1,
+      "type": "cu",
+      "actor": "skoll",
+      "scene": "domain-delphi",
+      "zoom": 1.45,
+      "push": 1.15,
+      "pan": [
+        22,
+        -10
+      ]
+    },
+    {
+      "t": 78.65,
+      "type": "ecu",
+      "actor": "apollo",
+      "at": "bow",
+      "scene": "domain-delphi",
+      "zoom": 2.7,
+      "push": 1.14,
+      "pan": [
+        -18,
+        0
+      ]
+    },
+    {
+      "t": 80.25,
+      "type": "wide",
+      "scene": "domain-delphi",
+      "cx": 540,
+      "cy": 840,
+      "zoom": 0.8,
+      "push": 1.12,
+      "pan": [
+        -42,
+        -12
+      ],
+      "tr": {
+        "type": "whip",
+        "dur": 0.18,
+        "dir": -1
+      }
+    },
+    {
+      "t": 82.05,
+      "type": "ecu",
+      "actor": "skoll",
+      "at": "mouth",
+      "scene": "domain-delphi",
+      "zoom": 2.4,
+      "push": 1.18,
+      "pan": [
+        16,
+        -12
+      ]
+    },
+    {
+      "t": 83.85,
+      "type": "wide",
+      "scene": "domain-delphi",
+      "cx": 540,
+      "cy": 760,
+      "zoom": 0.74,
+      "push": 1.12,
+      "pan": [
+        0,
+        -45
+      ]
+    },
+    {
+      "t": 85.95,
+      "type": "ots",
+      "side": "right",
+      "scene": "domain-delphi",
+      "cx": 610,
+      "cy": 840,
+      "zoom": 1.16,
+      "push": 1.16,
+      "pan": [
+        -32,
+        -10
+      ],
+      "tr": {
+        "type": "whip",
+        "dur": 0.18,
+        "dir": 1
+      }
+    },
+    {
+      "t": 87.35,
+      "type": "cu",
+      "actor": "apollo",
+      "scene": "domain-delphi",
+      "zoom": 1.9,
+      "push": 1.1,
+      "pan": [
+        16,
+        22
+      ]
+    },
+    {
+      "t": 88.75,
+      "type": "insert",
+      "scene": "domain-delphi",
+      "cx": 1610,
+      "cy": 980,
+      "zoom": 1.65,
+      "push": 1.12,
+      "pan": [
+        -16,
+        -12
+      ]
+    },
+    {
+      "t": 90.95,
+      "type": "low",
+      "actor": "skoll",
+      "scene": "domain-delphi",
+      "zoom": 0.98,
+      "ground": 0.84,
+      "push": 1.12,
+      "pan": [
+        22,
+        -20
+      ]
+    },
+    {
+      "t": 92.45,
+      "type": "ecu",
+      "actor": "apollo",
+      "at": "lyre",
+      "scene": "domain-delphi",
+      "zoom": 3.1,
+      "push": 1.18,
+      "pan": [
+        -14,
+        -10
+      ]
+    },
+    {
+      "t": 94.15,
+      "type": "cu",
+      "actor": "apollo",
+      "scene": "domain-delphi",
+      "zoom": 1.75,
+      "push": 1.14,
+      "pan": [
+        -22,
+        -14
+      ]
+    },
+    {
+      "t": 95.85,
+      "type": "wide",
+      "scene": "domain-delphi",
+      "cx": 540,
+      "cy": 840,
+      "zoom": 0.78,
+      "push": 1.12,
+      "pan": [
+        -36,
+        -12
+      ],
+      "tr": {
+        "type": "whip",
+        "dur": 0.18,
+        "dir": -1
+      }
+    },
+    {
+      "t": 97.55,
+      "type": "cu",
+      "actor": "skoll",
+      "scene": "domain-delphi",
+      "zoom": 1.38,
+      "push": 1.12,
+      "pan": [
+        -22,
+        14
+      ]
+    },
+    {
+      "t": 99.25,
+      "type": "cu",
+      "actor": "apollo",
+      "scene": "domain-delphi",
+      "zoom": 1.85,
+      "push": 1.14,
+      "pan": [
+        -18,
+        -10
+      ]
+    },
+    {
+      "t": 101.05,
+      "type": "ecu",
+      "actor": "apollo",
+      "at": "bow",
+      "scene": "domain-delphi",
+      "zoom": 2.8,
+      "push": 1.18,
+      "pan": [
+        -20,
+        0
+      ]
+    },
+    {
+      "t": 102.75,
+      "type": "low",
+      "actor": "skoll",
+      "scene": "domain-delphi",
+      "zoom": 1.05,
+      "ground": 0.84,
+      "push": 1.15,
+      "pan": [
+        28,
+        -22
+      ]
+    },
+    {
+      "t": 104.55,
+      "type": "wide",
+      "scene": "domain-delphi",
+      "cx": 540,
+      "cy": 830,
+      "zoom": 0.8,
+      "push": 1.14,
+      "pan": [
+        -24,
+        -14
+      ],
+      "tr": {
+        "type": "whip",
+        "dur": 0.18,
+        "dir": -1
+      }
+    },
+    {
+      "t": 106.55,
+      "type": "wide",
+      "scene": "domain-delphi",
+      "cx": 540,
+      "cy": 810,
+      "zoom": 0.74,
+      "push": 1.16,
+      "pan": [
+        -18,
+        -22
+      ]
+    },
+    {
+      "t": 108.35,
+      "type": "ecu",
+      "actor": "skoll",
+      "at": "mouth",
+      "scene": "domain-delphi",
+      "zoom": 2.5,
+      "slow": 0.35,
+      "push": 1.24,
+      "pan": [
+        -14,
+        -8
+      ],
+      "crash": {
+        "at": 109.45,
+        "dur": 0.16,
+        "k": 1.28
+      }
+    },
+    {
+      "t": 109.65,
+      "type": "wide",
+      "scene": "domain-delphi",
+      "cx": 480,
+      "cy": 800,
+      "zoom": 0.8,
+      "push": 1.18,
+      "pan": [
+        -32,
+        -30
+      ],
+      "crash": {
+        "at": 109.7,
+        "dur": 0.18,
+        "k": 1.22
+      }
+    },
+    {
+      "t": 111.75,
+      "type": "low",
+      "actor": "apollo",
+      "scene": "domain-delphi",
+      "zoom": 1.32,
+      "ground": 0.86,
+      "push": 1.12,
+      "pan": [
+        -16,
+        -24
+      ]
+    },
+    {
+      "t": 113.85,
+      "type": "wide",
+      "scene": "domain-delphi",
+      "cx": 540,
+      "cy": 620,
+      "zoom": 0.92,
+      "push": 1.1,
+      "pan": [
+        0,
+        -34
+      ]
+    },
+    {
+      "t": 115.98,
+      "type": "wide",
+      "scene": "domain-delphi",
+      "cx": 740,
+      "cy": 860,
+      "zoom": 0.88,
+      "push": 1.08,
+      "pan": [
+        -24,
+        -14
+      ]
+    },
+    {
+      "t": 118.25,
+      "type": "follow",
+      "actor": "kid",
+      "scene": "domain-delphi",
+      "dx": -60,
+      "dy": -210,
+      "zoom": 1.45,
+      "push": 1.08,
+      "pan": [
+        -26,
+        -8
+      ]
+    },
+    {
+      "t": 120.25,
+      "type": "wide",
+      "scene": "domain-delphi",
+      "cx": 740,
+      "cy": 900,
+      "zoom": 1.1,
+      "push": 1.08,
+      "pan": [
+        16,
+        -12
+      ]
+    },
+    {
+      "t": 122,
+      "type": "cu",
+      "actor": "apollo",
+      "scene": "domain-delphi",
+      "zoom": 1.85,
+      "push": 1.08,
+      "pan": [
+        12,
+        -8
+      ]
+    },
+    {
+      "t": 124,
+      "type": "cu",
+      "actor": "apollo",
+      "scene": "domain-delphi",
+      "zoom": 2.05,
+      "push": 1.1,
+      "pan": [
+        -10,
+        -6
+      ]
+    },
+    {
+      "t": 125.95,
+      "type": "cu",
+      "actor": "kid",
+      "scene": "domain-delphi",
+      "zoom": 2.1,
+      "push": 1.08,
+      "pan": [
+        10,
+        -8
+      ]
+    },
+    {
+      "t": 128.15,
+      "type": "wide",
+      "scene": "domain-delphi",
+      "cx": 540,
+      "cy": 760,
+      "zoom": 0.84,
+      "push": 1.08,
+      "pan": [
+        22,
+        -26
+      ],
+      "tr": {
+        "type": "fade",
+        "dur": 0.4
+      }
+    },
+    {
+      "t": 130.1,
+      "type": "wide",
+      "scene": "domain-delphi",
+      "cx": 540,
+      "cy": 560,
+      "zoom": 1.05,
+      "push": 1.1,
+      "pan": [
+        0,
+        -34
+      ]
+    },
+    {
+      "t": 132,
+      "type": "insert",
+      "scene": "domain-delphi",
+      "cx": 540,
+      "cy": 430,
+      "zoom": 1.32,
+      "push": 1.12,
+      "pan": [
+        0,
+        -18
+      ]
+    },
+    {
+      "t": 134.15,
+      "type": "insert",
+      "scene": "domain-delphi",
+      "cx": 540,
+      "cy": 410,
+      "zoom": 1.56,
+      "push": 1.14,
+      "pan": [
+        0,
+        -12
+      ]
+    },
+    {
+      "t": 136.15,
+      "type": "insert",
+      "scene": "domain-delphi",
+      "cx": 540,
+      "cy": 400,
+      "zoom": 1.72,
+      "push": 1.1,
+      "pan": [
+        0,
+        -8
+      ]
+    },
+    {
+      "t": 138.6,
+      "type": "insert",
+      "scene": "domain-delphi",
+      "cx": 540,
+      "cy": 410,
+      "zoom": 1.84,
+      "push": 1.08,
+      "pan": [
+        0,
+        -6
+      ]
+    },
+    {
+      "t": 140.7,
+      "type": "insert",
+      "scene": "domain-delphi",
+      "cx": 540,
+      "cy": 420,
+      "zoom": 1.94,
+      "push": 1.06,
+      "pan": [
+        0,
+        -4
+      ]
+    }
+  ],
+  "fx": [
+    {
+      "type": "pillar",
+      "t0": 4.75,
+      "x": 850,
+      "y": 1155,
+      "w": 145,
+      "color": "#ff4830",
+      "dur": 0.75
+    },
+    {
+      "type": "pillar",
+      "t0": 13.6,
+      "x": 250,
+      "y": 1165,
+      "w": 145,
+      "color": "#ffe478",
+      "dur": 0.75
+    },
+    {
+      "type": "beam-clash",
+      "t0": 0,
+      "dur": 2.35,
+      "x": 465,
+      "y": 815,
+      "x2": 830,
+      "y2": 825,
+      "colorL": "#ff2c24",
+      "colorR": "#ffe478",
+      "w": 74,
+      "amp": 0.1,
+      "freq": 5.5
+    },
+    {
+      "type": "impact",
+      "t0": 1.12,
+      "x": 640,
+      "y": 820,
+      "dur": 0.65,
+      "n": 18,
+      "r": 220
+    },
+    {
+      "type": "glint",
+      "t0": 9.2,
+      "actor": "skoll",
+      "at": "eye",
+      "color": "#ff3424",
+      "r": 120,
+      "dur": 0.6
+    },
+    {
+      "type": "glint",
+      "t0": 17.6,
+      "actor": "apollo",
+      "at": "eye",
+      "color": "#fff2a8",
+      "r": 115,
+      "dur": 0.55
+    },
+    {
+      "type": "dust",
+      "t0": 29.273999999999997,
+      "x": 260,
+      "y": 1150,
+      "dur": 0.8,
+      "n": 18,
+      "r": 90,
+      "spread": 240
+    },
+    {
+      "type": "slash",
+      "t0": 37.236000000000004,
+      "x": 460,
+      "y": 920,
+      "x2": 800,
+      "y2": 960,
+      "r": 210,
+      "fly": 0.36,
+      "color": "#ff3024"
+    },
+    {
+      "type": "pillar",
+      "t0": 40.503,
+      "x": 860,
+      "y": 1165,
+      "w": 200,
+      "h": 1750,
+      "color": "#ffe478",
+      "dur": 0.78
+    },
+    {
+      "type": "impact",
+      "t0": 42.353,
+      "x": 700,
+      "y": 900,
+      "dur": 0.55,
+      "n": 16,
+      "r": 180
+    },
+    {
+      "type": "sparks",
+      "t0": 42.353,
+      "x": 700,
+      "y": 900,
+      "dur": 0.65,
+      "n": 22,
+      "r": 160
+    },
+    {
+      "type": "glint",
+      "t0": 51.580999999999996,
+      "actor": "apollo",
+      "at": "bow",
+      "color": "#ffe478",
+      "r": 105,
+      "dur": 0.55
+    },
+    {
+      "type": "orbs",
+      "t0": 53.330999999999996,
+      "x": 830,
+      "y": 830,
+      "x2": 390,
+      "y2": 870,
+      "n": 6,
+      "stagger": 0.11,
+      "fly": 0.48,
+      "arc": 220,
+      "r": 24,
+      "color": "#ffe478"
+    },
+    {
+      "type": "slash",
+      "t0": 53.580999999999996,
+      "x": 830,
+      "y": 840,
+      "x2": 380,
+      "y2": 860,
+      "r": 195,
+      "fly": 0.3,
+      "color": "#fff0a0"
+    },
+    {
+      "type": "slash",
+      "t0": 59.068999999999996,
+      "x": 380,
+      "y": 900,
+      "x2": 800,
+      "y2": 880,
+      "r": 230,
+      "fly": 0.32,
+      "color": "#ff3824"
+    },
+    {
+      "type": "glint",
+      "t0": 60.019,
+      "actor": "apollo",
+      "at": "eye",
+      "color": "#ffe888",
+      "r": 125,
+      "dur": 0.5
+    },
+    {
+      "type": "slash",
+      "t0": 60.919,
+      "x": 810,
+      "y": 860,
+      "x2": 460,
+      "y2": 840,
+      "r": 240,
+      "fly": 0.28,
+      "color": "#ffe878",
+      "flipV": true
+    },
+    {
+      "type": "dust",
+      "t0": 65.20400000000001,
+      "x": 420,
+      "y": 1120,
+      "dur": 1.1,
+      "n": 22,
+      "r": 120,
+      "spread": 420
+    },
+    {
+      "type": "dust",
+      "t0": 65.40400000000001,
+      "x": 700,
+      "y": 1120,
+      "dur": 1.1,
+      "n": 20,
+      "r": 120,
+      "spread": 360
+    },
+    {
+      "type": "ripple",
+      "t0": 71.21,
+      "x": 440,
+      "y": 800,
+      "dur": 0.9,
+      "r": 280
+    },
+    {
+      "type": "orbs",
+      "t0": 72.00999999999999,
+      "x": 460,
+      "y": 800,
+      "x2": 880,
+      "y2": 850,
+      "n": 7,
+      "stagger": 0.14,
+      "fly": 0.56,
+      "arc": 270,
+      "r": 30,
+      "color": "#ff2c24"
+    },
+    {
+      "type": "beam",
+      "t0": 80.103,
+      "dur": 2.3,
+      "x": 825,
+      "y": 825,
+      "x2": 470,
+      "y2": 810,
+      "w": 78,
+      "color": "#ffe478",
+      "charge": 0.35,
+      "grow": 0.14
+    },
+    {
+      "type": "pillar",
+      "t0": 82.103,
+      "x": 260,
+      "y": 1155,
+      "w": 250,
+      "h": 1750,
+      "color": "#ff2820",
+      "dur": 0.85
+    },
+    {
+      "type": "beam",
+      "t0": 86.065,
+      "dur": 1.8,
+      "x": 495,
+      "y": 780,
+      "x2": 920,
+      "y2": 860,
+      "w": 86,
+      "color": "#ff2424",
+      "charge": 0.28,
+      "grow": 0.12
+    },
+    {
+      "type": "glint",
+      "t0": 92.956,
+      "actor": "apollo",
+      "at": "lyre",
+      "color": "#ffe878",
+      "r": 140,
+      "dur": 0.7
+    },
+    {
+      "type": "ripple",
+      "t0": 94.256,
+      "x": 860,
+      "y": 840,
+      "dur": 1.1,
+      "r": 360
+    },
+    {
+      "type": "slash",
+      "t0": 95.056,
+      "x": 850,
+      "y": 840,
+      "x2": 360,
+      "y2": 830,
+      "r": 280,
+      "fly": 0.34,
+      "color": "#ffe878"
+    },
+    {
+      "type": "pillar",
+      "t0": 95.9,
+      "x": 1020,
+      "y": 1165,
+      "w": 170,
+      "h": 1650,
+      "color": "#ffe878",
+      "dur": 0.72
+    },
+    {
+      "type": "glint",
+      "t0": 99.853,
+      "actor": "apollo",
+      "at": "bow",
+      "color": "#7dff70",
+      "r": 140,
+      "dur": 0.6
+    },
+    {
+      "type": "beam-clash",
+      "t0": 103.948,
+      "dur": 7.4,
+      "x": 475,
+      "y": 785,
+      "x2": 830,
+      "y2": 825,
+      "colorL": "#ff2820",
+      "colorR": "#7dff68",
+      "w": 86,
+      "amp": 0.11,
+      "freq": 5.2,
+      "win": "R",
+      "winAt": 4.9
+    },
+    {
+      "type": "lightning",
+      "t0": 105.648,
+      "dur": 0.75,
+      "x": 640,
+      "y": 200,
+      "x2": 640,
+      "y2": 810,
+      "color": "#ffe478",
+      "color2": "#7dff68",
+      "w": 28,
+      "branches": 5
+    },
+    {
+      "type": "pillar",
+      "t0": 109.65,
+      "x": 260,
+      "y": 1155,
+      "w": 320,
+      "h": 1850,
+      "color": "#ffe878",
+      "dur": 1.4
+    },
+    {
+      "type": "impact",
+      "t0": 109.65,
+      "x": 300,
+      "y": 800,
+      "dur": 0.9,
+      "n": 24,
+      "r": 320
+    },
+    {
+      "type": "sparks",
+      "t0": 109.7,
+      "x": 300,
+      "y": 800,
+      "dur": 1.2,
+      "n": 32,
+      "r": 280
+    }
+  ],
+  "text": [
+    {
+      "t0": 1.85,
+      "t1": 2.95,
+      "text": "WHO SURVIVES?",
+      "x": 540,
+      "y": 400,
+      "size": 120,
+      "color": "#f2f0ea",
+      "anim": "slam",
+      "shadow": "#7a0a14",
+      "shadowDx": 8,
+      "shadowDy": 10
+    },
+    {
+      "t0": 4.95,
+      "t1": 11.969999999999999,
+      "text": "SKÖLL",
+      "x": 540,
+      "y": 300,
+      "size": 118,
+      "color": "#f2f0ea",
+      "anim": "slam",
+      "shadow": "#7a0a14",
+      "bg": {
+        "fill": "#0a0614",
+        "stroke": "#ff4830",
+        "sw": 6
+      }
+    },
+    {
+      "t0": 5.35,
+      "t1": 11.969999999999999,
+      "text": "NORSE WOLF OF RAGNARÖK",
+      "x": 540,
+      "y": 425,
+      "size": 40,
+      "color": "#ff4830",
+      "anim": "pop"
+    },
+    {
+      "t0": 13.799999999999999,
+      "t1": 20.52,
+      "text": "APOLLO",
+      "x": 540,
+      "y": 300,
+      "size": 118,
+      "color": "#f2f0ea",
+      "anim": "slam",
+      "shadow": "#b86812",
+      "bg": {
+        "fill": "#0a0614",
+        "stroke": "#ffe478",
+        "sw": 6
+      }
+    },
+    {
+      "t0": 14.2,
+      "t1": 20.52,
+      "text": "GREEK LORD OF LIGHT & DELPHI",
+      "x": 540,
+      "y": 425,
+      "size": 40,
+      "color": "#ffe478",
+      "anim": "pop"
+    },
+    {
+      "t0": 20.62,
+      "t1": 22.200000000000003,
+      "text": "VS",
+      "x": 540,
+      "y": 780,
+      "size": 380,
+      "color": "#f2f0ea",
+      "anim": "slam",
+      "shadow": "#c4121f",
+      "shadowDx": 16,
+      "shadowDy": 18,
+      "spacing": 6
+    },
+    {
+      "t0": 20.92,
+      "t1": 22.200000000000003,
+      "text": "WHO WINS?  COMMENT",
+      "x": 540,
+      "y": 1000,
+      "size": 70,
+      "color": "#ffe478",
+      "anim": "blink",
+      "shadow": "#000"
+    },
+    {
+      "t0": 137.915,
+      "t1": 142.64,
+      "text": "CAN APOLLO STOP\nRAGNARÖK?",
+      "x": 540,
+      "y": 1520,
+      "size": 78,
+      "color": "#ff5244",
+      "anim": "blink",
+      "shadow": "#000000",
+      "bg": {
+        "fill": "#08050b",
+        "stroke": "#ff3426",
+        "sw": 5
+      }
+    }
+  ],
+  "shake": [
+    {
+      "t0": 1.85,
+      "dur": 0.4,
+      "amp": 14
+    },
+    {
+      "t0": 4.15,
+      "dur": 0.4,
+      "amp": 18
+    },
+    {
+      "t0": 12.95,
+      "dur": 0.4,
+      "amp": 18
+    },
+    {
+      "t0": 4.75,
+      "dur": 0.5,
+      "amp": 18
+    },
+    {
+      "t0": 13.6,
+      "dur": 0.5,
+      "amp": 18
+    },
+    {
+      "t0": 20.62,
+      "dur": 0.5,
+      "amp": 26
+    },
+    {
+      "t0": 1.12,
+      "dur": 0.5,
+      "amp": 28
+    },
+    {
+      "t0": 29.273999999999997,
+      "dur": 0.65,
+      "amp": 24
+    },
+    {
+      "t0": 40.603,
+      "dur": 0.6,
+      "amp": 26
+    },
+    {
+      "t0": 53.931,
+      "dur": 0.55,
+      "amp": 22
+    },
+    {
+      "t0": 61.169,
+      "dur": 0.45,
+      "amp": 20
+    },
+    {
+      "t0": 65.104,
+      "dur": 1.4,
+      "amp": 24
+    },
+    {
+      "t0": 72.91,
+      "dur": 0.8,
+      "amp": 22
+    },
+    {
+      "t0": 82.103,
+      "dur": 1.1,
+      "amp": 28
+    },
+    {
+      "t0": 86.465,
+      "dur": 0.85,
+      "amp": 28
+    },
+    {
+      "t0": 95.056,
+      "dur": 0.8,
+      "amp": 22
+    },
+    {
+      "t0": 109.55,
+      "dur": 1.4,
+      "amp": 34
+    }
+  ],
+  "flash": [
+    {
+      "t0": 2.62,
+      "dur": 0.14,
+      "amp": 0.85
+    },
+    {
+      "t0": 4.75,
+      "dur": 0.2,
+      "amp": 0.9,
+      "color": "#ffffff"
+    },
+    {
+      "t0": 13.6,
+      "dur": 0.2,
+      "amp": 0.9,
+      "color": "#ffffff"
+    },
+    {
+      "t0": 20.62,
+      "dur": 0.2,
+      "amp": 0.9
+    },
+    {
+      "t0": 1.1,
+      "dur": 0.12,
+      "amp": 1,
+      "color": "#ffffff"
+    },
+    {
+      "t0": 40.553,
+      "dur": 0.22,
+      "amp": 0.95,
+      "color": "#fff6cc"
+    },
+    {
+      "t0": 53.931,
+      "dur": 0.12,
+      "amp": 0.75,
+      "color": "#fff4c4"
+    },
+    {
+      "t0": 82.15299999999999,
+      "dur": 0.18,
+      "amp": 0.85,
+      "color": "#ff3422"
+    },
+    {
+      "t0": 86.515,
+      "dur": 0.14,
+      "amp": 0.8,
+      "color": "#ff4838"
+    },
+    {
+      "t0": 109.55,
+      "dur": 0.14,
+      "amp": 1,
+      "color": "#ffffff"
+    },
+    {
+      "t0": 109.74,
+      "dur": 0.38,
+      "amp": 1,
+      "color": "#fff6cc"
+    }
+  ],
+  "tints": [
+    {
+      "t0": 1.14,
+      "t1": 1.24,
+      "a": 0.85,
+      "color": "#05050a",
+      "fadeIn": 0.01,
+      "fadeOut": 0.03
+    },
+    {
+      "t0": 109.6,
+      "t1": 109.72,
+      "a": 0.92,
+      "color": "#040408",
+      "fadeIn": 0.01,
+      "fadeOut": 0.03
+    }
+  ],
+  "cinema": [
+    [
+      0,
+      2.95
+    ],
+    [
+      4.75,
+      12
+    ],
+    [
+      13.6,
+      20.55
+    ],
+    [
+      28.374,
+      115.977
+    ]
+  ],
+  "embers": [
+    [
+      0,
+      2.95,
+      "#ff4830"
+    ],
+    [
+      4.75,
+      11.95,
+      "#ff4830"
+    ],
+    [
+      13.6,
+      20.5,
+      "#ffe478"
+    ],
+    [
+      22.31,
+      115.977,
+      "#ff6830"
+    ]
+  ],
+  "glitch": [
+    [
+      2.45,
+      3
+    ]
+  ],
+  "splits": [
+    {
+      "t0": 3,
+      "shatter": 999,
+      "end": 4.77,
+      "left": {
+        "kind": "skoll",
+        "N": 16,
+        "label": "SKÖLL",
+        "subLabel": "SUN-DEVOURING WOLF",
+        "fx": -55,
+        "fy": 265,
+        "fscale": 0.48,
+        "idle": "idle-card",
+        "lockT": 4.15
+      },
+      "right": {
+        "kind": "apollo",
+        "N": 20,
+        "label": "APOLLO",
+        "subLabel": "GOD OF SUN & PROPHECY",
+        "fx": 10,
+        "fy": 265,
+        "fscale": 0.5,
+        "idle": "idle",
+        "spin": 9
+      },
+      "dive": {
+        "t0": 4.2,
+        "t1": 4.75,
+        "side": "L"
+      }
+    },
+    {
+      "t0": 11.969999999999999,
+      "shatter": 999,
+      "end": 13.62,
+      "left": {
+        "kind": "skoll",
+        "N": 16,
+        "label": "SKÖLL",
+        "subLabel": "SUN-DEVOURING WOLF",
+        "fx": -55,
+        "fy": 265,
+        "fscale": 0.48,
+        "idle": "idle-card",
+        "locked": true
+      },
+      "right": {
+        "kind": "apollo",
+        "N": 20,
+        "label": "APOLLO",
+        "subLabel": "GOD OF SUN & PROPHECY",
+        "fx": 10,
+        "fy": 265,
+        "fscale": 0.5,
+        "idle": "idle",
+        "lockT": 12.95
+      },
+      "emerge": {
+        "t0": 11.969999999999999,
+        "t1": 12.319999999999999,
+        "side": "L"
+      },
+      "dive": {
+        "t0": 13.049999999999999,
+        "t1": 13.6,
+        "side": "R"
+      }
+    },
+    {
+      "t0": 20.56,
+      "shatter": 22.1,
+      "end": 23,
+      "left": {
+        "kind": "skoll",
+        "N": 16,
+        "label": "SKÖLL",
+        "subLabel": "SUN-DEVOURING WOLF",
+        "fx": -55,
+        "fy": 265,
+        "fscale": 0.48,
+        "idle": "idle-card",
+        "locked": true
+      },
+      "right": {
+        "kind": "apollo",
+        "N": 20,
+        "label": "APOLLO",
+        "subLabel": "GOD OF SUN & PROPHECY",
+        "fx": 10,
+        "fy": 265,
+        "fscale": 0.5,
+        "idle": "idle",
+        "locked": true
+      },
+      "emerge": {
+        "t0": 20.56,
+        "t1": 20.92,
+        "side": "R"
+      }
+    }
+  ]
+}

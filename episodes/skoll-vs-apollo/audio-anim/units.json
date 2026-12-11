@@ -1,0 +1,1990 @@
+[
+  {
+    "section": 1,
+    "text": "I am Sk\u00f6ll, wolf of Ragnar\u00f6k.",
+    "speaker": "skoll",
+    "line_first": true,
+    "id": 0,
+    "file": "clips/u_00.wav",
+    "dur": 2.453,
+    "words": [
+      [
+        "I",
+        0.0,
+        0.046
+      ],
+      [
+        "am",
+        0.061,
+        0.24
+      ],
+      [
+        "Skoll",
+        0.255,
+        0.793
+      ],
+      [
+        "wolf",
+        1.017,
+        1.316
+      ],
+      [
+        "of",
+        1.331,
+        1.45
+      ],
+      [
+        "Ragnarok",
+        1.465,
+        2.361
+      ]
+    ]
+  },
+  {
+    "section": 1,
+    "text": "I hunt the sun across the sky.",
+    "speaker": "skoll",
+    "line_first": false,
+    "id": 1,
+    "file": "clips/u_01.wav",
+    "dur": 2.026,
+    "words": [
+      [
+        "I",
+        0.0,
+        0.04
+      ],
+      [
+        "hunt",
+        0.044,
+        0.319
+      ],
+      [
+        "the",
+        0.334,
+        0.425
+      ],
+      [
+        "sun",
+        0.441,
+        0.715
+      ],
+      [
+        "across",
+        0.73,
+        1.142
+      ],
+      [
+        "the",
+        1.158,
+        1.264
+      ],
+      [
+        "sky",
+        1.28,
+        1.966
+      ]
+    ]
+  },
+  {
+    "section": 1,
+    "text": "Tonight, I devour you.",
+    "speaker": "skoll",
+    "line_first": false,
+    "id": 2,
+    "file": "clips/u_02.wav",
+    "dur": 1.941,
+    "words": [
+      [
+        "Tonight",
+        0.0,
+        0.554
+      ],
+      [
+        "I",
+        0.796,
+        0.917
+      ],
+      [
+        "devour",
+        0.932,
+        1.46
+      ],
+      [
+        "you",
+        1.475,
+        1.868
+      ]
+    ]
+  },
+  {
+    "section": 1,
+    "text": "I am Apollo, lord of light and Delphi.",
+    "speaker": "apollo",
+    "line_first": true,
+    "id": 3,
+    "file": "clips/u_03.wav",
+    "dur": 2.513,
+    "words": [
+      [
+        "I",
+        0.0,
+        0.093
+      ],
+      [
+        "am",
+        0.122,
+        0.235
+      ],
+      [
+        "Apollo",
+        0.263,
+        0.729
+      ],
+      [
+        "lord",
+        0.955,
+        1.209
+      ],
+      [
+        "of",
+        1.223,
+        1.322
+      ],
+      [
+        "light",
+        1.351,
+        1.619
+      ],
+      [
+        "and",
+        1.633,
+        1.732
+      ],
+      [
+        "Delphi",
+        1.76,
+        2.41
+      ]
+    ]
+  },
+  {
+    "section": 1,
+    "text": "I slew the great Python.",
+    "speaker": "apollo",
+    "line_first": false,
+    "id": 4,
+    "file": "clips/u_04.wav",
+    "dur": 1.745,
+    "words": [
+      [
+        "I",
+        0.0,
+        0.104
+      ],
+      [
+        "slew",
+        0.118,
+        0.478
+      ],
+      [
+        "the",
+        0.492,
+        0.622
+      ],
+      [
+        "great",
+        0.65,
+        0.953
+      ],
+      [
+        "Python",
+        0.981,
+        1.614
+      ]
+    ]
+  },
+  {
+    "section": 1,
+    "text": "Begone, shadow beast.",
+    "speaker": "apollo",
+    "line_first": false,
+    "id": 5,
+    "file": "clips/u_05.wav",
+    "dur": 1.831,
+    "words": [
+      [
+        "Begone",
+        0.0,
+        0.488
+      ],
+      [
+        "shadow",
+        0.736,
+        1.158
+      ],
+      [
+        "beast",
+        1.188,
+        1.741
+      ]
+    ]
+  },
+  {
+    "section": 2,
+    "text": "At blood dusk, a lost kid wandered into the ancient ruins of Delphi as the sunset suddenly froze.",
+    "speaker": "narrator",
+    "line_first": true,
+    "id": 6,
+    "file": "clips/u_06.wav",
+    "dur": 5.214,
+    "words": [
+      [
+        "At",
+        0.0,
+        0.109
+      ],
+      [
+        "blood",
+        0.12,
+        0.387
+      ],
+      [
+        "dusk",
+        0.398,
+        0.765
+      ],
+      [
+        "a",
+        0.976,
+        1.016
+      ],
+      [
+        "lost",
+        1.021,
+        1.354
+      ],
+      [
+        "kid",
+        1.365,
+        1.532
+      ],
+      [
+        "wandered",
+        1.543,
+        1.877
+      ],
+      [
+        "into",
+        1.888,
+        2.065
+      ],
+      [
+        "the",
+        2.077,
+        2.177
+      ],
+      [
+        "ancient",
+        2.188,
+        2.543
+      ],
+      [
+        "ruins",
+        2.554,
+        2.888
+      ],
+      [
+        "of",
+        2.899,
+        2.988
+      ],
+      [
+        "Delphi",
+        2.999,
+        3.455
+      ],
+      [
+        "as",
+        3.466,
+        3.61
+      ],
+      [
+        "the",
+        3.621,
+        3.71
+      ],
+      [
+        "sunset",
+        3.721,
+        4.177
+      ],
+      [
+        "suddenly",
+        4.188,
+        4.577
+      ],
+      [
+        "froze",
+        4.588,
+        5.144
+      ]
+    ]
+  },
+  {
+    "section": 2,
+    "text": "Something massive dropped out of the dying sky\u2014the Norse wolf fated to swallow the sun every day until Ragnar\u00f6k.",
+    "speaker": "narrator",
+    "line_first": true,
+    "id": 7,
+    "file": "clips/u_07.wav",
+    "dur": 5.812,
+    "words": [
+      [
+        "Something",
+        0.0,
+        0.357
+      ],
+      [
+        "massive",
+        0.368,
+        0.721
+      ],
+      [
+        "dropped",
+        0.732,
+        1.052
+      ],
+      [
+        "out",
+        1.063,
+        1.195
+      ],
+      [
+        "of",
+        1.206,
+        1.261
+      ],
+      [
+        "the",
+        1.272,
+        1.361
+      ],
+      [
+        "dying",
+        1.372,
+        1.714
+      ],
+      [
+        "sky",
+        1.725,
+        2.133
+      ],
+      [
+        "the",
+        2.386,
+        2.464
+      ],
+      [
+        "Norse",
+        2.475,
+        2.761
+      ],
+      [
+        "wolf",
+        2.772,
+        3.015
+      ],
+      [
+        "fated",
+        3.026,
+        3.324
+      ],
+      [
+        "to",
+        3.335,
+        3.401
+      ],
+      [
+        "swallow",
+        3.412,
+        3.798
+      ],
+      [
+        "the",
+        3.809,
+        3.908
+      ],
+      [
+        "sun",
+        3.92,
+        4.283
+      ],
+      [
+        "every",
+        4.295,
+        4.526
+      ],
+      [
+        "day",
+        4.537,
+        4.813
+      ],
+      [
+        "until",
+        4.824,
+        5.111
+      ],
+      [
+        "Ragnarok",
+        5.122,
+        5.75
+      ]
+    ]
+  },
+  {
+    "section": 2,
+    "text": "Hungry for every spark of light, Sk\u00f6ll lunged to erase the child before the mountain went dark.",
+    "speaker": "narrator",
+    "line_first": true,
+    "id": 8,
+    "file": "clips/u_08.wav",
+    "dur": 4.617,
+    "words": [
+      [
+        "Hungry",
+        0.0,
+        0.3
+      ],
+      [
+        "for",
+        0.311,
+        0.5
+      ],
+      [
+        "every",
+        0.511,
+        0.722
+      ],
+      [
+        "spark",
+        0.733,
+        1.055
+      ],
+      [
+        "of",
+        1.066,
+        1.144
+      ],
+      [
+        "light",
+        1.155,
+        1.399
+      ],
+      [
+        "Skoll",
+        1.632,
+        1.987
+      ],
+      [
+        "lunged",
+        1.998,
+        2.297
+      ],
+      [
+        "to",
+        2.308,
+        2.408
+      ],
+      [
+        "erase",
+        2.419,
+        2.774
+      ],
+      [
+        "the",
+        2.786,
+        2.874
+      ],
+      [
+        "child",
+        2.885,
+        3.251
+      ],
+      [
+        "before",
+        3.263,
+        3.551
+      ],
+      [
+        "the",
+        3.562,
+        3.618
+      ],
+      [
+        "mountain",
+        3.629,
+        3.962
+      ],
+      [
+        "went",
+        3.973,
+        4.139
+      ],
+      [
+        "dark",
+        4.15,
+        4.561
+      ]
+    ]
+  },
+  {
+    "section": 3,
+    "text": "But a pillar of golden sunlight shattered the gloom, and Apollo descended to block the monster's claws.",
+    "speaker": "narrator",
+    "line_first": true,
+    "id": 9,
+    "file": "clips/u_09.wav",
+    "dur": 4.788,
+    "words": [
+      [
+        "But",
+        0.0,
+        0.062
+      ],
+      [
+        "a",
+        0.073,
+        0.128
+      ],
+      [
+        "pillar",
+        0.139,
+        0.491
+      ],
+      [
+        "of",
+        0.502,
+        0.601
+      ],
+      [
+        "golden",
+        0.612,
+        0.931
+      ],
+      [
+        "sunlight",
+        0.941,
+        1.359
+      ],
+      [
+        "shattered",
+        1.37,
+        1.744
+      ],
+      [
+        "the",
+        1.755,
+        1.832
+      ],
+      [
+        "gloom",
+        1.843,
+        2.173
+      ],
+      [
+        "and",
+        2.404,
+        2.481
+      ],
+      [
+        "Apollo",
+        2.492,
+        2.844
+      ],
+      [
+        "descended",
+        2.855,
+        3.25
+      ],
+      [
+        "to",
+        3.261,
+        3.338
+      ],
+      [
+        "block",
+        3.349,
+        3.657
+      ],
+      [
+        "the",
+        3.668,
+        3.734
+      ],
+      [
+        "monster's",
+        3.745,
+        4.185
+      ],
+      [
+        "claws",
+        4.196,
+        4.735
+      ]
+    ]
+  },
+  {
+    "section": 3,
+    "text": "The kid sprinted behind a fallen pillar, leaving the god of Delphi alone with the sun-eater.",
+    "speaker": "narrator",
+    "line_first": true,
+    "id": 10,
+    "file": "clips/u_10.wav",
+    "dur": 4.19,
+    "words": [
+      [
+        "The",
+        0.0,
+        0.056
+      ],
+      [
+        "kid",
+        0.067,
+        0.286
+      ],
+      [
+        "sprinted",
+        0.297,
+        0.669
+      ],
+      [
+        "behind",
+        0.68,
+        0.976
+      ],
+      [
+        "a",
+        0.987,
+        1.03
+      ],
+      [
+        "fallen",
+        1.041,
+        1.381
+      ],
+      [
+        "pillar",
+        1.392,
+        1.698
+      ],
+      [
+        "leaving",
+        1.95,
+        2.18
+      ],
+      [
+        "the",
+        2.191,
+        2.268
+      ],
+      [
+        "god",
+        2.279,
+        2.52
+      ],
+      [
+        "of",
+        2.531,
+        2.618
+      ],
+      [
+        "Delphi",
+        2.629,
+        3.024
+      ],
+      [
+        "alone",
+        3.035,
+        3.407
+      ],
+      [
+        "with",
+        3.418,
+        3.527
+      ],
+      [
+        "the",
+        3.538,
+        3.626
+      ],
+      [
+        "sun-eater",
+        3.637,
+        4.163
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "Apollo drew his silver bow\u2014master of sun, music, and plague\u2014and rained solar arrows across the wolf's hide.",
+    "speaker": "narrator",
+    "line_first": true,
+    "id": 11,
+    "file": "clips/u_11.wav",
+    "dur": 6.238,
+    "words": [
+      [
+        "Apollo",
+        0.0,
+        0.375
+      ],
+      [
+        "drew",
+        0.386,
+        0.598
+      ],
+      [
+        "his",
+        0.609,
+        0.765
+      ],
+      [
+        "silver",
+        0.776,
+        1.088
+      ],
+      [
+        "bow",
+        1.099,
+        1.377
+      ],
+      [
+        "master",
+        1.622,
+        1.967
+      ],
+      [
+        "of",
+        1.978,
+        2.056
+      ],
+      [
+        "sun",
+        2.068,
+        2.379
+      ],
+      [
+        "music",
+        2.591,
+        2.958
+      ],
+      [
+        "and",
+        3.125,
+        3.225
+      ],
+      [
+        "plague",
+        3.237,
+        3.615
+      ],
+      [
+        "and",
+        3.905,
+        4.049
+      ],
+      [
+        "rained",
+        4.06,
+        4.305
+      ],
+      [
+        "solar",
+        4.317,
+        4.717
+      ],
+      [
+        "arrows",
+        4.729,
+        5.018
+      ],
+      [
+        "across",
+        5.029,
+        5.385
+      ],
+      [
+        "the",
+        5.397,
+        5.486
+      ],
+      [
+        "wolf's",
+        5.497,
+        5.775
+      ],
+      [
+        "hide",
+        5.786,
+        6.176
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "Sk\u00f6ll blurred at sky-chase speed, yet Apollo's Delphic prophecy read every lunge and slashed his flank open.",
+    "speaker": "narrator",
+    "line_first": true,
+    "id": 12,
+    "file": "clips/u_12.wav",
+    "dur": 5.385,
+    "words": [
+      [
+        "Skoll",
+        0.0,
+        0.335
+      ],
+      [
+        "blurred",
+        0.346,
+        0.611
+      ],
+      [
+        "at",
+        0.622,
+        0.699
+      ],
+      [
+        "sky-chase",
+        0.71,
+        1.24
+      ],
+      [
+        "speed",
+        1.251,
+        1.604
+      ],
+      [
+        "yet",
+        1.858,
+        1.979
+      ],
+      [
+        "Apollo's",
+        1.99,
+        2.409
+      ],
+      [
+        "Delphic",
+        2.42,
+        2.762
+      ],
+      [
+        "prophecy",
+        2.773,
+        3.237
+      ],
+      [
+        "read",
+        3.248,
+        3.49
+      ],
+      [
+        "every",
+        3.501,
+        3.7
+      ],
+      [
+        "lunge",
+        3.711,
+        4.031
+      ],
+      [
+        "and",
+        4.042,
+        4.163
+      ],
+      [
+        "slashed",
+        4.174,
+        4.516
+      ],
+      [
+        "his",
+        4.527,
+        4.638
+      ],
+      [
+        "flank",
+        4.649,
+        4.968
+      ],
+      [
+        "open",
+        4.98,
+        5.344
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "So Sk\u00f6ll slammed the stone, dragging jagged black spires of Norse Ironwood straight through the Greek temple floor.",
+    "speaker": "narrator",
+    "line_first": true,
+    "id": 13,
+    "file": "clips/u_13.wav",
+    "dur": 5.556,
+    "words": [
+      [
+        "So",
+        0.0,
+        0.213
+      ],
+      [
+        "Skoll",
+        0.224,
+        0.578
+      ],
+      [
+        "slammed",
+        0.59,
+        0.933
+      ],
+      [
+        "the",
+        0.944,
+        1.021
+      ],
+      [
+        "stone",
+        1.032,
+        1.431
+      ],
+      [
+        "dragging",
+        1.652,
+        2.051
+      ],
+      [
+        "jagged",
+        2.062,
+        2.427
+      ],
+      [
+        "black",
+        2.438,
+        2.693
+      ],
+      [
+        "spires",
+        2.704,
+        3.125
+      ],
+      [
+        "of",
+        3.136,
+        3.225
+      ],
+      [
+        "Norse",
+        3.236,
+        3.535
+      ],
+      [
+        "Ironwood",
+        3.546,
+        3.966
+      ],
+      [
+        "straight",
+        3.977,
+        4.298
+      ],
+      [
+        "through",
+        4.31,
+        4.453
+      ],
+      [
+        "the",
+        4.465,
+        4.553
+      ],
+      [
+        "Greek",
+        4.564,
+        4.808
+      ],
+      [
+        "temple",
+        4.819,
+        5.096
+      ],
+      [
+        "floor",
+        5.107,
+        5.527
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "His howl stained the heavens crimson, hurling blazing eclipse orbs that forced the radiant god onto the defensive.",
+    "speaker": "narrator",
+    "line_first": true,
+    "id": 14,
+    "file": "clips/u_14.wav",
+    "dur": 5.3,
+    "words": [
+      [
+        "His",
+        0.0,
+        0.115
+      ],
+      [
+        "howl",
+        0.126,
+        0.346
+      ],
+      [
+        "stained",
+        0.357,
+        0.653
+      ],
+      [
+        "the",
+        0.664,
+        0.708
+      ],
+      [
+        "heavens",
+        0.719,
+        1.082
+      ],
+      [
+        "crimson",
+        1.092,
+        1.521
+      ],
+      [
+        "hurling",
+        1.784,
+        2.059
+      ],
+      [
+        "blazing",
+        2.07,
+        2.421
+      ],
+      [
+        "eclipse",
+        2.432,
+        2.795
+      ],
+      [
+        "orbs",
+        2.806,
+        3.091
+      ],
+      [
+        "that",
+        3.102,
+        3.245
+      ],
+      [
+        "forced",
+        3.256,
+        3.574
+      ],
+      [
+        "the",
+        3.585,
+        3.651
+      ],
+      [
+        "radiant",
+        3.662,
+        4.014
+      ],
+      [
+        "god",
+        4.025,
+        4.321
+      ],
+      [
+        "onto",
+        4.332,
+        4.541
+      ],
+      [
+        "the",
+        4.552,
+        4.629
+      ],
+      [
+        "defensive",
+        4.64,
+        5.222
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "Feed me your light!",
+    "speaker": "skoll",
+    "line_first": true,
+    "id": 15,
+    "file": "clips/u_15.wav",
+    "dur": 1.344,
+    "words": [
+      [
+        "Feed",
+        0.0,
+        0.246
+      ],
+      [
+        "me",
+        0.262,
+        0.372
+      ],
+      [
+        "your",
+        0.387,
+        0.576
+      ],
+      [
+        "light",
+        0.592,
+        1.236
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "Apollo fired pure sunlight, but Sk\u00f6ll only opened his jaws and drank the beam\u2014pulling a total eclipse down.",
+    "speaker": "narrator",
+    "line_first": true,
+    "id": 16,
+    "file": "clips/u_16.wav",
+    "dur": 5.812,
+    "words": [
+      [
+        "Apollo",
+        0.0,
+        0.372
+      ],
+      [
+        "fired",
+        0.383,
+        0.761
+      ],
+      [
+        "pure",
+        0.772,
+        1.028
+      ],
+      [
+        "sunlight",
+        1.039,
+        1.506
+      ],
+      [
+        "but",
+        1.695,
+        1.828
+      ],
+      [
+        "Skoll",
+        1.839,
+        2.195
+      ],
+      [
+        "only",
+        2.206,
+        2.473
+      ],
+      [
+        "opened",
+        2.484,
+        2.751
+      ],
+      [
+        "his",
+        2.762,
+        2.906
+      ],
+      [
+        "jaws",
+        2.917,
+        3.284
+      ],
+      [
+        "and",
+        3.295,
+        3.373
+      ],
+      [
+        "drank",
+        3.384,
+        3.651
+      ],
+      [
+        "the",
+        3.662,
+        3.74
+      ],
+      [
+        "beam",
+        3.751,
+        4.085
+      ],
+      [
+        "pulling",
+        4.351,
+        4.629
+      ],
+      [
+        "a",
+        4.64,
+        4.696
+      ],
+      [
+        "total",
+        4.707,
+        5.018
+      ],
+      [
+        "eclipse",
+        5.029,
+        5.374
+      ],
+      [
+        "down",
+        5.385,
+        5.752
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "Pure light only fed the sun-eater, slamming Apollo to one knee while freezing darkness closed around the hiding child.",
+    "speaker": "narrator",
+    "line_first": true,
+    "id": 17,
+    "file": "clips/u_17.wav",
+    "dur": 5.641,
+    "words": [
+      [
+        "Pure",
+        0.0,
+        0.212
+      ],
+      [
+        "light",
+        0.223,
+        0.455
+      ],
+      [
+        "only",
+        0.466,
+        0.676
+      ],
+      [
+        "fed",
+        0.687,
+        0.908
+      ],
+      [
+        "the",
+        0.919,
+        0.996
+      ],
+      [
+        "sun-eater",
+        1.007,
+        1.471
+      ],
+      [
+        "slamming",
+        1.714,
+        2.101
+      ],
+      [
+        "Apollo",
+        2.112,
+        2.498
+      ],
+      [
+        "to",
+        2.509,
+        2.609
+      ],
+      [
+        "one",
+        2.62,
+        2.841
+      ],
+      [
+        "knee",
+        2.852,
+        3.017
+      ],
+      [
+        "while",
+        3.028,
+        3.194
+      ],
+      [
+        "freezing",
+        3.205,
+        3.614
+      ],
+      [
+        "darkness",
+        3.625,
+        4.055
+      ],
+      [
+        "closed",
+        4.066,
+        4.42
+      ],
+      [
+        "around",
+        4.431,
+        4.663
+      ],
+      [
+        "the",
+        4.674,
+        4.718
+      ],
+      [
+        "hiding",
+        4.729,
+        5.06
+      ],
+      [
+        "child",
+        5.071,
+        5.59
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "Then Apollo stopped fighting with light\u2014and struck his golden lyre, shattering the Ironwood spires with divine sound.",
+    "speaker": "narrator",
+    "line_first": true,
+    "id": 18,
+    "file": "clips/u_18.wav",
+    "dur": 5.897,
+    "words": [
+      [
+        "Then",
+        0.0,
+        0.155
+      ],
+      [
+        "Apollo",
+        0.166,
+        0.545
+      ],
+      [
+        "stopped",
+        0.556,
+        0.889
+      ],
+      [
+        "fighting",
+        0.901,
+        1.223
+      ],
+      [
+        "with",
+        1.234,
+        1.346
+      ],
+      [
+        "light",
+        1.357,
+        1.679
+      ],
+      [
+        "and",
+        1.902,
+        2.036
+      ],
+      [
+        "struck",
+        2.047,
+        2.325
+      ],
+      [
+        "his",
+        2.336,
+        2.47
+      ],
+      [
+        "golden",
+        2.481,
+        2.792
+      ],
+      [
+        "lyre",
+        2.803,
+        3.115
+      ],
+      [
+        "shattering",
+        3.382,
+        3.794
+      ],
+      [
+        "the",
+        3.805,
+        3.894
+      ],
+      [
+        "Ironwood",
+        3.905,
+        4.383
+      ],
+      [
+        "spires",
+        4.394,
+        4.828
+      ],
+      [
+        "with",
+        4.84,
+        4.962
+      ],
+      [
+        "divine",
+        4.973,
+        5.363
+      ],
+      [
+        "sound",
+        5.374,
+        5.852
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "Taste the plague of Delphi!",
+    "speaker": "apollo",
+    "line_first": true,
+    "id": 19,
+    "file": "clips/u_19.wav",
+    "dur": 1.745,
+    "words": [
+      [
+        "Taste",
+        0.0,
+        0.306
+      ],
+      [
+        "the",
+        0.335,
+        0.451
+      ],
+      [
+        "plague",
+        0.466,
+        0.815
+      ],
+      [
+        "of",
+        0.83,
+        0.946
+      ],
+      [
+        "Delphi",
+        0.976,
+        1.631
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "Stunned and furious, Sk\u00f6ll unleashed Ragnar\u00f6k's eclipse beam\u2014clashing head-on against Apollo's ancient arrows of plague.",
+    "speaker": "narrator",
+    "line_first": true,
+    "id": 20,
+    "file": "clips/u_20.wav",
+    "dur": 6.238,
+    "words": [
+      [
+        "Stunned",
+        0.0,
+        0.32
+      ],
+      [
+        "and",
+        0.331,
+        0.42
+      ],
+      [
+        "furious",
+        0.431,
+        0.983
+      ],
+      [
+        "Skoll",
+        1.182,
+        1.557
+      ],
+      [
+        "unleashed",
+        1.568,
+        1.977
+      ],
+      [
+        "Ragnarok's",
+        1.988,
+        2.529
+      ],
+      [
+        "eclipse",
+        2.54,
+        2.905
+      ],
+      [
+        "beam",
+        2.916,
+        3.247
+      ],
+      [
+        "clashing",
+        3.523,
+        3.932
+      ],
+      [
+        "head-on",
+        3.943,
+        4.274
+      ],
+      [
+        "against",
+        4.285,
+        4.572
+      ],
+      [
+        "Apollo's",
+        4.583,
+        5.014
+      ],
+      [
+        "ancient",
+        5.025,
+        5.346
+      ],
+      [
+        "arrows",
+        5.357,
+        5.666
+      ],
+      [
+        "of",
+        5.677,
+        5.754
+      ],
+      [
+        "plague",
+        5.765,
+        6.163
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "A wolf built to eat sunlight cannot swallow pestilence\u2014the cursed shaft burst his throat and freed the sun.",
+    "speaker": "narrator",
+    "line_first": true,
+    "id": 21,
+    "file": "clips/u_21.wav",
+    "dur": 5.641,
+    "words": [
+      [
+        "A",
+        0.0,
+        0.05
+      ],
+      [
+        "wolf",
+        0.062,
+        0.39
+      ],
+      [
+        "built",
+        0.401,
+        0.616
+      ],
+      [
+        "to",
+        0.628,
+        0.729
+      ],
+      [
+        "eat",
+        0.741,
+        0.933
+      ],
+      [
+        "sunlight",
+        0.944,
+        1.431
+      ],
+      [
+        "cannot",
+        1.442,
+        1.759
+      ],
+      [
+        "swallow",
+        1.77,
+        2.144
+      ],
+      [
+        "pestilence",
+        2.155,
+        2.8
+      ],
+      [
+        "the",
+        3.072,
+        3.196
+      ],
+      [
+        "cursed",
+        3.208,
+        3.502
+      ],
+      [
+        "shaft",
+        3.513,
+        3.932
+      ],
+      [
+        "burst",
+        3.943,
+        4.237
+      ],
+      [
+        "his",
+        4.249,
+        4.384
+      ],
+      [
+        "throat",
+        4.396,
+        4.69
+      ],
+      [
+        "and",
+        4.701,
+        4.803
+      ],
+      [
+        "freed",
+        4.815,
+        5.097
+      ],
+      [
+        "the",
+        5.109,
+        5.188
+      ],
+      [
+        "sun.",
+        5.199,
+        5.584
+      ]
+    ]
+  },
+  {
+    "section": 5,
+    "text": "Warm morning light washed over Delphi, and the kid stepped out unharmed beside the weary sun god.",
+    "speaker": "narrator",
+    "line_first": true,
+    "id": 22,
+    "file": "clips/u_22.wav",
+    "dur": 4.958,
+    "words": [
+      [
+        "Warm",
+        0.0,
+        0.212
+      ],
+      [
+        "morning",
+        0.223,
+        0.533
+      ],
+      [
+        "light",
+        0.544,
+        0.766
+      ],
+      [
+        "washed",
+        0.777,
+        1.131
+      ],
+      [
+        "over",
+        1.142,
+        1.32
+      ],
+      [
+        "Delphi",
+        1.331,
+        1.829
+      ],
+      [
+        "and",
+        2.05,
+        2.161
+      ],
+      [
+        "the",
+        2.172,
+        2.25
+      ],
+      [
+        "kid",
+        2.261,
+        2.493
+      ],
+      [
+        "stepped",
+        2.504,
+        2.815
+      ],
+      [
+        "out",
+        2.826,
+        3.025
+      ],
+      [
+        "unharmed",
+        3.036,
+        3.534
+      ],
+      [
+        "beside",
+        3.545,
+        3.889
+      ],
+      [
+        "the",
+        3.9,
+        3.966
+      ],
+      [
+        "weary",
+        3.977,
+        4.243
+      ],
+      [
+        "sun",
+        4.254,
+        4.509
+      ],
+      [
+        "god",
+        4.52,
+        4.907
+      ]
+    ]
+  },
+  {
+    "section": 5,
+    "text": "Go home, child.",
+    "speaker": "apollo",
+    "line_first": true,
+    "id": 23,
+    "file": "clips/u_23.wav",
+    "dur": 1.404,
+    "words": [
+      [
+        "Go",
+        0.0,
+        0.134
+      ],
+      [
+        "home",
+        0.148,
+        0.533
+      ],
+      [
+        "child",
+        0.762,
+        1.361
+      ]
+    ]
+  },
+  {
+    "section": 5,
+    "text": "Never trust a quiet dawn.",
+    "speaker": "apollo",
+    "line_first": false,
+    "id": 24,
+    "file": "clips/u_24.wav",
+    "dur": 1.831,
+    "words": [
+      [
+        "Never",
+        0.0,
+        0.295
+      ],
+      [
+        "trust",
+        0.31,
+        0.694
+      ],
+      [
+        "a",
+        0.722,
+        0.794
+      ],
+      [
+        "quiet",
+        0.822,
+        1.235
+      ],
+      [
+        "dawn",
+        1.263,
+        1.704
+      ]
+    ]
+  },
+  {
+    "section": 5,
+    "text": "...Okay.",
+    "speaker": "kid",
+    "line_first": true,
+    "id": 25,
+    "file": "clips/u_25.wav",
+    "dur": 0.537,
+    "words": [
+      [
+        "Okay",
+        0.0,
+        0.489
+      ]
+    ]
+  },
+  {
+    "section": 6,
+    "text": "The next morning, the sun rose clear and bright over the quiet mountain.",
+    "speaker": "narrator",
+    "line_first": true,
+    "id": 26,
+    "file": "clips/u_26.wav",
+    "dur": 3.508,
+    "words": [
+      [
+        "The",
+        0.0,
+        0.04
+      ],
+      [
+        "next",
+        0.047,
+        0.313
+      ],
+      [
+        "morning",
+        0.324,
+        0.667
+      ],
+      [
+        "the",
+        0.888,
+        0.988
+      ],
+      [
+        "sun",
+        0.999,
+        1.342
+      ],
+      [
+        "rose",
+        1.353,
+        1.596
+      ],
+      [
+        "clear",
+        1.607,
+        1.928
+      ],
+      [
+        "and",
+        1.939,
+        2.039
+      ],
+      [
+        "bright",
+        2.05,
+        2.382
+      ],
+      [
+        "over",
+        2.393,
+        2.548
+      ],
+      [
+        "the",
+        2.559,
+        2.636
+      ],
+      [
+        "quiet",
+        2.647,
+        2.991
+      ],
+      [
+        "mountain",
+        3.002,
+        3.455
+      ]
+    ]
+  },
+  {
+    "section": 6,
+    "text": "The hunt never ends.",
+    "speaker": "skoll_whisper",
+    "line_first": true,
+    "id": 27,
+    "file": "clips/u_27.wav",
+    "dur": 1.67,
+    "words": [
+      [
+        "The",
+        0.0,
+        0.04
+      ],
+      [
+        "hunt",
+        0.013,
+        0.381
+      ],
+      [
+        "never",
+        0.399,
+        0.837
+      ],
+      [
+        "ends",
+        0.855,
+        1.557
+      ]
+    ]
+  }
+]

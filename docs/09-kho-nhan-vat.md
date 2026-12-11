@@ -29,6 +29,7 @@ Cột **Research**: ✅ = đã có mục trong `episodes/_format-dual-spin/01-re
 |---|---|---|---|
 | Draugr | Xác sống canh mộ, phình to, đi xuyên đất | Chặt đầu, đốt xác, rải tro xuống biển | ✅ |
 | Fenrir | Sói khổng lồ, nuốt thần | Bị trói bằng dây Gleipnir | ➕ |
+| Sköll | Sói khổng lồ dòng Fenrir, đuổi và nuốt Mặt Trời (Sól) vào Ragnarök, kéo Nhật Thực bóng tối | Ánh sáng thuần túy càng thúc bản năng đuổi nuốt; dễ bị phá vỡ bằng cộng hưởng âm nhạc/tiên tri & mũi tên dịch bệnh (không phải quang năng) | ➕ |
 | Grendel (*Beowulf*) | Quỷ đầm lầy, đao kiếm không chém thủng | Bị bẻ tay bằng sức tay không | ➕ |
 | Nachzehrer | Xác nhai vải liệm, hút mạng người thân | Đồng xu/đá nhét miệng, chặt đầu | ✅ |
 | Krampus | Quỷ sừng, xích sắt, bắt trẻ hư | Gắn với lễ thánh Nicholas, chỉ hoạt động đêm 5/12 | ✅ |
@@ -128,6 +129,7 @@ Cột **Research**: ✅ = đã có mục trong `episodes/_format-dual-spin/01-re
 | Heracles | Sức mạnh thần, da sư tử Nemea bất khả xâm phạm | Áo tẩm máu Nessus | ➕ |
 | Perseus | Khiên gương, liềm, mũ tàng hình, dép có cánh | Mất đồ phép thì chỉ là người thường | ➕ |
 | Pegasus | Ngựa thần, nện vó làm nước phun lên | Chỉ để người xứng đáng cưỡi | ➕ |
+| Apollo | Thần Ánh Sáng & Mặt Trời, Cung Bạc/Vàng, Tiên Tri Delphi, Đàn Lyre, Mũi Tên Dịch Bệnh & Chữa Lành (vàng rực–trắng) | Ánh sáng thuần túy bị Sköll hấp thụ; cung quang năng mất ưu thế khi bầu trời rơi vào Nhật Thực hỗn mang | ➕ |
 
 ### Bắc Âu – Germanic
 | Guardian | Quyền năng / hào quang gợi ý | Giới hạn | Research |

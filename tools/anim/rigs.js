@@ -5195,7 +5195,405 @@
     }),
   };
 
-  const ACTIONS = { grim: GRIM, vry: VRY, kid: KID, fisherman: FISHERMAN, cerberus: CERB, bec: BEC, apep: APEP, thor: THOR, typhon: TYPHON, cthulhu: CTHULHU, scp682: SCP682, pegasus: PEGASUS, zeus: ZEUS, scp096: SCP096, medusa: MEDUSA, soldier: SOLDIER, koschei: KOSCHEI, valkyrie: VALKYRIE, krampus: KRAMPUS, tomte: TOMTE, dullahan: DULLAHAN };
-  const RIGS = { grim: buildGrim, vry: buildVry, kid: buildKid, fisherman: buildFisherman, cerberus: buildCerberus, bec: buildBec, apep: APEP ? buildApep : buildApep, thor: buildThor, typhon: buildTyphon, cthulhu: buildCthulhu, scp682: buildScp682, pegasus: buildPegasus, zeus: buildZeus, scp096: buildScp096, medusa: buildMedusa, soldier: buildSoldier, koschei: buildKoschei, valkyrie: buildValkyrie, krampus: buildKrampus, tomte: buildTomte, dullahan: buildDullahan };
+  // =============================================================== SKÖLL (Norse Sun-Devouring Shadow Wolf: obsidian-ironwood fur, jagged dorsal iron spines, glowing swallowed-sun rib fissures, unhinging eclipse jaws)
+  function buildSkoll() {
+    const uid = ++_rigUid;
+    const rig = newRig();
+    const root = $('g'); rig.root = root; rig.mk = {}; rig.dynHead = true;
+    const defs = $('defs', {}, root);
+    const mkRad = (id, stops) => { const g = $('radialGradient', { id: `${id}_${uid}` }, defs); stops.forEach(([o, c, a]) => $('stop', { offset: o, 'stop-color': c, 'stop-opacity': a }, g)); return `url(#${id}_${uid})`; };
+    const gEye = mkRad('skEye', [[0, '#ffffff', 1], [0.25, '#ff4838', 0.95], [0.65, '#b80e1c', 0.45], [1, '#b80e1c', 0]]);
+    const gThroat = mkRad('skThr', [[0, '#fff2b0', 0.95], [0.35, '#ff5624', 0.85], [0.75, '#7a0a16', 0.4], [1, '#2a0208', 0]]);
+
+    const FUR = '#0c0d15', FUR_L = '#1d2030', FUR_D = '#05060b', RIM = '#483044', IRON = '#292736', IRON_HI = '#4e485e';
+    const EMBER = '#ff4424', GOLD_E = '#ffaa38', CLAW = '#d8cec6', TOOTH = '#f2eadc';
+    const pathR = (p, d, fill, extra) => G.reg($('path', Object.assign({ d, fill }, extra || {}), p), fill);
+
+    const lift = $('g', { transform: 'translate(0 -32)' }, root);
+    const body = joint(lift, -90, -148); rig.body = body; const B = body.c;
+
+    // 1. Multi-strand jagged shadow-flame wolf tail
+    const tail = joint(B, -162, -238); rig.tail = tail;
+    pathR(tail.c, 'M-158,-238 C-218,-312 -272,-282 -292,-226 C-246,-230 -206,-212 -166,-176 Z', FUR_D);
+    pathR(tail.c, 'M-160,-234 C-212,-294 -258,-268 -276,-220 C-238,-222 -200,-206 -166,-184 Z', FUR);
+    pathR(tail.c, 'M-178,-248 L-234,-288 L-214,-256 L-262,-266 L-224,-236', EMBER, { opacity: 0.55 });
+    const tip = joint(tail.c, -238, -280); rig.tip = tip;
+    pathR(tip.c, 'M-234,-278 C-318,-350 -358,-278 -334,-226 C-298,-242 -268,-244 -238,-248 Z', FUR_L);
+    pathR(tip.c, 'M-252,-276 C-306,-320 -334,-274 -318,-238', EMBER, { fill: 'none', stroke: EMBER, 'stroke-width': 4, opacity: 0.72 });
+
+    // 2. Predatory clawed wolf legs
+    const mkLeg = (hx, hy, col, w, isNear) => {
+      const th = joint(B, hx, hy);
+      if (isNear) limb(th.c, [hx - 5, hy - 3], [hx - 5, hy + 84], w, w * 0.74, RIM);
+      limb(th.c, [hx, hy], [hx, hy + 88], w, w * 0.74, col);
+      // Jagged iron-fur elbow spur
+      poly(th.c, [[hx - w * 0.45, hy + 48], [hx - w * 0.95, hy + 72], [hx - w * 0.35, hy + 84]], IRON);
+      const sh = joint(th.c, hx, hy + 86);
+      if (isNear) limb(sh.c, [hx - 4, hy + 84], [hx - 4, hy + 168], w * 0.72, w * 0.5, RIM);
+      limb(sh.c, [hx, hy + 86], [hx, hy + 172], w * 0.72, w * 0.5, col);
+      ell(sh.c, hx + 18, hy + 178, 40, 16, col);
+      // Razor ironwood-crimson talons
+      for (const [cx, len] of [[34, 24], [46, 28], [56, 22]]) {
+        poly(sh.c, [[hx + cx - 6, hy + 174], [hx + cx + len, hy + 186], [hx + cx - 2, hy + 188]], CLAW);
+      }
+      return { th, sh };
+    };
+    const farC = '#05060b';
+    rig.FF = mkLeg(118, -148, farC, 66, false);
+    rig.RF = mkLeg(-114, -152, farC, 62, false);
+
+    // 3. Colossal hunched wolf torso + glowing swallowed-sun rib fissures
+    ell(B, 0, -212, 196, 108, RIM);
+    ell(B, 0, -200, 192, 104, FUR);
+    ell(B, 130, -238, 104, 108, RIM);
+    ell(B, 130, -224, 100, 104, FUR);
+    ell(B, -118, -198, 92, 98, FUR);
+    // Muscular shoulder ridge highlight & deep underbelly
+    ell(B, 124, -236, 70, 68, FUR_L, { opacity: 0.75 });
+    ell(B, -12, -134, 142, 34, FUR_D, { opacity: 0.92 });
+    // Swallowed-sun glowing fissures across ribcage (brighten during devour/eclipse!)
+    rig.ribGlow = $('g', { opacity: 0.55 }, B);
+    for (let i = 0; i < 4; i++) {
+      const rx = -52 + i * 42;
+      $('path', { d: `M${rx},${-252 + i * 4} Q${rx + 14},${-206} ${rx - 4},${-162}`, stroke: EMBER, 'stroke-width': 6, fill: 'none', 'stroke-linecap': 'round', opacity: 0.75 }, rig.ribGlow);
+      $('path', { d: `M${rx},${-248 + i * 4} Q${rx + 12},${-206} ${rx - 2},${-168}`, stroke: GOLD_E, 'stroke-width': 2.5, fill: 'none', 'stroke-linecap': 'round' }, rig.ribGlow);
+    }
+
+    // 4. Jagged Járnviðr Ironwood dorsal spines
+    rig.spikes = [];
+    for (let i = 0; i < 9; i++) {
+      const sx = -146 + i * 38, sy = -286 - Math.sin(i * 0.52) * 34;
+      const h = 58 + (i % 3) * 18 + (i > 4 ? 22 : 0);
+      const j = joint(B, sx, sy);
+      poly(j.c, [[sx - 18, sy + 20], [sx - 28 - i * 2, sy - h], [sx + 18, sy + 14]], IRON);
+      poly(j.c, [[sx - 10, sy + 14], [sx - 24 - i * 2, sy - h + 6], [sx - 2, sy - h * 0.35]], IRON_HI, { opacity: 0.7 });
+      $('path', { d: `M${sx - 12},${sy + 10} L${sx - 24 - i * 2},${sy - h + 4}`, stroke: EMBER, 'stroke-width': 3, fill: 'none', opacity: 0.8 }, j.c);
+      rig.spikes.push(j);
+    }
+
+    rig.RN = mkLeg(-114, -152, FUR, 62, true);
+    rig.FN = mkLeg(118, -148, FUR, 66, true);
+
+    // 5. Massive predatory wolf neck & head with unhinging sun-devouring jaws
+    const hd = joint(B, 96, -264); rig.head = hd; const Hc = hd.c;
+    const Hx = 236, Hy = -304;
+    poly(Hc, [[72, -320], [198, -372], [286, -264], [182, -162], [64, -182]], FUR);
+    // Neck Ironwood mane spikes
+    rig.nspikes = [];
+    for (let i = 0; i < 5; i++) {
+      const nx = 96 + i * 28, ny = -334 - i * 9;
+      const j = joint(Hc, nx, ny);
+      poly(j.c, [[nx - 14, ny + 18], [nx - 48, ny - 54 - i * 5], [nx + 18, ny + 14]], IRON);
+      $('path', { d: `M${nx - 10},${ny + 10} L${nx - 44},${ny - 48 - i * 5}`, stroke: EMBER, 'stroke-width': 2.8, fill: 'none', opacity: 0.85 }, j.c);
+      rig.nspikes.push(j);
+    }
+    // Cranium & jagged ears
+    ell(Hc, Hx, Hy - 4, 88, 78, RIM);
+    ell(Hc, Hx - 3, Hy + 4, 86, 74, FUR);
+    const ear1 = joint(Hc, Hx - 38, Hy - 56);
+    poly(ear1.c, [[Hx - 56, Hy - 44], [Hx - 18, Hy - 68], [Hx - 48, Hy - 172]], FUR_D);
+    poly(ear1.c, [[Hx - 44, Hy - 56], [Hx - 26, Hy - 66], [Hx - 44, Hy - 148]], EMBER, { opacity: 0.4 });
+    const ear2 = joint(Hc, Hx + 16, Hy - 58);
+    poly(ear2.c, [[Hx - 4, Hy - 60], [Hx + 36, Hy - 54], [Hx + 24, Hy - 158]], FUR_L);
+    poly(ear2.c, [[Hx + 2, Hy - 58], [Hx + 30, Hy - 54], [Hx + 22, Hy - 134]], FUR);
+    rig.ear1 = ear1; rig.ear2 = ear2;
+
+    // Glowing swallowed-sun throat cavity + unhinging lower jaw
+    rig.cav = $('polygon', { fill: '#4a0612', points: '0,0' }, Hc);
+    rig.throatGlow = $('circle', { cx: Hx + 92, cy: Hy + 36, r: 58, fill: gThroat, opacity: 0 }, Hc);
+    const hinge = [Hx + 28, Hy + 30]; rig.hinge = hinge; rig.Hx = Hx; rig.Hy = Hy;
+    const jaw = joint(Hc, hinge[0], hinge[1]); rig.jaw = jaw;
+    poly(jaw.c, [[Hx + 18, Hy + 22], [Hx + 178, Hy + 22], [Hx + 164, Hy + 58], [Hx + 18, Hy + 68]], FUR);
+    poly(jaw.c, [[Hx + 24, Hy + 54], [Hx + 160, Hy + 48], [Hx + 150, Hy + 60], [Hx + 24, Hy + 66]], FUR_D);
+    rig.lteeth = $('g', {}, jaw.c);
+    for (let i = 0; i < 5; i++) {
+      const tx = Hx + 54 + i * 26, th = i === 4 ? 32 : 22;
+      poly(rig.lteeth, [[tx, Hy + 22], [tx + 14, Hy + 22], [tx + 7, Hy + 22 - th]], TOOTH);
+    }
+    // Upper snout & wicked fangs
+    poly(Hc, [[Hx + 18, Hy - 40], [Hx + 180, Hy - 16], [Hx + 180, Hy + 24], [Hx + 18, Hy + 42]], FUR);
+    poly(Hc, [[Hx + 20, Hy - 40], [Hx + 178, Hy - 16], [Hx + 178, Hy - 4], [Hx + 20, Hy - 24]], FUR_L);
+    rig.uteeth = $('g', {}, Hc);
+    for (let i = 0; i < 5; i++) {
+      const tx = Hx + 58 + i * 26, th = i === 4 ? 36 : 24;
+      poly(rig.uteeth, [[tx, Hy + 24], [tx + 14, Hy + 22], [tx + 7, Hy + 24 + th]], TOOTH);
+    }
+    ell(Hc, Hx + 178, Hy - 4, 19, 15, '#07070d');
+    ell(Hc, Hx + 172, Hy - 10, 6, 4, IRON_HI);
+
+    // Fierce vertical-slit crimson-solar eyes
+    const ex = Hx + 58, ey = Hy - 24;
+    rig.glow = $('circle', { cx: ex, cy: ey, r: 56, fill: gEye, opacity: 0.9 }, Hc);
+    const eye = joint(Hc, ex, ey); rig.eye = eye;
+    rig.eyeEll = ell(eye.c, ex, ey, 19, 13, '#ff2630');
+    ell(eye.c, ex + 4, ey, 5, 11, '#fff3b8'); // vertical predator slit
+    ell(eye.c, ex - 4, ey - 4, 3.2, 3.2, '#ffffff');
+    rig.brow = joint(Hc, ex, ey - 10);
+    poly(rig.brow.c, [[ex - 30, ey - 26], [ex + 28, ey - 8], [ex + 28, ey - 18], [ex - 30, ey - 44]], FUR_D);
+
+    const mk = (n, p, x, y) => { rig.mk[n] = $('circle', { cx: x, cy: y, r: 1, fill: 'none' }, p); };
+    mk('head', Hc, Hx + 30, Hy); mk('eye', Hc, ex, ey); mk('mouth', Hc, Hx + 126, Hy + 36);
+    mk('jaw', jaw.c, Hx + 126, Hy + 44); mk('paw', rig.FN.sh.c, 156, 26); mk('body', B, 0, -205); mk('tail', tail.c, -180, -240);
+
+    rig.N = { bodyY: 0, bodyRot: 0, tail1: 0, tail2: 0, head: 0, jaw: 0.14, ear: 0, hackle: 1, FN: [6, -6], FF: [6, -6], RN: [10, -12], RF: [10, -12], eye: 1, glow: 1.1, brow: 0.5, rib: 0.55, throat: 0, shakeX: 0, shakeY: 0, sx: 1, sy: 1 };
+    rig.apply = (P, t) => {
+      body.set(P.bodyRot, P.sx, P.sy, P.shakeX, P.bodyY + P.shakeY);
+      tail.set(-P.tail1 + 6 * Math.sin(t * 2.0), 1, 1); tip.set(-P.tail2 + 10 * Math.sin(t * 2.7 + 1), 1, 1);
+      for (const k of ['FN', 'FF', 'RN', 'RF']) { const L = rig[k], a = P[k]; L.th.set(-a[0]); L.sh.set(-(a[1] - a[0])); }
+      hd.set(P.head);
+      ear1.set(-P.ear * 1.0 + 3 * Math.sin(t * 1.5)); ear2.set(-P.ear * 0.8 + 2 * Math.sin(t * 1.3 + 2));
+      const jw = clamp(P.jaw, 0, 1.85); jaw.set(jw * 34);
+      const a = jw * 34 * rad, hx = hinge[0], hy = hinge[1];
+      const jt = (px, py) => { const dx = px - hx, dy = py - hy; return [hx + dx * Math.cos(a) - dy * Math.sin(a), hy + dx * Math.sin(a) + dy * Math.cos(a)]; };
+      const l0 = jt(Hx + 18, Hy + 22), l1 = jt(Hx + 174, Hy + 22);
+      rig.cav.setAttribute('points', [[Hx + 24, Hy + 24], [Hx + 174, Hy + 18], l1, l0].map((q) => f2(q[0]) + ',' + f2(q[1])).join(' '));
+      rig.cav.setAttribute('opacity', jw > 0.12 ? 1 : 0);
+      rig.throatGlow.setAttribute('opacity', f2(clamp(P.throat + (jw > 0.8 ? (jw - 0.8) * 0.9 : 0))));
+      rig.throatGlow.setAttribute('r', f2(48 + 42 * clamp(P.throat + jw * 0.4)));
+      const to = clamp((jw - 0.14) * 6);
+      rig.lteeth.setAttribute('opacity', to); rig.uteeth.setAttribute('opacity', to);
+      rig.spikes.forEach((s, i) => s.set(s.base + 3.5 * Math.sin(t * 10 + i) * (P.hackle > 1.2 ? 1.6 : 0.35), 1, P.hackle));
+      rig.nspikes.forEach((s, i) => s.set(s.base + 2 * Math.sin(t * 9 + i), 1, P.hackle));
+      rig.ribGlow.setAttribute('opacity', f2(clamp(P.rib + 0.12 * Math.sin(t * 5))));
+      const bl = P.eye * (1 - blink(t, 3.4)); eye.set(0, 1, Math.max(0.08, bl));
+      rig.glow.setAttribute('r', f2(50 * P.glow)); rig.glow.setAttribute('opacity', f2(clamp(0.55 + 0.4 * P.glow)));
+      rig.brow.set(P.brow * 15, 1, 1, 0, P.brow * 6);
+    };
+    return rig;
+  }
+  const SKOLL = {
+    idle: (c) => ({ bodyY: 3 * Math.sin(c.t * 2.4), sy: 1 + 0.012 * Math.sin(c.t * 2.4), head: 2 * Math.sin(c.t * 1.4), jaw: 0.18 + 0.05 * Math.sin(c.t * 2.4), hackle: 1.05, glow: 1.15, rib: 0.55 }),
+    'idle-card': (c) => ({ bodyY: 2 * Math.sin(c.t * 2.2), bodyRot: -6, head: -6 + 2 * Math.sin(c.t * 1.4), jaw: 0.45 + 0.08 * Math.sin(c.t * 3), hackle: 1.25, glow: 1.45, rib: 0.75, brow: 0.9, throat: 0.3 }),
+    prowl: (c) => { const f = c.lt * 7.5; return { bodyY: 28 + 5 * Math.abs(Math.sin(f)), bodyRot: 8, head: 14, jaw: 0.32, hackle: 1.2, glow: 1.35, brow: 1, FN: [28 * Math.sin(f), -18], FF: [-24 * Math.sin(f), -12], RN: [-24 * Math.sin(f), -22], RF: [24 * Math.sin(f), -18], rib: 0.65 }; },
+    lunge: (c) => KO(c.u, [
+      [0, { bodyY: 42, bodyRot: 12, head: 12, jaw: 0.55, hackle: 1.35, FN: [-28, -46], FF: [-24, -40], RN: [34, -44], RF: [30, -40], glow: 1.5, brow: 1 }],
+      [0.45, { bodyY: -46, bodyRot: -20, head: -10, jaw: 1.25, hackle: 1.55, FN: [68, 24], FF: [56, 18], RN: [-52, -32], RF: [-46, -28], glow: 2.0, throat: 0.7, rib: 0.95, brow: 1 }],
+      [1, { bodyY: 10, bodyRot: 6, head: 4, jaw: 0.5, hackle: 1.2, FN: [22, -8], FF: [16, -6], RN: [-16, -12], RF: [-12, -10], glow: 1.3 }],
+    ], 'inOut'),
+    'claw-slash': (c) => KO(c.u, [
+      [0, { bodyY: -12, bodyRot: -24, head: -14, jaw: 0.9, FN: [82, 40], FF: [52, 10], RN: [-18, -26], RF: [-14, -22], hackle: 1.5, glow: 1.8, throat: 0.5 }],
+      [0.45, { bodyY: 16, bodyRot: 14, head: 10, jaw: 1.2, FN: [-32, -52], FF: [42, 6], RN: [-26, -34], RF: [-22, -30], hackle: 1.6, glow: 2.1, shakeX: 6, rib: 0.95 }],
+      [1, { bodyY: 4, bodyRot: 0, head: 0, jaw: 0.35, FN: [10, -8], FF: [6, -6], RN: [8, -10], RF: [8, -10], hackle: 1.15, glow: 1.2 }],
+    ], 'inOut'),
+    'howl-summon': (c) => { const e = env(c.lt, 0.25); return { bodyY: -16 * e, bodyRot: -26 * e, head: -42 * e + 3 * Math.sin(c.lt * 22), jaw: 1.15 * e, ear: 14 * e, hackle: 1 + 0.65 * e, FN: [42 * e, 10 * e], FF: [34 * e, 8 * e], RN: [-16 * e, -24 * e], RF: [-12 * e, -20 * e], glow: 1.2 + 1.1 * e, rib: 0.55 + 0.45 * e, throat: 0.85 * e, shakeX: 3 * e * Math.sin(c.lt * 46) }; },
+    roar: (c) => { const e = env(c.lt, 0.18), tr = Math.sin(c.lt * 52) * e; return { bodyY: -10 * e, bodyRot: -16 * e, head: -18 * e + 3 * tr, jaw: 1.35 * e, hackle: 1.6, glow: 2.1, rib: 0.95, throat: 0.95 * e, brow: 1, shakeX: 4 * tr, FN: [36 * e, 4], FF: [24 * e, 0] }; },
+    devour: (c) => { const e = env(c.lt, 0.3), pul = 0.5 + 0.5 * Math.sin(c.lt * 16); return { bodyY: -22 * e, bodyRot: -18 * e, sx: 1 + 0.12 * e, sy: 1 + 0.14 * e, head: -16 * e, jaw: 1.80 * e, hackle: 1.75, glow: 2.35 + 0.3 * pul, rib: 1.0, throat: 1.0, brow: 1, shakeX: 4 * e * Math.sin(c.lt * 44), FN: [46 * e, 14 * e], FF: [34 * e, 10 * e] }; },
+    'beam-breath': (c) => { const e = env(c.lt, 0.15), tr = Math.sin(c.lt * 56) * e; return { bodyY: -8 * e, bodyRot: -12 * e, head: -6 * e + 2 * tr, jaw: 1.65 * e, hackle: 1.7, glow: 2.4, rib: 1.0, throat: 1.0, brow: 1, shakeX: 4.5 * tr, FN: [28 * e, -4], FF: [20 * e, -6], RN: [-24 * e, -28], RF: [-20 * e, -24] }; },
+    hurt: (c) => { const f = Math.sin(c.lt * 34) * Math.exp(-c.lt * 2.5); return { bodyY: 22, bodyRot: -22 + 8 * f, head: -24 + 6 * f, jaw: 0.85, ear: 26, hackle: 0.8, glow: 0.6, rib: 0.3, shakeX: 8 * f, FN: [30, -24], FF: [22, -20], RN: [-18, -32], RF: [-14, -28] }; },
+    stunned: (c) => { const w = Math.sin(c.lt * 18); return { bodyY: 34, bodyRot: -10 + 6 * w, head: 22 + 8 * w, jaw: 0.75, ear: 34, hackle: 0.7, glow: 0.5, rib: 0.35, shakeX: 6 * w, FN: [-14, -36], FF: [-18, -32] }; },
+    defeat: (c) => { const e = EASE.outCubic(clamp(c.u)); return { bodyY: 110 * e, bodyRot: 18 * e, head: 34 * e, jaw: 1.2 * e, hackle: 1 - 0.6 * e, glow: Math.max(0.1, 1 - 0.9 * e), rib: Math.max(0, 1 - e), throat: 0, FN: [-44 * e, -78 * e], FF: [-48 * e, -72 * e], RN: [-40 * e, -74 * e], RF: [-44 * e, -70 * e] }; },
+    talk: (c) => { const a = c.amp || Math.abs(Math.sin(c.lt * 11)); return { bodyY: 3 * Math.sin(c.t * 2.2), bodyRot: -4, head: -6 + 4 * Math.sin(c.lt * 3.5) - 4 * a, jaw: 0.16 + 0.92 * a, hackle: 1.2 + 0.25 * a, glow: 1.35 + 0.6 * a, rib: 0.65 + 0.25 * a, throat: 0.35 * a, brow: 0.85 }; },
+  };
+  SKOLL.attack = SKOLL['claw-slash']; SKOLL.strike = SKOLL.lunge; SKOLL.special = SKOLL.devour; SKOLL.stagger = SKOLL.hurt; SKOLL.walk = SKOLL.prowl; SKOLL.run = SKOLL.prowl;
+
+  // =============================================================== APOLLO (Greek God of Sun, Prophecy, Archery & Music: radiant white/gold chiton, crimson-gold chlamys, golden laurel wreath, Silver Bow Argyrotoxos with Solar/Plague arrows, Golden 7-string Lyre)
+  function buildApollo() {
+    const uid = ++_rigUid;
+    const rig = newRig();
+    const root = $('g'); rig.root = root; rig.mk = {}; rig.dynHead = true;
+    const defs = $('defs', {}, root);
+    const mkRad = (id, stops) => { const g = $('radialGradient', { id: `${id}_${uid}` }, defs); stops.forEach(([o, c, a]) => $('stop', { offset: o, 'stop-color': c, 'stop-opacity': a }, g)); return `url(#${id}_${uid})`; };
+    const gSun = mkRad('apSun', [[0, '#ffffff', 1], [0.3, '#ffe878', 0.95], [0.7, '#ff9d2e', 0.4], [1, '#ff9d2e', 0]]);
+    const gPlague = mkRad('apPlg', [[0, '#ffffff', 1], [0.35, '#8eff6a', 0.95], [0.75, '#26b848', 0.45], [1, '#146628', 0]]);
+
+    const SKIN = '#ebc096', SKIN_D = '#c99468', CHITON = '#f6f1e4', CHITON_D = '#d6ccb4', GOLD = '#f0be4a', GOLD_HI = '#fff0a6', GOLD_D = '#a8781e';
+    const CLOAK = '#9c2020', CLOAK_HI = '#cf382c', HAIR = '#d89a32', HAIR_HI = '#f7d574', HAIR_D = '#8f5e16', SILVER = '#e4f0fa', SILVER_D = '#96aec4';
+    const pathR = (p, d, fill, extra) => G.reg($('path', Object.assign({ d, fill }, extra || {}), p), fill);
+
+    const body = joint(root, 0, -215); rig.body = body; const B = body.c;
+
+    // 1. Billowing crimson-and-gold chlamys cloak behind body
+    rig.cloak = pathR(B, 'M-24,-438 L-96,-430 L-138,-140 L-30,-130 Z', CLOAK);
+    rig.cloak2 = pathR(B, 'M-96,-430 L-138,-140 L-114,-140 L-76,-426 Z', GOLD, { opacity: 0.72 });
+    // Golden quiver slung behind back
+    poly(B, [[-68, -420], [-36, -432], [-18, -326], [-48, -318]], GOLD_D);
+    poly(B, [[-64, -418], [-44, -426], [-32, -330], [-48, -324]], GOLD);
+    for (let i = 0; i < 3; i++) {
+      const qx = -62 + i * 10;
+      $('line', { x1: qx, y1: -424, x2: qx - 8, y2: -458, stroke: SILVER, 'stroke-width': 3.5 }, B);
+      poly(B, [[qx - 14, -456], [qx - 4, -456], [qx - 8, -468]], GOLD_HI);
+    }
+
+    // 2. Heroic classical legs + golden greaves + sandals (feet grounded at y=0)
+    const mkLeg = (hx, isFront) => {
+      const th = joint(B, hx, -215);
+      limb(th.c, [hx, -215], [hx, -110], 50, 42, isFront ? SKIN : SKIN_D);
+      const sh = joint(th.c, hx, -110);
+      limb(sh.c, [hx, -110], [hx, -26], 40, 32, isFront ? SKIN : SKIN_D);
+      // Golden Greek shin greave
+      poly(sh.c, [[hx - 18, -104], [hx + 20, -104], [hx + 18, -26], [hx - 16, -26]], isFront ? GOLD : GOLD_D);
+      if (isFront) poly(sh.c, [[hx + 4, -102], [hx + 18, -102], [hx + 16, -28], [hx + 6, -28]], GOLD_HI, { opacity: 0.75 });
+      // Sandaled foot grounded at y = 0
+      poly(sh.c, [[hx - 18, -26], [hx + 20, -26], [hx + 56, -8], [hx + 56, 2], [hx - 20, 2]], GOLD_D);
+      $('path', { d: `M${hx - 14},-24 L${hx + 34},-8 M${hx - 10},-10 L${hx + 46},-2`, stroke: GOLD_HI, 'stroke-width': 3, fill: 'none' }, sh.c);
+      return { th, sh };
+    };
+    rig.lB = mkLeg(-22, false);
+    rig.lF = mkLeg(22, true);
+
+    // 3. Rear arm (aL) holding the curved Silver Bow (Argyrotoxos) + dynamic Solar/Plague Arrow!
+    const mkArm = (sx, sy, isFront) => {
+      const up = joint(B, sx, sy);
+      limb(up.c, [sx, sy], [sx, sy + 104], 42, 36, isFront ? SKIN : SKIN_D);
+      // Golden laurel pauldron
+      ell(up.c, sx, sy + 4, 28, 20, isFront ? GOLD : GOLD_D);
+      ell(up.c, sx + 4, sy, 14, 10, GOLD_HI, { opacity: 0.7 });
+      const fo = joint(up.c, sx, sy + 104);
+      limb(fo.c, [sx, sy + 104], [sx, sy + 196], 34, 28, isFront ? SKIN : SKIN_D);
+      // Golden bracer
+      poly(fo.c, [[sx - 18, sy + 138], [sx + 18, sy + 138], [sx + 16, sy + 192], [sx - 16, sy + 192]], isFront ? GOLD : GOLD_D);
+      ell(fo.c, sx, sy + 202, 18, 20, isFront ? SKIN : SKIN_D);
+      return { up, fo, sx, sy };
+    };
+    rig.aL = mkArm(54, -418, false);
+    // Silver Bow mounted on aL forearm (points forward along +x when arm raised!)
+    const bx = rig.aL.sx, by = rig.aL.sy + 202;
+    const bowJ = joint(rig.aL.fo.c, bx, by); rig.bowJ = bowJ; const BW = bowJ.c;
+    // Double-curved Olympian Silver Bow
+    pathR(BW, `M${bx + 18},${by - 148} C${bx + 76},${by - 94} ${bx + 72},${by - 32} ${bx + 26},${by} C${bx + 72},${by + 32} ${bx + 76},${by + 94} ${bx + 18},${by + 148} L${bx + 6},${by + 142} C${bx + 54},${by + 88} ${bx + 52},${by + 28} ${bx + 12},${by} C${bx + 52},${by - 28} ${bx + 54},${by - 88} ${bx + 6},${by - 142} Z`, SILVER, { stroke: SILVER_D, 'stroke-width': 2.5 });
+    // Golden grip wrap
+    $('rect', { x: bx + 8, y: by - 18, width: 18, height: 36, rx: 4, fill: GOLD }, BW);
+    // Dynamic bowstring (pulls back as draw increases)
+    rig.bowStr = $('polyline', { points: `${bx + 12},${by - 144} ${bx + 12},${by} ${bx + 12},${by + 144}`, stroke: GOLD_HI, 'stroke-width': 3.5, fill: 'none' }, BW);
+    // Dynamic Energy Arrow (Solar Gold OR Plague Emerald-Gold!)
+    rig.arrowG = $('g', { opacity: 0 }, BW);
+    rig.arrowGlow = $('circle', { cx: bx + 120, cy: by, r: 44, fill: gSun, opacity: 0.9 }, rig.arrowG);
+    rig.arrowShaft = $('line', { x1: bx - 50, y1: by, x2: bx + 135, y2: by, stroke: GOLD_HI, 'stroke-width': 7, 'stroke-linecap': 'round' }, rig.arrowG);
+    rig.arrowTip = $('polygon', { points: `${bx + 168},${by} ${bx + 124},${by - 16} ${bx + 134},${by} ${bx + 124},${by + 16}`, fill: '#ffffff' }, rig.arrowG);
+
+    // 4. Heroic white-and-gold chiton torso + radiant Solar Chest Emblem
+    poly(B, [[-68, -434], [68, -434], [74, -396], [54, -242], [70, -142], [-70, -142], [-54, -242], [-74, -396]], CHITON);
+    poly(B, [[-68, -434], [-14, -434], [-26, -242], [-54, -242], [-74, -396]], CHITON_D, { opacity: 0.6 });
+    // Gold meander hem & waist belt
+    poly(B, [[-70, -162], [70, -162], [72, -142], [-72, -142]], GOLD);
+    poly(B, [[-56, -268], [56, -268], [58, -238], [-58, -238]], GOLD);
+    poly(B, [[-56, -260], [56, -260], [56, -246], [-56, -246]], GOLD_D, { opacity: 0.45 });
+    // Diagonal golden sash & glowing Solar Sunburst Emblem
+    poly(B, [[44, -434], [68, -418], [-38, -242], [-56, -254]], GOLD);
+    rig.sunGlow = $('circle', { cx: 6, cy: -344, r: 62, fill: gSun, opacity: 0.45 }, B);
+    ell(B, 6, -344, 22, 22, GOLD_HI);
+    ell(B, 6, -344, 12, 12, '#ffffff');
+    // Neckline skin
+    poly(B, [[-26, -434], [26, -434], [0, -384]], SKIN);
+
+    // 5. Golden 7-String Lyre (floats/activates on Apollo's side/front during lyre-play!)
+    const lyreJ = joint(B, 78, -320); rig.lyreJ = lyreJ; const LY = lyreJ.c;
+    rig.lyreGlow = $('circle', { cx: 78, cy: -332, r: 88, fill: gSun, opacity: 0 }, LY);
+    // Soundbox + graceful curved golden horns + crossbar + 7 strings
+    pathR(LY, 'M52,-304 Q78,-274 104,-304 L98,-324 L58,-324 Z', GOLD_D);
+    pathR(LY, 'M56,-322 C36,-354 38,-394 56,-408 L64,-398 C50,-384 50,-354 64,-324 Z', GOLD);
+    pathR(LY, 'M100,-322 C120,-354 118,-394 100,-408 L92,-398 C106,-384 106,-354 92,-324 Z', GOLD);
+    $('rect', { x: 48, y: -406, width: 60, height: 10, rx: 4, fill: GOLD_HI }, LY);
+    for (let i = 0; i < 7; i++) {
+      const sx = 60 + i * 6;
+      $('line', { x1: sx, y1: -396, x2: sx, y2: -312, stroke: '#fff7cc', 'stroke-width': 2 }, LY);
+    }
+
+    // 6. Front arm (aR) — draws bowstring or strums the Golden Lyre
+    rig.aR = mkArm(-54, -418, true);
+
+    // 7. Classical Kouros Head + Golden Curls + Iconic Laurel Wreath + Glowing Solar Eyes
+    const hd = joint(B, 0, -448); rig.head = hd; const Hc = hd.c;
+    // Flowing sunlit curls behind nape (clean beardless kouros jawline!)
+    pathR(Hc, 'M-46,-502 C-58,-474 -52,-448 -30,-442 L-14,-452 C-28,-468 -32,-488 -34,-502 Z', HAIR);
+    pathR(Hc, 'M-36,-508 C-48,-486 -44,-462 -24,-456 L26,-456 C40,-468 42,-490 36,-508 Z', HAIR_D, { opacity: 0.7 });
+    // Face silhouette (clean sculpted jawline)
+    ell(Hc, 4, -496, 38, 46, SKIN);
+    poly(Hc, [[-12, -456], [20, -456], [16, -432], [-10, -432]], SKIN);
+    pathR(Hc, 'M-26,-518 C-16,-548 26,-552 44,-520 C34,-530 16,-536 -18,-528 Z', HAIR);
+    // Sculpted sunlit front hair locks
+    pathR(Hc, 'M-42,-508 C-40,-554 22,-566 48,-526 C38,-536 16,-544 -8,-532 C-24,-524 -32,-502 -36,-482 Z', HAIR);
+    pathR(Hc, 'M-28,-536 C-4,-554 24,-550 40,-530 C20,-538 -4,-540 -28,-536 Z', HAIR_HI, { opacity: 0.8 });
+    // Iconic Golden Laurel Wreath
+    for (let i = 0; i < 6; i++) {
+      const lx = -34 + i * 14, ly = -526 - Math.sin(i * 0.65) * 14;
+      ell(Hc, lx, ly, 10, 5, i % 2 ? GOLD_HI : GOLD, { transform: `rotate(${-28 + i * 10} ${lx} ${ly})` });
+    }
+    // Radiant golden-white eyes
+    rig.eyes = [];
+    for (const [ex, ey] of [[-10, -498], [22, -498]]) {
+      const gl = $('circle', { cx: ex, cy: ey, r: 24, fill: gSun, opacity: 0.65 }, Hc);
+      const e = joint(Hc, ex, ey);
+      ell(e.c, ex, ey, 9, 6.5, '#fffdf2');
+      const ir = ell(e.c, ex + 2, ey, 5.2, 5.2, '#ffd84a');
+      ell(e.c, ex + 2, ey, 2.2, 2.2, '#ffffff');
+      rig.eyes.push({ e, gl, ir });
+    }
+    rig.browL = joint(Hc, -10, -510); poly(rig.browL.c, [[-22, -514], [0, -509], [0, -514], [-22, -520]], HAIR_D);
+    rig.browR = joint(Hc, 22, -510); poly(rig.browR.c, [[12, -509], [34, -514], [34, -520], [12, -514]], HAIR_D);
+    rig.mouth = $('ellipse', { cx: 8, cy: -468, rx: 10, ry: 2.8, fill: '#8e3c38' }, Hc);
+
+    // Markers
+    const mk = (n, p, x, y) => { rig.mk[n] = $('circle', { cx: x, cy: y, r: 1, fill: 'none' }, p); };
+    mk('head', Hc, 6, -496); mk('eye', Hc, 18, -498); mk('mouth', Hc, 8, -468);
+    mk('hand', rig.aR.fo.c, rig.aR.sx, rig.aR.sy + 202);
+    mk('bow', BW, bx + 110, by); mk('lyre', LY, 78, -345); mk('body', B, 0, -320);
+
+    rig.N = { bodyY: 0, bodyRot: 0, head: 0, aL: [72, 82], aR: [-18, -10], lF: [8, 4], lB: [-8, -4], bowAng: -82, draw: 0, arrow: 0, plague: 0, lyre: 0, sun: 0.6, eyeGlow: 1.1, mouth: 0.06, brow: 0.3, cloak: 1, trail: 0, shakeX: 0, shakeY: 0, sx: 1, sy: 1 };
+    rig.apply = (P, t) => {
+      body.set(P.bodyRot, P.sx, P.sy, P.shakeX, P.bodyY + P.shakeY);
+      for (const [L, a] of [[rig.lF, P.lF], [rig.lB, P.lB]]) { L.th.set(-a[0]); L.sh.set(-(a[1] - a[0])); }
+      for (const [A, a] of [[rig.aL, P.aL], [rig.aR, P.aR]]) { A.up.set(-a[0]); A.fo.set(-(a[1] - a[0])); }
+      bowJ.set(P.bowAng);
+      // Dynamic bowstring pull & Solar/Plague arrow glow
+      const dr = clamp(P.draw, 0, 1);
+      rig.bowStr.setAttribute('points', `${bx + 12},${by - 144} ${f2(bx + 12 - dr * 74)},${by} ${bx + 12},${by + 144}`);
+      rig.arrowG.setAttribute('opacity', f2(clamp(P.arrow)));
+      const pl = clamp(P.plague);
+      rig.arrowGlow.setAttribute('fill', pl > 0.4 ? gPlague : gSun);
+      rig.arrowShaft.setAttribute('stroke', pl > 0.4 ? '#6eff68' : '#ffe878');
+      rig.arrowTip.setAttribute('fill', pl > 0.4 ? '#d8ffbc' : '#ffffff');
+      // Lyre visibility & glow
+      const ly = clamp(P.lyre);
+      lyreJ.set(ly * -12 + 4 * Math.sin(t * 6), 0.75 + 0.35 * ly, 0.75 + 0.35 * ly, ly * 28, ly * -14);
+      lyreJ.g.setAttribute('opacity', f2(ly > 0.05 ? 1 : 0.25));
+      rig.lyreGlow.setAttribute('opacity', f2(ly * (0.7 + 0.3 * Math.sin(t * 14))));
+      // Solar chest aura + eyes + mouth
+      rig.sunGlow.setAttribute('opacity', f2(clamp(P.sun * (0.8 + 0.2 * Math.sin(t * 7)))));
+      rig.sunGlow.setAttribute('r', f2(54 + 28 * clamp(P.sun)));
+      hd.set(P.head + 0.8 * Math.sin(t * 1.4));
+      const bl = 1 - blink(t, 3.8);
+      rig.eyes.forEach((E) => { E.e.set(0, 1, Math.max(0.08, bl)); E.gl.setAttribute('r', f2(22 * P.eyeGlow)); E.gl.setAttribute('opacity', f2(clamp(0.2 + 0.45 * P.eyeGlow))); E.ir.setAttribute('fill', pl > 0.4 ? '#7dff72' : '#ffd84a'); });
+      rig.browL.set(P.brow * 6, 1, 1, 0, P.brow * 4); rig.browR.set(-P.brow * 6, 1, 1, 0, P.brow * 4);
+      rig.mouth.setAttribute('ry', f2(2.4 + clamp(P.mouth, 0, 1.2) * 11));
+      // Flowing cloak
+      const tr = P.trail, fl = P.cloak * 8, f = (i) => fl * Math.sin(t * 3.3 + i * 1.6);
+      const cp = [[-22, -434], [-86, -428], [-118 - 0.35 * tr, -294], [-146 - tr, -126 + f(0)], [-112 - 0.7 * tr, -96 + f(1)], [-70 - 0.45 * tr, -120 + f(2)], [-26, -110 + f(3)], [-10, -290]];
+      rig.cloak.setAttribute('d', 'M' + cp.map((q) => f2(q[0]) + ' ' + f2(q[1])).join('L') + 'Z');
+      rig.cloak2.setAttribute('d', 'M' + [cp[1], cp[2], cp[3], [cp[3][0] + 22, cp[3][1] - 12], [cp[2][0] + 20, cp[2][1]]].map((q) => f2(q[0]) + ' ' + f2(q[1])).join('L') + 'Z');
+    };
+    return rig;
+  }
+  const APOLLO = {
+    idle: (c) => ({ bodyY: 2.5 * Math.sin(c.t * 2.2), head: 2 * Math.sin(c.t * 1.3), aL: [62 + 3 * Math.sin(c.t * 1.6), 72], aR: [-18 + 3 * Math.sin(c.t * 1.4), -12], bowAng: -72, sun: 0.65, eyeGlow: 1.1, cloak: 1.1 }),
+    'land-hero': (c) => KO(c.u, [
+      [0, { bodyY: -36, bodyRot: -8, aL: [130, 145], aR: [-130, -140], lF: [-10, -28], lB: [-22, -44], bowAng: -90, sun: 1.5, eyeGlow: 1.8, cloak: 2.8, trail: -30 }],
+      [0.48, { bodyY: 88, bodyRot: 12, head: 14, aL: [74, 88], aR: [-42, -26], lF: [72, 6], lB: [-12, -84], bowAng: -78, sun: 1.7, eyeGlow: 1.9, shakeY: 6, trail: 50 }],
+      [1, { bodyY: 2, bodyRot: 0, head: 0, aL: [68, 78], aR: [-18, -10], lF: [8, 4], lB: [-8, -4], bowAng: -78, sun: 0.9, eyeGlow: 1.3, trail: 0 }],
+    ], 'inOut'),
+    block: (c) => { const e = EASE.outCubic(clamp(c.lt / 0.14)); return { bodyRot: -10 * e, bodyY: 12 * e, head: 4 * e, aL: [96 * e, 108 * e], aR: [76 * e, 118 * e], bowAng: -108 * e, lF: [24 * e, 14 * e], lB: [-26 * e, -20 * e], sun: 1.4, eyeGlow: 1.7, brow: 1, shakeX: 2.5 * Math.sin(c.lt * 42) * e }; },
+    'bow-draw': (c) => { const e = env(c.lt, 0.28); return { bodyRot: -6 * e, head: 4 * e, aL: [88 * e + 62 * (1 - e), 92 * e + 72 * (1 - e)], aR: [78 * e, 128 * e], bowAng: -90, draw: e, arrow: e, sun: 0.8 + 0.8 * e, eyeGlow: 1.3 + 0.7 * e, brow: 0.9, lF: [18 * e, 10 * e], lB: [-18 * e, -12 * e], cloak: 2.0 }; },
+    'bow-shoot': (c) => KO(c.u, [
+      [0, { bodyRot: -8, aL: [90, 92], aR: [80, 132], bowAng: -90, draw: 1, arrow: 1, sun: 1.6, eyeGlow: 1.9, brow: 1, lF: [20, 10], lB: [-20, -14] }],
+      [0.35, { bodyRot: 6, aL: [92, 92], aR: [-36, -54], bowAng: -90, draw: 0, arrow: 0, sun: 1.8, eyeGlow: 2.0, mouth: 0.65, shakeX: -4, trail: 55 }],
+      [1, { bodyRot: 0, aL: [72, 80], aR: [-18, -10], bowAng: -80, draw: 0, arrow: 0, sun: 0.9, eyeGlow: 1.3, trail: 10 }],
+    ], 'inOut'),
+    'dodge-slash': (c) => KO(c.u, [
+      [0, { bodyY: 16, bodyRot: -22, aL: [110, 126], aR: [-44, -22], lF: [28, 12], lB: [-34, -40], bowAng: -110, sun: 1.3, eyeGlow: 1.7, trail: 40 }],
+      [0.48, { bodyY: -18, bodyRot: 18, aL: [54, 42], aR: [96, 86], bowAng: -44, sun: 1.8, eyeGlow: 2.1, mouth: 0.7, trail: 85 }],
+      [1, { bodyY: 0, bodyRot: 2, aL: [72, 80], aR: [-18, -10], bowAng: -78, sun: 0.9, eyeGlow: 1.3, trail: 12 }],
+    ], 'inOut'),
+    'lyre-play': (c) => { const e = env(c.lt, 0.25), str = Math.sin(c.lt * 18); return { bodyY: -12 * e + 4 * Math.sin(c.lt * 5), bodyRot: -4 * e, head: -8 * e, aL: [56 * e, 96 * e], aR: [44 * e + 12 * str, 88 * e + 18 * str], bowAng: -40, lyre: e, sun: 1.4 + 0.4 * Math.abs(str), eyeGlow: 1.9, mouth: 0.35 * e, cloak: 2.4, trail: 25 }; },
+    'plague-draw': (c) => { const e = env(c.lt, 0.26); return { bodyRot: -10 * e, head: 4 * e, aL: [90, 92], aR: [82 * e, 134 * e], bowAng: -90, draw: e, arrow: e, plague: 1, sun: 1.1, eyeGlow: 2.0, brow: 1, lF: [24 * e, 12 * e], lB: [-24 * e, -16 * e], cloak: 2.5, shakeX: 2.2 * e * Math.sin(c.lt * 46) }; },
+    'ultimate-shot': (c) => { const e = env(c.lt, 0.18), tr = Math.sin(c.lt * 52) * e; return { bodyRot: -6 * e, bodyY: -8 * e, head: 2 * e, aL: [92, 92], aR: [86 * (1 - 0.7 * clamp((c.u - 0.45) * 4)), 134 * (1 - 0.7 * clamp((c.u - 0.45) * 4))], bowAng: -90, draw: clamp(1 - (c.u - 0.42) * 5), arrow: clamp(1 - (c.u - 0.45) * 6), plague: 1, sun: 2.0, eyeGlow: 2.4, mouth: 0.8 * e, brow: 1, cloak: 3.0, trail: 70, shakeX: 4 * tr }; },
+    'power-up': (c) => { const e = env(c.lt, 0.25); return { bodyY: -20 * e + 4 * Math.sin(c.lt * 8), bodyRot: -6 * e, head: -14 * e, aL: [135 * e, 148 * e], aR: [-125 * e, -135 * e], bowAng: -90, sun: 2.0, eyeGlow: 2.3, mouth: 0.6 * e, cloak: 3.0, shakeX: 2.5 * e * Math.sin(c.lt * 45) }; },
+    hurt: (c) => { const f = Math.sin(c.lt * 32) * Math.exp(-c.lt * 2.4); return { bodyY: 18, bodyRot: -20 + 6 * f, head: -16 + 5 * f, aL: [34, 48], aR: [-42, -28], lF: [18, 12], lB: [-22, -26], bowAng: -48, sun: 0.2, eyeGlow: 0.5, mouth: 0.8, shakeX: 6 * f, trail: -35 }; },
+    kneel: (c) => { const e = EASE.outCubic(clamp(c.lt / 0.4)); return { bodyY: 108 * e, bodyRot: 10 * e, head: 20 * e + 2 * Math.sin(c.t * 2.2), aL: [46 * e, 56 * e], aR: [-22 * e, 12 * e], lF: [88 * e, 4], lB: [-6, -86 * e], bowAng: -52, sun: 0.22, eyeGlow: 0.55, mouth: 0.2, cloak: 0.4 }; },
+    talk: (c) => { const a = c.amp || Math.abs(Math.sin(c.lt * 10)); return { bodyY: 2 * Math.sin(c.t * 2), head: 2 * Math.sin(c.t * 1.5) - 2 * a, mouth: 0.08 + 0.78 * a, brow: 0.45 * a, aL: [64, 74], aR: [-18 + 6 * a, -10 + 8 * a], bowAng: -74, sun: 0.8 + 0.3 * a, eyeGlow: 1.2 + 0.4 * a, cloak: 1.1 }; },
+  };
+  APOLLO.attack = APOLLO['bow-shoot']; APOLLO.stagger = APOLLO.hurt; APOLLO.walk = APOLLO.idle; APOLLO.run = APOLLO['dodge-slash'];
+
+  const ACTIONS = { grim: GRIM, vry: VRY, kid: KID, fisherman: FISHERMAN, cerberus: CERB, bec: BEC, apep: APEP, thor: THOR, typhon: TYPHON, cthulhu: CTHULHU, scp682: SCP682, pegasus: PEGASUS, zeus: ZEUS, scp096: SCP096, medusa: MEDUSA, soldier: SOLDIER, koschei: KOSCHEI, valkyrie: VALKYRIE, krampus: KRAMPUS, tomte: TOMTE, dullahan: DULLAHAN, skoll: SKOLL, apollo: APOLLO };
+  const RIGS = { grim: buildGrim, vry: buildVry, kid: buildKid, fisherman: buildFisherman, cerberus: buildCerberus, bec: buildBec, apep: APEP ? buildApep : buildApep, thor: buildThor, typhon: buildTyphon, cthulhu: buildCthulhu, scp682: buildScp682, pegasus: buildPegasus, zeus: buildZeus, scp096: buildScp096, medusa: buildMedusa, soldier: buildSoldier, koschei: buildKoschei, valkyrie: buildValkyrie, krampus: buildKrampus, tomte: buildTomte, dullahan: buildDullahan, skoll: buildSkoll, apollo: buildApollo };
   Object.assign(G, { ACTIONS, RIGS });
 })(window);

@@ -1,0 +1,121 @@
+shot,chuong,t_start,dur_s,khung,mo_ta,nhan_vat,cel_id,nen_id,camera,fx_hau_ky,sfx,loi_dan_ngan
+1,HOOK,0.0,3.0,ecu,Hàm Sköll mở rộng phun beam đỏ-đen đụng beam vàng của Apollo giữa khung; điểm va chạm sáng; tàn lửa bay,SK+AP,B7-5+C11-5,E17,push 1.00>1.12 dừng ở điểm va chạm; nền rung ngược chiều,beam-clash cel viền nâu; speed ramp 1.5x; embers,bass swell + beam crackle,
+2,HOOK,3.0,2.5,wide,Impact frame: cột Delphi nứt toác; Sköll vồ giữa không trung đối Apollo vừa bắn,SK+AP,B5-4+C9-4,E20+E17,crash zoom-out 1.15>1.00 dừng ở khe nứt,impact frame B&W đảo màu 2 khung; nứt cột cel; UI WHO SURVIVES? slam,bass drop,
+3,HOOK,5.5,2.0,ecu,Tua ngược glitch về vòng quay; mũi tên bay ngược về cung,AP,C9-4,E17,whip tua ngược dừng ở dây cung,glitch rewind; RGB split,tape rewind whoosh,
+4,HOOK,7.5,4.5,wide,Đĩa mặt trời bị bóng hàm sói gặm một góc; dưới sân hai bóng nhỏ đối mặt,SK+AP,B8-3+F27-6,E16+E20,push 1.00>1.08 dừng ở đĩa mặt trời; mây trôi ngược,nhật thực 0.25; corona,low drone,"Tonight, a wolf that eats the *sun* meets the god who rules it."
+5,HOOK,12.0,4.0,low,Sköll ngửa cổ hú trên đầu Apollo nhỏ bé; sân đền đỏ máu,SK+AP,B5-5+C9-3,E17+E20,tilt up 0>8 độ dừng ở hàm,tro bay; shake nhẹ,wolf howl xa,But only one of them will see the dawn.
+6,HOOK,16.0,3.0,wide,Teaser 1: Sköll há hàm hút luồng sáng giữa nhật thực toàn phần,SK,B6-1,E18,push 1.00>1.10 dừng ở họng,luồng sáng vàng bị hút cel; corona,bass pulse,
+7,HOOK,19.0,2.5,ecu,Teaser 2: Apollo quỳ một gối; hào quang tắt,AP,C10-3+C11-4,E17,whip pan R>L dừng ở mặt,hào quang tắt cel; tro bay,sub hit,
+8,HOOK,21.5,3.5,ecu,Teaser 3: tay Apollo cầm mũi tên dịch bệnh lục-vàng; khói độc,AP,C12-3+F27-3,E21,push 1.00>1.12 dừng ở mũi tên,khói lục-vàng cel; riser,riser,Pick a side.
+9,INTRO,25.0,4.5,wide,Split-roll xoay rồi khóa MONSTER; bóng Sköll lao vào khung trái,SK,B5-1,E23,whip pan xoay dừng ở khóa trái,split-roll spin>lock L; rung; tàn lửa đỏ,spin whoosh + lock hit,
+10,INTRO,29.5,3.0,low,Sköll khổng lồ sừng sững giữa rừng sắt; nhật thực đỏ sau lưng,SK,B5-1,E23,push 1.00>1.10 từ góc thấp dừng ở hàm,pillar đỏ-đen 0.75 s đặt lệch; UI SKÖLL / Norse Sun-Devouring Wolf,low growl layered,"(skoll's voice, guttural layered snarl) I am *Sköll*, wolf of Ragnarök."
+11,INTRO,32.5,2.5,ecu,Hàm sói nửa mở rỉ khói tro,SK,B7-4,E23,orbit 10 độ dừng ở răng,tro bay,breath,I hunt the *sun* across the sky.
+12,INTRO,35.0,2.5,ecu,Mắt đỏ đồng tử dọc co lại,SK,B7-1,E23,push 1.00>1.15 dừng ở đồng tử,mắt sáng cel không glow,sting,"Tonight, I *devour* you."
+13,INTRO,37.5,3.0,wide,Thẻ nguồn gốc Sköll; đứng rình thấp,SK,B5-6,E23,slow pan L>R dừng ở thẻ,UI plate Gylfaginning 12 · Norse,drone,
+14,INTRO,40.5,4.5,wide,Split-roll swap sang GUARDIAN; khóa phải bằng ánh vàng,AP,C9-1,E24,whip pan R dừng ở khóa phải,split-roll emerge>spin>lock R; rung; hào quang,whoosh + chime hit,
+15,INTRO,45.0,3.0,low,Apollo đứng giữa cột Olympus; nguyệt quế và hào quang,AP,C9-3,E24,push 1.00>1.10 từ góc thấp dừng ở mặt,pillar vàng 0.75 s đặt lệch; UI APOLLO / Greek God of Sun & Prophecy,resonant boom,"(apollo's voice, resonant divine boom) I am *Apollo*, lord of light and Delphi."
+16,INTRO,48.0,2.5,ecu,Tay kéo dây Cung Bạc,AP,C12-1+F27-1,E24,orbit 10 độ dừng ở dây cung,glint cel,string twang,I slew the great *Python*.
+17,INTRO,50.5,2.5,ecu,Mắt vàng tiên tri lóe,AP,C11-8,E24,push 1.00>1.15 dừng ở mắt,glint cel,sting,"Begone, shadow beast."
+18,INTRO,53.0,3.0,wide,Thẻ nguồn Apollo; đứng bình thản,AP,C10-6,E24,slow pan R>L dừng ở thẻ,UI plate Homeric Hymn 3 · Greek,chime,
+19,INTRO,56.0,3.5,wide,VS: đối mặt trên sân Delphi; Sköll TRÁI Apollo PHẢI,SK+AP,B5-1+C9-3,E20+E17,pull back 1.10>1.00 dừng ở chữ VS,UI VS slam; rung,bass hit,
+20,INTRO,59.5,5.5,wide,WHO WINS? COMMENT rồi khung vỡ vào truyện; sân đền trống hoàng hôn,-,-,E16+E20,push 1.00>1.06 dừng ở mặt trời,UI WHO WINS? COMMENT; shatter,glass break,
+21,C1,65.0,5.0,wide,Bé lạc leo giữa phế tích Delphi lúc hoàng hôn,KID,D14-1,E16+E20+E21,pan L>R parallax 3 lớp dừng ở bé,ánh vàng ấm; bụi,wind + distant bell,"An hour before sunset, a lost kid climbed the ruins of Delphi."
+22,C1,70.0,3.5,ecu,Bé cầm đèn pin chưa bật; mặt tò mò,KID,D14-1+F27-4,E20,push 1.00>1.10 dừng ở đèn pin,-,footsteps,He carried a *flashlight* he did not yet need.
+23,C1,73.5,4.0,wide,Hàng cột Delphi im lặng; nắng nghiêng,KID,D14-1,E20+E21,pan R>L chậm dừng ở cột,bụi bay,wind,"Delphi, the place where gods once *spoke*, was suddenly silent."
+24,C1,77.5,4.5,ecu,Đĩa mặt trời bị gặm một nấc (mầm sợ C1); bé ngước nhìn,KID,F27-6+D14-2,E16>E17,push 1.00>1.12 dừng ở vết khuyết,nhật thực 0.15; crossfade bầu trời,low drone sting,"But the sun began to shrink, because something was *chewing* its edge."
+25,C1,82.0,4.0,ots,Qua vai bé nhìn lên; bóng đen rơi từ đĩa mặt trời,KID,D14-2,E17,tilt up 0>10 độ dừng ở bóng rơi,bóng đen rơi cel; đèn pin rung,rumble,"Then a shadow *fell* from the dying sun, and the ground shook."
+26,C1,86.0,5.0,low,Sköll đáp xuống sân (rung+impact) rồi LẶNG 2.5 s; chỉ gió và hơi thở,SK,B5-4>B5-6,E17+E21,crash zoom-out dừng ở bóng đổ; hold 2.5 s,shake 6 khung; bụi; nhạc cắt,slam > silence + breath,
+27,C1,91.0,4.5,low,Sköll rình trước bé; chỉ thấy chân và móng; bé không thấy mặt,SK,B5-1 (crop thân dưới),E17+E21,dolly thấp trượt L>R dừng ở móng,bóng cao,low growl,"It was Sköll, the wolf fated to *catch* the sun, and he was hungry."
+28,C1,95.5,4.5,ecu,Mắt hẹp đỏ trong bóng tối; tia đèn pin quét ngang,SK+KID,B7-2+F27-4,E17,push 1.00>1.10 dừng ở mắt,tia đèn pin cel,breath,"A small light is easy to eat, so he *lunged* for the kid."
+29,C1,100.0,3.0,wide,Sköll vồ về phía bé,SK+KID,B5-3+D14-2,E17,whip pan L>R theo hướng vồ dừng ở bé,speed lines cel,roar,
+30,C1,103.0,4.5,low,Cột sáng vàng xé trời; Apollo giáng lâm,AP,C9-1,E17+E20,tilt down dừng ở Apollo,pillar vàng cel; nứt bầu trời,choir stab,"But a golden *pillar* split the sky, and Apollo's shield stopped the claws."
+31,C1,107.5,2.5,ecu,Apollo giơ tay chắn móng Sköll; khiên hào quang,AP+SK,C9-5+B5-1,E21,whip pan R>L dừng ở va chạm,aegis cel; sparks,clang,
+32,C1,110.0,3.0,wide,Bé quay lưng chạy ra khỏi khung (cảnh riêng bé chạy),KID,D14-3>D14-4,E21+E20,follow R dừng khi bé ra khỏi khung,bụi,footsteps,"So the kid ran, and the god faced the wolf alone."
+33,C1,113.0,2.0,wide,Định vị 180°: Sköll TRÁI Apollo PHẢI; bé đã biến mất,SK+AP,B5-1+C9-5,E20+E17,pull back dừng ở khoảng giữa hai bên,-,drone,
+34,C2,115.0,4.0,wide,Trận dừng một nhịp; tấm thảm Bắc Âu mở ở góc khung (lore 1),SK+AP,B5-6+C9-3,E17+E25,slow push dừng ở tấm thảm,lore chồng trận: thảm inset,harp pad,"Norse poems call the sun a goddess named *Sól*."
+35,C2,119.0,5.0,wide,Thảm phủ cả khung: Sól đánh xe chạy trốn bóng sói (mầm sợ C2: tiếng gầm xa),-,E25 (Sól và Sköll nằm trong nền),E25,pan L>R theo cỗ xe dừng ở bóng sói,grade tím chàm; đĩa nhật thực ở góc,distant growl,"Behind her runs Sköll, and the Eddas say he will *catch* her."
+36,C2,124.0,4.0,wide,Trận chạy nền: Apollo bắn; Sköll lao tới; thảm mờ phía sau,SK+AP,B5-3+C9-4,E17+E25,whip pan R>L dừng ở Sköll,speed lines,whoosh,"Hati hunts the moon, so no light in the sky is safe."
+37,C2,128.0,3.0,low,Bóng khổng lồ Sköll trải lên nền đền,SK,B8-6,E21,tilt up dừng ở đĩa nhật thực,nhật thực 0.25,drone,"At Ragnarök, the wolves finally *win*."
+38,C2,131.0,6.0,ots,Apollo nhìn Sköll rồi bắn trước; mũi tên bay,AP,C11-2>C13-2,E17,push dừng ở dây cung; whip theo mũi tên,tia sáng,string twang,"Down on the ground, Apollo did not wait."
+39,C2,137.0,5.0,wide,Hồi tưởng Python (lore 2): tối; Apollo bắn rồng bên suối,AP,C9-4+M1 (CEL THIẾU),E21 tối,slow push dừng ở mũi tên,tối; grade lạnh,hiss,"Delphi was a dragon's lair once, until Apollo killed the *Python* with arrows."
+40,C2,142.0,5.0,ecu,Tay Apollo cầm mũi tên khói lục (gài dịch bệnh),AP,C12-3+F27-3,E22,push dừng ở mũi tên,khói lục-vàng nhẹ,faint hiss,"Homer adds that those same arrows can carry *plague*, nine days at a time."
+41,C2,147.0,4.0,ecu,Mũi tên vàng trúng Sköll; ánh sáng bị hút vào hàm,SK,B7-4,E17,push dừng ở hàm,hạt sáng bay vào hàm,gulp,"But the wolf only *tasted* the light, and kept coming."
+42,C2,151.0,4.0,wide,Sköll tiến tới; Apollo lùi một bước; nhật thực 0.35,SK+AP,B5-3+C9-6,E17,pull back dừng ở khoảng giữa,nhật thực 0.35,rumble hit,
+43,C3,155.0,5.0,ecu,Apollo kéo dây Cung Bạc; ba mũi tên vàng hình thành,AP,C12-1+F27-1,E20,dolly in dừng ở dây cung,tia vàng cel,string creak,"Apollo drew the *silver* bow, because arrows were his oldest answer to monsters."
+44,C3,160.0,5.0,ots,Qua vai Apollo ngắm Sköll xa bên TRÁI,AP+SK,C13-2+B5-1,E17,push dừng ở mũi tên,-,bow tension,"Three golden shafts left the string, and each one *burned* the sky."
+45,C3,165.0,3.5,wide,Ba tên bay vòng cung vào ngực Sköll,AP+SK,C9-4+B5-1,E17,whip pan R>L theo tên dừng ở ngực Sköll,orbs vàng + slash cel,whoosh x3,
+46,C3,168.5,5.0,ecu,Sköll trúng đòn lùi; tro bay như khói,SK,B6-3,E17,shake rồi dừng ở mặt,khói tro cel,hit,"They struck Sköll's chest, so ash poured off him like smoke."
+47,C3,173.5,5.0,low,Sköll trượt lùi; nền đá nứt dưới móng,SK,B6-3>B5-1,E21+E26,orbit thấp dừng ở nền nứt,nứt cel,stone crack,"The wolf reeled back, and the temple floor *cracked* under his claws."
+48,C3,178.5,3.5,wide,Đợt tên thứ hai lớn hơn; Apollo làm chủ sân,AP+SK,C9-4+B6-3,E17,whip pan R>L dừng ở Sköll,orbs vàng,volley,
+49,C3,182.0,5.0,ecu,Apollo tự tin; cung vừa buông,AP,C11-1,E20,push dừng ở mắt,-,calm pad,"So Apollo pressed on, arrow after arrow, certain the *night* was his."
+50,C3,187.0,5.0,low,Sköll lao vút FPV qua khói (Dash),SK,B5-2,E17+E21,follow nhanh L>R dừng ở Apollo,slash đen-đỏ; motion blur ffmpeg,whoosh,"But Sköll was the sky's fastest hunter, so he *blurred* through the smoke."
+51,C3,192.0,5.0,ecu,Móng đỏ rồi match-cut sang con ngươi vàng tiên tri,AP+SK,B5-3>C11-8,E20,match cut dừng ở con ngươi,glint cel,chime,"Yet Apollo is lord of Delphi, so his eyes *read* the lunge first."
+52,C3,197.0,4.0,ots,Apollo né sát nanh; Sköll lướt qua,AP+SK,C9-6+B5-3,E17,whip pan L>R dừng ở Apollo,-,whoosh,"So he stepped aside, and one *arrow* opened the wolf's flank."
+53,C3,201.0,7.0,ecu,Mũi tên xẹt qua sườn sói (3 s) rồi Apollo mỉm cười tự tin (4 s),SK+AP,B6-3+C11-7,E17,slash whip dừng ở sườn; push dừng ở mắt Apollo,slash vàng; khói,hit then pause,"Could a monster that old really *fall* so easily?"
+54,C3,208.0,5.0,wide,Đĩa mặt trời mờ dần; Apollo ngước nhìn,AP,C9-3,E17,tilt up dừng ở đĩa mặt trời,nhật thực 0.5,low drone,"But the sun above began to *dim*, and so did the god's sight."
+55,C3,213.0,6.5,ots,Tên Apollo trúng ảnh dư của Sköll rồi tan (cú hụt); Apollo giật mình,AP+SK,C13-2+B8-5>C11-3,E17,whip pan R>L dừng ở ảnh dư; cut vào mặt Apollo,ảnh dư mờ cel,whiff,His next arrow struck only an afterimage.
+56,C3,219.5,4.5,low,Mắt đỏ trong bóng cột (mầm sợ C3); tiếng gầm trầm,SK,B7-1,E21,push chậm dừng ở mắt,-,low growl,"From the smoke came a low *growl* that sounded almost patient."
+57,C3,224.0,4.0,wide,Sköll bước ra khỏi khói; Apollo lùi,SK+AP,B5-6+C9-6,E17,dolly in dừng ở móng,-,footsteps,
+58,C3,228.0,7.0,wide,Đối đầu 180° giữ khung; nhật thực 0.5; cliffhanger mid-roll ~3:55,SK+AP,B5-1+C9-3,E17+E20,slow orbit 5 độ dừng ở khoảng giữa,-,wind; riser cắt,
+59,C4,235.0,4.5,low,Sköll nện hai chân trước; đá cẩm thạch nứt,SK,B5-1,E21+E26,crash dừng ở móng,nứt cel; shake,thud,"So Sköll slammed his paws down, and the Greek stone *split* open."
+60,C4,239.5,5.0,wide,Gai sắt đen trồi lên từ sân đá (địa hình monster),SK,B5-1,E20+E26+E23,tilt up theo gai dừng ở đỉnh gai,spire rise cel,iron screech,"Black iron spires pierced the marble, for his kin were born in *Ironwood*."
+61,C4,244.5,4.5,ecu,Apollo nhảy né; gai xé áo choàng,AP,C9-6,E26+E20,whip dừng ở áo choàng,mảnh vải bay,rip,"Apollo leapt between the spikes, but they still tore his *cloak*."
+62,C4,249.0,4.0,low,Sköll ngửa cổ hú; trời chuyển đỏ máu,SK,B5-5,E17,orbit thấp dừng ở hàm,bầu trời đỏ cel,howl,Then Sköll lifted his head and *howled*.
+63,C4,253.0,4.5,wide,Cầu nhật thực đỏ-đen rơi như mưa,SK+AP,B5-5+C9-3,E17,tilt up theo cầu dừng ở Apollo,orbs cel,whistling,"The sky bled red, and dark orbs began to fall."
+64,C4,257.5,4.5,ots,Qua vai Apollo bắn rụng nửa số cầu; một cầu lạc,AP,C13-1,E17+E21,whip theo cầu lạc dừng ở cột nơi bé nấp,slash vàng; orbs,impact,"Apollo shot down half, but one stray orb hit the kid's *column*."
+65,C4,262.0,2.5,ecu,CHÈN BÉ (biến cố cầu lạc): bụi rơi trên đèn pin nhấp nháy,KID,D14-5+F27-4,E22,shake dừng ở đèn pin,bụi,breath gấp,
+66,C4,264.5,3.5,ecu,Sköll hàm khép; mắt đỏ không đổi,SK,B7-3,E17,push dừng ở mắt,-,hush,"But why did the wolf *want* to be hit?"
+67,C4,268.0,4.5,ecu,Tay Apollo kéo dây; mũi tên sáng nhất,AP,C12-1+F27-3,E20,dolly in dừng ở mũi tên,tia chói,charge hum,"Then Apollo made his *mistake*, and fired the brightest arrow he had."
+68,C4,272.5,6.0,low,Sköll há toang hàm nuốt luồng sáng rồi gầm,SK,B6-1>B7-5,E17>E18,push dừng ở họng; smash cut,luồng sáng bị hút cel; nhật thực 0.8,gulp > roar,"Sköll did not *dodge*; he opened his jaws and drank the light. (skoll's voice, monstrous roar) Feed me your light!"
+69,C4,278.5,4.5,wide,Nhật thực toàn phần; thân sói phình trong vòng corona,SK,B6-2,E18,pull back dừng ở viền corona,nhật thực 1.0; grade gần đơn sắc,sub drop,"The sun above went dark, and a total *eclipse* swallowed Delphi."
+70,C4,283.0,4.5,ots,Qua vai Apollo; bóng sói khổng lồ; tia vàng bị nuốt,AP+SK,C13-4+B6-2,E18,push dừng ở bóng sói,-,pulse,"Now Apollo's light was the wolf's strength, so every arrow made him *larger*."
+71,C4,287.5,4.5,low,Beam nhật thực đỏ-đen quét trúng Apollo; hất vào cột đá,SK+AP,B7-5+C9-6,E18,whip L>R dừng ở cột,beam đỏ-đen cel; shake,crash,"Sköll's eclipse beam hit him, and the god slammed into a marble *pillar*."
+72,C4,292.0,5.0,ecu,Apollo quỳ một gối; hào quang vàng tắt,AP,C10-3,E18,push chậm dừng ở mặt,hào quang tắt cel,dim hush,"Apollo fell to one knee, and the *gold* in his halo went out."
+73,C4,297.0,5.5,wide,Đỉnh tuyệt vọng ~5:00: Apollo nhỏ bé; Sköll khổng lồ,SK+AP,B6-2+C10-3,E18,dolly out dừng ở xa nhất,-,wind,
+74,C4,302.5,4.0,low,Sköll bước tới; bóng khổng lồ phủ sân (mầm sợ C4),SK,B6-2>B8-6,E18+E21,orbit thấp dừng ở bóng,-,footsteps,
+75,C4,306.5,3.5,ecu,Mặt Apollo đau; ánh mắt vàng mờ,AP,C11-4>C11-8,E18,push dừng ở mắt,-,heartbeat,
+76,C4,310.0,5.0,ecu,Mắt đỏ phản chiếu Apollo quỳ,SK,B7-1,E18,push chậm dừng ở đồng tử,-,silence building,
+77,C4,315.0,5.0,low,Bóng Sköll phủ lên Apollo; nhạc tắt dần,SK+AP,B8-6+C10-3,E18,dolly in dừng ở bóng,-,music fade,
+78,C5,320.0,3.0,wide,LẶNG: Apollo quỳ; chỉ gió và hơi thở; cung rơi trên đá,AP,C10-3+F27-1,E18+E21,dolly out chậm dừng ở cung,ambience -45 dB,wind only,
+79,C5,323.0,2.5,ecu,CHÈN BÉ (b): tay che đèn pin; bóng sói quét qua; bé không thấy mặt Sköll,KID,D14-6+F27-4,E22,static shake dừng ở tay che,bóng quét cel,breath,
+80,C5,325.5,4.5,ecu,Apollo đau nhìn cung rơi,AP,C11-4,E18,push dừng ở mắt,-,hush,"Apollo's light was gone, and even the wind held its breath."
+81,C5,330.0,4.0,ots,Qua vai Apollo; lyre ở hông,AP,C13-3+F27-2,E18,slide R>L dừng ở lyre,-,lyre faint,"He had lost his sight, his halo, and his bow."
+82,C5,334.0,5.5,ecu,Tay Apollo chạm lyre (lore 3: Hymn 3 dòng 131),AP,C12-2+F27-2,E18,push dừng ở dây đàn,-,lyre note,"But the old Hymn says the lyre was as *dear* as the bow."
+83,C5,339.5,3.5,ecu,Gảy dây; sóng vàng lan,AP,C12-2,E18,punch-in dừng ở dây,ripple vàng cel,chord,"So he touched the golden strings, and they *rang*."
+84,C5,343.0,4.5,wide,Sóng âm lan khắp sân đập vỡ gai sắt,AP+SK,C10-2+B6-3,E26+E18,dolly out theo sóng dừng ở gai vỡ,ripple; mảnh gai vỡ cel,shatter,"Sound broke the iron spires, because iron was never built to *sing*."
+85,C5,347.5,4.5,low,Sköll lùi ôm đầu; nhật thực nhấp nháy,SK,B6-3,E17,shake dừng ở Sköll,nhật thực flicker 0.5-0.8,hit,"The wolf recoiled, and for the first time, his eclipse *flickered*."
+86,C5,352.0,4.5,low,Sköll hú; bóng tối đáp lại; orbs dâng,SK,B5-5,E18,orbit dừng ở hàm,orbs; nhật thực 1.0,howl,"But Sköll shook off the sound, and the dark *answered*."
+87,C5,356.5,4.5,ecu,Apollo gắn mũi tên dịch bệnh lục-vàng lên dây,AP,C10-4,E18,push dừng ở mũi tên,lục-vàng cel,sizzle,"Then Apollo remembered what Homer wrote, and drew an arrow of *plague*."
+88,C5,361.0,3.5,ecu,Tay nắm mũi tên khói lục-vàng; lá dưới chân úa,AP,C12-3+F27-3,E21,push dừng ở mũi tên,lá úa; khói lục,hiss,"Sköll was made to eat light, never *sickness*."
+89,C5,364.5,4.5,ots,Qua vai Apollo ngắm; tay run,AP,C13-2,E18,shake nhẹ dừng ở mũi tên,-,strain,"Apollo's arm trembled, yet he drew the string back *anyway*."
+90,C5,369.0,4.5,low,Sköll thấy lửa xanh; mắt hẹp; hàm bắt đầu mở,SK,B7-2>B7-4,E18,push dừng ở mắt,-,low growl,"But the wolf saw the green fire, and gathered one last *beam*."
+91,C5,373.5,4.5,wide,Hai bên nạp lực: Sköll hít sáng TRÁI; Apollo kéo dây PHẢI,SK+AP,B6-1+C10-5,E18,slow orbit 8 độ dừng ở khoảng giữa,tụ năng cel,rising drone,
+92,C5,378.0,2.5,ecu,CHÈN BÉ (c): đất rung; bé nhắm mắt chỉ nghe,KID,D14-6,E22,shake dừng ở tay ôm gối,-,rumble,
+93,C5,380.5,4.5,ecu,Mắt đỏ và bàn tay kéo dây xen kẽ,SK+AP,B7-1>C12-1,E18,cut qua lại dừng ở tay,-,heartbeat,
+94,C5,385.0,5.0,wide,Hai nguồn sáng đối đầu; 1 s cuối LẶNG hoàn toàn (mid-roll ~6:30),SK+AP,B7-5+C10-5,E18,hold gần tĩnh; push 1.00>1.04,-,silence last 1 s,
+95,C6,390.0,3.0,ecu,Apollo quát; mắt vàng,AP,C11-5,E18,push nhanh dừng ở miệng,-,thunder voice,"(apollo's voice, fierce thunder) Taste the *plague* of Delphi!"
+96,C6,393.0,4.0,wide,Beam đỏ-đen và tia lục-vàng đụng giữa trời; bầu trời nứt,SK+AP,B7-5+C10-5,E18,orbit chậm dừng ở điểm va chạm,beam-clash cel; shake,beam impact,"The two beams met, and the sky itself *split*."
+97,C6,397.0,5.0,wide,Giằng co: ánh sáng lan hai phía,SK+AP,B7-5+C10-5,E18,push-pull xen kẽ dừng ở điểm va chạm,beam-clash; tia phụ,sustained beam,"For ten seconds, red fire and green fire *pushed* each other back."
+98,C6,402.0,4.5,ecu,Tay Apollo run; lục thu hẹp,AP,C12-1,E18,shake dừng ở tay,-,strain,"At first the eclipse was *stronger*, and the green fire shrank."
+99,C6,406.5,5.0,low,Sköll hàm toang; beam đỏ lấn; Apollo bị đẩy nửa bước,SK,B7-5,E18,push dừng ở hàm,beam,roar,"But plague is not light, so the wolf could not *drink* it."
+100,C6,411.5,4.0,ecu,Mũi tên lục xé tâm beam (speed ramp 1.5x),AP+SK,F27-3+B7-5,E18,follow FPV dừng ở họng,speed ramp; vệt lục,whoosh,"The arrow tore through the beam and found his open *throat*."
+101,C6,415.5,3.0,ecu,Bullet time 0.3x: mũi tên chạm họng; khói lục-vàng đóng băng,SK,B6-4+B8-1,E18,slow dolly dừng ở họng,speed ramp 0.3x; khói,sound drop,
+102,C6,418.5,1.0,wide,Impact frame B&W đảo màu 2 khung,SK,B6-4,E18,hard cut,impact frame B&W,bass drop,
+103,C6,419.5,4.5,wide,Nhật thực nứt; ánh sáng tràn ngược lên trời; Sköll gục gối,SK,B6-5,E18>E17,crash zoom-out dừng ở khoảng trống,nhật thực 1.0>0.35; shake,crack + sun roar,"Sköll's eclipse cracked, and the stolen light poured *back* into the sky."
+104,C6,424.0,4.5,low,Sköll tan thành khói tím,SK,B8-4,E17>E19,tilt up dừng ở đĩa mặt trời,khói tím cel; nhật thực 0,whoosh,"The wolf broke into violet smoke, and the sun was *free*."
+105,C6,428.5,4.5,wide,Bình minh vàng; Apollo thở dốc,AP,C10-3>C9-6,E19+E20,slow pan dừng ở Apollo,ánh vàng ấm,relief pad,
+106,C6,433.0,5.0,ecu,Bóng Sköll trên nền đá dài hơn bóng cột một nấc (mầm sợ C6; giải tỏa chưa trọn),SK,B8-6,E20,push dừng ở bóng,-,low drone,"But the shadow on the ground stayed one step too *long*."
+107,C6,438.0,7.0,wide,Apollo thở ra mỉm cười rồi nhặt cung; nắng lên,AP,C11-7+F27-1,E19,slow dolly dừng ở cung,ánh vàng,calm,
+108,C7,445.0,5.0,wide,Sáng chậm; phế tích Delphi vàng,AP,C10-6,E19+E20,pan L>R dừng ở Apollo,ánh vàng,birds,"Morning came slowly, and the ruins turned gold again."
+109,C7,450.0,5.0,wide,Bé ló ra khỏi cột; an toàn,KID,D15-1,E21+E19,dolly in dừng ở bé,-,steps,"The kid crept out, shaking but unhurt, beside the tired god."
+110,C7,455.0,4.0,ots,Qua vai Apollo; bé nhìn lên,KID+AP,D15-2+C13-1,E19,push dừng ở bé,-,hush,
+111,C7,459.0,6.0,ecu,Apollo nhìn xuống dịu dàng dặn bé,AP,C11-6,E19,push chậm dừng ở mắt,-,solemn,"(apollo's voice, solemn weary) Go home, child. Never trust a *quiet* dawn."
+112,C7,465.0,3.5,ecu,Bé gật 'Okay',KID,D15-5,E19,hold,-,soft,"(kid's voice, soft whisper) ...Okay."
+113,C7,468.5,5.0,wide,Bé chạy xa nhỏ xíu xuống dốc,KID,D14-4,E19+E20,pull back dừng ở khung rộng,-,steps,"Tonight he lost, yet the Eddas say the wolf is *patient*."
+114,C7,473.5,5.5,low,Apollo cầm cung; nhìn mặt trời,AP,C10-6+F27-1,E19,tilt up dừng ở mặt trời,-,calm,"Apollo watched the kid walk away, but he did not put down his *bow*."
+115,C7,479.0,6.0,ots,Lưng Apollo nhìn chân trời; hơi ấm giả,AP,C13-3,E19,slow push dừng ở chân trời,-,quiet pad,
+116,C8,485.0,5.0,wide,Hôm sau mặt trời mọc trong vắt; núi yên,-,F27-6,E19,pan L>R chậm dừng ở mặt trời,ánh vàng,birds,"The next morning, the sun rose clear and *bright*."
+117,C8,490.0,5.0,wide,LẶNG: nhạc tắt phụt; màu bầu trời rút dần; chim im,-,F27-6,E19>E17,static hold; push 1.00>1.03,grade rút màu; nhật thực 0.1,silence -45 dB,
+118,C8,495.0,2.0,ecu,Mép đĩa mặt trời bị gặm; vệt răng đen,-,F27-6,E17,push 1.00>1.06 dừng ở mép,nhật thực 0.2,faint creak,
+119,C8,497.0,8.0,low,HOLD 8 s: hàm sói đen khổng lồ sau mặt trời gặm mép; mắt đỏ lộ; thì thầm,SK,B8-3+B8-2,E16+E17,slow creep 1.00>1.06 dừng ở mắt; corona nhấp nháy,nhật thực 0.35; hàm trồi; corona flicker,breath + air duct; no reverb,"(skoll's voice, dry close whisper) The *hunt* never ends."
+120,C8,505.0,5.0,wide,Khung cuối: hàm và mắt giữa trời; UI CAN APOLLO STOP RAGNARÖK?,SK,B8-3,E17,hold; blink UI,UI CAN APOLLO STOP RAGNARÖK?,low sting cắt,

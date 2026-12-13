@@ -14,7 +14,7 @@ CL = os.path.join(HERE, "clips"); os.makedirs(CL, exist_ok=True)
 FX = os.path.join(ROOT, "tools/voice_fx.sh")
 SR = 48000; TOTAL = 408.2
 SILENCE_STARTS = [240.2, 305.4, 393.2]   # script quiet zones (do not let speech run into them)
-NARR = "am_onyx:0.6,bm_george:0.4"
+NARR = "bm_lewis"
 k = Kokoro(str(DEFAULT_CACHE / "kokoro-v1.0.onnx"), str(DEFAULT_CACHE / "voices-v1.0.bin"))
 V = {n: resolve_voice(k, s) for n, s in {
     "narr": NARR, "skoll": "bm_george:0.7,am_onyx:0.3", "apollo": "am_michael:0.6,bm_fable:0.4",
@@ -79,14 +79,15 @@ master = np.zeros(int(TOTAL * SR), np.float32)
 cues = []; over = []
 prev_end = None
 for i, (t0, text, kind, ch, shot, after) in enumerate(lines):
-    base = {"narr": 1.04, "skoll": 0.94, "apollo": 0.96, "kid": 0.95, "whisper": 0.86}[kind]
+    base = {"narr": 0.92, "skoll": 0.94, "apollo": 0.96, "kid": 0.95, "whisper": 0.86}[kind]
     sp = base; raw = synth(text, kind, sp)
     if after: t0 = prev_end + 0.25   # shout follows the narration part in same shot
     lim = limit_for(t0 if not after else t0 - 0.3)
     if after: lim = min(lim, 206.2 + 0.0)
     dur = len(load(raw)) / 24000.0
-    while t0 + dur > lim and sp < 1.15:
-        sp = round(min(sp + 0.02, 1.15), 2); raw = synth(text, kind, sp); dur = len(load(raw)) / 24000.0
+    cap = 1.3 if kind == 'narr' else 1.15
+    while t0 + dur > lim and sp < cap:
+        sp = round(min(sp + 0.02, cap), 2); raw = synth(text, kind, sp); dur = len(load(raw)) / 24000.0
     clip = os.path.join(CL, f"{i+1:03d}_s{shot}_{kind}.wav"); post(raw, clip, kind)
     a = load(clip)
     if kind == "narr" and not after:   # trim long reverb tails

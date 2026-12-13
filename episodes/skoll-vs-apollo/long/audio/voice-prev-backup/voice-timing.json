@@ -1,0 +1,548 @@
+[
+ {
+  "text": "Sköll has chased the *sun* for ages.",
+  "speaker": "narr",
+  "shot": 1,
+  "t_start": 0.0,
+  "t_end": 2.58
+ },
+ {
+  "text": "Tonight, he bit it above Delphi, Apollo's temple.",
+  "speaker": "narr",
+  "shot": 3,
+  "t_start": 2.8,
+  "t_end": 6.02
+ },
+ {
+  "text": "A lost child stood beneath it.",
+  "speaker": "narr",
+  "shot": 5,
+  "t_start": 6.0,
+  "t_end": 8.11
+ },
+ {
+  "text": "So Apollo drew his bow.",
+  "speaker": "narr",
+  "shot": 6,
+  "t_start": 8.2,
+  "t_end": 10.23
+ },
+ {
+  "text": "Pick a side.",
+  "speaker": "narr",
+  "shot": 12,
+  "t_start": 18.4,
+  "t_end": 19.64
+ },
+ {
+  "text": "I am *Sköll*, wolf of Ragnarök.",
+  "speaker": "skoll",
+  "shot": 14,
+  "t_start": 23.4,
+  "t_end": 26.1
+ },
+ {
+  "text": "I hunt the *sun* across the sky.",
+  "speaker": "narr",
+  "shot": 15,
+  "t_start": 26.2,
+  "t_end": 28.61
+ },
+ {
+  "text": "Tonight, I *devour* you.",
+  "speaker": "narr",
+  "shot": 16,
+  "t_start": 29.0,
+  "t_end": 30.92
+ },
+ {
+  "text": "I am *Apollo*, lord of light and Delphi.",
+  "speaker": "apollo",
+  "shot": 18,
+  "t_start": 34.0,
+  "t_end": 37.33
+ },
+ {
+  "text": "I slew the great *Python*.",
+  "speaker": "narr",
+  "shot": 19,
+  "t_start": 37.2,
+  "t_end": 39.08
+ },
+ {
+  "text": "Begone, shadow beast.",
+  "speaker": "narr",
+  "shot": 20,
+  "t_start": 39.4,
+  "t_end": 41.3
+ },
+ {
+  "text": "Just before dusk, the kid wandered through Delphi's ruins.",
+  "speaker": "narr",
+  "shot": 23,
+  "t_start": 47.0,
+  "t_end": 50.69
+ },
+ {
+  "text": "Then a shadow *fell* from the dying sun.",
+  "speaker": "narr",
+  "shot": 25,
+  "t_start": 52.0,
+  "t_end": 54.54
+ },
+ {
+  "text": "It was Sköll, fated to *catch* the sun, and hungry for more.",
+  "speaker": "narr",
+  "shot": 27,
+  "t_start": 58.4,
+  "t_end": 62.07
+ },
+ {
+  "text": "A small light is easy to eat, so he *lunged*.",
+  "speaker": "narr",
+  "shot": 28,
+  "t_start": 62.8,
+  "t_end": 65.74
+ },
+ {
+  "text": "But a golden *pillar* split the sky,",
+  "speaker": "narr",
+  "shot": 30,
+  "t_start": 68.1,
+  "t_end": 70.53
+ },
+ {
+  "text": "and Apollo's shield stopped the claws.",
+  "speaker": "narr",
+  "shot": 31,
+  "t_start": 71.1,
+  "t_end": 73.38
+ },
+ {
+  "text": "So the kid ran, and the god faced the wolf alone.",
+  "speaker": "narr",
+  "shot": 32,
+  "t_start": 73.3,
+  "t_end": 76.48
+ },
+ {
+  "text": "Norse poems call the sun a goddess, *Sól*, and Sköll will *catch* her.",
+  "speaker": "narr",
+  "shot": 34,
+  "t_start": 78.7,
+  "t_end": 82.73
+ },
+ {
+  "text": "Hati hunts the moon so no light is safe.",
+  "speaker": "narr",
+  "shot": 36,
+  "t_start": 83.9,
+  "t_end": 86.8
+ },
+ {
+  "text": "At Ragnarök, the wolves finally *win*.",
+  "speaker": "narr",
+  "shot": 37,
+  "t_start": 87.5,
+  "t_end": 90.06
+ },
+ {
+  "text": "Apollo did not wait.",
+  "speaker": "narr",
+  "shot": 38,
+  "t_start": 89.9,
+  "t_end": 91.76
+ },
+ {
+  "text": "Apollo once killed the *Python* here with arrows.",
+  "speaker": "narr",
+  "shot": 39,
+  "t_start": 91.9,
+  "t_end": 94.91
+ },
+ {
+  "text": "Homer adds that those arrows can carry *plague*.",
+  "speaker": "narr",
+  "shot": 40,
+  "t_start": 95.5,
+  "t_end": 98.47
+ },
+ {
+  "text": "But the wolf only *tasted* the light, and kept coming.",
+  "speaker": "narr",
+  "shot": 41,
+  "t_start": 98.7,
+  "t_end": 101.88
+ },
+ {
+  "text": "Apollo drew the *silver* bow, his oldest answer to monsters.",
+  "speaker": "narr",
+  "shot": 43,
+  "t_start": 104.9,
+  "t_end": 108.7
+ },
+ {
+  "text": "Three golden shafts left the string, and each *burned* the sky.",
+  "speaker": "narr",
+  "shot": 44,
+  "t_start": 108.9,
+  "t_end": 112.72
+ },
+ {
+  "text": "They struck Sköll's chest, and ash poured off him like smoke.",
+  "speaker": "narr",
+  "shot": 46,
+  "t_start": 113.3,
+  "t_end": 117.05
+ },
+ {
+  "text": "The wolf reeled back, and the temple floor *cracked* beneath him.",
+  "speaker": "narr",
+  "shot": 47,
+  "t_start": 117.7,
+  "t_end": 121.28
+ },
+ {
+  "text": "So Apollo pressed on, certain the *night* was his.",
+  "speaker": "narr",
+  "shot": 49,
+  "t_start": 123.6,
+  "t_end": 126.67
+ },
+ {
+  "text": "But Sköll, the sky's fastest hunter, *blurred* through the smoke.",
+  "speaker": "narr",
+  "shot": 50,
+  "t_start": 127.2,
+  "t_end": 131.0
+ },
+ {
+  "text": "Yet Delphi's lord *read* the lunge first.",
+  "speaker": "narr",
+  "shot": 51,
+  "t_start": 131.2,
+  "t_end": 134.06
+ },
+ {
+  "text": "So he stepped aside, and one *arrow* opened the wolf's flank.",
+  "speaker": "narr",
+  "shot": 53,
+  "t_start": 135.6,
+  "t_end": 139.25
+ },
+ {
+  "text": "Could a monster that old really *fall* so easily?",
+  "speaker": "narr",
+  "shot": 54,
+  "t_start": 140.0,
+  "t_end": 143.22
+ },
+ {
+  "text": "But the sun began to *dim*, and so did the god's sight.",
+  "speaker": "narr",
+  "shot": 55,
+  "t_start": 143.6,
+  "t_end": 146.95
+ },
+ {
+  "text": "His next arrow struck only an afterimage.",
+  "speaker": "narr",
+  "shot": 56,
+  "t_start": 148.4,
+  "t_end": 151.19
+ },
+ {
+  "text": "From the smoke came a low *growl*, almost patient.",
+  "speaker": "narr",
+  "shot": 58,
+  "t_start": 152.6,
+  "t_end": 155.89
+ },
+ {
+  "text": "So Sköll slammed his paws down, and the Greek stone *split* open.",
+  "speaker": "narr",
+  "shot": 61,
+  "t_start": 162.2,
+  "t_end": 166.25
+ },
+ {
+  "text": "Black iron spires pierced the marble, for his kin were born in *Ironwood*.",
+  "speaker": "narr",
+  "shot": 62,
+  "t_start": 166.8,
+  "t_end": 171.34
+ },
+ {
+  "text": "Apollo leapt between them, but the spikes still tore his *cloak*.",
+  "speaker": "narr",
+  "shot": 63,
+  "t_start": 171.8,
+  "t_end": 175.58
+ },
+ {
+  "text": "Then Sköll *howled*, and the sky bled red.",
+  "speaker": "narr",
+  "shot": 65,
+  "t_start": 177.6,
+  "t_end": 180.5
+ },
+ {
+  "text": "Dark orbs began to fall, and Apollo shot down half.",
+  "speaker": "narr",
+  "shot": 66,
+  "t_start": 181.0,
+  "t_end": 184.63
+ },
+ {
+  "text": "But one stray orb hit the kid's *column*.",
+  "speaker": "narr",
+  "shot": 68,
+  "t_start": 186.4,
+  "t_end": 189.05
+ },
+ {
+  "text": "But why did the wolf *want* to be hit?",
+  "speaker": "narr",
+  "shot": 70,
+  "t_start": 191.8,
+  "t_end": 194.19
+ },
+ {
+  "text": "Then Apollo made his *mistake*: the brightest arrow he had.",
+  "speaker": "narr",
+  "shot": 71,
+  "t_start": 195.4,
+  "t_end": 199.2
+ },
+ {
+  "text": "Sköll did not *dodge*; he opened his jaws and drank the light.",
+  "speaker": "narr",
+  "shot": 72,
+  "t_start": 199.4,
+  "t_end": 203.54
+ },
+ {
+  "text": "Feed me your *light*!",
+  "speaker": "skoll",
+  "shot": 73,
+  "t_start": 204.2,
+  "t_end": 205.82
+ },
+ {
+  "text": "The sun went dark, and a total *eclipse* swallowed Delphi.",
+  "speaker": "narr",
+  "shot": 74,
+  "t_start": 206.2,
+  "t_end": 209.74
+ },
+ {
+  "text": "Now every arrow only made the wolf *larger*.",
+  "speaker": "narr",
+  "shot": 75,
+  "t_start": 210.2,
+  "t_end": 213.31
+ },
+ {
+  "text": "Sköll's eclipse beam hit him, and the god slammed into a *pillar*.",
+  "speaker": "narr",
+  "shot": 76,
+  "t_start": 213.6,
+  "t_end": 217.61
+ },
+ {
+  "text": "Apollo fell to one knee, and the *gold* in his halo went out.",
+  "speaker": "narr",
+  "shot": 78,
+  "t_start": 219.8,
+  "t_end": 223.62
+ },
+ {
+  "text": "Apollo's light was gone, and even the wind held its breath.",
+  "speaker": "narr",
+  "shot": 84,
+  "t_start": 245.6,
+  "t_end": 249.4
+ },
+ {
+  "text": "But the Hymn says the lyre was as *dear* as the bow.",
+  "speaker": "narr",
+  "shot": 86,
+  "t_start": 254.0,
+  "t_end": 257.22
+ },
+ {
+  "text": "So he touched the golden strings, and they *rang*.",
+  "speaker": "narr",
+  "shot": 87,
+  "t_start": 258.8,
+  "t_end": 261.68
+ },
+ {
+  "text": "Sound broke the iron spires, for iron was never built to *sing*.",
+  "speaker": "narr",
+  "shot": 88,
+  "t_start": 262.4,
+  "t_end": 266.52
+ },
+ {
+  "text": "The wolf recoiled, and his eclipse *flickered*.",
+  "speaker": "narr",
+  "shot": 89,
+  "t_start": 267.2,
+  "t_end": 269.8
+ },
+ {
+  "text": "But Sköll shook off the sound, and the dark *answered*.",
+  "speaker": "narr",
+  "shot": 90,
+  "t_start": 270.0,
+  "t_end": 273.29
+ },
+ {
+  "text": "Then Apollo remembered Homer, and drew an arrow of *plague*.",
+  "speaker": "narr",
+  "shot": 91,
+  "t_start": 274.0,
+  "t_end": 277.58
+ },
+ {
+  "text": "Sköll was made to eat light, never *sickness*.",
+  "speaker": "narr",
+  "shot": 92,
+  "t_start": 278.0,
+  "t_end": 280.99
+ },
+ {
+  "text": "Apollo's arm trembled, yet he drew the string *anyway*.",
+  "speaker": "narr",
+  "shot": 93,
+  "t_start": 281.2,
+  "t_end": 284.55
+ },
+ {
+  "text": "The wolf saw the green fire, and gathered one last *beam*.",
+  "speaker": "narr",
+  "shot": 94,
+  "t_start": 284.8,
+  "t_end": 288.41
+ },
+ {
+  "text": "Taste the *plague* of Delphi!",
+  "speaker": "apollo",
+  "shot": 99,
+  "t_start": 306.2,
+  "t_end": 308.75
+ },
+ {
+  "text": "The two beams met, and the sky itself *split*.",
+  "speaker": "narr",
+  "shot": 100,
+  "t_start": 308.6,
+  "t_end": 311.65
+ },
+ {
+  "text": "For ten seconds, red fire and green fire *pushed* each other.",
+  "speaker": "narr",
+  "shot": 101,
+  "t_start": 312.2,
+  "t_end": 315.93
+ },
+ {
+  "text": "At first the eclipse was *stronger*, and the green fire shrank.",
+  "speaker": "narr",
+  "shot": 102,
+  "t_start": 317.2,
+  "t_end": 320.83
+ },
+ {
+  "text": "But plague is not light, so the wolf could not *drink* it.",
+  "speaker": "narr",
+  "shot": 103,
+  "t_start": 321.6,
+  "t_end": 324.95
+ },
+ {
+  "text": "The arrow tore through the beam and found the wolf's open *jaws*.",
+  "speaker": "narr",
+  "shot": 104,
+  "t_start": 326.8,
+  "t_end": 330.66
+ },
+ {
+  "text": "Sköll's eclipse cracked, and the stolen light poured *back* into the sky.",
+  "speaker": "narr",
+  "shot": 107,
+  "t_start": 333.4,
+  "t_end": 337.6
+ },
+ {
+  "text": "The wolf broke into violet smoke, and the sun was *free*.",
+  "speaker": "narr",
+  "shot": 108,
+  "t_start": 338.6,
+  "t_end": 342.21
+ },
+ {
+  "text": "But the shadow on the ground stayed one step too *long*.",
+  "speaker": "narr",
+  "shot": 110,
+  "t_start": 346.6,
+  "t_end": 349.86
+ },
+ {
+  "text": "Morning came slowly, and the ruins turned gold again.",
+  "speaker": "narr",
+  "shot": 112,
+  "t_start": 356.2,
+  "t_end": 359.68
+ },
+ {
+  "text": "The kid crept out, shaking but unhurt, beside the tired god.",
+  "speaker": "narr",
+  "shot": 113,
+  "t_start": 360.8,
+  "t_end": 364.81
+ },
+ {
+  "text": "Go home, child. Never trust a *quiet* dawn.",
+  "speaker": "apollo",
+  "shot": 115,
+  "t_start": 368.6,
+  "t_end": 372.5
+ },
+ {
+  "text": "...Okay.",
+  "speaker": "kid",
+  "shot": 116,
+  "t_start": 372.6,
+  "t_end": 373.76
+ },
+ {
+  "text": "Tonight he lost, yet the Eddas say the wolf is *patient*.",
+  "speaker": "narr",
+  "shot": 117,
+  "t_start": 375.2,
+  "t_end": 378.63
+ },
+ {
+  "text": "Apollo watched the kid leave, yet he never lowered his *bow*.",
+  "speaker": "narr",
+  "shot": 118,
+  "t_start": 380.2,
+  "t_end": 383.87
+ },
+ {
+  "text": "The next morning, the sun rose *bright*.",
+  "speaker": "narr",
+  "shot": 120,
+  "t_start": 390.2,
+  "t_end": 392.8
+ },
+ {
+  "text": "The *hunt* never ends.",
+  "speaker": "whisper",
+  "shot": 123,
+  "t_start": 403.2,
+  "t_end": 405.41
+ }
+]

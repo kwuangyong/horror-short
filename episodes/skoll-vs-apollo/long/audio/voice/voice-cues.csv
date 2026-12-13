@@ -1,79 +1,79 @@
 text,speaker,chapter,shot,t_start,t_end,kokoro_speed
-Sköll has chased the *sun* for ages.,narr,HOOK,1,0.00,2.58,1.04
-"Tonight, he bit it above Delphi, Apollo's temple.",narr,HOOK,3,2.80,6.02,1.15
-A lost child stood beneath it.,narr,HOOK,5,6.00,8.11,1.15
-So Apollo drew his bow.,narr,HOOK,6,8.20,10.23,1.04
-Pick a side.,narr,HOOK,12,18.40,19.64,1.04
+Sköll has chased the *sun* for ages.,narr,HOOK,1,0.00,2.43,0.92
+"Tonight, he bit it above Delphi, Apollo's temple.",narr,HOOK,3,2.80,5.74,1.2
+A lost child stood beneath it.,narr,HOOK,5,6.00,7.96,0.98
+So Apollo drew his bow.,narr,HOOK,6,8.20,9.99,0.92
+Pick a side.,narr,HOOK,12,18.40,19.40,0.92
 "I am *Sköll*, wolf of Ragnarök.",skoll,INTRO,14,23.40,26.10,1.06
-I hunt the *sun* across the sky.,narr,INTRO,15,26.20,28.61,1.04
-"Tonight, I *devour* you.",narr,INTRO,16,29.00,30.92,1.04
+I hunt the *sun* across the sky.,narr,INTRO,15,26.20,28.53,0.92
+"Tonight, I *devour* you.",narr,INTRO,16,29.00,30.60,0.92
 "I am *Apollo*, lord of light and Delphi.",apollo,INTRO,18,34.00,37.33,1.02
-I slew the great *Python*.,narr,INTRO,19,37.20,39.08,1.04
-"Begone, shadow beast.",narr,INTRO,20,39.40,41.30,1.04
-"Just before dusk, the kid wandered through Delphi's ruins.",narr,C1,23,47.00,50.69,1.04
-Then a shadow *fell* from the dying sun.,narr,C1,25,52.00,54.54,1.04
-"It was Sköll, fated to *catch* the sun, and hungry for more.",narr,C1,27,58.40,62.07,1.04
-"A small light is easy to eat, so he *lunged*.",narr,C1,28,62.80,65.74,1.04
-"But a golden *pillar* split the sky,",narr,C1,30,68.10,70.53,1.04
-and Apollo's shield stopped the claws.,narr,C1,31,71.10,73.38,1.15
-"So the kid ran, and the god faced the wolf alone.",narr,C1,32,73.30,76.48,1.04
-"Norse poems call the sun a goddess, *Sól*, and Sköll will *catch* her.",narr,C2,34,78.70,82.73,1.04
-Hati hunts the moon so no light is safe.,narr,C2,36,83.90,86.80,1.04
-"At Ragnarök, the wolves finally *win*.",narr,C2,37,87.50,90.06,1.15
-Apollo did not wait.,narr,C2,38,89.90,91.76,1.15
-Apollo once killed the *Python* here with arrows.,narr,C2,39,91.90,94.91,1.04
-Homer adds that those arrows can carry *plague*.,narr,C2,40,95.50,98.47,1.1
-"But the wolf only *tasted* the light, and kept coming.",narr,C2,41,98.70,101.88,1.04
-"Apollo drew the *silver* bow, his oldest answer to monsters.",narr,C3,43,104.90,108.70,1.14
-"Three golden shafts left the string, and each *burned* the sky.",narr,C3,44,108.90,112.72,1.04
-"They struck Sköll's chest, and ash poured off him like smoke.",narr,C3,46,113.30,117.05,1.04
-"The wolf reeled back, and the temple floor *cracked* beneath him.",narr,C3,47,117.70,121.28,1.04
-"So Apollo pressed on, certain the *night* was his.",narr,C3,49,123.60,126.67,1.04
-"But Sköll, the sky's fastest hunter, *blurred* through the smoke.",narr,C3,50,127.20,131.00,1.08
-Yet Delphi's lord *read* the lunge first.,narr,C3,51,131.20,134.06,1.04
-"So he stepped aside, and one *arrow* opened the wolf's flank.",narr,C3,53,135.60,139.25,1.04
-Could a monster that old really *fall* so easily?,narr,C3,54,140.00,143.22,1.04
-"But the sun began to *dim*, and so did the god's sight.",narr,C3,55,143.60,146.95,1.04
-His next arrow struck only an afterimage.,narr,C3,56,148.40,151.19,1.04
-"From the smoke came a low *growl*, almost patient.",narr,C3,58,152.60,155.89,1.04
-"So Sköll slammed his paws down, and the Greek stone *split* open.",narr,C4,61,162.20,166.25,1.04
-"Black iron spires pierced the marble, for his kin were born in *Ironwood*.",narr,C4,62,166.80,171.34,1.04
-"Apollo leapt between them, but the spikes still tore his *cloak*.",narr,C4,63,171.80,175.58,1.04
-"Then Sköll *howled*, and the sky bled red.",narr,C4,65,177.60,180.50,1.04
-"Dark orbs began to fall, and Apollo shot down half.",narr,C4,66,181.00,184.63,1.04
-But one stray orb hit the kid's *column*.,narr,C4,68,186.40,189.05,1.04
-But why did the wolf *want* to be hit?,narr,C4,70,191.80,194.19,1.04
-Then Apollo made his *mistake*: the brightest arrow he had.,narr,C4,71,195.40,199.20,1.06
-Sköll did not *dodge*; he opened his jaws and drank the light.,narr,C4,72,199.40,203.54,1.04
+I slew the great *Python*.,narr,INTRO,19,37.20,38.84,0.92
+"Begone, shadow beast.",narr,INTRO,20,39.40,41.11,0.92
+"Just before dusk, the kid wandered through Delphi's ruins.",narr,C1,23,47.00,50.82,0.92
+Then a shadow *fell* from the dying sun.,narr,C1,25,52.00,54.35,0.92
+"It was Sköll, fated to *catch* the sun, and hungry for more.",narr,C1,27,58.40,62.33,0.92
+"A small light is easy to eat, so he *lunged*.",narr,C1,28,62.80,65.66,0.92
+"But a golden *pillar* split the sky,",narr,C1,30,68.10,70.30,0.92
+and Apollo's shield stopped the claws.,narr,C1,31,71.10,73.08,1.18
+"So the kid ran, and the god faced the wolf alone.",narr,C1,32,73.30,76.65,0.92
+"Norse poems call the sun a goddess, *Sól*, and Sköll will *catch* her.",narr,C2,34,78.70,83.37,0.92
+Hati hunts the moon so no light is safe.,narr,C2,36,83.90,86.76,0.92
+"At Ragnarök, the wolves finally *win*.",narr,C2,37,87.50,89.70,1.24
+Apollo did not wait.,narr,C2,38,89.90,91.65,0.92
+Apollo once killed the *Python* here with arrows.,narr,C2,39,91.90,94.78,0.92
+Homer adds that those arrows can carry *plague*.,narr,C2,40,95.50,98.49,0.94
+"But the wolf only *tasted* the light, and kept coming.",narr,C2,41,98.70,101.96,0.92
+"Apollo drew the *silver* bow, his oldest answer to monsters.",narr,C3,43,104.90,108.70,1.06
+"Three golden shafts left the string, and each *burned* the sky.",narr,C3,44,108.90,112.95,0.92
+"They struck Sköll's chest, and ash poured off him like smoke.",narr,C3,46,113.30,117.10,0.92
+"The wolf reeled back, and the temple floor *cracked* beneath him.",narr,C3,47,117.70,121.54,0.92
+"So Apollo pressed on, certain the *night* was his.",narr,C3,49,123.60,126.78,0.92
+"But Sköll, the sky's fastest hunter, *blurred* through the smoke.",narr,C3,50,127.20,131.00,1.06
+Yet Delphi's lord *read* the lunge first.,narr,C3,51,131.20,133.97,0.92
+"So he stepped aside, and one *arrow* opened the wolf's flank.",narr,C3,53,135.60,139.46,0.92
+Could a monster that old really *fall* so easily?,narr,C3,54,140.00,143.07,0.92
+"But the sun began to *dim*, and so did the god's sight.",narr,C3,55,143.60,147.12,0.92
+His next arrow struck only an afterimage.,narr,C3,56,148.40,151.30,0.92
+"From the smoke came a low *growl*, almost patient.",narr,C3,58,152.60,155.89,0.92
+"So Sköll slammed his paws down, and the Greek stone *split* open.",narr,C4,61,162.20,166.47,0.92
+"Black iron spires pierced the marble, for his kin were born in *Ironwood*.",narr,C4,62,166.80,171.49,0.92
+"Apollo leapt between them, but the spikes still tore his *cloak*.",narr,C4,63,171.80,175.81,0.92
+"Then Sköll *howled*, and the sky bled red.",narr,C4,65,177.60,180.69,0.92
+"Dark orbs began to fall, and Apollo shot down half.",narr,C4,66,181.00,184.84,0.92
+But one stray orb hit the kid's *column*.,narr,C4,68,186.40,189.11,0.92
+But why did the wolf *want* to be hit?,narr,C4,70,191.80,193.95,0.92
+Then Apollo made his *mistake*: the brightest arrow he had.,narr,C4,71,195.40,199.13,0.98
+Sköll did not *dodge*; he opened his jaws and drank the light.,narr,C4,72,199.40,203.62,0.92
 Feed me your *light*!,skoll,C4,73,204.20,205.82,0.94
-"The sun went dark, and a total *eclipse* swallowed Delphi.",narr,C4,74,206.20,209.74,1.04
-Now every arrow only made the wolf *larger*.,narr,C4,75,210.20,213.31,1.04
-"Sköll's eclipse beam hit him, and the god slammed into a *pillar*.",narr,C4,76,213.60,217.61,1.04
-"Apollo fell to one knee, and the *gold* in his halo went out.",narr,C4,78,219.80,223.62,1.04
-"Apollo's light was gone, and even the wind held its breath.",narr,C5,84,245.60,249.40,1.04
-But the Hymn says the lyre was as *dear* as the bow.,narr,C5,86,254.00,257.22,1.04
-"So he touched the golden strings, and they *rang*.",narr,C5,87,258.80,261.68,1.04
-"Sound broke the iron spires, for iron was never built to *sing*.",narr,C5,88,262.40,266.52,1.04
-"The wolf recoiled, and his eclipse *flickered*.",narr,C5,89,267.20,269.80,1.15
-"But Sköll shook off the sound, and the dark *answered*.",narr,C5,90,270.00,273.29,1.04
-"Then Apollo remembered Homer, and drew an arrow of *plague*.",narr,C5,91,274.00,277.58,1.04
-"Sköll was made to eat light, never *sickness*.",narr,C5,92,278.00,280.99,1.04
-"Apollo's arm trembled, yet he drew the string *anyway*.",narr,C5,93,281.20,284.55,1.1
-"The wolf saw the green fire, and gathered one last *beam*.",narr,C5,94,284.80,288.41,1.04
+"The sun went dark, and a total *eclipse* swallowed Delphi.",narr,C4,74,206.20,209.91,0.92
+Now every arrow only made the wolf *larger*.,narr,C4,75,210.20,213.14,0.92
+"Sköll's eclipse beam hit him, and the god slammed into a *pillar*.",narr,C4,76,213.60,217.65,0.92
+"Apollo fell to one knee, and the *gold* in his halo went out.",narr,C4,78,219.80,223.68,0.92
+"Apollo's light was gone, and even the wind held its breath.",narr,C5,84,245.60,249.59,0.92
+But the Hymn says the lyre was as *dear* as the bow.,narr,C5,86,254.00,257.26,0.92
+"So he touched the golden strings, and they *rang*.",narr,C5,87,258.80,261.72,0.92
+"Sound broke the iron spires, for iron was never built to *sing*.",narr,C5,88,262.40,266.73,0.92
+"The wolf recoiled, and his eclipse *flickered*.",narr,C5,89,267.20,269.78,1.08
+"But Sköll shook off the sound, and the dark *answered*.",narr,C5,90,270.00,273.24,0.92
+"Then Apollo remembered Homer, and drew an arrow of *plague*.",narr,C5,91,274.00,277.78,0.92
+"Sköll was made to eat light, never *sickness*.",narr,C5,92,278.00,280.99,0.94
+"Apollo's arm trembled, yet he drew the string *anyway*.",narr,C5,93,281.20,284.55,1.06
+"The wolf saw the green fire, and gathered one last *beam*.",narr,C5,94,284.80,288.45,0.92
 Taste the *plague* of Delphi!,apollo,C6,99,306.20,308.75,0.98
-"The two beams met, and the sky itself *split*.",narr,C6,100,308.60,311.65,1.04
-"For ten seconds, red fire and green fire *pushed* each other.",narr,C6,101,312.20,315.93,1.04
-"At first the eclipse was *stronger*, and the green fire shrank.",narr,C6,102,317.20,320.83,1.04
-"But plague is not light, so the wolf could not *drink* it.",narr,C6,103,321.60,324.95,1.04
-The arrow tore through the beam and found the wolf's open *jaws*.,narr,C6,104,326.80,330.66,1.04
-"Sköll's eclipse cracked, and the stolen light poured *back* into the sky.",narr,C6,107,333.40,337.60,1.04
-"The wolf broke into violet smoke, and the sun was *free*.",narr,C6,108,338.60,342.21,1.04
-But the shadow on the ground stayed one step too *long*.,narr,C6,110,346.60,349.86,1.04
-"Morning came slowly, and the ruins turned gold again.",narr,C7,112,356.20,359.68,1.04
-"The kid crept out, shaking but unhurt, beside the tired god.",narr,C7,113,360.80,364.81,1.04
+"The two beams met, and the sky itself *split*.",narr,C6,100,308.60,311.74,0.92
+"For ten seconds, red fire and green fire *pushed* each other.",narr,C6,101,312.20,316.25,0.92
+"At first the eclipse was *stronger*, and the green fire shrank.",narr,C6,102,317.20,321.06,0.92
+"But plague is not light, so the wolf could not *drink* it.",narr,C6,103,321.60,325.03,0.92
+The arrow tore through the beam and found the wolf's open *jaws*.,narr,C6,104,326.80,330.79,0.92
+"Sköll's eclipse cracked, and the stolen light poured *back* into the sky.",narr,C6,107,333.40,337.88,0.92
+"The wolf broke into violet smoke, and the sun was *free*.",narr,C6,108,338.60,342.42,0.92
+But the shadow on the ground stayed one step too *long*.,narr,C6,110,346.60,349.84,0.92
+"Morning came slowly, and the ruins turned gold again.",narr,C7,112,356.20,359.87,0.92
+"The kid crept out, shaking but unhurt, beside the tired god.",narr,C7,113,360.80,365.34,0.92
 "Go home, child. Never trust a *quiet* dawn.",apollo,C7,115,368.60,372.50,0.96
 ...Okay.,kid,C7,116,372.60,373.76,0.95
-"Tonight he lost, yet the Eddas say the wolf is *patient*.",narr,C7,117,375.20,378.63,1.04
-"Apollo watched the kid leave, yet he never lowered his *bow*.",narr,C7,118,380.20,383.87,1.04
-"The next morning, the sun rose *bright*.",narr,C8,120,390.20,392.80,1.04
+"Tonight he lost, yet the Eddas say the wolf is *patient*.",narr,C7,117,375.20,378.83,0.92
+"Apollo watched the kid leave, yet he never lowered his *bow*.",narr,C7,118,380.20,383.95,0.92
+"The next morning, the sun rose *bright*.",narr,C8,120,390.20,392.74,0.92
 The *hunt* never ends.,whisper,C8,123,403.20,405.41,0.86

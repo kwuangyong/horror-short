@@ -27,3 +27,12 @@ Tên và thứ tự theo IMAGE-PROMPTS-FULL. Ledger chưa đồng bộ, cần đ
 C11/C12 sinh ở 1774 × 887 px, 887 px mỗi ô trước cắt. Chi tiết vẽ có cạnh dài 710–839 px trước khi phóng. Đã kiểm 52 PNG RGBA cạnh dài 2048 px, lề alpha ít nhất 16 px và xem trên nền sáng. Màu lục của tên dịch bệnh theo bảng màu tham chiếu, có sắc độ do cel shading.
 
 4 sheet sinh lại một lần mỗi tấm. C12a lấy sát bàn tay hơn, D14 bỏ quầng đèn, F27a chỉnh màu tên và khói, G30 tách đàn khỏi vòng nhạc và đổi hướng tên sang trái. Chưa làm Đợt 3.
+
+## Đợt 3 · 2026-12-13
+
+Đã đọc REVIEW-C. Bàn giao đủ 11 nền riêng E16–E26, 0 ảnh thiếu, 0 shot. Mỗi lượt vẽ một khung 1672 × 941 px (kích thước gốc công cụ trả về), sau đó đưa về 2752 × 1536 px bằng Lanczos. Đã mở kiểm tra cả 11 PNG.
+
+- E16–E19 dùng chung góc nhìn. Dùng E16 làm tham chiếu, đối chiếu biên địa hình ở vùng dưới khung. Căn E18 và E19 sang phải 2 px đầu ra. Không phát hiện dịch chuyển tổng thể ở bước kiểm 3 px. Nét cọ và sắc độ từng sườn núi có thể khác nhẹ khi chuyển pha.
+- E20 và E21 tách nền xám thành RGBA, giữ nguyên khung. Đã kiểm alpha và ghép thử theo thứ tự E16 → E20 → E21. Chín ảnh còn lại là RGB.
+- E25 dùng biểu tượng hàm răng, dấu vó và bánh xe mặt trời dệt trên thảm để giữ yêu cầu không nhân vật.
+- 3 bản đầu bị loại, mỗi nền sinh lại một lần. E23 bỏ cột đền trong Rừng Sắt, E24 bỏ nhật thực trên Olympus, E26 tăng kích thước gai sắt và đá vỡ. Không còn ảnh phải loại.

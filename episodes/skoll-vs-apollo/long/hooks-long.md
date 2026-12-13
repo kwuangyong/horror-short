@@ -1,4 +1,4 @@
-# HOOKS-LONG · Sköll vs Apollo (YouTube 16:9, 8:30)
+# HOOKS-LONG · Sköll vs Apollo (YouTube 16:9, 6:48, v2)
 
 ## 5 tiêu đề (Boss chọn)
 1. Sköll vs Apollo: Who Would Win? Wolf That Eats the Sun vs God of Light
@@ -13,21 +13,21 @@
 3. EATS THE SUN
 
 ## Mô tả YouTube
-A lost kid, a dying sunset, and a wolf fated to eat the sun. Apollo, Greek god of light, plague and prophecy, steps in. Norse vs Greek mythology battle in 8 minutes. Who would win? Pick a side in the comments.
+A lost kid, a dying sunset, and a wolf fated to eat the sun. Apollo, Greek god of light, plague and prophecy, steps in. Norse vs Greek mythology battle in under 7 minutes. Who would win? Pick a side in the comments.
 
 The fight itself is original fiction. The myths behind it are real: sources below, and every power we invented for the story is marked as (story) in our script.
 
 Chapters
-0:00 Wolf vs God
-0:25 Meet the Fighters
-1:05 The Sun Starts to Shrink
-1:55 The Prophecy of the Wolf
-2:35 Apollo's Silver Bow
-3:55 The Eclipse Falls
-5:20 The Silence Before the Plague
-6:30 Eclipse vs Plague
-7:25 Never Trust a Quiet Dawn
-8:05 One More Morning
+0:00 The Wolf Bites the Sun
+0:20 Meet the Fighters
+0:47 The Sun Starts to Shrink
+1:19 The Prophecy of the Wolf
+1:45 Apollo's Silver Bow
+2:42 The Eclipse Falls
+4:00 The Silence Before the Plague
+5:06 Eclipse vs Plague
+5:56 Never Trust a Quiet Dawn
+6:30 One More Morning
 
 Sources (public-domain translations)
 - Prose Edda, Gylfaginning ch. 12 (Brodeur, 1916): Sköll chases Sól; Hati chases Máni.

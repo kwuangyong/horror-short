@@ -9,3 +9,21 @@ Ba bản đầu không dùng được nguyên trạng. A4 sai tỉ lệ nên dà
 ## Lưu ý khi dựng
 
 Tên và thứ tự theo IMAGE-PROMPTS-FULL. Ledger chưa đồng bộ, cần đối chiếu hành động trước khi ghép. Ví dụ shot 1 cần B6-6 (há hàm phun tia), B7-5 là quỵ gối. Shot 2–3 cần C10-2 (vừa thả tên), C9-4 là giơ khiên. Giữ nguyên ledger ngoài codex.
+
+## Đợt 2 · 2026-12-13
+
+Đã đối chiếu REVIEW-B và giữ nguyên A1/A2/A3. 9 nhóm, 14 sheet nguồn, 52 cel, 0 shot. Không thiếu mã, không có tấm bị loại sau khi sửa.
+
+| Nhóm | Số cel | Ghi chú |
+|---|---:|---|
+| C11 | 8 | a–d, mỗi sheet 2 đầu |
+| C12 | 4 | a–b, mỗi sheet 2 ô tay |
+| C13 | 4 | Ô 1 kèm bóng tối và ô 4 kèm nhật thực theo prompt |
+| D14 | 6 | Cột Hy Lạp có rãnh. Để hậu kỳ thêm tia đèn |
+| D15 | 5 | Ô cuối là bé gật đầu |
+| F27 | 7 | a gồm 1–4, b gồm 5–7 |
+| G28–G30 | 18 | Mỗi nhóm 6 cel. Các biến thể trong cùng ô giữ chung một PNG |
+
+C11/C12 sinh ở 1774 × 887 px, 887 px mỗi ô trước cắt. Chi tiết vẽ có cạnh dài 710–839 px trước khi phóng. Đã kiểm 52 PNG RGBA cạnh dài 2048 px, lề alpha ít nhất 16 px và xem trên nền sáng. Màu lục của tên dịch bệnh theo bảng màu tham chiếu, có sắc độ do cel shading.
+
+4 sheet sinh lại một lần mỗi tấm. C12a lấy sát bàn tay hơn, D14 bỏ quầng đèn, F27a chỉnh màu tên và khói, G30 tách đàn khỏi vòng nhạc và đổi hướng tên sang trái. Chưa làm Đợt 3.

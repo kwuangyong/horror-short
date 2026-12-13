@@ -396,8 +396,8 @@ def cue4():
     sw = np.minimum(t / 5.0, 1.0) ** 1.5
     d1 = np.sin(2 * np.pi * mf(26) * t) + 0.5 * np.sin(2 * np.pi * mf(27) * t * (1 + 0.0008 * np.sin(2 * np.pi * 0.2 * t))) \
          + 0.3 * np.sin(2 * np.pi * mf(38) * t + 1.2 * np.sin(2 * np.pi * 0.5 * t))
-    B.add(di, d1 * sw * 0.4, 0)
-    br = fband(noise(dl), 80, 500) * (0.55 + 0.45 * np.sin(2 * np.pi * t / 4.0)) * sw * 0.45
+    B.add(di, d1 * sw * 0.22, 0)
+    br = fband(noise(dl), 80, 500) * (0.55 + 0.45 * np.sin(2 * np.pi * t / 4.0)) * sw * 0.25
     P.add(di, br, 0)
     th = (np.sin(2 * np.pi * mf(91) * t) + np.sin(2 * np.pi * (mf(91) * 1.0165) * t)) * 0.025 * np.minimum(t / 8, 1) ** 2
     P.add(di + 2, th[:len(th) - int(2 * SR)], 0.4)

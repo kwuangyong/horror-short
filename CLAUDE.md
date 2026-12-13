@@ -53,3 +53,6 @@ Hook (beam-clash/đòn chí mạng + chữ) · Split-Roll khóa MONSTER · intro
 - Không để agent con duyệt việc của chính nó. Chỉ Boss chuyển cổng.
 - Luật playbook (hook, phe, giữ chân, máy): `docs/10-luat-playbook.md`; nghiên cứu gốc `docs/research/playbook/`. Writer/producer phải đọc.
 - Bắt đầu một tập mới bằng lệnh `/episode <monster> vs <guardian>`.
+
+## Luật bản LONG (16:9, người dùng chốt 2026-12-13)
+- **Không làm đoạn thừa sau phần mở đầu cốt truyện**: bỏ hook beam-clash lặp, teaser, Split-Roll, 2 màn tự giới thiệu, thẻ VS. Mở bằng setup kể chuyện (~10 s: họ gặp nhau thế nào, xung đột gì) rồi vào thẳng trận đấu.

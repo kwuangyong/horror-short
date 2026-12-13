@@ -267,3 +267,10 @@ def wind(d, rms_db=-40, stereo=True):
 def fire_far(d, rms_db=-46):
     x = lp(noise(d), 350, 2) * .4 + clicks(d, 14, 600, 4000, .02) * 1.2
     x = x / np.sqrt(np.mean(x ** 2)) * 10 ** (rms_db / 20); return x
+
+def crunch(d=1.0):   # cắn mặt trời: crunch trầm (thud thấp + vỡ vụn lọc) + sub tụt
+    t = t_(d)
+    sub = np.sin(2 * np.pi * (38 + 60 * np.exp(-t * 14)) * t) * np.exp(-t * 4)
+    grit = lp(hp(noise(d), 120), 1800) * (np.exp(-t * 9) * (0.6 + 0.4 * np.sign(np.sin(2 * np.pi * 47 * t))))
+    snaps = clicks(d, 60, 300, 2500, .012) * np.exp(-t * 6)
+    return nrm(fade(soft(sub * 1.2 + grit * 0.9 + snaps * 0.5, 2), .002, .15))

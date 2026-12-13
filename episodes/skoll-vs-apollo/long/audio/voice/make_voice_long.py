@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Skoll vs Apollo LONG: Kokoro narration + character voices -> voice-full.wav (510 s), voice-cues.csv.
+"""Skoll vs Apollo LONG v2: Kokoro narration + character voices -> voice-full.wav (408.2 s), voice-cues.csv.
 Usage: python3 make_voice_long.py   (needs kokoro-onnx, ffmpeg; model in ~/.cache/horror-short/kokoro)"""
 import csv, json, os, re, subprocess, sys
 import numpy as np, soundfile as sf
@@ -12,8 +12,8 @@ ROOT = os.path.abspath(os.path.join(HERE, "../../../../.."))
 LEDGER = os.path.join(HERE, "../../shot-ledger-long.csv")
 CL = os.path.join(HERE, "clips"); os.makedirs(CL, exist_ok=True)
 FX = os.path.join(ROOT, "tools/voice_fx.sh")
-SR = 48000; TOTAL = 510.0
-SILENCE_STARTS = [86.0, 320.0, 389.0, 490.0]   # script quiet zones (do not let speech run into them)
+SR = 48000; TOTAL = 408.2
+SILENCE_STARTS = [240.2, 305.4, 393.2]   # script quiet zones (do not let speech run into them)
 NARR = "am_onyx:0.6,bm_george:0.4"
 k = Kokoro(str(DEFAULT_CACHE / "kokoro-v1.0.onnx"), str(DEFAULT_CACHE / "voices-v1.0.bin"))
 V = {n: resolve_voice(k, s) for n, s in {
@@ -79,14 +79,14 @@ master = np.zeros(int(TOTAL * SR), np.float32)
 cues = []; over = []
 prev_end = None
 for i, (t0, text, kind, ch, shot, after) in enumerate(lines):
-    base = {"narr": 0.88, "skoll": 0.82, "apollo": 0.84, "kid": 0.85, "whisper": 0.80}[kind]
+    base = {"narr": 1.04, "skoll": 0.94, "apollo": 0.96, "kid": 0.95, "whisper": 0.86}[kind]
     sp = base; raw = synth(text, kind, sp)
     if after: t0 = prev_end + 0.25   # shout follows the narration part in same shot
     lim = limit_for(t0 if not after else t0 - 0.3)
-    if after: lim = min(lim, 278.3)
+    if after: lim = min(lim, 206.2 + 0.0)
     dur = len(load(raw)) / 24000.0
-    while t0 + dur > lim and sp < 0.96:
-        sp = round(sp + 0.02, 2); raw = synth(text, kind, sp); dur = len(load(raw)) / 24000.0
+    while t0 + dur > lim and sp < 1.15:
+        sp = round(min(sp + 0.02, 1.15), 2); raw = synth(text, kind, sp); dur = len(load(raw)) / 24000.0
     clip = os.path.join(CL, f"{i+1:03d}_s{shot}_{kind}.wav"); post(raw, clip, kind)
     a = load(clip)
     if kind == "narr" and not after:   # trim long reverb tails

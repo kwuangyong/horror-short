@@ -1,63 +1,75 @@
 {
  "T": {
-  "hook_end": 25,
-  "intro_end": 65,
-  "c1_end": 115,
-  "c2_end": 155,
-  "c3_end": 235,
-  "eclipse": 278.5,
-  "despair": 292.0,
-  "c5": 320.0,
-  "sil0": 320.8,
-  "sil1": 325.5,
-  "lyre_in": 325.5,
-  "rebuild": 343.5,
-  "preclash": 389.0,
-  "clash": 390.0,
-  "drop": 418.5,
-  "c6_end": 445.0,
-  "dawn_end": 485.0,
-  "fake_end": 490.0,
-  "drone_in": 497.0,
-  "end": 510.0
+  "hook_end": 20.4,
+  "intro_end": 47.0,
+  "c1_end": 78.7,
+  "c2_end": 104.9,
+  "c3_end": 162.2,
+  "clash_hit": 10.2,
+  "drop1": 12.4,
+  "rewind": 14.0,
+  "kid_land": 55.2,
+  "kid_sil_end": 56.7,
+  "eclipse": 206.2,
+  "beam_hit": 213.6,
+  "fade0": 234.2,
+  "sil0": 240.2,
+  "sil1": 243.2,
+  "lyre_in": 250.0,
+  "rebuild": 274.0,
+  "charge": 289.2,
+  "presil": 305.4,
+  "clash": 306.2,
+  "beam_clash": 308.6,
+  "ramp": 326.8,
+  "sdrop": 328.8,
+  "drop": 332.2,
+  "dawn": 343.0,
+  "c6_end": 356.2,
+  "fake_end": 390.2,
+  "cut": 393.2,
+  "drone_in": 397.2,
+  "whisper": 403.2,
+  "sting": 405.6,
+  "end": 408.2
  },
  "cues": [
   {
-   "name": "cue1-ambient-lyre",
+   "name": "cue1-drone-lyre-75",
    "start": 0.0,
-   "end": 159.0,
+   "end": 108.9,
    "lufs": -20.0,
-   "lra": 5.1,
-   "tp": -2.9
-  },
-  {
-   "name": "cue2-ostinato-90",
-   "start": 153.0,
-   "end": 239.0,
-   "lufs": -20.0,
-   "lra": 4.1,
-   "tp": -4.7
-  },
-  {
-   "name": "cue3-drums-125",
-   "start": 233.0,
-   "end": 449.0,
-   "lufs": -20.0,
-   "lra": 9.9,
+   "lra": 4.6,
    "tp": -1.9
   },
   {
-   "name": "cue4-cliffhanger",
-   "start": 443.0,
-   "end": 513.0,
+   "name": "cue2-ostinato-112",
+   "start": 102.9,
+   "end": 166.2,
    "lufs": -20.0,
-   "lra": 5.7,
-   "tp": -6.3
+   "lra": 3.7,
+   "tp": -4.0
+  },
+  {
+   "name": "cue3-drums-150",
+   "start": 160.2,
+   "end": 360.2,
+   "lufs": -20.0,
+   "lra": 11.9,
+   "tp": -1.8
+  },
+  {
+   "name": "cue4-cliffhanger",
+   "start": 354.2,
+   "end": 410.2,
+   "lufs": -20.0,
+   "lra": 6.8,
+   "tp": -1.9
   }
  ],
  "draft": {
   "lufs": -20.0,
-  "lra": 6.7,
-  "tp": -1.9
+  "lra": 9.4,
+  "tp": -1.8
  }
 }

@@ -15,9 +15,10 @@ f32 = np.float32
 
 # ---------------------------------------------------------------- timeline (PLAN §2)
 T = dict(hook_end=25, intro_end=65, c1_end=115, c2_end=155, c3_end=235,
-         eclipse=280, despair=300, c5=320, sil0=321.0, sil1=326.0, lyre_in=326.0,
-         rebuild=345.0, preclash=389.0, clash=390.0, drop=412.0, c6_end=445.0,
-         dawn_end=485.0, fake_end=491.0, drone_in=496.0, end=510.0)
+         eclipse=278.5, despair=292.0, c5=320.0, sil0=320.8, sil1=325.5, lyre_in=325.5,
+         rebuild=343.5, preclash=389.0, clash=390.0, drop=418.5, c6_end=445.0,
+         dawn_end=485.0, fake_end=490.0, drone_in=497.0, end=510.0)
+# Mốc khớp shot-ledger-long.csv: nhật thực shot 69 (278.5), impact frame shot 102 (418.5), lặng C5 320-325.5, tắt phụt 490, thì thầm 497
 PRE, TAIL = 2.0, 4.0
 
 def mf(m): return 440.0 * 2 ** ((m - 69) / 12.0)
@@ -155,8 +156,8 @@ def cue1():
     lvl = np.interp(d, [0, 25, 40, 65, 115, 155, 159], [0.55, 0.7, 0.5, 0.45, 0.6, 0.55, 0.0])
     B.add(0, drone * lvl * 0.35, 0)
     # hook bed 0-25: bass drop, reverse sweep, teaser hits, riser
-    Dr.add(1.1, hit(0.95, 2.4, 130, 24))
-    P.add(1.9, riser(1.2, 0.22, 900, 140)[::-1].copy(), 0)
+    Dr.add(3.0, hit(0.95, 2.4, 130, 24))   # bass drop ở shot 2 (3.0 s)
+    P.add(1.8, riser(1.2, 0.22, 900, 140)[::-1].copy(), 0)
     for tm, g in [(8.0, .35), (13.5, .4), (17.0, .45), (19.5, .55), (21.5, .65), (23.0, .75)]:
         Dr.add(tm, tom(70, g, 1.1), 0)
     P.add(20.0, riser(5.0, 0.28, 180, 2200), 0)
@@ -302,8 +303,8 @@ def cue3():
             pass
     # --- sections' set pieces ---
     Dr.add(a, hit(0.8, 2.0, 115, 28))                     # entry hit after mid-roll gap
-    P.add(265.0, riser(14.0 + 0.0, 0.30, 160, 3000), 0)   # build to eclipse
-    for k in range(32): Dr.add(266 + k * 0.42 / 1 if False else 262 + k * 0.5, tom(70 + k, 0.2 + k * 0.01, 0.5), 0)
+    P.add(T['eclipse'] - 15.0, riser(14.0 + 0.0, 0.30, 160, 3000), 0)   # build to eclipse
+    for k in range(32): Dr.add(266 + k * 0.42 / 1 if False else T['eclipse'] - 18 + k * 0.5, tom(70 + k, 0.2 + k * 0.01, 0.5), 0)
     # one-beat dropout right before the eclipse then massive hit + key change
     Dr.add(T['eclipse'], hit(1.0, 3.5, 110, 22)); B.add(T['eclipse'], sub(mf(27), 4.0, 0.5, 0.01, 1.5), 0)
     P.add(T['eclipse'], choir(mf(51), 6.0, 0.2, 0.3, 2.5), 0); P.add(T['eclipse'], choir(mf(58), 6.0, 0.14, 0.3, 2.5), 0.3)
@@ -330,7 +331,7 @@ def cue3():
     # rebuild: single taiko per bar building from 345 (rút Plague Arrow), riser 380-389
     for kk in range(int((T['preclash'] - T['rebuild']) / 1.92)):
         Dr.add(T['rebuild'] + kk * 1.92, tom(55, 0.35 + 0.015 * kk, 1.2), 0)
-    P.add(377.0, riser(11.5, 0.3, 200, 3200), 0)
+    P.add(T['preclash'] - 12.0, riser(11.5, 0.3, 200, 3200), 0)
     # beam-clash entrance + climax bass drop
     Dr.add(T['clash'], hit(0.9, 2.0, 130, 26)); P.add(T['clash'], choir(mf(63), 8, 0.2, 0.2, 2), 0)
     for kk in range(16): Dr.add(drop - 3 + kk * 0.2, snare(0.1 + 0.018 * kk), 0)   # speed-ramp ratchet

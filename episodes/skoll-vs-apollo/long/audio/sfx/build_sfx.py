@@ -147,7 +147,10 @@ def build():
     S.rng = np.random.default_rng(11); S.__dict__['rng'] = S.rng
     for (shot, off, fn, kw, dB, pan) in C:
         t0 = T[shot][0] + off
-        y = getattr(S, fn)(**kw); y = y * 10 ** (dB / 20)
+        y = getattr(S, fn)(**kw)
+        if fn not in ('wind',):
+            y = S.lp(y, 11000, 2); y = S.fade(y, .004, .03); y = y / (np.max(np.abs(y)) + 1e-9) * 0.89
+        y = y * 10 ** (dB / 20)
         i = int(t0 * SR); e = min(len(y), n - i)
         gl, gr = (np.cos((pan + 1) * np.pi / 4), np.sin((pan + 1) * np.pi / 4)) if pan else (0.7071, 0.7071)
         gl, gr = gl / .7071, gr / .7071

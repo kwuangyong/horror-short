@@ -274,3 +274,96 @@ def crunch(d=1.0):   # cắn mặt trời: crunch trầm (thud thấp + vỡ v�
     grit = lp(hp(noise(d), 120), 1800) * (np.exp(-t * 9) * (0.6 + 0.4 * np.sign(np.sin(2 * np.pi * 47 * t))))
     snaps = clicks(d, 60, 300, 2500, .012) * np.exp(-t * 6)
     return nrm(fade(soft(sub * 1.2 + grit * 0.9 + snaps * 0.5, 2), .002, .15))
+
+
+# =================== v4: bản mượt, bớt rè (ghi đè các hàm cũ phía trên) ===================
+def tri(freq):
+    ph = np.cumsum(2 * np.pi * freq / SR) / (2 * np.pi) % 1
+    return 4 * np.abs(ph - .5) - 1
+def swell(d, a=.25, r=.3):
+    n = N(d); e = np.ones(n); k = max(1, int(a * d * SR)); m = max(1, int(r * d * SR))
+    e[:k] = np.sin(np.linspace(0, np.pi / 2, k)) ** 2; e[-m:] = np.cos(np.linspace(0, np.pi / 2, m)) ** 2; return e
+
+def beam_charge(d=2.5, kind='gold'):
+    n = N(d); e = np.linspace(0, 1, n) ** 1.6
+    if kind == 'gold':
+        f = expo(d, 220, 1500); x = osc(f) + .3 * osc(2 * f) + .1 * osc(3 * f) + .06 * lp(noise(d), 1800, 2)
+        x = lp(x, 5000, 2) * e
+    else:
+        f = expo(d, 38, 130); x = osc(f) + .5 * tri(f * 1.005) + .25 * osc(2 * f) + .08 * lp(noise(d), 250, 2)
+        x = lp(x, 500, 3); x = hp(x, 40, 2) * (0.25 + 0.75 * e)
+    return nrm(fade(x * swell(d, .15, .1), .04, .08), .89)
+def beam_sustain(d=3.0, kind='gold', mod=0.0):
+    t = t_(d)
+    if kind == 'gold':
+        x = osc(np.full(N(d), 523.0)) + .4 * osc(np.full(N(d), 1046.0 * 1.003)) + .15 * osc(np.full(N(d), 1568.0)) + .05 * lp(noise(d), 2500, 2)
+        x = lp(x, 4500, 2) * (1 + .12 * np.sin(2 * np.pi * 5 * t))
+    else:
+        x = osc(np.full(N(d), 55.0)) + .6 * tri(np.full(N(d), 82.5)) + .35 * osc(np.full(N(d), 110.7)) + .15 * tri(np.full(N(d), 165.0))
+        x = lp(x, 700, 3) + .1 * bp(noise(d), 100, 600)
+        x *= 1 + .18 * np.sin(2 * np.pi * 3 * t)
+    if mod: x *= 1 - mod * .5 * (0.5 + 0.5 * np.sin(2 * np.pi * 2.3 * t))
+    return nrm(fade(x * swell(d, .1, .15), .06, .12), .89)
+def beam_clash(d=3.0):
+    t = t_(d); g = beam_sustain(d, 'gold'); r = beam_sustain(d, 'red')
+    rumble = lp(noise(d), 140) * (1 + .5 * np.sin(2 * np.pi * 7 * t))
+    cr = beam_crackle(d) * .12
+    x = 0.4 * g + 0.85 * r + 0.45 * nrm(rumble) + cr
+    x *= 1 + .12 * np.sin(2 * np.pi * 9 * t)
+    x = lp(x, 6000, 2) * np.minimum(1, t / 0.1 + .3)
+    return nrm(fade(soft(x, 1.0), .01, .12), .89)
+def beam_crackle(d=2.0):
+    return nrm(fade(lp(clicks(d, 22, 1500, 6000, .007), 6000, 2), .02, .15), .5)
+def string_creak(d=3.0, tension=1.0):
+    t = t_(d); f = expo(d, 90, 190 * tension); x = tri(f) + .4 * osc(f * 2); x = bp(x, 150, 1200) * (0.7 + .3 * np.sin(2 * np.pi * 6 * t))
+    x += .08 * lp(clicks(d, 8, 800, 3000, .01), 3000, 2)
+    return nrm(fade(x * np.linspace(0.3, 1, N(d)), .15, .2), .85)
+def spire_screech(d=3.0):
+    t = t_(d); f = 300 + 300 * np.sin(2 * np.pi * .7 * t) * np.linspace(.4, 1, N(d)) + 60 * np.sin(2 * np.pi * 4 * t)
+    x = lp(tri(f) + .3 * osc(f * 1.5), 2200, 2)
+    sc = bp(noise(d), 800, 2800) * (.6 + .4 * np.sin(2 * np.pi * 6 * t)) * .12
+    rb = thud(d, 60, .8)[:N(d)] * .4 * np.exp(-t * 1.2)
+    s = (x * .5 + sc) * env_ad(d, .06, d * 1.3, 2); k = stone_crack(d)[:N(d)] * .35
+    return nrm(fade(s + k + rb, .04, .3), .89)
+def growl(d=2.5, f=48.0):
+    t = t_(d); m = 1 + .4 * np.sin(2 * np.pi * (14 + 3 * np.sin(2 * np.pi * .5 * t)) * t)
+    x = (osc(np.full(N(d), f) * (1 + .02 * np.sin(2 * np.pi * 2 * t))) + .5 * tri(np.full(N(d), f * 2.0))) * m
+    x = lp(x, 450, 3) + .15 * bp(noise(d) * m, 120, 700)
+    x = hp(x, 40, 2) * env_ad(d, .2, d * 1.5, 2)
+    return nrm(fade(x, .15, .35), .89)
+def howl(d=3.5, f=240.0, dark=False):
+    t = t_(d); n = N(d); u = np.linspace(0, 1, n)
+    f0 = f * (0.8 + 0.5 * np.sin(np.pi * np.clip(u * 1.2, 0, 1)) ** 1.2 - 0.25 * u) * (1 + 0.01 * np.sin(2 * np.pi * 5.3 * t))
+    s = osc(f0) + .5 * tri(f0 * 2) * .6 + .25 * osc(f0 * 3)
+    s = lp(s, 1800, 3) + .05 * bp(noise(d), 500, 2500)
+    e = np.sin(np.pi * np.clip(u, 0, 1)) ** .6 * np.minimum(1, t / .3)
+    y = s * e
+    if dark: y = lp(y + .6 * osc(f0 * .5) * e, 800)
+    return nrm(reverb(fade(y, .1, .4), 2.2, .3)[:n], .89)
+def sizzle(d=2.0): return nrm(fade(lp(hp(noise(d), 2500), 7000, 2) * (.6 + .4 * np.sin(2 * np.pi * 11 * t_(d))) * .5 + lp(clicks(d, 40, 2500, 7000, .005), 7000, 2) * .3, .15, .4), .6)
+def hiss(d=2.0): return nrm(fade(bp(noise(d), 2000, 6000) * np.sin(np.pi * np.linspace(0, 1, N(d))) ** .9, .2, .4), .6)
+def smoke(d=3.0, rate=40):
+    return nrm(fade(lp(noise(d), 1800) * 0.5 + lp(clicks(d, rate * .4, 1500, 5000, .006), 5000, 2) * .2, .3, .6) * np.linspace(1, 0.2, N(d)), .85)
+def rip(d=0.5): t = t_(d); return nrm(lp(hp(noise(d), 1200), 6000, 2) * (1 + .3 * np.sin(2 * np.pi * 60 * t)) * np.exp(-t * 5), .8)
+def corona_flicker(d=2.0): return nrm(fade(bp(noise(d), 800, 3500) * (.5 + .5 * np.sin(2 * np.pi * 5 * t_(d))) * .5 + lp(clicks(d, 14, 800, 4000, .01), 4000, 2) * .3, .2, .4), .7)
+def glass_break(d=2.0):
+    t = t_(d); y = lp(clicks(d, 60, 2000, 8000, .012), 8000, 2) * np.exp(-t * 2.5) + lp(hp(noise(d), 3500), 9000, 2) * np.exp(-t * 12) * .35
+    y += .4 * sum(np.sin(2 * np.pi * f * t) * np.exp(-t * 5) for f in [1800, 2600, 3900])
+    return nrm(y, .89)
+def sky_crack(d=1.8):
+    t = t_(d); return nrm(lp(clicks(d, 25, 1200, 6000, .02), 6000, 2) * np.exp(-t * 3) + lp(hp(noise(d), 600), 6000, 2) * np.exp(-t * 18) * .6 + .6 * thud(d, 90)[:N(d)], .89)
+def iron_shatter(d=2.0):
+    t = t_(d); m = sum(np.sin(2 * np.pi * f * t) * np.exp(-t * (6 + i * 2)) for i, f in enumerate([420, 960, 1470, 2300, 3100]))
+    y = lp(hp(noise(d), 1800), 8000, 2) * np.exp(-t * 14) * .6 + .5 * m + .6 * stone_crack(d)[:N(d)] + .2 * lp(clicks(d, 20, 2000, 7000, .015), 7000, 2) * np.exp(-t * 2)
+    return nrm(y, .89)
+def fire_far(d, rms_db=-46):
+    x = lp(noise(d), 350, 2) * .4 + lp(clicks(d, 8, 600, 3000, .02), 3000, 2) * .8
+    x = x / np.sqrt(np.mean(x ** 2)) * 10 ** (rms_db / 20); return x
+def tape_rewind(d=2.0):
+    n = N(d); x = bp(noise(d), 1200, 4500) * (.6 + .4 * np.sin(2 * np.pi * np.linspace(10, 35, n) * np.arange(n) / SR / 2))
+    w = lp(sweep_noise(d, 5000, 700, 8, .4), 6000, 2); y = x * .4 + w * .8
+    return nrm(fade(y * np.linspace(.4, 1, n), .02, .08), .85)
+def sub_riser(d=3.0, down=False):
+    x = lp(sweep_noise(d, 400, 6000, 10, .45), 7000, 2) * np.linspace(0, 1, N(d)) ** 1.8 * .7 + .6 * osc(expo(d, 100, 900)) * np.linspace(0, 1, N(d)) ** 2
+    if down: x = x[::-1]
+    return nrm(fade(x, .03, .04), .89)

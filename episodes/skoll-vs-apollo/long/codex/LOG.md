@@ -36,3 +36,11 @@ C11/C12 sinh ở 1774 × 887 px, 887 px mỗi ô trước cắt. Chi tiết vẽ
 - E20 và E21 tách nền xám thành RGBA, giữ nguyên khung. Đã kiểm alpha và ghép thử theo thứ tự E16 → E20 → E21. Chín ảnh còn lại là RGB.
 - E25 dùng biểu tượng hàm răng, dấu vó và bánh xe mặt trời dệt trên thảm để giữ yêu cầu không nhân vật.
 - 3 bản đầu bị loại, mỗi nền sinh lại một lần. E23 bỏ cột đền trong Rừng Sắt, E24 bỏ nhật thực trên Olympus, E26 tăng kích thước gai sắt và đá vỡ. Không còn ảnh phải loại.
+
+## Đợt 4 · Bổ sung
+
+Đủ 6 cel RGBA H31-1…4 và H32-1…2, 6 nền RGB E33…E38, 0 shot. Lưu thêm hai sheet gốc trong sheets/. Đã kiểm tra kích thước, kênh alpha và xem cel trên nền sáng. Không thiếu ảnh.
+
+- H31 tham chiếu A1/A2/A3 đã khóa, H32 theo A2. Sheet gốc 1254 × 1254 và 1774 × 887 px. Cel sau tách có cạnh dài 2048 px tính cả lề. H31-2 là insert cận, nên đặt mép hình trên và phải sát biên khung. H32-1 giữ mảng đá tím nhạt để phân biệt với bóng Python.
+- Nền vẽ riêng, tham chiếu màu E16/E18/E20. E33 dùng bóng mây theo dáng A1. Ảnh gốc E33 1671 × 941, E34–E38 1672 × 941, xuất Lanczos 2752 × 1536 px.
+- Đã tạo lại H31 một lần để sửa hướng Apollo, H32 hai lần để sửa bóng vàng và làm rõ đá Delphi, E33 một lần để đổi đĩa đen thành mặt trời đỏ. Không còn ảnh phải loại.

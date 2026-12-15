@@ -6,3 +6,13 @@
 - **Sửa brief**: Bastet KHÔNG có nguồn là kẻ giết Apep, dùng **Ra-Mau (Book of the Dead Spell 17) và Set**. Dê què do Thjalfe, không Loki.
 - Hơi thở/độc Apep = "(story)". Ảnh papyrus Hunefer chưa rõ giấy phép: không dùng làm tham chiếu hình.
 - Chưa xác minh toàn văn: Hymiskviða, Bremner-Rhind. Kịch bản chỉ ghi "theo Edda / theo nghi lễ Overthrowing", không trích số khổ.
+
+## Cổng 2: kịch bản (Boss đọc toàn bộ) · 9/10 · PASS
+| Tiêu chí | Điểm | Ghi chú |
+|---|---|---|
+| Hook + mở đầu | 2 | Hook pillar Thor + mắt Apep + beam-clash, "WHO SURVIVES?", glitch; 2 intro 16 từ, 3 góc mỗi bên, VS + "WHO WINS? COMMENT" |
+| Mạch lạc + tempo | 2 | Bối cảnh bé theo scarab, chạm hình nộm, rõ ràng; ~338 từ; từ nối but/so/then |
+| Lore + sức mạnh + xung đột | 1.5 | Mỗi bên ≥ 5 sức mạnh có nguồn, (story) ghi rõ, điểm yếu cài từ #17–18 và trả ở #57–64. Trừ 0.5: Thor P5 chỉ có trong lời intro, không có cảnh |
+| Phân cảnh Sakuga | 2 | 78 cảnh, ~141 s, 2 beam-clash, Impact Frame + Bass drop (#43, #64), Speed Ramp, whip; OTS chỉ 3 cảnh (producer nên thêm 1 OTS ở nhịp 2) |
+| Bé + thoại + kết + an toàn | 1.5 | Bé chạy ra ở #25, ẩn đến #52; B2 chỉ ẩn ý; cú lửng 13 s đủ 3 nhịp. Trừ 0.5: thoại cuối cần giữ nhịp, đừng kéo #72–73 quá 3 s |
+Yêu cầu cho producer: ~141 s (không vượt 150), Thor không thoại thừa ở #44, kiểm số cảnh OTS khi dựng, mọi chi tiết "(story)" giữ nguyên.

@@ -269,40 +269,57 @@ def run(cmd, **kw):
     return r
 
 
+STEP_FPS = float(os.environ.get('STEP_FPS', '8'))   # limited animation: motion/FX update 8x per second, held between (anime "on 3s/4s")
+
+
+def step_chain():
+    """hold frames (camera + FX together) and add a tiny per-hold hand-drawn jitter; ends in yuv420p"""
+    if STEP_FPS <= 0:
+        return 'format=yuv420p'
+    hold = max(1, round(FPS / STEP_FPS))
+    return (f"fps={STEP_FPS:g},fps={FPS},crop=iw-14:ih-8:x='7+5*sin(floor(n/{hold})*12.99)':y='4+3*sin(floor(n/{hold})*7.77+1)',"
+            f"scale={W}:{H}:flags=bicubic,format=yuv420p")
+
+
 def make_clip(args):
     sh, path, kind, work, code, tlfx = args
     out = f"{work}/clips/{sh['n']:03d}.mp4"
     nfr = sh['frames']
     base = f"scale=3200:1800:force_original_aspect_ratio=increase:flags=lanczos,crop=3200:1800,setsar=1," + clip_filter(sh, nfr)
-    vf = base
+    base0 = base.replace(',format=yuv420p', '')
     import fx_long
     gen = None if os.environ.get('NO_FX_LONG') else fx_long.render_shot(sh, tlfx, code, ambient_on=not sh.get('flashback'), tone=(255, 170, 90))
+    fx2 = f"{work}/fx2/{sh['n']:03d}"
+    has2 = os.path.exists(f"{fx2}/0001.png")   # Apep A1-A5 skill FX layer (fx16.js)
+    cmd = ['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-framerate', str(FPS), '-i', path]
     if gen is not None:
-        fc = f"[0:v]{base.replace(',format=yuv420p', '')},format=gbrp[bg];[1:v]scale={W}:{H}:flags=bilinear,format=gbrp[fx];[bg][fx]blend=all_mode=screen,format=yuv420p[o]"
-        p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-framerate', str(FPS), '-i', path,
-                              '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{fx_long.FW}x{fx_long.FH}', '-framerate', str(FPS), '-i', '-',
-                              '-filter_complex', fc, '-map', '[o]', '-frames:v', str(nfr), '-r', str(FPS), '-c:v', 'libx264', '-preset', 'veryfast',
-                              '-crf', '14', '-pix_fmt', 'yuv420p', '-an', out], stdin=subprocess.PIPE, stderr=subprocess.PIPE)
-        try:
-            for fr in gen:
-                p.stdin.write(fr)
-        except BrokenPipeError:
-            pass
-        try: p.stdin.close()
-        except Exception: pass
-        err = p.stderr.read().decode(); p.wait()
-        if p.returncode:
-            raise RuntimeError('fx clip %d: %s' % (sh['n'], err[-800:]))
+        cmd += ['-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{fx_long.FW}x{fx_long.FH}', '-framerate', str(FPS), '-i', '-']
+    if has2:
+        cmd += ['-framerate', str(FPS), '-i', f'{fx2}/%04d.png']
+    i2 = 2 if gen is not None else 1
+    if gen is not None:
+        fc = f"[0:v]{base0},format=gbrp[bg];[1:v]scale={W}:{H}:flags=bilinear,format=gbrp[fx];[bg][fx]blend=all_mode=screen,format=yuv420p[o1]"
+    else:
+        fc = f"[0:v]{base0},format=yuv420p[o1]"
+    if has2:
+        fc += f";[{i2}:v]scale={W}:{H},format=rgba[f2];[o1][f2]overlay=0:0:format=auto[o2];[o2]{step_chain()}[o]"
+    else:
+        fc += f";[o1]{step_chain()}[o]"
+    cmd += ['-filter_complex', fc, '-map', '[o]', '-frames:v', str(nfr), '-r', str(FPS), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '14', '-pix_fmt', 'yuv420p', '-an', out]
+    if gen is None:
+        run(cmd)
         return out
-    fxd = f"{work}/fx/{sh['n']:03d}"
-    if os.path.exists(f"{fxd}/0001.png"):  # transparent FX layer (fx16.js) over the camera move
-        vf = vf.rsplit(',format=yuv420p', 1)[0]
-        fc = f"[0:v]{vf}[bg];[1:v]scale={W}:{H}:flags=bicubic,format=rgba[fx];[bg][fx]overlay=0:0:format=auto,format=yuv420p[v]"
-        run(['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-framerate', str(FPS), '-i', path, '-framerate', str(FPS), '-i', f'{fxd}/%04d.png',
-             '-filter_complex', fc, '-map', '[v]', '-frames:v', str(nfr), '-r', str(FPS), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '14', '-pix_fmt', 'yuv420p', '-an', out])
-        return out
-    run(['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-framerate', str(FPS), '-i', path, '-vf', vf, '-frames:v', str(nfr),
-         '-r', str(FPS), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '14', '-pix_fmt', 'yuv420p', '-an', out])
+    p = subprocess.Popen(cmd, stdin=subprocess.PIPE, stderr=subprocess.PIPE)
+    try:
+        for fr in gen:
+            p.stdin.write(fr)
+    except BrokenPipeError:
+        pass
+    try: p.stdin.close()
+    except Exception: pass
+    err = p.stderr.read().decode(); p.wait()
+    if p.returncode:
+        raise RuntimeError('fx clip %d: %s' % (sh['n'], err[-800:]))
     return out
 
 
@@ -338,8 +355,43 @@ def global_filter(g, D):
     return f
 
 
-def ass_16x9(src, dst, font):
-    txt = open(src, encoding='utf-8').read()
+def _ass_t(x):
+    h, m, sec = x.split(':'); return int(h) * 3600 + int(m) * 60 + float(sec)
+
+
+def _ass_s(v):
+    v = max(v, 0); h = int(v // 3600); m = int(v % 3600 // 60); sec = v - h * 3600 - m * 60
+    return f"{h}:{m:02d}:{sec:05.2f}"
+
+
+def ass_shift(txt, tcut):
+    out = []
+    for line in txt.split('\n'):
+        m = re.match(r'^(Dialogue: [^,]*,)([\d:.]+),([\d:.]+),(.*)$', line)
+        if m and tcut:
+            a, b = _ass_t(m.group(2)) - tcut, _ass_t(m.group(3)) - tcut
+            if b <= 0.02: continue
+            line = f"{m.group(1)}{_ass_s(a)},{_ass_s(b)},{m.group(4)}"
+        out.append(line)
+    return '\n'.join(out)
+
+
+def shift_global(g, tc):
+    """cut the first tc seconds: shift every global event, drop those that end before the cut"""
+    if not tc: return g
+    g = json.loads(json.dumps(g)); g['duration'] = round(g['duration'] - tc, 3)
+    g['flash'] = [dict(f, t0=round(f['t0'] - tc, 3)) for f in g['flash'] if f['t0'] + f['dur'] - tc > 0]
+    g['invert'] = [[a - tc, b - tc] for a, b in g['invert'] if b - tc > 0]
+    g['tints'] = [dict(t, t0=t['t0'] - tc, t1=t['t1'] - tc) for t in g['tints'] if t['t1'] - tc > 0]
+    g['black'] = [[a - tc, b - tc, c] for a, b, c in g['black'] if b - tc > 0]
+    g['flashback'] = [dict(f, t0=f['t0'] - tc, t1=f['t1'] - tc) for f in g['flashback'] if f['t1'] - tc > 0]
+    g['chroma'] = [t - tc for t in g.get('chroma', []) if t - tc > 0]
+    g['overlays'] = [dict(o, t0=o['t0'] - tc, t1=o['t1'] - tc) for o in g.get('overlays', []) if o['t1'] - tc > 0]
+    return g
+
+
+def ass_16x9(src, dst, font, tcut=0):
+    txt = ass_shift(open(src, encoding='utf-8').read(), tcut)
     txt = txt.replace('PlayResX: 1080', f'PlayResX: {W}').replace('PlayResY: 1920', f'PlayResY: {H}')
     txt = re.sub(r'\\pos\(\d+,\d+\)', f'\\\\pos({W // 2},{H - 150})', txt)
     def style(m):
@@ -355,7 +407,11 @@ def cmd_build(a):
     work = a.work or f'{ep}/build-16x9'
     os.makedirs(f'{work}/clips', exist_ok=True); os.makedirs(f'{work}/ph', exist_ok=True)
     sm = json.load(open(a.map or f'{ep}/anim/shotmap-16x9.json'))
-    g = sm['global_']; D = g['duration']
+    first = int(a.from_shot or 0); tcut = 0.0
+    if first:
+        tcut = next(x['t0'] for x in sm['shots'] if x['n'] == first)
+        sm = dict(sm, shots=[x for x in sm['shots'] if x['n'] >= first])
+    g = shift_global(sm['global_'], tcut); D = g['duration']
     jobs, report = [], []
     redo = {int(x) for x in a.redo.split(',') if x}
     tlfx = json.load(open(f'{ep}/anim/timeline-8min.json'))['fx']
@@ -365,7 +421,8 @@ def cmd_build(a):
         report.append((sh['n'], code, kind))
         out = f"{work}/clips/{sh['n']:03d}.mp4"
         key = f"{work}/clips/{sh['n']:03d}.key"
-        sig = hashlib.md5((FXSIG + json.dumps(sh, sort_keys=True) + p + str(os.path.getmtime(p))).encode()).hexdigest()
+        fk2 = f"{work}/fx2/{sh['n']:03d}/.key"; f2 = open(fk2).read() if os.path.exists(fk2) else ''
+        sig = hashlib.md5((FXSIG + f'step{STEP_FPS}' + f2 + json.dumps(sh, sort_keys=True) + p + str(os.path.getmtime(p))).encode()).hexdigest()
         if os.path.exists(out) and os.path.exists(key) and (open(key).read() == sig or (a.keep and sh['n'] not in redo)) and not a.force:
             continue
         jobs.append((sh, p, kind, work, key, sig, code, tlfx))
@@ -385,8 +442,8 @@ def cmd_build(a):
             f.write(f"file 'clips/{sh['n']:03d}.mp4'\n")
     run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', f'{work}/concat.txt', '-c', 'copy', f'{work}/silent.mp4'])
     font = a.font
-    ass_16x9(a.captions or f'{ep}/audio-anim-8min/captions.ass', f'{work}/captions16.ass', font)
-    chain = global_filter(g, D) + [f"subtitles='{work}/captions16.ass'"]
+    ass_16x9(a.captions or f'{ep}/audio-anim-8min/captions.ass', f'{work}/captions16.ass', font, tcut)
+    chain = global_filter(g, D) + [f"subtitles='{work}/captions16.ass'"] + (["fade=t=in:st=0:d=0.6"] if tcut else [])
     ovs = [o for o in g.get('overlays', []) if find_img(art, o['img'])]
     inputs = []
     fc = [f"[0:v]{','.join(chain)},format=gbrp[b0]"]
@@ -402,8 +459,8 @@ def cmd_build(a):
     last = '[vout]'
     audio = a.audio or f'{ep}/audio-anim-8min/mix-test.mp3'
     out = a.out or f'{ep}/apep-vs-thor-16x9.mp4'
-    run(['ffmpeg', '-v', 'error', '-y', '-i', f'{work}/silent.mp4', '-i', audio] + inputs + ['-filter_complex_script', f'{work}/post.txt', '-map', last, '-map', '1:a',
-         '-af', f'afade=t=out:st={D - 0.5:.2f}:d=0.5', '-t', f'{D}', '-c:v', 'libx264', '-preset', 'medium', '-crf', str(a.crf),
+    run(['ffmpeg', '-v', 'error', '-y', '-i', f'{work}/silent.mp4'] + (['-ss', f'{tcut:.3f}'] if tcut else []) + ['-i', audio] + inputs + ['-filter_complex_script', f'{work}/post.txt', '-map', last, '-map', '1:a',
+         '-af', (f'afade=t=in:st=0:d=0.6,' if tcut else '') + f'afade=t=out:st={D - 0.5:.2f}:d=0.5', '-t', f'{D}', '-c:v', 'libx264', '-preset', 'medium', '-crf', str(a.crf),
          '-maxrate', a.maxrate, '-bufsize', '3000k', '-pix_fmt', 'yuv420p', '-r', str(FPS), '-c:a', 'aac', '-b:a', '128k', '-ar', '48000',
          '-movflags', '+faststart', out])
     print('wrote', out, round(os.path.getsize(out) / 1e6, 1), 'MB')
@@ -435,7 +492,7 @@ def main():
     ap.add_argument('--out'); ap.add_argument('--map'); ap.add_argument('--work'); ap.add_argument('--audio'); ap.add_argument('--captions')
     ap.add_argument('--jobs', type=int, default=4); ap.add_argument('--crf', type=int, default=26)
     ap.add_argument('--maxrate', default='1400k'); ap.add_argument('--force', action='store_true')
-    ap.add_argument('--font', default='Bebas Neue'); ap.add_argument('--keep', action='store_true', help='reuse existing clips except --redo'); ap.add_argument('--redo', default='')
+    ap.add_argument('--font', default='Bebas Neue'); ap.add_argument('--keep', action='store_true', help='reuse existing clips except --redo'); ap.add_argument('--redo', default=''); ap.add_argument('--from-shot', dest='from_shot', default='0', help='start the cut at this shot (drops the intro)')
     a = ap.parse_args()
     ep = os.path.abspath(a.ep)
     if a.cmd == 'map':

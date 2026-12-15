@@ -18,3 +18,4 @@ Cột "Format": `legacy` = dựng trước luật 2026-11-25 (còn HUD/ROUND ho�
 
 Ràng buộc đã áp dụng cho tập #010: không dùng A2/A3/A4, không dùng B5/B6, không dùng C2/C3/C5, không dùng E5/F đêm Giáng Sinh tuyết rơi; tổ hợp A1+B1+C8 chưa từng xuất hiện.
 
+| 011 | apep-vs-thor-long | Apep | Thor | A4 (ngang tài, beam-clash giằng co) | B2 (bé tử nạn bằng ẩn ý, Thor dùng Mjölnir hồi sinh như với hai con dê Tanngrisnir) | C2 (Apep bị trói/phong ấn: hình nộm sáp "Overthrowing Apep" nứt, dây trói đứt, mắt rắn rỉ sáng) | Duat · Thrudheim · bờ sông Nile phế tích đền Karnak (chiến trường) | E4 (pillar thức tỉnh Thor) · bé theo scarab phát sáng | mưa bão sấm chớp đêm | sakuga (long 120–150 s) |

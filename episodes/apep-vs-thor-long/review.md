@@ -16,3 +16,14 @@
 | Phân cảnh Sakuga | 2 | 78 cảnh, ~141 s, 2 beam-clash, Impact Frame + Bass drop (#43, #64), Speed Ramp, whip; OTS chỉ 3 cảnh (producer nên thêm 1 OTS ở nhịp 2) |
 | Bé + thoại + kết + an toàn | 1.5 | Bé chạy ra ở #25, ẩn đến #52; B2 chỉ ẩn ý; cú lửng 13 s đủ 3 nhịp. Trừ 0.5: thoại cuối cần giữ nhịp, đừng kéo #72–73 quá 3 s |
 Yêu cầu cho producer: ~141 s (không vượt 150), Thor không thoại thừa ở #44, kiểm số cảnh OTS khi dựng, mọi chi tiết "(story)" giữ nguyên.
+
+## Cổng 2: kịch bản 8 phút `script-8min.md` (Boss đọc ch.1–8) · 8.5/10 · PASS có điều kiện
+| Tiêu chí | Điểm | Ghi chú |
+|---|---|---|
+| Hook + mở đầu | 2 | Hook D01–D03, 2 intro 16/14 từ, thêm "tale of the tape" nêu hai phe + tiêu chí (docs/10 A.2) |
+| Mạch lạc + tempo | 1.5 | 1020 từ, ~473 s, re-hook (RH) đúng 15–20 s, nối but/so. Trừ 0.5: ch.2 dày (FB-1 38 từ trong 14 s) |
+| Lore + sức mạnh + xung đột | 2 | Mỗi bên 6 sức mạnh, đều có chuỗi cảnh thật (P5 giờ có FB-2, A1 có FB-1); cài và trả hình nộm, găng sắt, nọc; (story) ghi rõ |
+| Phân cảnh Sakuga | 1.5 | 200 cảnh, 3 beam-clash, Impact Frame + Bass drop, Speed Ramp. Trừ 0.5: nhiều rig/action mới (xem dưới) là rủi ro dựng |
+| Bé + thoại + kết + an toàn | 1.5 | Bé ra ở #49, cắt về chỗ nấp đúng 4 lần, B2 ẩn ý. Cú lửng ~21 s, vượt gợi ý 15–20 s: producer rút #195/#197 mỗi cảnh ~0.5 s |
+Boss đã sửa: câu "Old Egyptian texts say his gaze…" → "Some tellings say…" (nguồn A2 chỉ ở mức trung bình); lỗi chính tả #138.
+Rủi ro dựng: cần rig/action mới (sea-serpent palette-swap, Set, Ra-Mau, đội khai quật, thuyền Ra, row/fish-hook/heave-line/belt-reach/wrap-cord…), scene `domain-sea`, `domain-flooded-hall`, `domain-karnak-camp`; validator cần cờ `--long`. Làm SAU khi bản 141 s xong để tránh xung đột `tools/anim`.

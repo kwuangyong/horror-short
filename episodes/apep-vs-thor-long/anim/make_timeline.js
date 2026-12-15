@@ -117,10 +117,16 @@ function karnakProps(scene, P) {
     n === 1 ? { k: 'poly', pts: [[x - 24, -92], [x - 12, -72], [x, -92], [x + 12, -72], [x + 24, -92]], fill: 'none', stroke: '#ffe27a', sw: 5, op: 0.9 }
       : n === 2 ? { k: 'poly', pts: [[x, -108], [x + 7, -88], [x, -56], [x - 7, -88]], fill: '#ffe27a', op: 0.9 }
         : { k: 'poly', pts: [[x, -108], [x + 18, -78], [x + 8, -56], [x - 8, -56], [x - 18, -80]], fill: '#ffe27a', op: 0.9 }];
+  const cordS = (pts, n) => ({ k: 'poly', pts, fill: 'none', stroke: '#ff3a3a', sw: 9, track: pre + 'c' + n, tyTrack: pre + 't' + n });
   const eff = P.burnt ? [
-    { k: 'poly', pts: [[-70, -138], [-46, -160], [-12, -146], [20, -162], [60, -142], [70, -138]], fill: '#16101a', op: 1 },
-    { k: 'poly', pts: [[-70, -140], [-40, -152], [0, -140], [40, -154], [70, -140]], fill: 'none', stroke: '#2a1c2a', sw: 10 },
-    { k: 'glow', cx: 0, cy: -144, r: 70, color: '#ff5a30', op: 0.5, track: pre + 'ember' },
+    { k: 'glow', cx: 0, cy: -154, r: 130, color: '#ff7a3a', op: 0.7, track: pre + 'ember' },
+    { k: 'poly', pts: [[-90, -142], [-62, -184], [-36, -148], [-8, -186], [18, -150]], fill: 'none', stroke: '#eadcae', sw: 20 },
+    { k: 'poly', pts: [[18, -150], [46, -182], [72, -150], [90, -158]], fill: 'none', stroke: '#1a1218', sw: 20 },
+    { k: 'ell', cx: 96, cy: -160, rx: 17, ry: 12, fill: '#1a1218' }, { k: 'ell', cx: 96, cy: -162, rx: 4, ry: 5, fill: '#ff8a40', op: 0.8 },
+    { k: 'ell', cx: 4, cy: -140, rx: 120, ry: 8, fill: '#2a1a20', op: 0.8 },
+    cordS([[-70, -176], [-52, -140], [-34, -178], [-16, -142]], 1), cordS([[-4, -182], [12, -146], [28, -184], [44, -150]], 2), cordS([[56, -178], [72, -146], [90, -172], [104, -146]], 3),
+    { k: 'glow', cx: -8, cy: -170, r: 70, color: '#ffb060', op: 1, track: pre + 'crack' },
+    { k: 'poly', pts: [[-22, -204], [-6, -182], [-20, -164], [-2, -140]], fill: 'none', stroke: '#fff0c0', sw: 5, track: pre + 'crack' },
   ] : [
     { k: 'glow', cx: 0, cy: -152, r: 100, color: '#ff9a50', op: 0.7, track: pre + 'heat' },
     { k: 'poly', pts: [[-82, -142], [-58, -178], [-32, -146], [-4, -180], [24, -148], [52, -178], [78, -152]], fill: 'none', stroke: '#e0d6aa', sw: 16, op: 1, track: pre + 'effOn', syTrack: pre + 'melt', pivot: [0, -138] },
@@ -153,12 +159,21 @@ const PAL_D = { pre: 'd', water: '#06080e', waterHi: '#ffd8a0', sheen: 0.22, ban
 pushP(...karnakProps(NILE, PAL_N), ...karnakProps(DAWN, PAL_D));
 
 // ---- story props: scarab, goat carts, gauntlet, effigy in Thor's hand, hiding-place flashlight/scarf/boots/hand, dawn team + eye
+const goat = (x, y, a) => [
+  { k: 'poly', pts: [[x - 80, y - 10], [x - 70, y - 70], [x + 40, y - 74], [x + 62, y - 50], [x + 54, y - 10]], fill: '#eef2fb' },                      // body
+  { k: 'poly', pts: [[x + 40, y - 74], [x + 70, y - 112], [x + 108, y - 104], [x + 112, y - 78], [x + 62, y - 50]], fill: '#f6f8ff' },               // neck + head
+  { k: 'poly', pts: [[x + 70, y - 108], [x + 60, y - 150], [x + 84, y - 116]], fill: '#c8b078' }, { k: 'poly', pts: [[x + 96, y - 104], [x + 100, y - 148], [x + 112, y - 100]], fill: '#c8b078' },
+  { k: 'poly', pts: [[x + 106, y - 78], [x + 124, y - 56], [x + 100, y - 60]], fill: '#d8dff0' }, { k: 'ell', cx: x + 98, cy: y - 92, rx: 5, ry: 5, fill: '#14182a' },
+  { k: 'poly', pts: [[x - 60, y - 10], [x - 52, y + 56], [x - 38, y + 56], [x - 36, y - 10]], fill: '#b8c2dc' }, { k: 'poly', pts: [[x + 30, y - 10], [x + 40, y + 56], [x + 54, y + 56], [x + 50, y - 10]], fill: '#b8c2dc' },
+  { k: 'poly', pts: [[x - 80, y - 60], [x - 112, y - 46], [x - 84, y - 36]], fill: '#eef2fb' }].map((q) => Object.assign({}, q, { track: a }));
 const cartShapes = (a) => [
-  { k: 'glow', cx: 100, cy: -60, r: 420, color: '#bfe6ff', op: 0.85 }, { k: 'poly', pts: [[-110, -30], [80, -30], [100, -110], [-120, -120]], fill: '#f4f8ff' }, { k: 'poly', pts: [[-110, -30], [80, -30], [70, -50], [-100, -50]], fill: '#8ab4e8' },
-  { k: 'ell', cx: -60, cy: 0, rx: 46, ry: 46, fill: 'none', stroke: '#ffffff', sw: 10 }, { k: 'ell', cx: 50, cy: 0, rx: 46, ry: 46, fill: 'none', stroke: '#ffffff', sw: 10 },
-  { k: 'ell', cx: 190, cy: -80, rx: 70, ry: 34, fill: '#f4f8ff' }, { k: 'poly', pts: [[250, -100], [300, -150], [270, -60]], fill: '#f4f8ff' }, { k: 'poly', pts: [[230, -110], [250, -170], [262, -100]], fill: '#f4f8ff' },
-  { k: 'ell', cx: 330, cy: -70, rx: 60, ry: 30, fill: '#e8f0ff' }, { k: 'poly', pts: [[380, -90], [430, -140], [400, -50]], fill: '#e8f0ff' }, { k: 'poly', pts: [[80, -70], [190, -80], [330, -70]], fill: 'none', stroke: '#ffffff', sw: 6 },
-  { k: 'poly', pts: [[-110, -80], [-260, -190], [-200, -100], [-380, -230]], fill: 'none', stroke: '#cfeaff', sw: 8 }, { k: 'poly', pts: [[-120, -40], [-300, -20], [-250, -60], [-460, -40]], fill: 'none', stroke: '#9fd8ff', sw: 6 }].map((s) => Object.assign({}, s, { track: a }));
+  { k: 'glow', cx: 60, cy: -60, r: 200, color: '#bfe6ff', op: 0.35 },
+  { k: 'poly', pts: [[-460, -20], [-250, -140], [-200, -90], [-420, 10]], fill: '#cfeaff', op: 0.7 }, { k: 'poly', pts: [[-520, -120], [-300, -170], [-280, -150], [-500, -100]], fill: '#9fd8ff', op: 0.7 },
+  { k: 'poly', pts: [[-130, -40], [100, -40], [120, -150], [-150, -150]], fill: '#7a5436' }, { k: 'poly', pts: [[-150, -150], [120, -150], [114, -130], [-146, -130]], fill: '#e0b860' }, { k: 'poly', pts: [[-130, -40], [100, -40], [96, -58], [-126, -58]], fill: '#4a3220' },
+  { k: 'ell', cx: -70, cy: 0, rx: 52, ry: 52, fill: '#2a2230' }, { k: 'ell', cx: -70, cy: 0, rx: 36, ry: 36, fill: 'none', stroke: '#e8d8b0', sw: 8 }, { k: 'poly', pts: [[-70, -50], [-62, 50], [-78, 50]], fill: '#e8d8b0' }, { k: 'poly', pts: [[-120, -8], [-20, 8], [-20, -8], [-120, 8]], fill: '#e8d8b0' },
+  { k: 'ell', cx: 50, cy: 0, rx: 52, ry: 52, fill: '#2a2230' }, { k: 'ell', cx: 50, cy: 0, rx: 36, ry: 36, fill: 'none', stroke: '#e8d8b0', sw: 8 }, { k: 'poly', pts: [[50, -50], [58, 50], [42, 50]], fill: '#e8d8b0' }, { k: 'poly', pts: [[0, -8], [100, 8], [100, -8], [0, 8]], fill: '#e8d8b0' },
+  { k: 'poly', pts: [[110, -100], [330, -80], [330, -70], [110, -88]], fill: '#e0b860' },
+  ...goat(180, -10, 'x').map((q) => { const { track, ...r } = q; return r; }), ...goat(330, -10, 'x').map((q) => { const { track, ...r } = q; return r; })].map((q) => Object.assign({}, q, { track: a }));
 const bounds = (a, b) => [T(a), T(b)];
 pushP(
   { type: 'shape', x: 0, y: 0, scale: 1.5, z: 4, scene: NILE, vis: [bounds(33.2, 35.0)], xTrack: 'cartX', yTrack: 'cartY', shapes: cartShapes('cartA') },
@@ -188,11 +203,18 @@ pushP(
   { type: 'shape', x: 760, y: 1075, scale: 1, z: 0.3, scene: DAWN, shapes: [
     ...[0, 46, 96, 150].map((x, i) => ({ k: 'poly', pts: [[x - 8, 0], [x - 6, -44 - (i % 2) * 6], [x - 14, -52], [x - 2, -62], [x + 10, -52], [x + 4, -44], [x + 8, 0]], fill: '#201826' })),
     { k: 'poly', pts: [[190, 0], [214, -50], [238, 0]], fill: '#7a5a48' }, { k: 'glow', cx: 214, cy: -20, r: 60, color: '#ffc870', op: 0.5 }] },
-  { type: 'shape', x: 150, y: 1190, scale: 1.1, z: 0.4, scene: DAWN, shapes: [
-    { k: 'glow', cx: 0, cy: 0, r: 280, color: '#9a5ae8', op: 0.85, track: 'eyeO' },
-    { k: 'poly', pts: [[-190, 0], [0, -86], [190, 0], [0, 86]], fill: '#d8ff3a', track: 'eyeO', syTrack: 'eyeO', pivot: [0, 0] }, { k: 'ell', cx: 0, cy: 0, rx: 22, ry: 82, fill: '#05020a', track: 'eyeO', syTrack: 'eyeO', pivot: [0, 0] },
-    { k: 'poly', pts: [[0, -300], [20, -28], [0, -6], [-20, -28]], fill: '#ffffff', op: 0.85, track: 'star' }, { k: 'poly', pts: [[-280, 0], [-26, -16], [280, 0], [26, 16]], fill: '#ffffff', op: 0.8, track: 'star' }] },
-  { type: 'shape', x: 150, y: 1190, scale: 1.1, z: 0.35, scene: DAWN, shapes: [0, 1, 2].map((i) => ({ k: 'ell', cx: 0, cy: 0, rx: 300, ry: 38, fill: 'none', stroke: '#ffe0b0', sw: 3 + i, op: 0.8, track: 'ripO' + i, sxTrack: 'rip' + i, syTrack: 'rip' + i, pivot: [0, 0] })) },
+  { type: 'shape', x: 260, y: 1190, scale: 1.1, z: 0.4, scene: DAWN, shapes: [
+    { k: 'ell', cx: 0, cy: 10, rx: 420, ry: 90, fill: '#02030a', op: 0.9, track: 'eyeO' },
+    { k: 'glow', cx: 0, cy: 0, r: 340, color: '#8a4ae0', op: 0.85, track: 'eyeO' },
+    { k: 'poly', pts: [[-230, 6], [-120, -70], [0, -96], [120, -70], [230, 6], [120, 52], [0, 70], [-120, 52]], fill: '#2a1648', track: 'eyeO', syTrack: 'eyeO', pivot: [0, 0] },
+    { k: 'poly', pts: [[-200, 4], [-110, -58], [0, -80], [110, -58], [200, 4], [110, 44], [0, 58], [-110, 44]], fill: '#d89a28', track: 'eyeO', syTrack: 'eyeO', pivot: [0, 0] },
+    { k: 'poly', pts: [[-150, 2], [-80, -40], [0, -56], [80, -40], [150, 2], [80, 32], [0, 42], [-80, 32]], fill: '#ffd860', track: 'eyeO', syTrack: 'eyeO', pivot: [0, 0] },
+    { k: 'ell', cx: 0, cy: 0, rx: 20, ry: 62, fill: '#05020a', track: 'eyeO', syTrack: 'eyeO', pivot: [0, 0] },
+    { k: 'poly', pts: [[-250, -4], [-130, -96], [0, -128], [130, -96], [250, -4], [130, -72], [0, -104], [-130, -72]], fill: '#3a2262', track: 'eyeO', syTrack: 'eyeO', pivot: [0, 0] },
+    { k: 'ell', cx: -36, cy: -30, rx: 9, ry: 6, fill: '#ffffff', op: 0.9, track: 'eyeO' },
+    { k: 'poly', pts: [[0, -300], [20, -28], [0, -6], [-20, -28]], fill: '#fff0c0', op: 0.85, track: 'star' }, { k: 'poly', pts: [[-300, 0], [-26, -16], [300, 0], [26, 16]], fill: '#fff0c0', op: 0.8, track: 'star' }] },
+  { type: 'shape', x: 260, y: 1190, scale: 1.1, z: 0.35, scene: DAWN, shapes: [0, 1, 2].map((i) => ({ k: 'ell', cx: 0, cy: 0, rx: 300, ry: 38, fill: 'none', stroke: '#ffe8c0', sw: 5 + i, op: 1, track: 'ripO' + i, sxTrack: 'rip' + i, syTrack: 'rip' + i, pivot: [0, 0] })) },
+  { type: 'shape', x: 0, y: 1190, scale: 1, z: 0.36, scene: DAWN, shapes: [[-280, 70, 150], [-120, -30, 110], [40, 120, 170], [-200, 190, 130], [-20, 260, 120], [-330, 20, 90]].map(([x, y, w], i) => ({ k: 'poly', pts: [[x - w, y], [x, y - 7], [x + w, y], [x, y + 7]], fill: '#ffe8c0', op: 0.75, txTrack: 'upX', txK: 0.6 + (i % 3) * 0.3 })) },
 );
 
 // ---------------------------------------------------------------- TRACKS (script time)
@@ -217,10 +239,12 @@ TR('flx', 0, 0.01, 0); TR('flx', 85.8, 86.8, -120, 'out'); TR('flx', 113.0, 113.
 TR('bootX', 0, 0.01, -420); TR('bootX', 113.5, 115.0, -40, 'out');
 // dawn: eye under black water, star glint, ripples against the current
 TR('eyeO', 0, 0.01, 0.02); TR('eyeO', 134.6, 136.4, 1, 'inOut'); TR('star', 0, 0.01, 0); TR('star', 136.4, 136.5, 1); TR('star', 136.5, 137.4, 0);
-for (let i = 0; i < 3; i++) { TR('rip' + i, 0, 0.01, 0.1); TR('rip' + i, 131.0 + i * 0.6, 135.0 + i * 0.6, 1.8, 'out'); TR('ripO' + i, 0, 0.01, 0); TR('ripO' + i, 131.0 + i * 0.6, 131.5 + i * 0.6, 0.8); TR('ripO' + i, 131.5 + i * 0.6, 135.0 + i * 0.6, 0); }
+for (let i = 0; i < 3; i++) { TR('rip' + i, 0, 0.01, 0.1); TR('rip' + i, 131.0 + i * 0.9, 137.0 + i * 0.9, 1.8, 'out'); TR('ripO' + i, 0, 0.01, 0); TR('ripO' + i, 131.0 + i * 0.9, 131.6 + i * 0.9, 1); TR('ripO' + i, 131.6 + i * 0.9, 137.0 + i * 0.9, 0.15); }
+TR('upX', 0, 0.01, -260); TR('upX', 130.5, 134.5, 420, 'inOut');
 // dawn altar: burnt effigy, the leftover cords retie and snap one by one (#75)
-TR('dember', 0, 0.01, 0.2); TR('dember', 129.0, 132.0, 0.7, 'inOut'); TR('dc1', 0, 0.01, 0); TR('dc2', 0, 0.01, 0); TR('dc3', 0, 0.01, 0);
-for (const [n, a] of [[1, 129.2], [2, 130.0], [3, 130.8]]) { TR('dc' + n, a, a + 0.25, 1); TR('dc' + n, a + 0.25, a + 0.45, 0.4); TR('dc' + n, a + 0.45, a + 0.65, 1); TR('dc' + n, a + 0.65, a + 0.72, 0); }
+TR('dember', 0, 0.01, 0.5); TR('dember', 129.0, 133.0, 1, 'inOut'); TR('dc1', 0, 0.01, 1); TR('dc2', 0, 0.01, 1); TR('dc3', 0, 0.01, 1); TR('dcrack', 0, 0.01, 0); TR('dcrack', 132.0, 133.2, 1, 'out');
+for (const n of [1, 2, 3]) { TR('dt' + n, 0, 0.01, 0); for (let k = 0; k < 10; k++) TR('dt' + n, 129.0 + n * 0.3 + k * 0.17, 129.0 + n * 0.3 + k * 0.17 + 0.09, k % 2 ? -10 : 8); TR('dt' + n, 131.2, 131.3, 0); }
+for (const [n, a] of [[1, 130.0], [2, 130.8], [3, 131.6]]) { TR('dc' + n, a, a + 0.25, 0.3); TR('dc' + n, a + 0.25, a + 0.45, 1); TR('dc' + n, a + 0.45, a + 0.55, 0.0); }
 tl.tracks.dg1 = [{ t0: 0, t1: 0.01, v: 0.12 }]; tl.tracks.dg2 = [{ t0: 0, t1: 0.01, v: 0.12 }]; tl.tracks.dg3 = [{ t0: 0, t1: 0.01, v: 0.12 }];
 
 // ================================================================ 0. OPENING (kit): hook text + glitch, 3 split-roll instances, intro plates, VS + CTA
@@ -253,9 +277,9 @@ Sr(3.0, 'wide', { scene: 'domain-duat', cx: 540, cy: 900, zoom: 1.0, push: 1.04,
 // ---- INTRO L: APEP in Duat (real seconds)
 const AIX = 330, AIY = 1130, AIS = 2.1;
 Ar('apep', 'rise-from-sand', mi0, mi0 + 1.3, { x: [AIX, AIX], y: [AIY, AIY], scale: AIS, flip: 1, clipY: AIY + 1, pose: { eyeGlow: 1.6 } });
-Ar('apep', 'talk', mi0 + 1.3, mi0 + 3.2, { voice: 'apep', hypno: 0.2 });
+Ar('apep', 'talk', mi0 + 1.3, mi0 + 3.2, { voice: 'apep', hypno: 0.2, pose: { hood: 1 } });
 Ar('apep', 'hypno-gaze', mi0 + 3.2, mi0 + 4.4, {});
-Ar('apep', 'talk', mi0 + 4.4, mi1 + 0.35, { voice: 'apep', hypno: 0.2 });
+Ar('apep', 'talk', mi0 + 4.4, mi1 + 0.35, { voice: 'apep', hypno: 0.2, pose: { hood: 1 } });
 Sr(mi0, 'low', { scene: 'domain-duat', actor: 'apep', dx: 520, zoom: 0.62, ground: 0.86, push: 1.14, pan: [-30, 16] });
 Sr(mi0 + 1.6, 'cu', { actor: 'apep', fill: 0.72, push: 1.16, pan: [24, -12], dutch: 6 });
 Sr(mi0 + 3.2, 'ecu', { actor: 'apep', at: 'eye', zoom: 1.7, push: 1.25, pan: [-16, 6], ...whip(-1, 0.2) });
@@ -282,11 +306,11 @@ tl.cinema.push([T(26.4), T(110.4)]);                                            
 tl.embers.push([STORY, T(111.6), '#8ab4ff'], [T(111.6), T(125.4), '#ffd8a0'], [T(125.4), D, '#ffb070']);
 
 // ---- kid: scarab -> flooded hall -> altar (cord cracks) -> Apep erupts -> Thor blocks -> kid runs to the sphinx (hidden for the whole 1v1)
-A('kid', 'walk', 17.4, 19.2, { x: [900, 1190], y: 1150, scale: 0.8, flip: 1, speed: 1.3 });
-A('kid', 'walk', 19.2, 24.6, { x: [1190, 1330], y: 1160, scale: 0.8, flip: 1, speed: 1.0 });
-A('kid', 'idle-scared', 24.6, 26.4, { x: [1330, 1330], y: 1160, scale: 0.8, flip: 1, pose: { aR: 150, lookX: 0.6 } });
+A('kid', 'walk', 17.4, 19.2, { x: [820, 1000], y: 1150, scale: 0.8, flip: 1, speed: 1.3 });
+A('kid', 'walk', 19.2, 24.6, { x: [1000, 1010], y: 1160, scale: 0.8, flip: 1, speed: 1.0 });
+A('kid', 'idle-scared', 24.6, 26.4, { x: [1010, 1010], y: 1160, scale: 0.8, flip: 1, pose: { aR: 100, lookX: 0.6, beam: 1.6 } });
 A('kid', 'gasp', 26.4, 28.2, {});
-A('kid', 'scared-back', 28.2, 30.0, { x: [1330, 1470], y: [1160, 1190], flip: 1 });
+A('kid', 'scared-back', 28.2, 30.0, { x: [1010, 1470], y: [1160, 1190], flip: 1 });
 A('kid', 'cower', 30.0, 35.4, { x: [1470, 1470], y: 1190, flip: -1 });
 const fleeEnd = kit.kidFlee(tl, { actor: 'kid', t: T(35.4), dur: 1.25, x0: 1480, x1: 2300, y: 1190, scale: 0.8 });
 Ar('kid', 'talk', T(123.8), T(125.4), { voice: 'kid', x: [SPX - 40, SPX - 40], y: [1262, 1262], scale: 0.9, flip: 1, z: 5, pose: { beam: 0.3 } });
@@ -362,7 +386,7 @@ S(17.4, 'wide', { scene: NILE, cx: 1080, cy: 960, zoom: 0.86, push: 1.1, pan: [3
 S(19.2, 'follow', { actor: 'kid', dy: -200, zoom: 1.45, push: 1.12, pan: [36, -10] });
 S(21.0, 'insert', { cx: ALX, cy: ALY - 150, zoom: 2.5, push: 1.15, pan: [-18, -6] }); FXr('glint', T(21.4), { x: ALX + 10, y: ALY - 155, color: '#ffb070', r: 90, dur: 0.6 });
 S(22.8, 'insert', { cx: ALX, cy: ALY - 85, zoom: 3.1, push: 1.14, pan: [26, 0] }); FX('glint', 23.2, { x: ALX, y: ALY - 85, color: '#ffe27a', r: 120, dur: 0.6 });
-S(24.6, 'cu', { actor: 'kid', fill: 0.55, push: 1.14, pan: [-18, -4] });
+S(24.6, 'cu', { actor: 'kid', fill: 0.5, dy: -20, push: 1.14, pan: [-18, -4] });
 S(26.4, 'insert', { cx: ALX + 10, cy: ALY - 150, zoom: 3.6, push: 1.14, pan: [18, 0] }); FL(26.45, 0.14, 0.8, '#fff0d0'); SH(26.45, 0.35, 8); FX('sparks', 26.5, { x: ALX + 50, y: ALY - 148, n: 14, color: '#ffb070' });
 // #21-#22 Apep erupts / bridge of scales
 S(28.2, 'low', { actor: 'apep', dx: 700, zoom: 0.5, ground: 0.84, push: 1.12, pan: [26, -16], dutch: 5, dutchTo: -3 });
@@ -419,8 +443,8 @@ S(80.4, 'low', { actor: 'thor', dx: -320, zoom: 0.62, ground: 0.86, push: 1.12, 
 // #51-#53 stray blast, the kid's light goes out (implication only)
 S(82.2, 'wide', { cx: 700, cy: 700, zoom: 0.8, push: 1.12, pan: [50, -6], ...whip(1, 0.2) });
 FX('orbs', 82.6, { x: 700, y: 430, x2: SPX, y2: 1200, n: 1, color: '#9a5aff', arc: 380, r: 46, fly: 0.7 });
-S(84.0, 'insert', { cx: SPX - 40, cy: 1200, zoom: 2.2, push: 1.12, pan: [-20, -6] }); FL(84.0, 0.2, 1, '#ffffff'); SH(84.0, 0.7, 22); FX('dust', 84.05, { x: SPX + 20, y: 1260, n: 24, r: 90 });
-S(85.8, 'insert', { cx: SPX - 90, cy: 1230, zoom: 2.4, push: 1.12, pan: [26, 0] }); FL(85.8, 0.14, 0.8, '#ffffff'); tl.black.push([T(86.9), T(87.55), 0.85]); SH(85.8, 0.4, 12);
+S(84.0, 'insert', { cx: SPX - 10, cy: 1230, zoom: 2.0, push: 1.12, pan: [-20, -6] }); FL(84.0, 0.2, 1, '#ffffff'); SH(84.0, 0.7, 22); FX('dust', 84.05, { x: SPX + 20, y: 1260, n: 24, r: 90 });
+S(85.8, 'insert', { cx: SPX, cy: 1250, zoom: 2.2, push: 1.12, pan: [26, 0] }); FL(85.8, 0.14, 0.8, '#ffffff'); tl.black.push([T(86.9), T(87.4), 0.5]); SH(85.8, 0.4, 12);
 // #54-#56 P3 Megingjord awakening (hook frame)
 S(87.6, 'cu', { actor: 'thor', fill: 1.0, push: 1.16, pan: [-14, -6], dutch: -3 }); FX('glint', 88.1, { actor: 'thor', at: 'eye', color: '#7ad8ff', r: 140, dur: 0.6 });
 S(89.4, 'cu', { actor: 'thor', fill: 0.9, dy: 90, push: 1.2, pan: [10, 0] });
@@ -455,11 +479,11 @@ S(123.8, 'cu', { actor: 'kid', fill: 0.6, push: 1.1, pan: [-12, -6] });
 // #74 fake peace (dawn variant of the same battlefield), #75-#78 long stinger
 S(125.4, 'wide', { scene: DAWN, cx: 760, cy: 940, zoom: 0.92, push: 1.1, pan: [-30, -8], tr: { type: 'fade', dur: 0.5 } });
 S(129.0, 'insert', { cx: ALX, cy: ALY - 140, zoom: 2.2, push: 1.3, pan: [0, -4] });
-S(132.0, 'low', { x: 800, zoom: 0.95, ground: 0.84, push: 1.2, pan: [-60, -8], dutch: -3, dutchTo: 2 });
-S(134.6, 'insert', { cx: 160, cy: 1190, zoom: 1.9, push: 1.14, pan: [0, -4] });
-S(138.8, 'insert', { cx: 160, cy: 1190, zoom: 3.0, push: 1.35, pan: [0, 0], tr: { type: 'fade', dur: 0.2 } });
+S(132.0, 'low', { x: 960, zoom: 0.7, ground: 0.82, push: 1.2, pan: [-60, -8], dutch: -3, dutchTo: 2 });
+S(134.6, 'insert', { cx: 260, cy: 1190, zoom: 1.9, push: 1.14, pan: [0, -4] });
+S(138.8, 'insert', { cx: 260, cy: 1190, zoom: 3.0, push: 1.35, pan: [0, 0], tr: { type: 'fade', dur: 0.2 } });
 tl.tints.push({ t0: T(125.4), t1: T(132.0), a: 0.0, color: '#000', fadeIn: 0.1 });
-tl.tints.push({ t0: T(129.0), t1: T(134.6), a: 0.38, color: '#0a0818', fadeIn: 2.0, fadeOut: 1.0 });
+tl.tints.push({ t0: T(129.0), t1: T(134.6), a: 0.12, color: '#0a0818', fadeIn: 2.0, fadeOut: 1.0 });
 // CTA + fade to black
 tl.text.push({ t0: T(138.0), t1: D - 0.2, text: 'IS IT REALLY SEALED?', x: 540, y: 1560, size: 84, color: '#d8c0ff', anim: 'blink', shadow: '#000' });
 tl.tints.push({ t0: D - 1.7, t1: D, a: 1, color: '#000000', fadeIn: 1.5, fadeOut: 0.01 });

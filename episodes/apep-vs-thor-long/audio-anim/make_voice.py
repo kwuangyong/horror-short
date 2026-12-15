@@ -25,7 +25,7 @@ VOICES = {
     "thor_hoarse": ("en-US-GuyNeural", "-18%", "-20Hz"),
     "kid": ("en-US-AnaNeural", "-16%", "+2Hz"),
 }
-RESPELL = {"Mjolnir": "Myolnir", "Megingjord": "Megingyord", "Tanngrisnir": "Tangrisnir", "Karnak": "Karnak", "Apep": "Apep"}
+RESPELL = {"Mjolnir": "Myol-neer", "Megingjord": "Meh-ging-yord", "Tanngrisnir": "Tangrisnir", "Karnak": "Karnak", "Apep": "Apep"}
 
 # parse: units + the time of the next [SHOT #n t ...] after the line (the line's anchor in the script's shot grid)
 lines = open(SCRIPT, encoding="utf-8").read().split("\n")
@@ -159,7 +159,7 @@ def char_fx(spk, raw, out):
 
 async def main():
     out_meta = []
-    inv = {v: k for k, v in RESPELL.items()}
+    inv = {re.sub(r"[^A-Za-z]", "", v): k for k, v in RESPELL.items()}
     for i, u in enumerate(units):
         audio, wb = await synth(u["text"], u["speaker"])
         x, s0_sec = trim(decode(audio))
@@ -175,7 +175,7 @@ async def main():
             a1 = max(0.0, (a0 - s0_sec) * scale)
             b1 = max(a1 + 0.04, (b0 - s0_sec) * scale)
             core = re.sub(r"[^A-Za-z]", "", w)
-            w2 = w.replace(core, inv[core]) if core in inv else w
+            w2 = re.sub(r"[A-Za-z-]+", inv[re.sub(r"[^A-Za-z]", "", w)], w, 1) if re.sub(r"[^A-Za-z]", "", w) in inv else w
             words.append([w2, round(a1, 3), round(b1, 3)])
         out_meta.append({**u, "id": i, "file": f"clips/u_{i:02d}.wav", "dur": round(fx_dur, 3), "words": words})
         print(f"u_{i:02d} [{u['speaker']}] @{u['anchor']} {fx_dur:.2f}s: {u['text']}")

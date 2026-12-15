@@ -37,3 +37,7 @@ Lỗi hình cần sửa (producer):
 4. Khung ~94 s gần như đen, chỉ còn một mảnh bàn thờ: kiểm lại exposure/cảnh đó (có phải chủ ý "bóng tối nuốt" không; nếu không thì sáng lên).
 5. Đầu Apep trông giống mèo/rồng (tai nhọn) hơn rắn hổ mang; nếu rig cho phép, thêm mũ trùm (hood) rõ ở ít nhất các cảnh `cu` intro. Nếu không kịp, ghi vào qc là điểm yếu.
 6. Báo lại: nghe và sửa phát âm "Mjölnir"/"Megingjörð" nếu sai; soi phụ đề không đè mặt ở các cảnh `cu`/`ecu`.
+
+## Cổng 3 (vòng 2, Boss kiểm lại khung 24.5/32/40/55.7/94/129–142 s) · ĐẠT có ghi chú
+Đã sửa: cú lửng (hình nộm nứt, 3 sợi dây đỏ đứt, gợn sông ngược, mắt Apep vàng-tím đồng tử dọc); chùm đèn pin hình nón, đầu bé không còn bị cắt; xe gỗ + 2 dê trắng đọc rõ. `--check` 180-RULE OK, `validate.js` 0 FAIL (1 WARN shot dài), `sakuga_demo.js` vẫn OK, 144.25 s, 78 cảnh, −14.3 LUFS.
+Còn yếu (ghi nhận, không chặn): đầu Apep ở cảnh `cu` vẫn giống mèo/rồng (mép hood nhọn); khung ~94 s vẫn khá tối (chủ ý "đèn tắt"); chưa nghe phát âm Mjölnir/Megingjörð (người dùng nghe mix-test); cú lửng bình minh còn đơn giản.

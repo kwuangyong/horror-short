@@ -11,6 +11,7 @@ Image lookup: EPDIR/art/<CODE>.(jpg|jpeg|png|webp). Missing image -> nearest rel
 same scene (fallback list in the shotmap), else a labelled placeholder card (code printed).
 """
 import argparse, json, math, os, re, subprocess, sys, hashlib
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from concurrent.futures import ThreadPoolExecutor
 
 W, H, FPS = 1920, 1080, 30
@@ -21,7 +22,10 @@ OPTIONAL = {30: ['X04'], 34: ['X05'], 80: ['X01'], 81: ['X02'], 82: ['X03'], 83:
 # ------------------------------------------------------------------ map
 # shots with 'img —' in the script: assign nearest-meaning stock images (cutaways / flashback stand-ins)
 ASSIGN = {20: ['C03'], 21: ['B04'], 30: ['B06'], 32: ['D05'], 33: ['C01'], 34: ['B06'], 35: ['C04'], 41: ['D09'],
-          48: ['A11'], 78: ['C06'], 80: ['C06'], 81: ['C07'], 82: ['C10'], 83: ['D29'], 84: ['A07'], 85: ['C07'], 160: ['C06']}
+          48: ['D18'], 78: ['C06'], 80: ['C06'], 81: ['C07'], 82: ['C10'], 83: ['D29'], 84: ['D23'], 85: ['C07'], 160: ['C06']}
+# A*/B* sheets must never be a main scene: replace by a meaningful D frame (B/C stay as inserts/backgrounds)
+SWAP = {8: ['D05'], 19: ['D08'], 21: ['D08'], 29: ['C01'], 30: ['C01'], 34: ['D05'], 48: ['D16'], 54: ['D22'], 68: ['D28'], 84: ['D22']}
+FOCUS = {48: [[0.82, 0.58], [0.86, 0.6]]}   # shot 48: kid at the right of D16
 # per-image camera compensation (QA: weak frames get motion/zoom to compensate)
 IMG_CAM = {
     'D45': dict(z=[1.15, 1.5], f=[[0.2, 0.68], [0.8, 0.68]]),            # long pan along the footprints
@@ -66,7 +70,7 @@ def build_map(ep):
         t0 = s['t']; t1 = shots[i + 1]['t'] if i + 1 < len(shots) else D
         f0 = round(t0 * FPS); f1 = round(t1 * FPS) if i + 1 < len(shots) else round(D * FPS)
         S = sc[n]
-        imgs = S['imgs'] or ASSIGN.get(n, [])
+        imgs = SWAP.get(n) or S['imgs'] or ASSIGN.get(n, [])
         fb = []
         for d in range(1, 8):  # nearest shots with images, prefer earlier then later
             for j in (i - d, i + d):
@@ -95,6 +99,8 @@ def build_map(ep):
         cam = dict(z=[z0, z1], f=[f_a, f_b], ease='smooth')
         if primary in IMG_CAM and 'crash' not in txt:
             ic = IMG_CAM[primary]; cam.update(z=ic['z'], f=ic['f'], ease='smooth')
+        if n in FOCUS:
+            cam.update(z=[1.5, 1.9], f=FOCUS[n])
         if 'crash' in txt:
             cam.update(z=[1.1, 3.0], f=[[0.5, 0.42], [0.5, 0.42]], ease='crash')
         elif 'speed ramp' in txt:
@@ -126,6 +132,7 @@ def build_map(ep):
              black=tl['black'],
              flashback=[dict(t0=round(f['t0'], 3), t1=round(f['t1'], 3), kind='sepia' if 'sepia' in f['css'] else 'cold') for f in tl['filters']],
              grain=True,
+             chroma=[round(f['t0'], 3) for f in tl['fx'] if f['type'] in ('impact', 'beam-clash')],
              overlays=[
                dict(img='E01', t0=2.0, t1=2.95, crop=[30, 240, 1860, 640], w=1300, x='c', y=90),
                dict(img='E02', t0=4.95, t1=11.69, crop=[45, 235, 1830, 620], w=900, x='c', y=40),
@@ -263,10 +270,37 @@ def run(cmd, **kw):
 
 
 def make_clip(args):
-    sh, path, kind, work = args
+    sh, path, kind, work, code, tlfx = args
     out = f"{work}/clips/{sh['n']:03d}.mp4"
     nfr = sh['frames']
-    vf = f"scale=3200:1800:force_original_aspect_ratio=increase:flags=lanczos,crop=3200:1800,setsar=1," + clip_filter(sh, nfr)
+    base = f"scale=3200:1800:force_original_aspect_ratio=increase:flags=lanczos,crop=3200:1800,setsar=1," + clip_filter(sh, nfr)
+    vf = base
+    import fx_long
+    gen = None if os.environ.get('NO_FX_LONG') else fx_long.render_shot(sh, tlfx, code, ambient_on=not sh.get('flashback'), tone=(255, 170, 90))
+    if gen is not None:
+        fc = f"[0:v]{base.replace(',format=yuv420p', '')},format=gbrp[bg];[1:v]scale={W}:{H}:flags=bilinear,format=gbrp[fx];[bg][fx]blend=all_mode=screen,format=yuv420p[o]"
+        p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-framerate', str(FPS), '-i', path,
+                              '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{fx_long.FW}x{fx_long.FH}', '-framerate', str(FPS), '-i', '-',
+                              '-filter_complex', fc, '-map', '[o]', '-frames:v', str(nfr), '-r', str(FPS), '-c:v', 'libx264', '-preset', 'veryfast',
+                              '-crf', '14', '-pix_fmt', 'yuv420p', '-an', out], stdin=subprocess.PIPE, stderr=subprocess.PIPE)
+        try:
+            for fr in gen:
+                p.stdin.write(fr)
+        except BrokenPipeError:
+            pass
+        try: p.stdin.close()
+        except Exception: pass
+        err = p.stderr.read().decode(); p.wait()
+        if p.returncode:
+            raise RuntimeError('fx clip %d: %s' % (sh['n'], err[-800:]))
+        return out
+    fxd = f"{work}/fx/{sh['n']:03d}"
+    if os.path.exists(f"{fxd}/0001.png"):  # transparent FX layer (fx16.js) over the camera move
+        vf = vf.rsplit(',format=yuv420p', 1)[0]
+        fc = f"[0:v]{vf}[bg];[1:v]scale={W}:{H}:flags=bicubic,format=rgba[fx];[bg][fx]overlay=0:0:format=auto,format=yuv420p[v]"
+        run(['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-framerate', str(FPS), '-i', path, '-framerate', str(FPS), '-i', f'{fxd}/%04d.png',
+             '-filter_complex', fc, '-map', '[v]', '-frames:v', str(nfr), '-r', str(FPS), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '14', '-pix_fmt', 'yuv420p', '-an', out])
+        return out
     run(['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-framerate', str(FPS), '-i', path, '-vf', vf, '-frames:v', str(nfr),
          '-r', str(FPS), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '14', '-pix_fmt', 'yuv420p', '-an', out])
     return out
@@ -295,6 +329,9 @@ def global_filter(g, D):
         f.append(f"negate=enable='between(t,{a:.3f},{b:.3f})'")
     for bl in g['black']:
         f.append(f"drawbox=x=0:y=0:w={W}:h={H}:color=black@{bl[2]}:t=fill:enable='between(t,{bl[0]:.3f},{bl[1]:.3f})'")
+    for t0 in g.get('chroma', []):
+        f.append(f"rgbashift=rh=-9:bh=9:gv=3:enable='between(t,{t0:.3f},{t0 + 0.2:.3f})'")
+    f.append('vignette=angle=0.5')
     if g.get('grain'):
         f.append('noise=alls=3:allf=t')
     f.append(f"fade=t=out:st={D - 1.5:.3f}:d=1.4")
@@ -320,18 +357,20 @@ def cmd_build(a):
     sm = json.load(open(a.map or f'{ep}/anim/shotmap-16x9.json'))
     g = sm['global_']; D = g['duration']
     jobs, report = [], []
+    tlfx = json.load(open(f'{ep}/anim/timeline-8min.json'))['fx']
+    FXSIG = hashlib.md5(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fx_long.py'), 'rb').read()).hexdigest()
     for sh in sm['shots']:
         p, code, kind = resolve(sh, art, f'{work}/ph')
         report.append((sh['n'], code, kind))
         out = f"{work}/clips/{sh['n']:03d}.mp4"
         key = f"{work}/clips/{sh['n']:03d}.key"
-        sig = hashlib.md5((json.dumps(sh, sort_keys=True) + p + str(os.path.getmtime(p))).encode()).hexdigest()
+        sig = hashlib.md5((FXSIG + json.dumps(sh, sort_keys=True) + p + str(os.path.getmtime(p))).encode()).hexdigest()
         if os.path.exists(out) and os.path.exists(key) and open(key).read() == sig and not a.force:
             continue
-        jobs.append((sh, p, kind, work, key, sig))
+        jobs.append((sh, p, kind, work, key, sig, code, tlfx))
     print(f'clips to render: {len(jobs)} / {len(sm["shots"])}', flush=True)
     def go(j):
-        make_clip(j[:4]); open(j[4], 'w').write(j[5])
+        make_clip(j[:4] + j[6:]); open(j[4], 'w').write(j[5])
     with ThreadPoolExecutor(a.jobs) as ex:
         for i, _ in enumerate(ex.map(go, jobs)):
             if i % 20 == 0:

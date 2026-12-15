@@ -296,7 +296,7 @@ def global_filter(g, D):
     for bl in g['black']:
         f.append(f"drawbox=x=0:y=0:w={W}:h={H}:color=black@{bl[2]}:t=fill:enable='between(t,{bl[0]:.3f},{bl[1]:.3f})'")
     if g.get('grain'):
-        f.append('noise=alls=6:allf=t')
+        f.append('noise=alls=3:allf=t')
     f.append(f"fade=t=out:st={D - 1.5:.3f}:d=1.4")
     return f
 
@@ -362,7 +362,7 @@ def cmd_build(a):
     out = a.out or f'{ep}/apep-vs-thor-16x9.mp4'
     run(['ffmpeg', '-v', 'error', '-y', '-i', f'{work}/silent.mp4', '-i', audio] + inputs + ['-filter_complex_script', f'{work}/post.txt', '-map', last, '-map', '1:a',
          '-af', f'afade=t=out:st={D - 0.5:.2f}:d=0.5', '-t', f'{D}', '-c:v', 'libx264', '-preset', 'medium', '-crf', str(a.crf),
-         '-maxrate', a.maxrate, '-bufsize', '5000k', '-pix_fmt', 'yuv420p', '-r', str(FPS), '-c:a', 'aac', '-b:a', '128k', '-ar', '48000',
+         '-maxrate', a.maxrate, '-bufsize', '3000k', '-pix_fmt', 'yuv420p', '-r', str(FPS), '-c:a', 'aac', '-b:a', '128k', '-ar', '48000',
          '-movflags', '+faststart', out])
     print('wrote', out, round(os.path.getsize(out) / 1e6, 1), 'MB')
 
@@ -392,7 +392,7 @@ def main():
     ap.add_argument('--ep', required=True)
     ap.add_argument('--out'); ap.add_argument('--map'); ap.add_argument('--work'); ap.add_argument('--audio'); ap.add_argument('--captions')
     ap.add_argument('--jobs', type=int, default=4); ap.add_argument('--crf', type=int, default=26)
-    ap.add_argument('--maxrate', default='2500k'); ap.add_argument('--force', action='store_true')
+    ap.add_argument('--maxrate', default='1400k'); ap.add_argument('--force', action='store_true')
     ap.add_argument('--font', default='Bebas Neue')
     a = ap.parse_args()
     ep = os.path.abspath(a.ep)

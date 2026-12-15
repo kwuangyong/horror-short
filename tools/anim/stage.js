@@ -877,6 +877,8 @@
     const tc = TL.tints || []; let ta = 0, tcol = '#c4121f'; for (const tt of tc) { if (t >= tt.t0 && t <= tt.t1) { const k = Math.min(clamp((t - tt.t0) / (tt.fadeIn || 0.3)), clamp((tt.t1 - t) / (tt.fadeOut || 0.3))); ta = Math.max(ta, tt.a * k); tcol = tt.color || tcol; } }
     tintEl.setAttribute('opacity', ta); tintEl.setAttribute('fill', tcol);
     let bl = 0; for (const b of (TL.black || [])) if (t >= b[0] && t < b[1]) bl = b[2] === undefined ? 1 : b[2]; blackEl.setAttribute('opacity', Math.max(bl, dip));
+    // impact frame: B&W invert windows (TL.invert:[[t0,t1],...])
+    { let iv = 0; for (const w of (TL.invert || [])) if (t >= w[0] && t < w[1]) iv = 1; svg.style.filter = iv ? 'grayscale(1) invert(1) contrast(1.9)' : ''; }
     // glitch (rewind) windows
     let gl = 0; for (const w of (TL.glitch || [])) if (t >= w[0] && t < w[1]) gl = 1;
     glitchG.setAttribute('display', gl ? 'inline' : 'none');

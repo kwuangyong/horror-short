@@ -27,3 +27,13 @@ Yêu cầu cho producer: ~141 s (không vượt 150), Thor không thoại thừa
 | Bé + thoại + kết + an toàn | 1.5 | Bé ra ở #49, cắt về chỗ nấp đúng 4 lần, B2 ẩn ý. Cú lửng ~21 s, vượt gợi ý 15–20 s: producer rút #195/#197 mỗi cảnh ~0.5 s |
 Boss đã sửa: câu "Old Egyptian texts say his gaze…" → "Some tellings say…" (nguồn A2 chỉ ở mức trung bình); lỗi chính tả #138.
 Rủi ro dựng: cần rig/action mới (sea-serpent palette-swap, Set, Ra-Mau, đội khai quật, thuyền Ra, row/fish-hook/heave-line/belt-reach/wrap-cord…), scene `domain-sea`, `domain-flooded-hall`, `domain-karnak-camp`; validator cần cờ `--long`. Làm SAU khi bản 141 s xong để tránh xung đột `tools/anim`.
+
+## Cổng 3: bản dựng 141 s `apep-vs-thor-long` (Boss xem sheet 20 khung + 16 khung tự trích) · CHƯA ĐẠT, trả producer 1 vòng
+Kỹ thuật đạt: 144.25 s, 78 cảnh, −14.3 LUFS, TP −1.4 dBTP, `180-RULE OK`, `validate.js` 0 FAIL (1 WARN shot dài, chấp nhận). Hook, split-roll, 2 intro, VS, Impact Frame + bass drop (#43 ở 71.6 s, #64 ở ~112 s), thoại bé, CTA đều có.
+Lỗi hình cần sửa (producer):
+1. **Cú lửng yếu nhất tập (C2 là điểm chốt)**: khung 135 s chỉ thấy bàn thờ trống, không thấy hình nộm cháy dở, dây đỏ tự thắt rồi đứt từng sợi, hình nộm nứt, sông gợn ngược dòng. Phải vẽ rõ các nhịp này (prop hình nộm/dây trên bàn thờ + gợn sóng sông ngược). Mắt rắn ở 139–142 s là hình thoi xanh chanh phẳng: đổi sang mắt Apep đúng palette (vàng–tím, đồng tử dọc, glint), nền nước đen có gợn.
+2. **Đèn pin của bé** (29.5–33.5 s): chùm sáng vẽ thành các chấm màu trên ống xám, trông lỗi. Sửa thành chùm sáng hình nón trắng-vàng; kiểm đầu bé không bị cắt mép khung.
+3. **Xe dê ở ~52–56 s**: chỉ thấy vòng tròn mờ như ma, không đọc ra xe/dê. Cần prop xe + 2 dê rõ hoặc ít nhất silhouette dê + bánh xe.
+4. Khung ~94 s gần như đen, chỉ còn một mảnh bàn thờ: kiểm lại exposure/cảnh đó (có phải chủ ý "bóng tối nuốt" không; nếu không thì sáng lên).
+5. Đầu Apep trông giống mèo/rồng (tai nhọn) hơn rắn hổ mang; nếu rig cho phép, thêm mũ trùm (hood) rõ ở ít nhất các cảnh `cu` intro. Nếu không kịp, ghi vào qc là điểm yếu.
+6. Báo lại: nghe và sửa phát âm "Mjölnir"/"Megingjörð" nếu sai; soi phụ đề không đè mặt ở các cảnh `cu`/`ecu`.

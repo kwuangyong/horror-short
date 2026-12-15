@@ -18,3 +18,8 @@ Chỉ áp dụng cho bản **"long 8 phút"** của một tập (hiện: `episod
 
 ## Gợi ý 8 chương (khớp `image-set-8min-codex.md`)
 1. Hook + 2 intro + VS (0–40 s) · 2. Mở truyện và bối cảnh, có flashback thuyền Ra bị Apep tập kích (40–90 s) · 3. Thor chắn đòn, bé chạy đi nấp (90–130 s) · 4. Nhịp 1 thăm dò, có flashback Thor câu Jörmungandr (130–210 s) · 5. Nhịp 2 leo thang, beam-clash 1 (210–290 s) · 6. Nhịp 3 lật kèo, nọc, biến cố B2 (290–370 s) · 7. Nhịp 4 đòn quyết định, beam-clash 2 và 3 (370–430 s) · 8. Hậu trận + cú lửng (430–480 s).
+
+## Chế độ YouTube 16:9 dùng ảnh Codex (ngoại lệ có người dùng duyệt)
+- Người dùng đã duyệt: tập dài 16:9 (1920×1080) dùng **ảnh Codex làm cảnh chính**, chuyển động bằng camera (pan/zoom/parallax, whip-pan, flash trắng, đảo màu), thay cho rig SVG. Ngoại lệ này chỉ áp cho định dạng long 16:9, không áp cho Shorts 9:16.
+- Ảnh đặt ở `episodes/<slug>/art/` (JPG/PNG ≤ 1920×1080), tên theo mã trong `image-set-8min-codex.md` (A01, B01, C01, D01…). Âm thanh và kịch bản dùng lại bản 8 phút.
+- Lưu ý repo: không commit file > 90 MB (GitHub từ chối > 100 MB). mp4 đầy đủ đưa ra ngoài git.

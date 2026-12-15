@@ -11,6 +11,7 @@
         "t1": 6.947,
         "text": "I am Apep, serpent of chaos.",
         "anchor": 5.6,
+        "sanchor": 5.6,
         "line_first": true
       },
       {
@@ -20,6 +21,7 @@
         "t1": 9.363,
         "text": "Each night I ambush Ra's sun-boat.",
         "anchor": 5.6,
+        "sanchor": 5.6,
         "line_first": false
       },
       {
@@ -29,6 +31,7 @@
         "t1": 11.268,
         "text": "Tonight, I devour you.",
         "anchor": 5.6,
+        "sanchor": 5.6,
         "line_first": false
       },
       {
@@ -38,6 +41,7 @@
         "t1": 14.969,
         "text": "I am Thor, son of Odin.",
         "anchor": 12.2,
+        "sanchor": 12.2,
         "line_first": true
       },
       {
@@ -47,6 +51,7 @@
         "t1": 17.083,
         "text": "I hooked the World Serpent.",
         "anchor": 12.2,
+        "sanchor": 12.2,
         "line_first": false
       },
       {
@@ -56,6 +61,7 @@
         "t1": 19.027,
         "text": "Crawl back, worm.",
         "anchor": 12.2,
+        "sanchor": 12.2,
         "line_first": false
       }
     ],
@@ -67,6 +73,7 @@
         "t1": 23.858,
         "text": "A kid wandered from their dig team, following a glowing scarab.",
         "anchor": 17.4,
+        "sanchor": 17.4,
         "line_first": true
       },
       {
@@ -76,6 +83,7 @@
         "t1": 27.458,
         "text": "Inside lay a wax serpent, bound by priests to seal Apep.",
         "anchor": 21.0,
+        "sanchor": 21.0,
         "line_first": true
       },
       {
@@ -85,6 +93,7 @@
         "t1": 31.145,
         "text": "The rite was simple: bind him with cord, burn him with fire.",
         "anchor": 22.8,
+        "sanchor": 22.8,
         "line_first": true
       },
       {
@@ -94,6 +103,7 @@
         "t1": 34.064,
         "text": "But the kid touched it, so the cord began to crack.",
         "anchor": 24.6,
+        "sanchor": 24.6,
         "line_first": true
       },
       {
@@ -103,6 +113,7 @@
         "t1": 36.557,
         "text": "Then the river boiled, and Apep rose.",
         "anchor": 28.2,
+        "sanchor": 28.2,
         "line_first": true
       },
       {
@@ -112,6 +123,7 @@
         "t1": 38.964,
         "text": "He struck, but lightning fell first.",
         "anchor": 31.8,
+        "sanchor": 31.8,
         "line_first": true
       },
       {
@@ -121,6 +133,7 @@
         "t1": 42.48,
         "text": "Thor crashed down in his goat cart, and caught the fangs on Mjolnir.",
         "anchor": 33.6,
+        "sanchor": 33.6,
         "line_first": true
       },
       {
@@ -130,6 +143,7 @@
         "t1": 44.631,
         "text": "The kid ran for the toppled sphinx.",
         "anchor": 35.4,
+        "sanchor": 35.4,
         "line_first": true
       },
       {
@@ -139,6 +153,7 @@
         "t1": 47.806,
         "text": "Now it was thunder against chaos, and neither would yield.",
         "anchor": 37.2,
+        "sanchor": 37.2,
         "line_first": true
       },
       {
@@ -148,6 +163,7 @@
         "t1": 50.81,
         "text": "Thor struck first, because his hammer never misses.",
         "anchor": 39.0,
+        "sanchor": 39.0,
         "line_first": true
       },
       {
@@ -157,6 +173,7 @@
         "t1": 52.876,
         "text": "It flew home to his iron glove.",
         "anchor": 44.4,
+        "sanchor": 44.4,
         "line_first": true
       },
       {
@@ -166,6 +183,7 @@
         "t1": 56.222,
         "text": "But Apep answered, and his body rose beneath Thor's feet.",
         "anchor": 46.2,
+        "sanchor": 46.2,
         "line_first": true
       },
       {
@@ -175,6 +193,7 @@
         "t1": 59.311,
         "text": "Then he called the storm, and lightning crawled up his hammer.",
         "anchor": 51.6,
+        "sanchor": 51.6,
         "line_first": true
       },
       {
@@ -184,6 +203,7 @@
         "t1": 63.288,
         "text": "But Apep did not fall, because the wound simply closed.",
         "anchor": 57.0,
+        "sanchor": 57.0,
         "line_first": true
       },
       {
@@ -193,6 +213,7 @@
         "t1": 65.609,
         "text": "So he roared, and the whole river shook.",
         "anchor": 58.8,
+        "sanchor": 58.8,
         "line_first": true
       },
       {
@@ -202,6 +223,7 @@
         "t1": 70.232,
         "text": "Then Apep drank the storm's light, and hurled it back.",
         "anchor": 64.2,
+        "sanchor": 64.2,
         "line_first": true
       },
       {
@@ -211,6 +233,7 @@
         "t1": 73.917,
         "text": "Lightning met darkness, and neither beam gave an inch.",
         "anchor": 67.8,
+        "sanchor": 67.8,
         "line_first": true
       },
       {
@@ -220,6 +243,7 @@
         "t1": 77.261,
         "text": "But Apep's stare found him, and Thor froze.",
         "anchor": 71.4,
+        "sanchor": 71.4,
         "line_first": true
       },
       {
@@ -229,6 +253,7 @@
         "t1": 81.373,
         "text": "The coils lifted him, and venom burned through his veins.",
         "anchor": 75.0,
+        "sanchor": 75.0,
         "line_first": true
       },
       {
@@ -238,6 +263,7 @@
         "t1": 84.548,
         "text": "He tore free, but the river swept his iron glove away.",
         "anchor": 76.8,
+        "sanchor": 76.8,
         "line_first": true
       },
       {
@@ -247,6 +273,7 @@
         "t1": 88.064,
         "text": "Without it, the hammer burned, so he staggered nine steps.",
         "anchor": 78.6,
+        "sanchor": 78.6,
         "line_first": true
       },
       {
@@ -256,6 +283,7 @@
         "t1": 89.572,
         "text": "The night is mine.",
         "anchor": 82.2,
+        "sanchor": 80.85000000000001,
         "line_first": true
       },
       {
@@ -265,6 +293,7 @@
         "t1": 92.235,
         "text": "Then one stray blast tore toward the sphinx.",
         "anchor": 82.2,
+        "sanchor": 82.2,
         "line_first": true
       },
       {
@@ -274,6 +303,7 @@
         "t1": 93.96,
         "text": "And the kid's light went out.",
         "anchor": 85.8,
+        "sanchor": 85.8,
         "line_first": true
       },
       {
@@ -283,6 +313,7 @@
         "t1": 96.367,
         "text": "Thor saw it, and something ancient woke.",
         "anchor": 87.6,
+        "sanchor": 87.6,
         "line_first": true
       },
       {
@@ -292,6 +323,7 @@
         "t1": 99.115,
         "text": "He cinched Megingjord, and his strength doubled.",
         "anchor": 91.2,
+        "sanchor": 91.2,
         "line_first": true
       },
       {
@@ -301,6 +333,7 @@
         "t1": 102.29,
         "text": "Then he saw the wax serpent, its last cord glowing.",
         "anchor": 93.0,
+        "sanchor": 93.0,
         "line_first": true
       },
       {
@@ -310,6 +343,7 @@
         "t1": 104.782,
         "text": "But Apep gathered one last crushing beam.",
         "anchor": 94.8,
+        "sanchor": 94.8,
         "line_first": true
       },
       {
@@ -319,6 +353,7 @@
         "t1": 107.872,
         "text": "Thor wound the cord round his fist, so the hammer obeyed.",
         "anchor": 96.6,
+        "sanchor": 96.6,
         "line_first": true
       },
       {
@@ -328,6 +363,7 @@
         "t1": 109.59,
         "text": "Bound by cord.",
         "anchor": 103.8,
+        "sanchor": 102.25,
         "line_first": true
       },
       {
@@ -337,6 +373,7 @@
         "t1": 111.278,
         "text": "Burned by fire.",
         "anchor": 103.8,
+        "sanchor": 103.8,
         "line_first": false
       },
       {
@@ -346,6 +383,7 @@
         "t1": 113.344,
         "text": "And the old rite closed around him.",
         "anchor": 105.6,
+        "sanchor": 105.6,
         "line_first": true
       },
       {
@@ -355,42 +393,47 @@
         "t1": 118.058,
         "text": "Then Thor raised Mjolnir, just as he once woke his goats.",
         "anchor": 111.6,
+        "sanchor": 111.6,
         "line_first": true
       },
       {
         "id": 39,
         "spk": "thor_hoarse",
-        "t0": 124.177,
-        "t1": 125.928,
+        "t0": 123.077,
+        "t1": 124.828,
         "text": "Go home, little one.",
         "anchor": 120.8,
+        "sanchor": 119.7,
         "line_first": true
       },
       {
         "id": 40,
         "spk": "thor_hoarse",
-        "t0": 126.248,
-        "t1": 127.657,
+        "t0": 125.148,
+        "t1": 126.557,
         "text": "Never cut the cord.",
         "anchor": 120.8,
+        "sanchor": 120.8,
         "line_first": false
       },
       {
         "id": 41,
         "spk": "kid",
-        "t0": 128.007,
-        "t1": 128.582,
+        "t0": 127.177,
+        "t1": 127.752,
         "text": "...Okay.",
         "anchor": 123.8,
+        "sanchor": 123.8,
         "line_first": true
       },
       {
         "id": 42,
         "spk": "narrator",
-        "t0": 128.932,
-        "t1": 131.928,
+        "t0": 128.777,
+        "t1": 131.773,
         "text": "By dawn, the Nile looked calm, but the cord was not.",
         "anchor": 125.4,
+        "sanchor": 125.4,
         "line_first": true
       },
       {
@@ -400,6 +443,7 @@
         "t1": 141.348,
         "text": "The cord never holds.",
         "anchor": 138.8,
+        "sanchor": 136.2,
         "line_first": true
       }
     ]

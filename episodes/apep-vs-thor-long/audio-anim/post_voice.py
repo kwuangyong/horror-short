@@ -10,7 +10,7 @@ SR = 48000
 units = json.load(open(f"{HERE}/units.json", encoding="utf-8"))
 GAP_IN, GAP_LINE = 0.32, 0.35
 # explicit anchors (script time) for lines that are spoken during their shot
-EXPL = {"the night is mine": 80.4 + 0.45, "bound by cord": 102.0 + 0.25, "the cord never holds": 136.2}
+EXPL = {"the night is mine": 80.4 + 0.45, "bound by cord": 102.0 + 0.25, "the cord never holds": 136.2, "go home": 119.7}
 
 def load_wav(path):
     p = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-f", "f32le", "-ac", "1", "-ar", str(SR), "pipe:1"], capture_output=True, check=True)
@@ -44,7 +44,7 @@ for idx, u in enumerate(units):
     placed.append((t0, wav))
     for w, a0, b0 in u["words"]:
         words_out.append({"word": w, "start": round(t0 + a0, 3), "end": round(t0 + b0, 3), "speaker": u["speaker"], "spk": u["speaker"]})
-    sections.setdefault(str(u["section"]), []).append({"id": i, "spk": u["speaker"], "t0": round(t0, 3), "t1": round(t1, 3), "text": u["text"], "anchor": u["anchor"], "line_first": u["line_first"]})
+    sections.setdefault(str(u["section"]), []).append({"id": i, "spk": u["speaker"], "t0": round(t0, 3), "t1": round(t1, 3), "text": u["text"], "anchor": u["anchor"], "sanchor": (expl if expl else u["anchor"]), "line_first": u["line_first"]})
     CURSOR = t1
 
 TOTAL = round(CURSOR + 2.9, 2)   # CTA + slow push + fade to black after the whisper

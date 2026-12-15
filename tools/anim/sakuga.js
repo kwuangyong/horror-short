@@ -282,6 +282,35 @@
         $('ellipse', { cx: 86, cy: -90, rx: 16, ry: 8, fill: d.glow, opacity: 0.6, 'data-pulse': 3 }, tg); $('polyline', { points: P([[10, -190], [30, -120], [10, -60], [34, 10]]), fill: 'none', stroke: '#000', 'stroke-width': 4, opacity: 0.35 }, tg); }
       dune(80, hz + 40, sand[2], 7.7, 40);
     },
+    karnak(g, d, r) {           // ep #011: Karnak temple ruins on the Nile bank, stormy night (or dawn: d.storm === false). River/steps/altar/sphinx are shape props.
+      const hz = d.horizon, rock = d.rock || '#1a2030', hi = d.hi || '#2e3a52', storm = d.storm !== false;
+      // sky bands of cloud (drifting) + sun glow band for dawn
+      for (let i = 0; i < 7; i++) $('ellipse', { cx: -200 + i * 330 + r() * 80, cy: 120 + (i % 3) * 190 + r() * 60, rx: 520 + r() * 220, ry: 90 + r() * 60, fill: d.cloud || '#0a0e18', opacity: storm ? 0.62 : 0.34, 'data-cloud': i }, g);
+      // distant bank + temple pylon with a gate and a leaning obelisk (far right)
+      const far = [[-1600, hz + 40], [-900, hz - 30], [-300, hz - 10], [500, hz - 40], [1100, hz - 20], [2700, hz - 50], [2700, hz + 120], [-1600, hz + 120]];
+      $('polygon', { points: P(far), fill: d.far || '#0d1220' }, g);
+      { const x0 = 1500, b = hz;
+        $('polygon', { points: P([[x0, b], [x0 + 30, b - 420], [x0 + 150, b - 450], [x0 + 190, b - 400], [x0 + 210, b]]), fill: rock }, g);
+        $('polygon', { points: P([[x0 + 330, b], [x0 + 350, b - 440], [x0 + 470, b - 420], [x0 + 520, b - 330], [x0 + 540, b]]), fill: rock }, g);
+        $('rect', { x: x0 + 190, y: b - 300, width: 140, height: 300, fill: '#06080e' }, g);
+        $('polygon', { points: P([[x0 + 150, b - 300], [x0 + 190, b - 300], [x0 + 190, b - 470], [x0 + 150, b - 440]]), fill: hi, opacity: 0.35 }, g);
+        const ox = 2250; $('polygon', { points: P([[ox - 36, b], [ox - 26, b - 640], [ox, b - 700], [ox + 26, b - 640], [ox + 36, b]]), fill: rock }, g);
+        for (let k = 0; k < 7; k++) $('rect', { x: ox - 7, y: b - 90 - k * 82, width: 14, height: 6, fill: d.glow, opacity: 0.45, 'data-pulse': k }, g); }
+      // hypostyle colonnade: standing columns (right half) with papyrus-bud capitals, broken shafts, lintels
+      const cols = [[760, 520, 1], [930, 380, 0], [1100, 640, 1], [1270, 460, 0], [1440, 700, 1], [1620, 420, 0], [1800, 600, 1], [1980, 360, 0]];
+      cols.forEach(([x, h, full], i) => { const b = hz + 40 + (i % 2) * 18, w = 92 + (i % 3) * 10, top = b - h;
+        $('rect', { x: x - w / 2 - 10, y: b - 24, width: w + 20, height: 24, fill: rock }, g);
+        if (full) { $('polygon', { points: P([[x - w / 2, b - 24], [x - w / 2 - 6, top + 40], [x - w * 0.8, top + 10], [x - w * 0.4, top - 36], [x, top - 52], [x + w * 0.4, top - 36], [x + w * 0.8, top + 10], [x + w / 2 + 6, top + 40], [x + w / 2, b - 24]]), fill: rock }, g); }
+        else { $('polygon', { points: P([[x - w / 2, b - 24], [x - w / 2, top + 20], [x - w * 0.2, top - 8 + 22 * r()], [x + w * 0.1, top + 14], [x + w * 0.3, top - 14 + 12 * r()], [x + w / 2, top + 26], [x + w / 2, b - 24]]), fill: rock }, g); }
+        $('polygon', { points: P([[x - w / 2, b - 24], [x - w / 2, top + 30], [x - w * 0.28, top + 30], [x - w * 0.34, b - 24]]), fill: hi, opacity: 0.35 }, g);
+        for (let k = -1; k <= 1; k++) $('rect', { x: x + k * 24 - 3, y: top + 60, width: 6, height: h - 110, fill: '#000', opacity: 0.22 }, g);
+        for (let k = 0; k < 3; k++) $('rect', { x: x - w / 2 + 6, y: top + 90 + k * 70, width: w - 12, height: 12, fill: d.glow, opacity: 0.22, 'data-pulse': i + k }, g); });
+      $('polygon', { points: P([[1100, hz - 600], [1440, hz - 660], [1440, hz - 610], [1100, hz - 555]]), fill: rock }, g);
+      // toppled drums lying on the ground
+      [[660, hz + 86, 160], [1710, hz + 98, 190]].forEach(([x, y, w]) => { $('polygon', { points: P([[x - w, y], [x - w + 12, y - 70], [x + w * 0.7, y - 76], [x + w, y]]), fill: rock }, g); $('polygon', { points: P([[x - w + 12, y - 70], [x + w * 0.7, y - 76], [x + w * 0.7, y - 62], [x - w + 14, y - 56]]), fill: hi, opacity: 0.35 }, g); });
+      if (storm) { $('rect', { x: -1600, y: -1600, width: 4300, height: 1600 + hz + 3000, fill: d.flash || '#cfe0ff', opacity: 0, 'data-flash': 1 }, g);
+        for (let i = 0; i < 130; i++) { const x = -1700 + r() * 4500, y = -1600 + r() * 3000, l = 70 + r() * 90; $('line', { x1: x, y1: y, x2: x - l * 0.28, y2: y + l, stroke: '#9fb4d8', 'stroke-width': 2.2, opacity: 0.28, 'data-rain': 20 + r() * 60, 'data-rx': x, 'data-ry': y }, g); } }
+    },
     lab(g, d, r) {              // SCP containment chamber: steel bulkheads, shattered blast door frame, HCl mist, flashing red beacons
       const hz = d.horizon, steel = d.rock || '#222933', dark = '#13171F', hi = '#364152';
       // steel wall panels & vertical bulkhead ribs
@@ -414,6 +443,9 @@
       o.mist.forEach((e, i) => e.setAttribute('cx', f2(((i * 517 + t * (12 + i * 3)) % 2600) - 700)));
       o.motes.forEach((m) => { const q = (t * m.sp + m.ph) % 1; m.e.setAttribute('cx', f2(m.x + 20 * Math.sin(t + m.ph * 9))); m.e.setAttribute('cy', f2(d.horizon + 300 - q * 1300)); m.e.setAttribute('opacity', f2(Math.sin(q * Math.PI) * 0.8)); });
       o.motif.querySelectorAll('[data-pulse]').forEach((e) => e.setAttribute('opacity', f2(0.45 + 0.45 * Math.sin(t * 3 + +e.getAttribute('data-pulse')))));
+      o.motif.querySelectorAll('[data-rain]').forEach((e) => { const sp = +e.getAttribute('data-rain'), ry = +e.getAttribute('data-ry'); const y = ((ry + 1600 + t * sp * 14) % 3000) - 1600; e.setAttribute('transform', `translate(${f2(-(y - ry) * 0.28)} ${f2(y - ry)})`); });
+      o.motif.querySelectorAll('[data-flash]').forEach((e) => e.setAttribute('opacity', f2(0.5 * Math.pow(Math.max(0, Math.sin(t * 0.93 + 0.7)), 40) + 0.4 * Math.pow(Math.max(0, Math.sin(t * 1.71 + 2.3)), 60))));
+      o.motif.querySelectorAll('[data-cloud]').forEach((e) => { const i = +e.getAttribute('data-cloud'); e.setAttribute('transform', `translate(${f2(40 * Math.sin(t * 0.07 + i) + t * 3 * (1 + i % 3 * 0.4))} 0)`); });
       o.motif.querySelectorAll('[data-shaft]').forEach((e) => e.setAttribute('opacity', f2(0.06 + 0.05 * Math.sin(t * 1.3 + +e.getAttribute('data-shaft')))));
       o.motif.querySelectorAll('[data-float]').forEach((e) => { const i = +e.getAttribute('data-float'); e.setAttribute('transform', `translate(${e.getAttribute('data-x')} ${f2(+e.getAttribute('data-y') + 18 * Math.sin(t * 1.4 + i))}) rotate(${f2(6 * Math.sin(t + i))})`); });
     }

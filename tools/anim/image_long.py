@@ -19,6 +19,17 @@ EXTS = ('jpg', 'jpeg', 'png', 'webp')
 OPTIONAL = {30: ['X04'], 34: ['X05'], 80: ['X01'], 81: ['X02'], 82: ['X03'], 83: ['X01'], 84: ['X03'], 85: ['X01']}
 
 # ------------------------------------------------------------------ map
+# shots with 'img —' in the script: assign nearest-meaning stock images (cutaways / flashback stand-ins)
+ASSIGN = {20: ['C03'], 21: ['B04'], 30: ['B06'], 32: ['D05'], 33: ['C01'], 34: ['B06'], 35: ['C04'], 41: ['D09'],
+          48: ['A11'], 78: ['C06'], 80: ['C06'], 81: ['C07'], 82: ['C10'], 83: ['D29'], 84: ['A07'], 85: ['C07'], 160: ['C06']}
+# per-image camera compensation (QA: weak frames get motion/zoom to compensate)
+IMG_CAM = {
+    'D45': dict(z=[1.15, 1.5], f=[[0.2, 0.68], [0.8, 0.68]]),            # long pan along the footprints
+    'D54': dict(z=[1.0, 1.45], f=[[0.5, 0.62], [0.5, 0.3]]),             # from behind: rise up to the head
+    'D63': dict(z=[1.25, 1.05], f=[[0.28, 0.68], [0.5, 0.45]]),          # feet left -> pull out
+    'D66': dict(z=[1.1, 1.9], f=[[0.5, 0.5], [0.56, 0.66]]),             # push to the burnt hand
+    'D69': dict(z=[1.05, 1.6], f=[[0.5, 0.55], [0.5, 0.62]]),            # slow push on the ripple
+}
 SHOT_RE = re.compile(r'^\[SHOT #(\d+) ([\d.]+) ([^|\]]*)\|([^|\]]*)\|\s*img ([^\]]*)\]')
 
 
@@ -55,7 +66,7 @@ def build_map(ep):
         t0 = s['t']; t1 = shots[i + 1]['t'] if i + 1 < len(shots) else D
         f0 = round(t0 * FPS); f1 = round(t1 * FPS) if i + 1 < len(shots) else round(D * FPS)
         S = sc[n]
-        imgs = S['imgs']
+        imgs = S['imgs'] or ASSIGN.get(n, [])
         fb = []
         for d in range(1, 8):  # nearest shots with images, prefer earlier then later
             for j in (i - d, i + d):
@@ -82,6 +93,8 @@ def build_map(ep):
         f_a = [focus[0] - dirx * amp / 2, focus[1]]
         f_b = [focus[0] + dirx * amp / 2, focus[1] - (0.05 if typ == 'low' else 0.0)]
         cam = dict(z=[z0, z1], f=[f_a, f_b], ease='smooth')
+        if primary in IMG_CAM and 'crash' not in txt:
+            ic = IMG_CAM[primary]; cam.update(z=ic['z'], f=ic['f'], ease='smooth')
         if 'crash' in txt:
             cam.update(z=[1.1, 3.0], f=[[0.5, 0.42], [0.5, 0.42]], ease='crash')
         elif 'speed ramp' in txt:
@@ -112,7 +125,14 @@ def build_map(ep):
              tints=[t for t in tl['tints'] if t.get('a', 0) > 0],
              black=tl['black'],
              flashback=[dict(t0=round(f['t0'], 3), t1=round(f['t1'], 3), kind='sepia' if 'sepia' in f['css'] else 'cold') for f in tl['filters']],
-             grain=True)
+             grain=True,
+             overlays=[
+               dict(img='E01', t0=2.0, t1=2.95, crop=[30, 240, 1860, 640], w=1300, x='c', y=90),
+               dict(img='E02', t0=4.95, t1=11.69, crop=[45, 235, 1830, 620], w=900, x='c', y=40),
+               dict(img='E03', t0=13.05, t1=19.4, crop=[45, 235, 1830, 620], w=900, x='c', y=40),
+               dict(img='E04', t0=19.5, t1=20.73, crop=[190, 110, 1500, 900], w=560, x='c', y=120),
+               dict(img='E05', t0=19.8, t1=20.73, crop=[0, 170, 1900, 780], w=640, x='c', y=640),
+               dict(img='E06', t0=464.23, t1=469.43, crop=[0, 0, 1920, 1080], w=1100, x='c', y=40)])
     return dict(w=W, h=H, fps=FPS, global_=g, shots=out)
 
 
@@ -327,10 +347,20 @@ def cmd_build(a):
     font = a.font
     ass_16x9(a.captions or f'{ep}/audio-anim-8min/captions.ass', f'{work}/captions16.ass', font)
     chain = global_filter(g, D) + [f"subtitles='{work}/captions16.ass'"]
-    open(f'{work}/post.txt', 'w').write(','.join(chain))
+    ovs = [o for o in g.get('overlays', []) if find_img(art, o['img'])]
+    inputs = []
+    fc = [f"[0:v]{','.join(chain)}[b0]"]
+    for k, o in enumerate(ovs):
+        cx, cy, cw, ch = o['crop']
+        inputs += ['-loop', '1', '-framerate', '30', '-i', find_img(art, o['img'])]
+        xe = '(W-w)/2' if o['x'] == 'c' else str(o['x'])
+        fc.append(f"[{k + 2}:v]crop={cw}:{ch}:{cx}:{cy},scale={o['w']}:-1,format=rgba,colorkey=black:0.12:0.10[o{k}]")
+        fc.append(f"[b{k}][o{k}]overlay={xe}:{o['y']}:enable='between(t,{o['t0']},{o['t1']})':shortest=0[b{k + 1}]")
+    open(f'{work}/post.txt', 'w').write(';'.join(fc))
+    last = f'[b{len(ovs)}]'
     audio = a.audio or f'{ep}/audio-anim-8min/mix-test.mp3'
     out = a.out or f'{ep}/apep-vs-thor-16x9.mp4'
-    run(['ffmpeg', '-v', 'error', '-y', '-i', f'{work}/silent.mp4', '-i', audio, '-filter_script:v', f'{work}/post.txt',
+    run(['ffmpeg', '-v', 'error', '-y', '-i', f'{work}/silent.mp4', '-i', audio] + inputs + ['-filter_complex_script', f'{work}/post.txt', '-map', last, '-map', '1:a',
          '-af', f'afade=t=out:st={D - 0.5:.2f}:d=0.5', '-t', f'{D}', '-c:v', 'libx264', '-preset', 'medium', '-crf', str(a.crf),
          '-maxrate', a.maxrate, '-bufsize', '5000k', '-pix_fmt', 'yuv420p', '-r', str(FPS), '-c:a', 'aac', '-b:a', '128k', '-ar', '48000',
          '-movflags', '+faststart', out])

@@ -6,3 +6,6 @@ __pycache__/
 *.onnx.json
 voices-*.bin
 
+episodes/apep-vs-thor-long/apep-vs-thor-8min.mp4
+build-8min/
+audio-anim-8min/*.wav

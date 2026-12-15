@@ -3,7 +3,7 @@
 (function (G) {
   const { $, clamp, lerp, ease, EASE, mulberry, rgb, mixc, hash, f2, ACTIONS, RIGS, setSil } = G;
   const W = 1080, H = 1920, GROUND = 880;
-  let TL = null, svg, defs, arena, layers = {}, fxList = [], textList = [], flashEl, tintEl, blackEl, glitchG, vigEl, splits = [], props = [], room = {}, scenesCache = null;
+  let TL = null, svg, defs, arena, layers = {}, fxList = [], textList = [], flashEl, tintEl, blackEl, glitchG, grainG, grainEls = [], vigEl, splits = [], props = [], room = {}, scenesCache = null;
 
   // ------------------------------------------------------------------ helpers
   const mixP = (a, b, w) => { const o = {}; for (const k in a) { const x = a[k], y = b[k] === undefined ? x : b[k]; o[k] = Array.isArray(x) ? x.map((v, i) => lerp(v, y[i], w)) : lerp(x, y, w); } return o; };
@@ -878,7 +878,9 @@
     tintEl.setAttribute('opacity', ta); tintEl.setAttribute('fill', tcol);
     let bl = 0; for (const b of (TL.black || [])) if (t >= b[0] && t < b[1]) bl = b[2] === undefined ? 1 : b[2]; blackEl.setAttribute('opacity', Math.max(bl, dip));
     // impact frame: B&W invert windows (TL.invert:[[t0,t1],...])
-    { let iv = 0; for (const w of (TL.invert || [])) if (t >= w[0] && t < w[1]) iv = 1; svg.style.filter = iv ? 'grayscale(1) invert(1) contrast(1.9)' : ''; }
+    { let iv = 0; for (const w of (TL.invert || [])) if (t >= w[0] && t < w[1]) iv = 1; let fcss = ''; for (const w of (TL.filters || [])) if (t >= w.t0 && t < w.t1) { fcss = w.css; if (w.grain) { const fr = Math.floor(t * 24); grainEls.forEach((e, i) => { e.setAttribute('x', f2(hash(fr * 1.7 + i) * W)); e.setAttribute('y', f2(hash(fr * 3.1 + i * 2.3) * H)); }); grainG.setAttribute('display', 'inline'); } }
+      if (!fcss) grainG.setAttribute('display', 'none');
+      svg.style.filter = iv ? 'grayscale(1) invert(1) contrast(1.9)' : fcss; }
     // glitch (rewind) windows
     let gl = 0; for (const w of (TL.glitch || [])) if (t >= w[0] && t < w[1]) gl = 1;
     glitchG.setAttribute('display', gl ? 'inline' : 'none');
@@ -1095,6 +1097,7 @@
     tintEl = $('rect', { x: 0, y: 0, width: W, height: H, fill: '#c4121f', opacity: 0 }, svg);
     textList.forEach((o) => svg.appendChild(o.g));
     glitchG = $('g', { display: 'none' }, svg); for (let i = 0; i < 10; i++) $('rect', { x: 0, y: 0, width: W, height: 20, fill: '#fff', opacity: 0.2 }, glitchG);
+    grainG = $('g', { display: 'none' }, svg); grainEls = Array.from({ length: 140 }, (_, i) => $('rect', { x: 0, y: 0, width: 3, height: 3, fill: i % 2 ? '#fff' : '#000', opacity: 0.16 + 0.1 * (i % 3) }, grainG));   // film grain (TL.filters[].grain)
     blackEl = $('rect', { x: 0, y: 0, width: W, height: H, fill: '#000', opacity: 0 }, svg);
     flashEl = $('rect', { x: 0, y: 0, width: W, height: H, fill: '#fff', opacity: 0 }, svg);
     fitText(); G.renderFrame(0);

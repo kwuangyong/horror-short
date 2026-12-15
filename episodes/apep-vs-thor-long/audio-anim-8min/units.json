@@ -1,0 +1,6393 @@
+[
+  {
+    "section": 0,
+    "text": "I am Apep, serpent of chaos.",
+    "speaker": "apep",
+    "line_first": true,
+    "anchor": 6.0,
+    "id": 0,
+    "file": "clips/u_00.wav",
+    "dur": 2.097,
+    "words": [
+      [
+        "I",
+        0.0,
+        0.062
+      ],
+      [
+        "am",
+        0.075,
+        0.249
+      ],
+      [
+        "Apep",
+        0.263,
+        0.705
+      ],
+      [
+        "serpent",
+        0.879,
+        1.294
+      ],
+      [
+        "of",
+        1.307,
+        1.387
+      ],
+      [
+        "chaos",
+        1.401,
+        2.003
+      ]
+    ]
+  },
+  {
+    "section": 0,
+    "text": "Each night I ambush Ra's sun-boat.",
+    "speaker": "apep",
+    "line_first": false,
+    "anchor": 6.0,
+    "id": 1,
+    "file": "clips/u_01.wav",
+    "dur": 2.097,
+    "words": [
+      [
+        "Each",
+        0.0,
+        0.175
+      ],
+      [
+        "night",
+        0.189,
+        0.492
+      ],
+      [
+        "I",
+        0.506,
+        0.63
+      ],
+      [
+        "ambush",
+        0.644,
+        1.112
+      ],
+      [
+        "Ra's",
+        1.126,
+        1.401
+      ],
+      [
+        "sun-boat",
+        1.415,
+        2.021
+      ]
+    ]
+  },
+  {
+    "section": 0,
+    "text": "Tonight, I devour you.",
+    "speaker": "apep",
+    "line_first": false,
+    "anchor": 6.0,
+    "id": 2,
+    "file": "clips/u_02.wav",
+    "dur": 1.585,
+    "words": [
+      [
+        "Tonight",
+        0.0,
+        0.411
+      ],
+      [
+        "I",
+        0.618,
+        0.714
+      ],
+      [
+        "devour",
+        0.728,
+        1.1
+      ],
+      [
+        "you",
+        1.114,
+        1.528
+      ]
+    ]
+  },
+  {
+    "section": 0,
+    "text": "I am Thor, son of Odin.",
+    "speaker": "thor",
+    "line_first": true,
+    "anchor": 16.4,
+    "id": 3,
+    "file": "clips/u_03.wav",
+    "dur": 2.051,
+    "words": [
+      [
+        "I",
+        0.0,
+        0.138
+      ],
+      [
+        "am",
+        0.167,
+        0.315
+      ],
+      [
+        "Thor",
+        0.344,
+        0.847
+      ],
+      [
+        "son",
+        1.024,
+        1.305
+      ],
+      [
+        "of",
+        1.335,
+        1.468
+      ],
+      [
+        "Odin",
+        1.497,
+        1.941
+      ]
+    ]
+  },
+  {
+    "section": 0,
+    "text": "I hooked the World Serpent.",
+    "speaker": "thor",
+    "line_first": false,
+    "anchor": 16.4,
+    "id": 4,
+    "file": "clips/u_04.wav",
+    "dur": 1.795,
+    "words": [
+      [
+        "I",
+        0.0,
+        0.088
+      ],
+      [
+        "hooked",
+        0.119,
+        0.494
+      ],
+      [
+        "the",
+        0.524,
+        0.644
+      ],
+      [
+        "World",
+        0.674,
+        1.064
+      ],
+      [
+        "Serpent",
+        1.094,
+        1.724
+      ]
+    ]
+  },
+  {
+    "section": 0,
+    "text": "Crawl back, worm.",
+    "speaker": "thor",
+    "line_first": false,
+    "anchor": 16.4,
+    "id": 5,
+    "file": "clips/u_05.wav",
+    "dur": 1.624,
+    "words": [
+      [
+        "Crawl",
+        0.0,
+        0.304
+      ],
+      [
+        "back",
+        0.335,
+        0.716
+      ],
+      [
+        "worm",
+        0.929,
+        1.478
+      ]
+    ]
+  },
+  {
+    "section": 0,
+    "text": "One of them cannot die.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 24.2,
+    "id": 6,
+    "file": "clips/u_06.wav",
+    "dur": 1.118,
+    "words": [
+      [
+        "One",
+        0.0,
+        0.126
+      ],
+      [
+        "of",
+        0.136,
+        0.199
+      ],
+      [
+        "them",
+        0.21,
+        0.387
+      ],
+      [
+        "cannot",
+        0.398,
+        0.712
+      ],
+      [
+        "die",
+        0.722,
+        1.057
+      ]
+    ]
+  },
+  {
+    "section": 0,
+    "text": "The other once hooked a world serpent.",
+    "speaker": "narrator",
+    "line_first": false,
+    "anchor": 24.2,
+    "id": 7,
+    "file": "clips/u_07.wav",
+    "dur": 1.63,
+    "words": [
+      [
+        "The",
+        0.0,
+        0.064
+      ],
+      [
+        "other",
+        0.074,
+        0.288
+      ],
+      [
+        "once",
+        0.298,
+        0.511
+      ],
+      [
+        "hooked",
+        0.522,
+        0.725
+      ],
+      [
+        "a",
+        0.735,
+        0.799
+      ],
+      [
+        "world",
+        0.81,
+        1.076
+      ],
+      [
+        "serpent",
+        1.087,
+        1.567
+      ]
+    ]
+  },
+  {
+    "section": 0,
+    "text": "Endless rebirth against a hammer that never misses.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 29.4,
+    "id": 8,
+    "file": "clips/u_08.wav",
+    "dur": 2.398,
+    "words": [
+      [
+        "Endless",
+        0.0,
+        0.343
+      ],
+      [
+        "rebirth",
+        0.354,
+        0.75
+      ],
+      [
+        "against",
+        0.761,
+        1.046
+      ],
+      [
+        "a",
+        1.057,
+        1.101
+      ],
+      [
+        "hammer",
+        1.112,
+        1.442
+      ],
+      [
+        "that",
+        1.453,
+        1.585
+      ],
+      [
+        "never",
+        1.595,
+        1.837
+      ],
+      [
+        "misses",
+        1.848,
+        2.342
+      ]
+    ]
+  },
+  {
+    "section": 0,
+    "text": "But tonight, one small light will decide it.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 32.8,
+    "id": 9,
+    "file": "clips/u_09.wav",
+    "dur": 2.228,
+    "words": [
+      [
+        "But",
+        0.0,
+        0.083
+      ],
+      [
+        "tonight",
+        0.093,
+        0.471
+      ],
+      [
+        "one",
+        0.654,
+        0.912
+      ],
+      [
+        "small",
+        0.923,
+        1.246
+      ],
+      [
+        "light",
+        1.257,
+        1.462
+      ],
+      [
+        "will",
+        1.473,
+        1.57
+      ],
+      [
+        "decide",
+        1.581,
+        1.969
+      ],
+      [
+        "it",
+        1.979,
+        2.162
+      ]
+    ]
+  },
+  {
+    "section": 1,
+    "text": "At a Karnak dig camp, the team counted heads, but one was missing.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 36.0,
+    "id": 10,
+    "file": "clips/u_10.wav",
+    "dur": 3.849,
+    "words": [
+      [
+        "At",
+        0.0,
+        0.076
+      ],
+      [
+        "a",
+        0.087,
+        0.142
+      ],
+      [
+        "Karnak",
+        0.154,
+        0.621
+      ],
+      [
+        "dig",
+        0.632,
+        0.843
+      ],
+      [
+        "camp",
+        0.854,
+        1.221
+      ],
+      [
+        "the",
+        1.421,
+        1.532
+      ],
+      [
+        "team",
+        1.544,
+        1.833
+      ],
+      [
+        "counted",
+        1.844,
+        2.177
+      ],
+      [
+        "heads",
+        2.189,
+        2.611
+      ],
+      [
+        "but",
+        2.8,
+        2.945
+      ],
+      [
+        "one",
+        2.956,
+        3.178
+      ],
+      [
+        "was",
+        3.189,
+        3.334
+      ],
+      [
+        "missing",
+        3.345,
+        3.779
+      ]
+    ]
+  },
+  {
+    "section": 1,
+    "text": "That kid had wandered off, following a glowing scarab.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 40.8,
+    "id": 11,
+    "file": "clips/u_11.wav",
+    "dur": 2.74,
+    "words": [
+      [
+        "That",
+        0.0,
+        0.184
+      ],
+      [
+        "kid",
+        0.195,
+        0.403
+      ],
+      [
+        "had",
+        0.414,
+        0.568
+      ],
+      [
+        "wandered",
+        0.579,
+        0.93
+      ],
+      [
+        "off",
+        0.94,
+        1.226
+      ],
+      [
+        "following",
+        1.368,
+        1.763
+      ],
+      [
+        "a",
+        1.774,
+        1.829
+      ],
+      [
+        "glowing",
+        1.84,
+        2.18
+      ],
+      [
+        "scarab",
+        2.191,
+        2.629
+      ]
+    ]
+  },
+  {
+    "section": 1,
+    "text": "The scarab led them through the storm, into a flooded hall.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 45.6,
+    "id": 12,
+    "file": "clips/u_12.wav",
+    "dur": 2.825,
+    "words": [
+      [
+        "The",
+        0.0,
+        0.056
+      ],
+      [
+        "scarab",
+        0.067,
+        0.476
+      ],
+      [
+        "led",
+        0.487,
+        0.653
+      ],
+      [
+        "them",
+        0.664,
+        0.83
+      ],
+      [
+        "through",
+        0.841,
+        1.029
+      ],
+      [
+        "the",
+        1.04,
+        1.128
+      ],
+      [
+        "storm",
+        1.139,
+        1.537
+      ],
+      [
+        "into",
+        1.758,
+        1.979
+      ],
+      [
+        "a",
+        1.99,
+        2.046
+      ],
+      [
+        "flooded",
+        2.057,
+        2.388
+      ],
+      [
+        "hall",
+        2.399,
+        2.786
+      ]
+    ]
+  },
+  {
+    "section": 1,
+    "text": "Something beneath the black water was listening.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 48.0,
+    "id": 13,
+    "file": "clips/u_13.wav",
+    "dur": 2.057,
+    "words": [
+      [
+        "Something",
+        0.0,
+        0.357
+      ],
+      [
+        "beneath",
+        0.367,
+        0.662
+      ],
+      [
+        "the",
+        0.673,
+        0.76
+      ],
+      [
+        "black",
+        0.771,
+        1.043
+      ],
+      [
+        "water",
+        1.054,
+        1.349
+      ],
+      [
+        "was",
+        1.36,
+        1.523
+      ],
+      [
+        "listening",
+        1.534,
+        2.003
+      ]
+    ]
+  },
+  {
+    "section": 1,
+    "text": "Inside lay a wax serpent, bound in red cord to seal Apep.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 50.4,
+    "id": 14,
+    "file": "clips/u_14.wav",
+    "dur": 3.166,
+    "words": [
+      [
+        "Inside",
+        0.0,
+        0.403
+      ],
+      [
+        "lay",
+        0.414,
+        0.58
+      ],
+      [
+        "a",
+        0.591,
+        0.646
+      ],
+      [
+        "wax",
+        0.657,
+        0.944
+      ],
+      [
+        "serpent",
+        0.955,
+        1.342
+      ],
+      [
+        "bound",
+        1.529,
+        1.805
+      ],
+      [
+        "in",
+        1.816,
+        1.927
+      ],
+      [
+        "red",
+        1.938,
+        2.136
+      ],
+      [
+        "cord",
+        2.148,
+        2.424
+      ],
+      [
+        "to",
+        2.435,
+        2.512
+      ],
+      [
+        "seal",
+        2.523,
+        2.777
+      ],
+      [
+        "Apep",
+        2.788,
+        3.196
+      ]
+    ]
+  },
+  {
+    "section": 1,
+    "text": "The rite was simple: bind him with cord, then burn him.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 55.2,
+    "id": 15,
+    "file": "clips/u_15.wav",
+    "dur": 2.996,
+    "words": [
+      [
+        "The",
+        0.0,
+        0.055
+      ],
+      [
+        "rite",
+        0.066,
+        0.32
+      ],
+      [
+        "was",
+        0.331,
+        0.474
+      ],
+      [
+        "simple",
+        0.485,
+        0.86
+      ],
+      [
+        "bind",
+        1.125,
+        1.378
+      ],
+      [
+        "him",
+        1.389,
+        1.511
+      ],
+      [
+        "with",
+        1.522,
+        1.665
+      ],
+      [
+        "cord",
+        1.676,
+        2.007
+      ],
+      [
+        "then",
+        2.216,
+        2.415
+      ],
+      [
+        "burn",
+        2.426,
+        2.658
+      ],
+      [
+        "him",
+        2.669,
+        2.933
+      ]
+    ]
+  },
+  {
+    "section": 1,
+    "text": "Priests needed it, because every night Apep ambushed Ra's boat.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 57.6,
+    "id": 16,
+    "file": "clips/u_16.wav",
+    "dur": 3.166,
+    "words": [
+      [
+        "Priests",
+        0.0,
+        0.307
+      ],
+      [
+        "needed",
+        0.318,
+        0.59
+      ],
+      [
+        "it",
+        0.601,
+        0.732
+      ],
+      [
+        "because",
+        0.949,
+        1.265
+      ],
+      [
+        "every",
+        1.276,
+        1.494
+      ],
+      [
+        "night",
+        1.504,
+        1.711
+      ],
+      [
+        "Apep",
+        1.722,
+        2.027
+      ],
+      [
+        "ambushed",
+        2.038,
+        2.462
+      ],
+      [
+        "Ra's",
+        2.473,
+        2.756
+      ],
+      [
+        "boat",
+        2.767,
+        3.094
+      ]
+    ]
+  },
+  {
+    "section": 1,
+    "text": "Then Apep rose, and the night itself stopped.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 61.2,
+    "id": 17,
+    "file": "clips/u_17.wav",
+    "dur": 2.484,
+    "words": [
+      [
+        "Then",
+        0.0,
+        0.156
+      ],
+      [
+        "Apep",
+        0.167,
+        0.478
+      ],
+      [
+        "rose",
+        0.49,
+        0.946
+      ],
+      [
+        "and",
+        1.135,
+        1.246
+      ],
+      [
+        "the",
+        1.257,
+        1.313
+      ],
+      [
+        "night",
+        1.324,
+        1.547
+      ],
+      [
+        "itself",
+        1.558,
+        1.914
+      ],
+      [
+        "stopped",
+        1.925,
+        2.415
+      ]
+    ]
+  },
+  {
+    "section": 1,
+    "text": "Set's spear and Ra's golden cat drove him back, until dawn.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 64.8,
+    "id": 18,
+    "file": "clips/u_18.wav",
+    "dur": 3.422,
+    "words": [
+      [
+        "Set's",
+        0.0,
+        0.279
+      ],
+      [
+        "spear",
+        0.29,
+        0.666
+      ],
+      [
+        "and",
+        0.677,
+        0.788
+      ],
+      [
+        "Ra's",
+        0.799,
+        1.075
+      ],
+      [
+        "golden",
+        1.086,
+        1.429
+      ],
+      [
+        "cat",
+        1.441,
+        1.695
+      ],
+      [
+        "drove",
+        1.706,
+        1.95
+      ],
+      [
+        "him",
+        1.961,
+        2.082
+      ],
+      [
+        "back",
+        2.093,
+        2.425
+      ],
+      [
+        "until",
+        2.647,
+        2.912
+      ],
+      [
+        "dawn",
+        2.923,
+        3.333
+      ]
+    ]
+  },
+  {
+    "section": 1,
+    "text": "But the next night, the serpent was whole again.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 68.4,
+    "id": 19,
+    "file": "clips/u_19.wav",
+    "dur": 2.228,
+    "words": [
+      [
+        "But",
+        0.0,
+        0.058
+      ],
+      [
+        "the",
+        0.069,
+        0.146
+      ],
+      [
+        "next",
+        0.157,
+        0.432
+      ],
+      [
+        "night",
+        0.443,
+        0.728
+      ],
+      [
+        "the",
+        0.915,
+        1.014
+      ],
+      [
+        "serpent",
+        1.025,
+        1.388
+      ],
+      [
+        "was",
+        1.399,
+        1.519
+      ],
+      [
+        "whole",
+        1.53,
+        1.75
+      ],
+      [
+        "again",
+        1.761,
+        2.157
+      ]
+    ]
+  },
+  {
+    "section": 1,
+    "text": "So priests made a wax double, to bind what could not die.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 72.0,
+    "id": 20,
+    "file": "clips/u_20.wav",
+    "dur": 3.081,
+    "words": [
+      [
+        "So",
+        0.0,
+        0.182
+      ],
+      [
+        "priests",
+        0.193,
+        0.616
+      ],
+      [
+        "made",
+        0.627,
+        0.779
+      ],
+      [
+        "a",
+        0.79,
+        0.844
+      ],
+      [
+        "wax",
+        0.855,
+        1.191
+      ],
+      [
+        "double",
+        1.202,
+        1.538
+      ],
+      [
+        "to",
+        1.701,
+        1.798
+      ],
+      [
+        "bind",
+        1.809,
+        2.145
+      ],
+      [
+        "what",
+        2.156,
+        2.286
+      ],
+      [
+        "could",
+        2.297,
+        2.438
+      ],
+      [
+        "not",
+        2.449,
+        2.655
+      ],
+      [
+        "die",
+        2.666,
+        3.013
+      ]
+    ]
+  },
+  {
+    "section": 1,
+    "text": "But the kid touched it, so the cord began to crack.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 74.4,
+    "id": 21,
+    "file": "clips/u_21.wav",
+    "dur": 2.569,
+    "words": [
+      [
+        "But",
+        0.0,
+        0.058
+      ],
+      [
+        "the",
+        0.069,
+        0.157
+      ],
+      [
+        "kid",
+        0.168,
+        0.422
+      ],
+      [
+        "touched",
+        0.433,
+        0.752
+      ],
+      [
+        "it",
+        0.763,
+        0.884
+      ],
+      [
+        "so",
+        1.071,
+        1.237
+      ],
+      [
+        "the",
+        1.248,
+        1.336
+      ],
+      [
+        "cord",
+        1.347,
+        1.622
+      ],
+      [
+        "began",
+        1.633,
+        1.93
+      ],
+      [
+        "to",
+        1.941,
+        2.018
+      ],
+      [
+        "crack",
+        2.029,
+        2.503
+      ]
+    ]
+  },
+  {
+    "section": 1,
+    "text": "Then the river boiled, and Apep rose.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 84.0,
+    "id": 22,
+    "file": "clips/u_22.wav",
+    "dur": 2.142,
+    "words": [
+      [
+        "Then",
+        0.0,
+        0.184
+      ],
+      [
+        "the",
+        0.194,
+        0.271
+      ],
+      [
+        "river",
+        0.281,
+        0.531
+      ],
+      [
+        "boiled",
+        0.542,
+        0.933
+      ],
+      [
+        "and",
+        1.118,
+        1.248
+      ],
+      [
+        "Apep",
+        1.259,
+        1.563
+      ],
+      [
+        "rose",
+        1.574,
+        2.085
+      ]
+    ]
+  },
+  {
+    "section": 1,
+    "text": "His coils spanned the Nile, and the temple shrank beneath him.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 86.4,
+    "id": 23,
+    "file": "clips/u_23.wav",
+    "dur": 2.91,
+    "words": [
+      [
+        "His",
+        0.0,
+        0.141
+      ],
+      [
+        "coils",
+        0.152,
+        0.544
+      ],
+      [
+        "spanned",
+        0.554,
+        0.848
+      ],
+      [
+        "the",
+        0.859,
+        0.903
+      ],
+      [
+        "Nile",
+        0.913,
+        1.305
+      ],
+      [
+        "and",
+        1.523,
+        1.588
+      ],
+      [
+        "the",
+        1.599,
+        1.675
+      ],
+      [
+        "temple",
+        1.686,
+        1.99
+      ],
+      [
+        "shrank",
+        2.001,
+        2.338
+      ],
+      [
+        "beneath",
+        2.349,
+        2.61
+      ],
+      [
+        "him",
+        2.621,
+        2.861
+      ]
+    ]
+  },
+  {
+    "section": 2,
+    "text": "He struck for the kid, but lightning fell first.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 88.8,
+    "id": 24,
+    "file": "clips/u_24.wav",
+    "dur": 2.569,
+    "words": [
+      [
+        "He",
+        0.0,
+        0.084
+      ],
+      [
+        "struck",
+        0.095,
+        0.43
+      ],
+      [
+        "for",
+        0.441,
+        0.541
+      ],
+      [
+        "the",
+        0.552,
+        0.641
+      ],
+      [
+        "kid",
+        0.653,
+        0.965
+      ],
+      [
+        "but",
+        1.188,
+        1.355
+      ],
+      [
+        "lightning",
+        1.366,
+        1.734
+      ],
+      [
+        "fell",
+        1.745,
+        1.98
+      ],
+      [
+        "first",
+        1.991,
+        2.504
+      ]
+    ]
+  },
+  {
+    "section": 2,
+    "text": "Thor crashed down in his goat cart, and caught the fangs on Mjolnir.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 91.3,
+    "id": 25,
+    "file": "clips/u_25.wav",
+    "dur": 3.252,
+    "words": [
+      [
+        "Thor",
+        0.0,
+        0.123
+      ],
+      [
+        "crashed",
+        0.134,
+        0.483
+      ],
+      [
+        "down",
+        0.494,
+        0.713
+      ],
+      [
+        "in",
+        0.724,
+        0.778
+      ],
+      [
+        "his",
+        0.789,
+        0.909
+      ],
+      [
+        "goat",
+        0.92,
+        1.128
+      ],
+      [
+        "cart",
+        1.139,
+        1.445
+      ],
+      [
+        "and",
+        1.653,
+        1.762
+      ],
+      [
+        "caught",
+        1.773,
+        1.991
+      ],
+      [
+        "the",
+        2.002,
+        2.068
+      ],
+      [
+        "fangs",
+        2.079,
+        2.439
+      ],
+      [
+        "on",
+        2.45,
+        2.57
+      ],
+      [
+        "Mjolnir",
+        2.581,
+        3.215
+      ]
+    ]
+  },
+  {
+    "section": 2,
+    "text": "Behind him, a small kid stood frozen.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 98.8,
+    "id": 26,
+    "file": "clips/u_26.wav",
+    "dur": 2.228,
+    "words": [
+      [
+        "Behind",
+        0.0,
+        0.287
+      ],
+      [
+        "him",
+        0.297,
+        0.494
+      ],
+      [
+        "a",
+        0.713,
+        0.767
+      ],
+      [
+        "small",
+        0.778,
+        1.139
+      ],
+      [
+        "kid",
+        1.15,
+        1.39
+      ],
+      [
+        "stood",
+        1.401,
+        1.664
+      ],
+      [
+        "frozen",
+        1.675,
+        2.177
+      ]
+    ]
+  },
+  {
+    "section": 2,
+    "text": "Thor never turned, but the kid understood.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 101.3,
+    "id": 27,
+    "file": "clips/u_27.wav",
+    "dur": 2.057,
+    "words": [
+      [
+        "Thor",
+        0.0,
+        0.113
+      ],
+      [
+        "never",
+        0.124,
+        0.393
+      ],
+      [
+        "turned",
+        0.404,
+        0.78
+      ],
+      [
+        "but",
+        0.942,
+        1.049
+      ],
+      [
+        "the",
+        1.06,
+        1.146
+      ],
+      [
+        "kid",
+        1.157,
+        1.394
+      ],
+      [
+        "understood",
+        1.405,
+        2.007
+      ]
+    ]
+  },
+  {
+    "section": 2,
+    "text": "The kid ran for the toppled sphinx.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 101.3,
+    "id": 28,
+    "file": "clips/u_28.wav",
+    "dur": 1.886,
+    "words": [
+      [
+        "The",
+        0.0,
+        0.056
+      ],
+      [
+        "kid",
+        0.067,
+        0.312
+      ],
+      [
+        "ran",
+        0.324,
+        0.616
+      ],
+      [
+        "for",
+        0.627,
+        0.733
+      ],
+      [
+        "the",
+        0.744,
+        0.826
+      ],
+      [
+        "toppled",
+        0.838,
+        1.223
+      ],
+      [
+        "sphinx",
+        1.234,
+        1.806
+      ]
+    ]
+  },
+  {
+    "section": 2,
+    "text": "Now it was thunder against chaos, and neither would yield.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 106.3,
+    "id": 29,
+    "file": "clips/u_29.wav",
+    "dur": 2.825,
+    "words": [
+      [
+        "Now",
+        0.0,
+        0.267
+      ],
+      [
+        "it",
+        0.278,
+        0.333
+      ],
+      [
+        "was",
+        0.344,
+        0.509
+      ],
+      [
+        "thunder",
+        0.52,
+        0.805
+      ],
+      [
+        "against",
+        0.816,
+        1.135
+      ],
+      [
+        "chaos",
+        1.146,
+        1.618
+      ],
+      [
+        "and",
+        1.805,
+        1.97
+      ],
+      [
+        "neither",
+        1.98,
+        2.211
+      ],
+      [
+        "would",
+        2.222,
+        2.343
+      ],
+      [
+        "yield",
+        2.354,
+        2.771
+      ]
+    ]
+  },
+  {
+    "section": 2,
+    "text": "Could a hammer even wound something born of chaos?",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 111.3,
+    "id": 30,
+    "file": "clips/u_30.wav",
+    "dur": 2.228,
+    "words": [
+      [
+        "Could",
+        0.0,
+        0.089
+      ],
+      [
+        "a",
+        0.1,
+        0.144
+      ],
+      [
+        "hammer",
+        0.155,
+        0.506
+      ],
+      [
+        "even",
+        0.517,
+        0.748
+      ],
+      [
+        "wound",
+        0.759,
+        0.978
+      ],
+      [
+        "something",
+        0.989,
+        1.308
+      ],
+      [
+        "born",
+        1.319,
+        1.527
+      ],
+      [
+        "of",
+        1.538,
+        1.615
+      ],
+      [
+        "chaos",
+        1.626,
+        2.175
+      ]
+    ]
+  },
+  {
+    "section": 2,
+    "text": "He tightened his iron gloves, because without them he could not hold the haft.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 113.8,
+    "id": 31,
+    "file": "clips/u_31.wav",
+    "dur": 3.508,
+    "words": [
+      [
+        "He",
+        0.0,
+        0.083
+      ],
+      [
+        "tightened",
+        0.094,
+        0.432
+      ],
+      [
+        "his",
+        0.443,
+        0.607
+      ],
+      [
+        "iron",
+        0.618,
+        0.901
+      ],
+      [
+        "gloves",
+        0.912,
+        1.359
+      ],
+      [
+        "because",
+        1.512,
+        1.785
+      ],
+      [
+        "without",
+        1.796,
+        2.09
+      ],
+      [
+        "them",
+        2.101,
+        2.232
+      ],
+      [
+        "he",
+        2.243,
+        2.363
+      ],
+      [
+        "could",
+        2.374,
+        2.516
+      ],
+      [
+        "not",
+        2.526,
+        2.701
+      ],
+      [
+        "hold",
+        2.712,
+        2.919
+      ],
+      [
+        "the",
+        2.93,
+        2.974
+      ],
+      [
+        "haft",
+        2.985,
+        3.443
+      ]
+    ]
+  },
+  {
+    "section": 2,
+    "text": "Neither of them blinked, and the rain fell between them.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 123.8,
+    "id": 32,
+    "file": "clips/u_32.wav",
+    "dur": 2.484,
+    "words": [
+      [
+        "Neither",
+        0.0,
+        0.29
+      ],
+      [
+        "of",
+        0.301,
+        0.388
+      ],
+      [
+        "them",
+        0.399,
+        0.541
+      ],
+      [
+        "blinked",
+        0.552,
+        0.923
+      ],
+      [
+        "and",
+        1.109,
+        1.196
+      ],
+      [
+        "the",
+        1.207,
+        1.283
+      ],
+      [
+        "rain",
+        1.294,
+        1.578
+      ],
+      [
+        "fell",
+        1.589,
+        1.829
+      ],
+      [
+        "between",
+        1.84,
+        2.168
+      ],
+      [
+        "them",
+        2.178,
+        2.419
+      ]
+    ]
+  },
+  {
+    "section": 3,
+    "text": "Thor struck first, because his hammer never misses.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 128.8,
+    "id": 33,
+    "file": "clips/u_33.wav",
+    "dur": 2.569,
+    "words": [
+      [
+        "Thor",
+        0.0,
+        0.15
+      ],
+      [
+        "struck",
+        0.161,
+        0.452
+      ],
+      [
+        "first",
+        0.463,
+        0.883
+      ],
+      [
+        "because",
+        1.045,
+        1.336
+      ],
+      [
+        "his",
+        1.347,
+        1.454
+      ],
+      [
+        "hammer",
+        1.465,
+        1.756
+      ],
+      [
+        "never",
+        1.767,
+        2.015
+      ],
+      [
+        "misses",
+        2.026,
+        2.511
+      ]
+    ]
+  },
+  {
+    "section": 3,
+    "text": "It flew home to his iron glove.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 136.3,
+    "id": 34,
+    "file": "clips/u_34.wav",
+    "dur": 1.63,
+    "words": [
+      [
+        "It",
+        0.0,
+        0.068
+      ],
+      [
+        "flew",
+        0.079,
+        0.344
+      ],
+      [
+        "home",
+        0.355,
+        0.577
+      ],
+      [
+        "to",
+        0.588,
+        0.683
+      ],
+      [
+        "his",
+        0.694,
+        0.842
+      ],
+      [
+        "iron",
+        0.853,
+        1.139
+      ],
+      [
+        "glove",
+        1.149,
+        1.573
+      ]
+    ]
+  },
+  {
+    "section": 3,
+    "text": "Apep let the hammer land, because he wanted to see its limits.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 138.8,
+    "id": 35,
+    "file": "clips/u_35.wav",
+    "dur": 3.081,
+    "words": [
+      [
+        "Apep",
+        0.0,
+        0.284
+      ],
+      [
+        "let",
+        0.295,
+        0.448
+      ],
+      [
+        "the",
+        0.459,
+        0.525
+      ],
+      [
+        "hammer",
+        0.536,
+        0.853
+      ],
+      [
+        "land",
+        0.864,
+        1.214
+      ],
+      [
+        "because",
+        1.4,
+        1.684
+      ],
+      [
+        "he",
+        1.695,
+        1.782
+      ],
+      [
+        "wanted",
+        1.793,
+        2.056
+      ],
+      [
+        "to",
+        2.067,
+        2.132
+      ],
+      [
+        "see",
+        2.143,
+        2.351
+      ],
+      [
+        "its",
+        2.362,
+        2.482
+      ],
+      [
+        "limits",
+        2.493,
+        2.974
+      ]
+    ]
+  },
+  {
+    "section": 3,
+    "text": "But Apep answered, and his body rose beneath Thor's feet.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 141.3,
+    "id": 36,
+    "file": "clips/u_36.wav",
+    "dur": 2.996,
+    "words": [
+      [
+        "But",
+        0.0,
+        0.062
+      ],
+      [
+        "Apep",
+        0.073,
+        0.371
+      ],
+      [
+        "answered",
+        0.382,
+        0.791
+      ],
+      [
+        "and",
+        0.978,
+        1.111
+      ],
+      [
+        "his",
+        1.122,
+        1.243
+      ],
+      [
+        "body",
+        1.254,
+        1.574
+      ],
+      [
+        "rose",
+        1.585,
+        1.894
+      ],
+      [
+        "beneath",
+        1.905,
+        2.225
+      ],
+      [
+        "Thor's",
+        2.236,
+        2.557
+      ],
+      [
+        "feet",
+        2.568,
+        2.932
+      ]
+    ]
+  },
+  {
+    "section": 3,
+    "text": "Slabs buckled, and the riverbank turned into a bridge of scales.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 143.8,
+    "id": 37,
+    "file": "clips/u_37.wav",
+    "dur": 3.337,
+    "words": [
+      [
+        "Slabs",
+        0.0,
+        0.436
+      ],
+      [
+        "buckled",
+        0.448,
+        0.827
+      ],
+      [
+        "and",
+        0.994,
+        1.116
+      ],
+      [
+        "the",
+        1.128,
+        1.206
+      ],
+      [
+        "riverbank",
+        1.217,
+        1.752
+      ],
+      [
+        "turned",
+        1.763,
+        2.031
+      ],
+      [
+        "into",
+        2.042,
+        2.231
+      ],
+      [
+        "a",
+        2.243,
+        2.298
+      ],
+      [
+        "bridge",
+        2.309,
+        2.577
+      ],
+      [
+        "of",
+        2.588,
+        2.666
+      ],
+      [
+        "scales",
+        2.677,
+        3.268
+      ]
+    ]
+  },
+  {
+    "section": 3,
+    "text": "He leapt from coil to coil, but the head kept rising higher.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 146.3,
+    "id": 38,
+    "file": "clips/u_38.wav",
+    "dur": 3.081,
+    "words": [
+      [
+        "He",
+        0.0,
+        0.061
+      ],
+      [
+        "leapt",
+        0.071,
+        0.31
+      ],
+      [
+        "from",
+        0.321,
+        0.462
+      ],
+      [
+        "coil",
+        0.473,
+        0.798
+      ],
+      [
+        "to",
+        0.809,
+        0.907
+      ],
+      [
+        "coil",
+        0.918,
+        1.319
+      ],
+      [
+        "but",
+        1.536,
+        1.645
+      ],
+      [
+        "the",
+        1.656,
+        1.731
+      ],
+      [
+        "head",
+        1.742,
+        1.981
+      ],
+      [
+        "kept",
+        1.992,
+        2.22
+      ],
+      [
+        "rising",
+        2.231,
+        2.599
+      ],
+      [
+        "higher",
+        2.61,
+        3.044
+      ]
+    ]
+  },
+  {
+    "section": 3,
+    "text": "So Thor drove his goats along the serpent's back, hunting the head.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 148.8,
+    "id": 39,
+    "file": "clips/u_39.wav",
+    "dur": 3.166,
+    "words": [
+      [
+        "So",
+        0.0,
+        0.219
+      ],
+      [
+        "Thor",
+        0.229,
+        0.48
+      ],
+      [
+        "drove",
+        0.49,
+        0.73
+      ],
+      [
+        "his",
+        0.741,
+        0.871
+      ],
+      [
+        "goats",
+        0.882,
+        1.11
+      ],
+      [
+        "along",
+        1.121,
+        1.382
+      ],
+      [
+        "the",
+        1.393,
+        1.458
+      ],
+      [
+        "serpent's",
+        1.469,
+        1.872
+      ],
+      [
+        "back",
+        1.883,
+        2.22
+      ],
+      [
+        "hunting",
+        2.437,
+        2.698
+      ],
+      [
+        "the",
+        2.709,
+        2.764
+      ],
+      [
+        "head",
+        2.774,
+        3.112
+      ]
+    ]
+  },
+  {
+    "section": 3,
+    "text": "Then he called the storm, and lightning crawled up his hammer.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 158.8,
+    "id": 40,
+    "file": "clips/u_40.wav",
+    "dur": 2.74,
+    "words": [
+      [
+        "Then",
+        0.0,
+        0.167
+      ],
+      [
+        "he",
+        0.178,
+        0.299
+      ],
+      [
+        "called",
+        0.31,
+        0.553
+      ],
+      [
+        "the",
+        0.564,
+        0.641
+      ],
+      [
+        "storm",
+        0.652,
+        1.038
+      ],
+      [
+        "and",
+        1.248,
+        1.369
+      ],
+      [
+        "lightning",
+        1.38,
+        1.734
+      ],
+      [
+        "crawled",
+        1.745,
+        2.054
+      ],
+      [
+        "up",
+        2.065,
+        2.175
+      ],
+      [
+        "his",
+        2.186,
+        2.285
+      ],
+      [
+        "hammer",
+        2.296,
+        2.705
+      ]
+    ]
+  },
+  {
+    "section": 3,
+    "text": "The bolt tore scales away, but Apep did not fall.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 163.8,
+    "id": 41,
+    "file": "clips/u_41.wav",
+    "dur": 2.74,
+    "words": [
+      [
+        "The",
+        0.0,
+        0.048
+      ],
+      [
+        "bolt",
+        0.059,
+        0.301
+      ],
+      [
+        "tore",
+        0.312,
+        0.544
+      ],
+      [
+        "scales",
+        0.555,
+        0.93
+      ],
+      [
+        "away",
+        0.941,
+        1.283
+      ],
+      [
+        "but",
+        1.503,
+        1.624
+      ],
+      [
+        "Apep",
+        1.635,
+        1.955
+      ],
+      [
+        "did",
+        1.966,
+        2.088
+      ],
+      [
+        "not",
+        2.099,
+        2.286
+      ],
+      [
+        "fall",
+        2.297,
+        2.705
+      ]
+    ]
+  },
+  {
+    "section": 3,
+    "text": "The wound simply closed, because chaos does not stay broken.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 168.8,
+    "id": 42,
+    "file": "clips/u_42.wav",
+    "dur": 3.252,
+    "words": [
+      [
+        "The",
+        0.0,
+        0.055
+      ],
+      [
+        "wound",
+        0.066,
+        0.34
+      ],
+      [
+        "simply",
+        0.351,
+        0.668
+      ],
+      [
+        "closed",
+        0.679,
+        1.171
+      ],
+      [
+        "because",
+        1.314,
+        1.631
+      ],
+      [
+        "chaos",
+        1.642,
+        2.069
+      ],
+      [
+        "does",
+        2.08,
+        2.222
+      ],
+      [
+        "not",
+        2.233,
+        2.463
+      ],
+      [
+        "stay",
+        2.474,
+        2.714
+      ],
+      [
+        "broken",
+        2.725,
+        3.196
+      ]
+    ]
+  },
+  {
+    "section": 3,
+    "text": "Beyond the ruins, the dig team searched the dark for one small light.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 173.8,
+    "id": 43,
+    "file": "clips/u_43.wav",
+    "dur": 3.508,
+    "words": [
+      [
+        "Beyond",
+        0.0,
+        0.302
+      ],
+      [
+        "the",
+        0.313,
+        0.368
+      ],
+      [
+        "ruins",
+        0.379,
+        0.843
+      ],
+      [
+        "the",
+        0.998,
+        1.119
+      ],
+      [
+        "dig",
+        1.13,
+        1.351
+      ],
+      [
+        "team",
+        1.362,
+        1.616
+      ],
+      [
+        "searched",
+        1.627,
+        2.002
+      ],
+      [
+        "the",
+        2.014,
+        2.113
+      ],
+      [
+        "dark",
+        2.124,
+        2.4
+      ],
+      [
+        "for",
+        2.411,
+        2.555
+      ],
+      [
+        "one",
+        2.566,
+        2.787
+      ],
+      [
+        "small",
+        2.798,
+        3.107
+      ],
+      [
+        "light",
+        3.118,
+        3.438
+      ]
+    ]
+  },
+  {
+    "section": 3,
+    "text": "Thor had seen a serpent like this once, at sea.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 176.3,
+    "id": 44,
+    "file": "clips/u_44.wav",
+    "dur": 2.484,
+    "words": [
+      [
+        "Thor",
+        0.0,
+        0.173
+      ],
+      [
+        "had",
+        0.184,
+        0.335
+      ],
+      [
+        "seen",
+        0.346,
+        0.562
+      ],
+      [
+        "a",
+        0.573,
+        0.627
+      ],
+      [
+        "serpent",
+        0.638,
+        1.027
+      ],
+      [
+        "like",
+        1.038,
+        1.189
+      ],
+      [
+        "this",
+        1.2,
+        1.372
+      ],
+      [
+        "once",
+        1.383,
+        1.718
+      ],
+      [
+        "at",
+        1.891,
+        2.032
+      ],
+      [
+        "sea",
+        2.042,
+        2.421
+      ]
+    ]
+  },
+  {
+    "section": 3,
+    "text": "In the Edda, Thor baited his hook with an ox's head.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 178.8,
+    "id": 45,
+    "file": "clips/u_45.wav",
+    "dur": 2.569,
+    "words": [
+      [
+        "In",
+        0.0,
+        0.061
+      ],
+      [
+        "the",
+        0.072,
+        0.149
+      ],
+      [
+        "Edda",
+        0.159,
+        0.486
+      ],
+      [
+        "Thor",
+        0.736,
+        0.932
+      ],
+      [
+        "baited",
+        0.943,
+        1.226
+      ],
+      [
+        "his",
+        1.237,
+        1.368
+      ],
+      [
+        "hook",
+        1.379,
+        1.596
+      ],
+      [
+        "with",
+        1.607,
+        1.716
+      ],
+      [
+        "an",
+        1.727,
+        1.814
+      ],
+      [
+        "ox's",
+        1.825,
+        2.173
+      ],
+      [
+        "head",
+        2.184,
+        2.511
+      ]
+    ]
+  },
+  {
+    "section": 3,
+    "text": "The World Serpent rose to the bait, and Thor raised his hammer.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 182.8,
+    "id": 46,
+    "file": "clips/u_46.wav",
+    "dur": 3.081,
+    "words": [
+      [
+        "The",
+        0.0,
+        0.046
+      ],
+      [
+        "World",
+        0.057,
+        0.329
+      ],
+      [
+        "Serpent",
+        0.34,
+        0.742
+      ],
+      [
+        "rose",
+        0.753,
+        1.003
+      ],
+      [
+        "to",
+        1.014,
+        1.09
+      ],
+      [
+        "the",
+        1.101,
+        1.188
+      ],
+      [
+        "bait",
+        1.199,
+        1.514
+      ],
+      [
+        "and",
+        1.721,
+        1.852
+      ],
+      [
+        "Thor",
+        1.862,
+        2.199
+      ],
+      [
+        "raised",
+        2.21,
+        2.504
+      ],
+      [
+        "his",
+        2.515,
+        2.624
+      ],
+      [
+        "hammer",
+        2.634,
+        3.048
+      ]
+    ]
+  },
+  {
+    "section": 3,
+    "text": "The beast slipped back beneath the waves, and Thor never forgot it.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 186.8,
+    "id": 47,
+    "file": "clips/u_47.wav",
+    "dur": 3.252,
+    "words": [
+      [
+        "The",
+        0.0,
+        0.063
+      ],
+      [
+        "beast",
+        0.074,
+        0.385
+      ],
+      [
+        "slipped",
+        0.396,
+        0.752
+      ],
+      [
+        "back",
+        0.763,
+        1.019
+      ],
+      [
+        "beneath",
+        1.03,
+        1.319
+      ],
+      [
+        "the",
+        1.33,
+        1.419
+      ],
+      [
+        "waves",
+        1.43,
+        1.863
+      ],
+      [
+        "and",
+        1.975,
+        2.119
+      ],
+      [
+        "Thor",
+        2.13,
+        2.375
+      ],
+      [
+        "never",
+        2.386,
+        2.641
+      ],
+      [
+        "forgot",
+        2.653,
+        3.008
+      ],
+      [
+        "it",
+        3.019,
+        3.186
+      ]
+    ]
+  },
+  {
+    "section": 3,
+    "text": "Now another serpent loomed, and this one would not slip away.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 190.8,
+    "id": 48,
+    "file": "clips/u_48.wav",
+    "dur": 2.996,
+    "words": [
+      [
+        "Now",
+        0.0,
+        0.248
+      ],
+      [
+        "another",
+        0.259,
+        0.537
+      ],
+      [
+        "serpent",
+        0.548,
+        0.902
+      ],
+      [
+        "loomed",
+        0.913,
+        1.246
+      ],
+      [
+        "and",
+        1.423,
+        1.556
+      ],
+      [
+        "this",
+        1.567,
+        1.745
+      ],
+      [
+        "one",
+        1.756,
+        1.933
+      ],
+      [
+        "would",
+        1.944,
+        2.066
+      ],
+      [
+        "not",
+        2.077,
+        2.277
+      ],
+      [
+        "slip",
+        2.288,
+        2.532
+      ],
+      [
+        "away",
+        2.543,
+        2.953
+      ]
+    ]
+  },
+  {
+    "section": 3,
+    "text": "The storm drew breath, and so did the serpent.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 203.3,
+    "id": 49,
+    "file": "clips/u_49.wav",
+    "dur": 2.313,
+    "words": [
+      [
+        "The",
+        0.0,
+        0.054
+      ],
+      [
+        "storm",
+        0.065,
+        0.421
+      ],
+      [
+        "drew",
+        0.432,
+        0.638
+      ],
+      [
+        "breath",
+        0.648,
+        0.994
+      ],
+      [
+        "and",
+        1.199,
+        1.34
+      ],
+      [
+        "so",
+        1.351,
+        1.567
+      ],
+      [
+        "did",
+        1.578,
+        1.696
+      ],
+      [
+        "the",
+        1.707,
+        1.772
+      ],
+      [
+        "serpent",
+        1.783,
+        2.258
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "So Apep roared, and the whole river shook.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 205.8,
+    "id": 50,
+    "file": "clips/u_50.wav",
+    "dur": 2.228,
+    "words": [
+      [
+        "So",
+        0.0,
+        0.184
+      ],
+      [
+        "Apep",
+        0.195,
+        0.515
+      ],
+      [
+        "roared",
+        0.526,
+        0.846
+      ],
+      [
+        "and",
+        1.033,
+        1.155
+      ],
+      [
+        "the",
+        1.166,
+        1.232
+      ],
+      [
+        "whole",
+        1.243,
+        1.507
+      ],
+      [
+        "river",
+        1.518,
+        1.75
+      ],
+      [
+        "shook",
+        1.761,
+        2.158
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "Black spheres burst from his throat, and Thor was thrown back.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 210.6,
+    "id": 51,
+    "file": "clips/u_51.wav",
+    "dur": 3.081,
+    "words": [
+      [
+        "Black",
+        0.0,
+        0.229
+      ],
+      [
+        "spheres",
+        0.239,
+        0.598
+      ],
+      [
+        "burst",
+        0.609,
+        0.913
+      ],
+      [
+        "from",
+        0.924,
+        1.022
+      ],
+      [
+        "his",
+        1.033,
+        1.174
+      ],
+      [
+        "throat",
+        1.185,
+        1.522
+      ],
+      [
+        "and",
+        1.728,
+        1.837
+      ],
+      [
+        "Thor",
+        1.848,
+        2.152
+      ],
+      [
+        "was",
+        2.163,
+        2.326
+      ],
+      [
+        "thrown",
+        2.336,
+        2.619
+      ],
+      [
+        "back",
+        2.63,
+        3.021
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "Thor answered with chain lightning, and columns crashed around the serpent.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 217.8,
+    "id": 52,
+    "file": "clips/u_52.wav",
+    "dur": 3.252,
+    "words": [
+      [
+        "Thor",
+        0.0,
+        0.173
+      ],
+      [
+        "answered",
+        0.184,
+        0.49
+      ],
+      [
+        "with",
+        0.501,
+        0.632
+      ],
+      [
+        "chain",
+        0.642,
+        0.937
+      ],
+      [
+        "lightning",
+        0.948,
+        1.33
+      ],
+      [
+        "and",
+        1.515,
+        1.646
+      ],
+      [
+        "columns",
+        1.657,
+        2.061
+      ],
+      [
+        "crashed",
+        2.071,
+        2.431
+      ],
+      [
+        "around",
+        2.442,
+        2.671
+      ],
+      [
+        "the",
+        2.682,
+        2.726
+      ],
+      [
+        "serpent",
+        2.737,
+        3.195
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "Apep shrugged it off, because he had survived every sunrise for ages.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 222.6,
+    "id": 53,
+    "file": "clips/u_53.wav",
+    "dur": 3.764,
+    "words": [
+      [
+        "Apep",
+        0.0,
+        0.279
+      ],
+      [
+        "shrugged",
+        0.29,
+        0.6
+      ],
+      [
+        "it",
+        0.611,
+        0.677
+      ],
+      [
+        "off",
+        0.688,
+        1.02
+      ],
+      [
+        "because",
+        1.231,
+        1.507
+      ],
+      [
+        "he",
+        1.518,
+        1.585
+      ],
+      [
+        "had",
+        1.596,
+        1.718
+      ],
+      [
+        "survived",
+        1.729,
+        2.216
+      ],
+      [
+        "every",
+        2.227,
+        2.481
+      ],
+      [
+        "sunrise",
+        2.492,
+        3.001
+      ],
+      [
+        "for",
+        3.013,
+        3.19
+      ],
+      [
+        "ages",
+        3.201,
+        3.699
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "Apep swept a coil across the ruins, and stone flew like hail.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 225.0,
+    "id": 54,
+    "file": "clips/u_54.wav",
+    "dur": 3.593,
+    "words": [
+      [
+        "Apep",
+        0.0,
+        0.287
+      ],
+      [
+        "swept",
+        0.298,
+        0.593
+      ],
+      [
+        "a",
+        0.604,
+        0.658
+      ],
+      [
+        "coil",
+        0.669,
+        1.008
+      ],
+      [
+        "across",
+        1.019,
+        1.369
+      ],
+      [
+        "the",
+        1.38,
+        1.467
+      ],
+      [
+        "ruins",
+        1.478,
+        1.948
+      ],
+      [
+        "and",
+        2.112,
+        2.265
+      ],
+      [
+        "stone",
+        2.276,
+        2.626
+      ],
+      [
+        "flew",
+        2.637,
+        2.899
+      ],
+      [
+        "like",
+        2.91,
+        3.118
+      ],
+      [
+        "hail",
+        3.128,
+        3.533
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "Thor reached for his belt, but Apep gave him no time.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 234.6,
+    "id": 55,
+    "file": "clips/u_55.wav",
+    "dur": 2.569,
+    "words": [
+      [
+        "Thor",
+        0.0,
+        0.159
+      ],
+      [
+        "reached",
+        0.17,
+        0.43
+      ],
+      [
+        "for",
+        0.44,
+        0.538
+      ],
+      [
+        "his",
+        0.549,
+        0.668
+      ],
+      [
+        "belt",
+        0.678,
+        0.992
+      ],
+      [
+        "but",
+        1.155,
+        1.263
+      ],
+      [
+        "Apep",
+        1.274,
+        1.62
+      ],
+      [
+        "gave",
+        1.631,
+        1.815
+      ],
+      [
+        "him",
+        1.825,
+        1.944
+      ],
+      [
+        "no",
+        1.955,
+        2.096
+      ],
+      [
+        "time",
+        2.107,
+        2.529
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "Then Apep drank the storm's light, and hurled it back.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 237.0,
+    "id": 56,
+    "file": "clips/u_56.wav",
+    "dur": 2.654,
+    "words": [
+      [
+        "Then",
+        0.0,
+        0.149
+      ],
+      [
+        "Apep",
+        0.16,
+        0.465
+      ],
+      [
+        "drank",
+        0.476,
+        0.748
+      ],
+      [
+        "the",
+        0.759,
+        0.846
+      ],
+      [
+        "storm's",
+        0.857,
+        1.249
+      ],
+      [
+        "light",
+        1.26,
+        1.532
+      ],
+      [
+        "and",
+        1.695,
+        1.793
+      ],
+      [
+        "hurled",
+        1.804,
+        2.076
+      ],
+      [
+        "it",
+        2.087,
+        2.174
+      ],
+      [
+        "back",
+        2.185,
+        2.588
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "Lightning met darkness, and neither beam gave an inch.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 246.6,
+    "id": 57,
+    "file": "clips/u_57.wav",
+    "dur": 2.74,
+    "words": [
+      [
+        "Lightning",
+        0.0,
+        0.364
+      ],
+      [
+        "met",
+        0.375,
+        0.563
+      ],
+      [
+        "darkness",
+        0.575,
+        1.096
+      ],
+      [
+        "and",
+        1.284,
+        1.451
+      ],
+      [
+        "neither",
+        1.462,
+        1.684
+      ],
+      [
+        "beam",
+        1.695,
+        1.972
+      ],
+      [
+        "gave",
+        1.983,
+        2.172
+      ],
+      [
+        "an",
+        2.183,
+        2.261
+      ],
+      [
+        "inch",
+        2.272,
+        2.66
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "The shock flattened the rain, and both were hurled back.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 256.2,
+    "id": 58,
+    "file": "clips/u_58.wav",
+    "dur": 2.654,
+    "words": [
+      [
+        "The",
+        0.0,
+        0.04
+      ],
+      [
+        "shock",
+        0.051,
+        0.364
+      ],
+      [
+        "flattened",
+        0.375,
+        0.743
+      ],
+      [
+        "the",
+        0.754,
+        0.819
+      ],
+      [
+        "rain",
+        0.83,
+        1.176
+      ],
+      [
+        "and",
+        1.392,
+        1.511
+      ],
+      [
+        "both",
+        1.522,
+        1.782
+      ],
+      [
+        "were",
+        1.792,
+        1.911
+      ],
+      [
+        "hurled",
+        1.922,
+        2.182
+      ],
+      [
+        "back",
+        2.193,
+        2.593
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "Rubble rained near the sphinx, but the kid stayed hidden.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 261.0,
+    "id": 59,
+    "file": "clips/u_59.wav",
+    "dur": 2.654,
+    "words": [
+      [
+        "Rubble",
+        0.0,
+        0.282
+      ],
+      [
+        "rained",
+        0.293,
+        0.592
+      ],
+      [
+        "near",
+        0.603,
+        0.758
+      ],
+      [
+        "the",
+        0.77,
+        0.858
+      ],
+      [
+        "sphinx",
+        0.869,
+        1.335
+      ],
+      [
+        "but",
+        1.457,
+        1.568
+      ],
+      [
+        "the",
+        1.579,
+        1.668
+      ],
+      [
+        "kid",
+        1.679,
+        1.912
+      ],
+      [
+        "stayed",
+        1.923,
+        2.222
+      ],
+      [
+        "hidden",
+        2.233,
+        2.599
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "Thor knelt, steaming in the rain, and Apep leaned closer.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 263.4,
+    "id": 60,
+    "file": "clips/u_60.wav",
+    "dur": 2.996,
+    "words": [
+      [
+        "Thor",
+        0.0,
+        0.122
+      ],
+      [
+        "knelt",
+        0.133,
+        0.393
+      ],
+      [
+        "steaming",
+        0.6,
+        1.012
+      ],
+      [
+        "in",
+        1.023,
+        1.088
+      ],
+      [
+        "the",
+        1.099,
+        1.164
+      ],
+      [
+        "rain",
+        1.175,
+        1.512
+      ],
+      [
+        "and",
+        1.707,
+        1.827
+      ],
+      [
+        "Apep",
+        1.838,
+        2.153
+      ],
+      [
+        "leaned",
+        2.163,
+        2.446
+      ],
+      [
+        "closer",
+        2.457,
+        2.967
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "Some tellings say his gaze could stun even Ra's crew.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 268.2,
+    "id": 61,
+    "file": "clips/u_61.wav",
+    "dur": 2.654,
+    "words": [
+      [
+        "Some",
+        0.0,
+        0.223
+      ],
+      [
+        "tellings",
+        0.234,
+        0.604
+      ],
+      [
+        "say",
+        0.614,
+        0.756
+      ],
+      [
+        "his",
+        0.767,
+        0.897
+      ],
+      [
+        "gaze",
+        0.908,
+        1.191
+      ],
+      [
+        "could",
+        1.202,
+        1.343
+      ],
+      [
+        "stun",
+        1.354,
+        1.702
+      ],
+      [
+        "even",
+        1.713,
+        1.952
+      ],
+      [
+        "Ra's",
+        1.963,
+        2.202
+      ],
+      [
+        "crew",
+        2.213,
+        2.593
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "But Apep's stare found him, and Thor froze.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 270.6,
+    "id": 62,
+    "file": "clips/u_62.wav",
+    "dur": 2.484,
+    "words": [
+      [
+        "But",
+        0.0,
+        0.075
+      ],
+      [
+        "Apep's",
+        0.086,
+        0.428
+      ],
+      [
+        "stare",
+        0.44,
+        0.738
+      ],
+      [
+        "found",
+        0.749,
+        1.026
+      ],
+      [
+        "him",
+        1.037,
+        1.214
+      ],
+      [
+        "and",
+        1.446,
+        1.568
+      ],
+      [
+        "Thor",
+        1.579,
+        1.844
+      ],
+      [
+        "froze",
+        1.855,
+        2.419
+      ]
+    ]
+  },
+  {
+    "section": 4,
+    "text": "Could a god who cannot move still win?",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 277.8,
+    "id": 63,
+    "file": "clips/u_63.wav",
+    "dur": 1.716,
+    "words": [
+      [
+        "Could",
+        0.0,
+        0.071
+      ],
+      [
+        "a",
+        0.082,
+        0.137
+      ],
+      [
+        "god",
+        0.148,
+        0.442
+      ],
+      [
+        "who",
+        0.453,
+        0.562
+      ],
+      [
+        "cannot",
+        0.572,
+        0.855
+      ],
+      [
+        "move",
+        0.866,
+        1.106
+      ],
+      [
+        "still",
+        1.117,
+        1.378
+      ],
+      [
+        "win",
+        1.389,
+        1.661
+      ]
+    ]
+  },
+  {
+    "section": 5,
+    "text": "The coils wound around him, and he could not even struggle.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 285.0,
+    "id": 64,
+    "file": "clips/u_64.wav",
+    "dur": 2.654,
+    "words": [
+      [
+        "The",
+        0.0,
+        0.048
+      ],
+      [
+        "coils",
+        0.059,
+        0.459
+      ],
+      [
+        "wound",
+        0.47,
+        0.697
+      ],
+      [
+        "around",
+        0.708,
+        0.979
+      ],
+      [
+        "him",
+        0.989,
+        1.163
+      ],
+      [
+        "and",
+        1.401,
+        1.465
+      ],
+      [
+        "he",
+        1.476,
+        1.574
+      ],
+      [
+        "could",
+        1.585,
+        1.714
+      ],
+      [
+        "not",
+        1.725,
+        1.898
+      ],
+      [
+        "even",
+        1.909,
+        2.136
+      ],
+      [
+        "struggle",
+        2.147,
+        2.623
+      ]
+    ]
+  },
+  {
+    "section": 5,
+    "text": "Then the fangs came, and venom burned through his veins.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 294.6,
+    "id": 65,
+    "file": "clips/u_65.wav",
+    "dur": 2.91,
+    "words": [
+      [
+        "Then",
+        0.0,
+        0.185
+      ],
+      [
+        "the",
+        0.196,
+        0.283
+      ],
+      [
+        "fangs",
+        0.293,
+        0.663
+      ],
+      [
+        "came",
+        0.674,
+        0.979
+      ],
+      [
+        "and",
+        1.207,
+        1.316
+      ],
+      [
+        "venom",
+        1.327,
+        1.642
+      ],
+      [
+        "burned",
+        1.653,
+        1.946
+      ],
+      [
+        "through",
+        1.957,
+        2.142
+      ],
+      [
+        "his",
+        2.153,
+        2.316
+      ],
+      [
+        "veins",
+        2.327,
+        2.838
+      ]
+    ]
+  },
+  {
+    "section": 5,
+    "text": "He tore free, but the river swept his iron glove away.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 299.4,
+    "id": 66,
+    "file": "clips/u_66.wav",
+    "dur": 2.825,
+    "words": [
+      [
+        "He",
+        0.0,
+        0.088
+      ],
+      [
+        "tore",
+        0.099,
+        0.352
+      ],
+      [
+        "free",
+        0.362,
+        0.713
+      ],
+      [
+        "but",
+        0.889,
+        1.01
+      ],
+      [
+        "the",
+        1.021,
+        1.108
+      ],
+      [
+        "river",
+        1.119,
+        1.361
+      ],
+      [
+        "swept",
+        1.372,
+        1.668
+      ],
+      [
+        "his",
+        1.679,
+        1.843
+      ],
+      [
+        "iron",
+        1.854,
+        2.15
+      ],
+      [
+        "glove",
+        2.161,
+        2.359
+      ],
+      [
+        "away",
+        2.37,
+        2.776
+      ]
+    ]
+  },
+  {
+    "section": 5,
+    "text": "Without it, the hammer burned his hand, so he staggered nine steps.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 306.6,
+    "id": 67,
+    "file": "clips/u_67.wav",
+    "dur": 3.508,
+    "words": [
+      [
+        "Without",
+        0.0,
+        0.32
+      ],
+      [
+        "it",
+        0.331,
+        0.453
+      ],
+      [
+        "the",
+        0.64,
+        0.728
+      ],
+      [
+        "hammer",
+        0.739,
+        1.07
+      ],
+      [
+        "burned",
+        1.081,
+        1.302
+      ],
+      [
+        "his",
+        1.313,
+        1.423
+      ],
+      [
+        "hand",
+        1.434,
+        1.743
+      ],
+      [
+        "so",
+        1.974,
+        2.106
+      ],
+      [
+        "he",
+        2.117,
+        2.228
+      ],
+      [
+        "staggered",
+        2.239,
+        2.669
+      ],
+      [
+        "nine",
+        2.68,
+        2.911
+      ],
+      [
+        "steps",
+        2.922,
+        3.44
+      ]
+    ]
+  },
+  {
+    "section": 5,
+    "text": "The Edda says nine steps from that venom are all a god gets.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 309.0,
+    "id": 68,
+    "file": "clips/u_68.wav",
+    "dur": 3.166,
+    "words": [
+      [
+        "The",
+        0.0,
+        0.053
+      ],
+      [
+        "Edda",
+        0.064,
+        0.339
+      ],
+      [
+        "says",
+        0.351,
+        0.603
+      ],
+      [
+        "nine",
+        0.614,
+        0.912
+      ],
+      [
+        "steps",
+        0.924,
+        1.256
+      ],
+      [
+        "from",
+        1.268,
+        1.382
+      ],
+      [
+        "that",
+        1.394,
+        1.543
+      ],
+      [
+        "venom",
+        1.554,
+        1.921
+      ],
+      [
+        "are",
+        1.932,
+        2.093
+      ],
+      [
+        "all",
+        2.104,
+        2.265
+      ],
+      [
+        "a",
+        2.276,
+        2.333
+      ],
+      [
+        "god",
+        2.345,
+        2.62
+      ],
+      [
+        "gets",
+        2.631,
+        3.09
+      ]
+    ]
+  },
+  {
+    "section": 5,
+    "text": "He tried to throw, but the hammer slipped from his burning hand.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 311.4,
+    "id": 69,
+    "file": "clips/u_69.wav",
+    "dur": 2.91,
+    "words": [
+      [
+        "He",
+        0.0,
+        0.073
+      ],
+      [
+        "tried",
+        0.084,
+        0.348
+      ],
+      [
+        "to",
+        0.359,
+        0.425
+      ],
+      [
+        "throw",
+        0.436,
+        0.799
+      ],
+      [
+        "but",
+        1.007,
+        1.117
+      ],
+      [
+        "the",
+        1.128,
+        1.194
+      ],
+      [
+        "hammer",
+        1.205,
+        1.535
+      ],
+      [
+        "slipped",
+        1.546,
+        1.854
+      ],
+      [
+        "from",
+        1.865,
+        1.975
+      ],
+      [
+        "his",
+        1.986,
+        2.107
+      ],
+      [
+        "burning",
+        2.118,
+        2.415
+      ],
+      [
+        "hand",
+        2.426,
+        2.855
+      ]
+    ]
+  },
+  {
+    "section": 5,
+    "text": "By now, Apep had healed, outlasted, and broken a god's grip.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 316.2,
+    "id": 70,
+    "file": "clips/u_70.wav",
+    "dur": 3.678,
+    "words": [
+      [
+        "By",
+        0.0,
+        0.071
+      ],
+      [
+        "now",
+        0.082,
+        0.442
+      ],
+      [
+        "Apep",
+        0.628,
+        0.944
+      ],
+      [
+        "had",
+        0.955,
+        1.097
+      ],
+      [
+        "healed",
+        1.108,
+        1.468
+      ],
+      [
+        "outlasted",
+        1.697,
+        2.297
+      ],
+      [
+        "and",
+        2.483,
+        2.625
+      ],
+      [
+        "broken",
+        2.636,
+        2.963
+      ],
+      [
+        "a",
+        2.974,
+        3.028
+      ],
+      [
+        "god's",
+        3.039,
+        3.356
+      ],
+      [
+        "grip",
+        3.367,
+        3.694
+      ]
+    ]
+  },
+  {
+    "section": 5,
+    "text": "The night is mine.",
+    "speaker": "apep",
+    "line_first": true,
+    "anchor": 318.6,
+    "id": 71,
+    "file": "clips/u_71.wav",
+    "dur": 1.158,
+    "words": [
+      [
+        "The",
+        0.0,
+        0.04
+      ],
+      [
+        "night",
+        0.046,
+        0.363
+      ],
+      [
+        "is",
+        0.378,
+        0.522
+      ],
+      [
+        "mine",
+        0.537,
+        1.085
+      ]
+    ]
+  },
+  {
+    "section": 5,
+    "text": "Venom crept toward his heart, and his sight began to blur.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 321.0,
+    "id": 72,
+    "file": "clips/u_72.wav",
+    "dur": 2.825,
+    "words": [
+      [
+        "Venom",
+        0.0,
+        0.306
+      ],
+      [
+        "crept",
+        0.317,
+        0.638
+      ],
+      [
+        "toward",
+        0.649,
+        0.87
+      ],
+      [
+        "his",
+        0.881,
+        1.003
+      ],
+      [
+        "heart",
+        1.014,
+        1.324
+      ],
+      [
+        "and",
+        1.512,
+        1.611
+      ],
+      [
+        "his",
+        1.622,
+        1.733
+      ],
+      [
+        "sight",
+        1.744,
+        1.976
+      ],
+      [
+        "began",
+        1.987,
+        2.286
+      ],
+      [
+        "to",
+        2.297,
+        2.386
+      ],
+      [
+        "blur",
+        2.397,
+        2.784
+      ]
+    ]
+  },
+  {
+    "section": 5,
+    "text": "Apep savoured it, because chaos loves a god on his knees.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 325.8,
+    "id": 73,
+    "file": "clips/u_73.wav",
+    "dur": 3.166,
+    "words": [
+      [
+        "Apep",
+        0.0,
+        0.285
+      ],
+      [
+        "savoured",
+        0.296,
+        0.659
+      ],
+      [
+        "it",
+        0.67,
+        0.791
+      ],
+      [
+        "because",
+        1.022,
+        1.329
+      ],
+      [
+        "chaos",
+        1.34,
+        1.725
+      ],
+      [
+        "loves",
+        1.736,
+        1.978
+      ],
+      [
+        "a",
+        1.989,
+        2.055
+      ],
+      [
+        "god",
+        2.066,
+        2.362
+      ],
+      [
+        "on",
+        2.373,
+        2.483
+      ],
+      [
+        "his",
+        2.494,
+        2.615
+      ],
+      [
+        "knees",
+        2.626,
+        3.109
+      ]
+    ]
+  },
+  {
+    "section": 5,
+    "text": "Then one stray blast tore toward the sphinx.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 328.2,
+    "id": 74,
+    "file": "clips/u_74.wav",
+    "dur": 2.313,
+    "words": [
+      [
+        "Then",
+        0.0,
+        0.194
+      ],
+      [
+        "one",
+        0.205,
+        0.414
+      ],
+      [
+        "stray",
+        0.425,
+        0.689
+      ],
+      [
+        "blast",
+        0.7,
+        1.096
+      ],
+      [
+        "tore",
+        1.107,
+        1.349
+      ],
+      [
+        "toward",
+        1.36,
+        1.603
+      ],
+      [
+        "the",
+        1.614,
+        1.691
+      ],
+      [
+        "sphinx",
+        1.702,
+        2.241
+      ]
+    ]
+  },
+  {
+    "section": 5,
+    "text": "And the kid's light went out.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 332.1,
+    "id": 75,
+    "file": "clips/u_75.wav",
+    "dur": 1.374,
+    "words": [
+      [
+        "And",
+        0.0,
+        0.065
+      ],
+      [
+        "the",
+        0.076,
+        0.153
+      ],
+      [
+        "kid's",
+        0.164,
+        0.483
+      ],
+      [
+        "light",
+        0.494,
+        0.725
+      ],
+      [
+        "went",
+        0.736,
+        0.901
+      ],
+      [
+        "out",
+        0.912,
+        1.264
+      ]
+    ]
+  },
+  {
+    "section": 5,
+    "text": "Thor saw it, and something ancient woke.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 333.6,
+    "id": 76,
+    "file": "clips/u_76.wav",
+    "dur": 2.057,
+    "words": [
+      [
+        "Thor",
+        0.0,
+        0.159
+      ],
+      [
+        "saw",
+        0.17,
+        0.446
+      ],
+      [
+        "it",
+        0.457,
+        0.601
+      ],
+      [
+        "and",
+        0.789,
+        0.9
+      ],
+      [
+        "something",
+        0.911,
+        1.276
+      ],
+      [
+        "ancient",
+        1.287,
+        1.597
+      ],
+      [
+        "woke",
+        1.608,
+        1.984
+      ]
+    ]
+  },
+  {
+    "section": 5,
+    "text": "Thor looked at the dark sphinx, and the storm in his eyes went still.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 338.4,
+    "id": 77,
+    "file": "clips/u_77.wav",
+    "dur": 3.166,
+    "words": [
+      [
+        "Thor",
+        0.0,
+        0.127
+      ],
+      [
+        "looked",
+        0.138,
+        0.359
+      ],
+      [
+        "at",
+        0.37,
+        0.425
+      ],
+      [
+        "the",
+        0.437,
+        0.525
+      ],
+      [
+        "dark",
+        0.536,
+        0.768
+      ],
+      [
+        "sphinx",
+        0.779,
+        1.199
+      ],
+      [
+        "and",
+        1.375,
+        1.486
+      ],
+      [
+        "the",
+        1.497,
+        1.574
+      ],
+      [
+        "storm",
+        1.585,
+        1.939
+      ],
+      [
+        "in",
+        1.95,
+        2.016
+      ],
+      [
+        "his",
+        2.027,
+        2.182
+      ],
+      [
+        "eyes",
+        2.193,
+        2.491
+      ],
+      [
+        "went",
+        2.502,
+        2.679
+      ],
+      [
+        "still",
+        2.69,
+        3.121
+      ]
+    ]
+  },
+  {
+    "section": 5,
+    "text": "He cinched Megingjord, and his strength doubled.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 343.2,
+    "id": 78,
+    "file": "clips/u_78.wav",
+    "dur": 2.313,
+    "words": [
+      [
+        "He",
+        0.0,
+        0.076
+      ],
+      [
+        "cinched",
+        0.087,
+        0.41
+      ],
+      [
+        "Megingjord",
+        0.421,
+        1.045
+      ],
+      [
+        "and",
+        1.217,
+        1.346
+      ],
+      [
+        "his",
+        1.357,
+        1.475
+      ],
+      [
+        "strength",
+        1.486,
+        1.83
+      ],
+      [
+        "doubled",
+        1.841,
+        2.261
+      ]
+    ]
+  },
+  {
+    "section": 5,
+    "text": "Light poured from his belt, and night itself was forced back.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 348.0,
+    "id": 79,
+    "file": "clips/u_79.wav",
+    "dur": 2.996,
+    "words": [
+      [
+        "Light",
+        0.0,
+        0.219
+      ],
+      [
+        "poured",
+        0.23,
+        0.552
+      ],
+      [
+        "from",
+        0.563,
+        0.673
+      ],
+      [
+        "his",
+        0.685,
+        0.806
+      ],
+      [
+        "belt",
+        0.818,
+        1.139
+      ],
+      [
+        "and",
+        1.338,
+        1.46
+      ],
+      [
+        "night",
+        1.471,
+        1.66
+      ],
+      [
+        "itself",
+        1.671,
+        2.059
+      ],
+      [
+        "was",
+        2.07,
+        2.225
+      ],
+      [
+        "forced",
+        2.236,
+        2.546
+      ],
+      [
+        "back",
+        2.557,
+        2.945
+      ]
+    ]
+  },
+  {
+    "section": 5,
+    "text": "But doubled strength could not heal a burned hand.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 355.2,
+    "id": 80,
+    "file": "clips/u_80.wav",
+    "dur": 2.228,
+    "words": [
+      [
+        "But",
+        0.0,
+        0.101
+      ],
+      [
+        "doubled",
+        0.112,
+        0.398
+      ],
+      [
+        "strength",
+        0.409,
+        0.782
+      ],
+      [
+        "could",
+        0.793,
+        0.947
+      ],
+      [
+        "not",
+        0.958,
+        1.134
+      ],
+      [
+        "heal",
+        1.145,
+        1.375
+      ],
+      [
+        "a",
+        1.386,
+        1.452
+      ],
+      [
+        "burned",
+        1.463,
+        1.716
+      ],
+      [
+        "hand",
+        1.727,
+        2.188
+      ]
+    ]
+  },
+  {
+    "section": 6,
+    "text": "Then he saw the wax serpent, its last cord glowing.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 362.4,
+    "id": 81,
+    "file": "clips/u_81.wav",
+    "dur": 2.74,
+    "words": [
+      [
+        "Then",
+        0.0,
+        0.163
+      ],
+      [
+        "he",
+        0.175,
+        0.297
+      ],
+      [
+        "saw",
+        0.308,
+        0.52
+      ],
+      [
+        "the",
+        0.531,
+        0.643
+      ],
+      [
+        "wax",
+        0.654,
+        0.955
+      ],
+      [
+        "serpent",
+        0.966,
+        1.356
+      ],
+      [
+        "its",
+        1.535,
+        1.668
+      ],
+      [
+        "last",
+        1.68,
+        1.981
+      ],
+      [
+        "cord",
+        1.992,
+        2.237
+      ],
+      [
+        "glowing",
+        2.248,
+        2.683
+      ]
+    ]
+  },
+  {
+    "section": 6,
+    "text": "On the far road, the dig team saw the sky split, and drove on.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 367.4,
+    "id": 82,
+    "file": "clips/u_82.wav",
+    "dur": 3.593,
+    "words": [
+      [
+        "On",
+        0.0,
+        0.09
+      ],
+      [
+        "the",
+        0.101,
+        0.167
+      ],
+      [
+        "far",
+        0.178,
+        0.466
+      ],
+      [
+        "road",
+        0.477,
+        0.753
+      ],
+      [
+        "the",
+        0.963,
+        1.074
+      ],
+      [
+        "dig",
+        1.085,
+        1.306
+      ],
+      [
+        "team",
+        1.317,
+        1.582
+      ],
+      [
+        "saw",
+        1.593,
+        1.804
+      ],
+      [
+        "the",
+        1.815,
+        1.925
+      ],
+      [
+        "sky",
+        1.936,
+        2.202
+      ],
+      [
+        "split",
+        2.213,
+        2.578
+      ],
+      [
+        "and",
+        2.754,
+        2.854
+      ],
+      [
+        "drove",
+        2.865,
+        3.164
+      ],
+      [
+        "on",
+        3.175,
+        3.495
+      ]
+    ]
+  },
+  {
+    "section": 6,
+    "text": "But Apep gathered one last crushing beam.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 369.9,
+    "id": 83,
+    "file": "clips/u_83.wav",
+    "dur": 2.142,
+    "words": [
+      [
+        "But",
+        0.0,
+        0.064
+      ],
+      [
+        "Apep",
+        0.075,
+        0.397
+      ],
+      [
+        "gathered",
+        0.408,
+        0.752
+      ],
+      [
+        "one",
+        0.763,
+        0.985
+      ],
+      [
+        "last",
+        0.996,
+        1.296
+      ],
+      [
+        "crushing",
+        1.307,
+        1.696
+      ],
+      [
+        "beam",
+        1.707,
+        2.051
+      ]
+    ]
+  },
+  {
+    "section": 6,
+    "text": "The beams met, and this time Apep drove Thor back.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 377.4,
+    "id": 84,
+    "file": "clips/u_84.wav",
+    "dur": 2.74,
+    "words": [
+      [
+        "The",
+        0.0,
+        0.059
+      ],
+      [
+        "beams",
+        0.07,
+        0.395
+      ],
+      [
+        "met",
+        0.405,
+        0.687
+      ],
+      [
+        "and",
+        0.882,
+        0.99
+      ],
+      [
+        "this",
+        1.001,
+        1.174
+      ],
+      [
+        "time",
+        1.185,
+        1.423
+      ],
+      [
+        "Apep",
+        1.433,
+        1.736
+      ],
+      [
+        "drove",
+        1.747,
+        1.996
+      ],
+      [
+        "Thor",
+        2.007,
+        2.267
+      ],
+      [
+        "back",
+        2.278,
+        2.689
+      ]
+    ]
+  },
+  {
+    "section": 6,
+    "text": "The blast threw Thor against the altar, and his hand found the wax.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 384.9,
+    "id": 85,
+    "file": "clips/u_85.wav",
+    "dur": 3.166,
+    "words": [
+      [
+        "The",
+        0.0,
+        0.047
+      ],
+      [
+        "blast",
+        0.058,
+        0.406
+      ],
+      [
+        "threw",
+        0.417,
+        0.58
+      ],
+      [
+        "Thor",
+        0.591,
+        0.863
+      ],
+      [
+        "against",
+        0.874,
+        1.156
+      ],
+      [
+        "the",
+        1.167,
+        1.243
+      ],
+      [
+        "altar",
+        1.254,
+        1.635
+      ],
+      [
+        "and",
+        1.831,
+        1.907
+      ],
+      [
+        "his",
+        1.918,
+        2.026
+      ],
+      [
+        "hand",
+        2.037,
+        2.287
+      ],
+      [
+        "found",
+        2.298,
+        2.537
+      ],
+      [
+        "the",
+        2.548,
+        2.603
+      ],
+      [
+        "wax",
+        2.613,
+        3.103
+      ]
+    ]
+  },
+  {
+    "section": 6,
+    "text": "He wound the red cord round his fist, so the hammer obeyed.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 387.4,
+    "id": 86,
+    "file": "clips/u_86.wav",
+    "dur": 2.996,
+    "words": [
+      [
+        "He",
+        0.0,
+        0.098
+      ],
+      [
+        "wound",
+        0.109,
+        0.365
+      ],
+      [
+        "the",
+        0.376,
+        0.443
+      ],
+      [
+        "red",
+        0.454,
+        0.687
+      ],
+      [
+        "cord",
+        0.698,
+        0.943
+      ],
+      [
+        "round",
+        0.954,
+        1.209
+      ],
+      [
+        "his",
+        1.22,
+        1.354
+      ],
+      [
+        "fist",
+        1.365,
+        1.732
+      ],
+      [
+        "so",
+        1.921,
+        2.054
+      ],
+      [
+        "the",
+        2.065,
+        2.143
+      ],
+      [
+        "hammer",
+        2.154,
+        2.498
+      ],
+      [
+        "obeyed",
+        2.509,
+        2.943
+      ]
+    ]
+  },
+  {
+    "section": 6,
+    "text": "Thunder alone could not hold him, so Thor needed something older.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 392.4,
+    "id": 87,
+    "file": "clips/u_87.wav",
+    "dur": 3.081,
+    "words": [
+      [
+        "Thunder",
+        0.0,
+        0.264
+      ],
+      [
+        "alone",
+        0.276,
+        0.64
+      ],
+      [
+        "could",
+        0.651,
+        0.784
+      ],
+      [
+        "not",
+        0.795,
+        0.972
+      ],
+      [
+        "hold",
+        0.983,
+        1.215
+      ],
+      [
+        "him",
+        1.226,
+        1.425
+      ],
+      [
+        "so",
+        1.623,
+        1.811
+      ],
+      [
+        "Thor",
+        1.822,
+        2.01
+      ],
+      [
+        "needed",
+        2.021,
+        2.275
+      ],
+      [
+        "something",
+        2.286,
+        2.629
+      ],
+      [
+        "older",
+        2.64,
+        3.049
+      ]
+    ]
+  },
+  {
+    "section": 6,
+    "text": "Bound by cord.",
+    "speaker": "thor",
+    "line_first": true,
+    "anchor": 397.4,
+    "id": 88,
+    "file": "clips/u_88.wav",
+    "dur": 1.368,
+    "words": [
+      [
+        "Bound",
+        0.0,
+        0.319
+      ],
+      [
+        "by",
+        0.335,
+        0.517
+      ],
+      [
+        "cord",
+        0.55,
+        1.245
+      ]
+    ]
+  },
+  {
+    "section": 6,
+    "text": "Burned by fire.",
+    "speaker": "thor",
+    "line_first": false,
+    "anchor": 397.4,
+    "id": 89,
+    "file": "clips/u_89.wav",
+    "dur": 1.368,
+    "words": [
+      [
+        "Burned",
+        0.0,
+        0.34
+      ],
+      [
+        "by",
+        0.373,
+        0.557
+      ],
+      [
+        "fire",
+        0.574,
+        1.31
+      ]
+    ]
+  },
+  {
+    "section": 6,
+    "text": "And the old rite closed around him.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 399.9,
+    "id": 90,
+    "file": "clips/u_90.wav",
+    "dur": 1.716,
+    "words": [
+      [
+        "And",
+        0.0,
+        0.064
+      ],
+      [
+        "the",
+        0.075,
+        0.163
+      ],
+      [
+        "old",
+        0.174,
+        0.416
+      ],
+      [
+        "rite",
+        0.428,
+        0.714
+      ],
+      [
+        "closed",
+        0.725,
+        1.1
+      ],
+      [
+        "around",
+        1.111,
+        1.386
+      ],
+      [
+        "him",
+        1.397,
+        1.64
+      ]
+    ]
+  },
+  {
+    "section": 6,
+    "text": "Red threads wove through his lightning, and the clash turned.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 404.9,
+    "id": 91,
+    "file": "clips/u_91.wav",
+    "dur": 2.825,
+    "words": [
+      [
+        "Red",
+        0.0,
+        0.206
+      ],
+      [
+        "threads",
+        0.217,
+        0.573
+      ],
+      [
+        "wove",
+        0.584,
+        0.876
+      ],
+      [
+        "through",
+        0.887,
+        1.071
+      ],
+      [
+        "his",
+        1.081,
+        1.233
+      ],
+      [
+        "lightning",
+        1.244,
+        1.644
+      ],
+      [
+        "and",
+        1.816,
+        1.903
+      ],
+      [
+        "the",
+        1.914,
+        1.979
+      ],
+      [
+        "clash",
+        1.989,
+        2.324
+      ],
+      [
+        "turned",
+        2.335,
+        2.778
+      ]
+    ]
+  },
+  {
+    "section": 6,
+    "text": "His beam shattered, and the cord burned across his eye.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 409.9,
+    "id": 92,
+    "file": "clips/u_92.wav",
+    "dur": 2.74,
+    "words": [
+      [
+        "His",
+        0.0,
+        0.147
+      ],
+      [
+        "beam",
+        0.158,
+        0.412
+      ],
+      [
+        "shattered",
+        0.423,
+        0.854
+      ],
+      [
+        "and",
+        1.053,
+        1.153
+      ],
+      [
+        "the",
+        1.164,
+        1.241
+      ],
+      [
+        "cord",
+        1.252,
+        1.573
+      ],
+      [
+        "burned",
+        1.584,
+        1.838
+      ],
+      [
+        "across",
+        1.849,
+        2.181
+      ],
+      [
+        "his",
+        2.192,
+        2.347
+      ],
+      [
+        "eye",
+        2.358,
+        2.668
+      ]
+    ]
+  },
+  {
+    "section": 6,
+    "text": "Bound and burning, the serpent sank into the Nile, sealed again.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 412.4,
+    "id": 93,
+    "file": "clips/u_93.wav",
+    "dur": 3.337,
+    "words": [
+      [
+        "Bound",
+        0.0,
+        0.264
+      ],
+      [
+        "and",
+        0.275,
+        0.385
+      ],
+      [
+        "burning",
+        0.396,
+        0.747
+      ],
+      [
+        "the",
+        0.955,
+        1.043
+      ],
+      [
+        "serpent",
+        1.054,
+        1.416
+      ],
+      [
+        "sank",
+        1.427,
+        1.734
+      ],
+      [
+        "into",
+        1.745,
+        1.909
+      ],
+      [
+        "the",
+        1.92,
+        1.997
+      ],
+      [
+        "Nile",
+        2.008,
+        2.359
+      ],
+      [
+        "sealed",
+        2.589,
+        2.896
+      ],
+      [
+        "again",
+        2.907,
+        3.269
+      ]
+    ]
+  },
+  {
+    "section": 6,
+    "text": "Apep's roar faded, and the storm began to thin.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 414.9,
+    "id": 94,
+    "file": "clips/u_94.wav",
+    "dur": 2.569,
+    "words": [
+      [
+        "Apep's",
+        0.0,
+        0.366
+      ],
+      [
+        "roar",
+        0.377,
+        0.586
+      ],
+      [
+        "faded",
+        0.597,
+        0.982
+      ],
+      [
+        "and",
+        1.158,
+        1.268
+      ],
+      [
+        "the",
+        1.279,
+        1.356
+      ],
+      [
+        "storm",
+        1.367,
+        1.697
+      ],
+      [
+        "began",
+        1.708,
+        2.016
+      ],
+      [
+        "to",
+        2.027,
+        2.104
+      ],
+      [
+        "thin",
+        2.115,
+        2.489
+      ]
+    ]
+  },
+  {
+    "section": 6,
+    "text": "Thor stood alone, but his burned hand would never forget tonight.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 419.9,
+    "id": 95,
+    "file": "clips/u_95.wav",
+    "dur": 3.081,
+    "words": [
+      [
+        "Thor",
+        0.0,
+        0.137
+      ],
+      [
+        "stood",
+        0.148,
+        0.365
+      ],
+      [
+        "alone",
+        0.376,
+        0.756
+      ],
+      [
+        "but",
+        0.985,
+        1.083
+      ],
+      [
+        "his",
+        1.093,
+        1.246
+      ],
+      [
+        "burned",
+        1.256,
+        1.517
+      ],
+      [
+        "hand",
+        1.528,
+        1.833
+      ],
+      [
+        "would",
+        1.844,
+        1.974
+      ],
+      [
+        "never",
+        1.985,
+        2.235
+      ],
+      [
+        "forget",
+        2.246,
+        2.561
+      ],
+      [
+        "tonight",
+        2.572,
+        3.007
+      ]
+    ]
+  },
+  {
+    "section": 7,
+    "text": "Dawn greyed the clouds, and Thor limped to the toppled sphinx.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 422.4,
+    "id": 96,
+    "file": "clips/u_96.wav",
+    "dur": 3.166,
+    "words": [
+      [
+        "Dawn",
+        0.0,
+        0.256
+      ],
+      [
+        "greyed",
+        0.267,
+        0.562
+      ],
+      [
+        "the",
+        0.573,
+        0.638
+      ],
+      [
+        "clouds",
+        0.649,
+        1.152
+      ],
+      [
+        "and",
+        1.305,
+        1.447
+      ],
+      [
+        "Thor",
+        1.458,
+        1.709
+      ],
+      [
+        "limped",
+        1.72,
+        2.004
+      ],
+      [
+        "to",
+        2.015,
+        2.092
+      ],
+      [
+        "the",
+        2.103,
+        2.19
+      ],
+      [
+        "toppled",
+        2.201,
+        2.551
+      ],
+      [
+        "sphinx",
+        2.562,
+        3.097
+      ]
+    ]
+  },
+  {
+    "section": 7,
+    "text": "Then Thor raised Mjolnir, just as he once woke his goats.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 427.2,
+    "id": 97,
+    "file": "clips/u_97.wav",
+    "dur": 3.252,
+    "words": [
+      [
+        "Then",
+        0.0,
+        0.187
+      ],
+      [
+        "Thor",
+        0.198,
+        0.499
+      ],
+      [
+        "raised",
+        0.51,
+        0.823
+      ],
+      [
+        "Mjolnir",
+        0.834,
+        1.459
+      ],
+      [
+        "just",
+        1.682,
+        1.916
+      ],
+      [
+        "as",
+        1.927,
+        2.005
+      ],
+      [
+        "he",
+        2.017,
+        2.084
+      ],
+      [
+        "once",
+        2.095,
+        2.34
+      ],
+      [
+        "woke",
+        2.351,
+        2.575
+      ],
+      [
+        "his",
+        2.586,
+        2.708
+      ],
+      [
+        "goats",
+        2.72,
+        3.188
+      ]
+    ]
+  },
+  {
+    "section": 7,
+    "text": "In the Edda, he hallowed the goat-skins, and the goats stood up again.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 429.6,
+    "id": 98,
+    "file": "clips/u_98.wav",
+    "dur": 3.422,
+    "words": [
+      [
+        "In",
+        0.0,
+        0.063
+      ],
+      [
+        "the",
+        0.074,
+        0.152
+      ],
+      [
+        "Edda",
+        0.163,
+        0.485
+      ],
+      [
+        "he",
+        0.718,
+        0.818
+      ],
+      [
+        "hallowed",
+        0.829,
+        1.151
+      ],
+      [
+        "the",
+        1.162,
+        1.24
+      ],
+      [
+        "goat-skins",
+        1.251,
+        1.917
+      ],
+      [
+        "and",
+        2.117,
+        2.228
+      ],
+      [
+        "the",
+        2.24,
+        2.317
+      ],
+      [
+        "goats",
+        2.328,
+        2.628
+      ],
+      [
+        "stood",
+        2.639,
+        2.828
+      ],
+      [
+        "up",
+        2.839,
+        2.961
+      ],
+      [
+        "again",
+        2.972,
+        3.361
+      ]
+    ]
+  },
+  {
+    "section": 7,
+    "text": "Thunder came soft, and a small light flickered back.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 434.4,
+    "id": 99,
+    "file": "clips/u_99.wav",
+    "dur": 2.654,
+    "words": [
+      [
+        "Thunder",
+        0.0,
+        0.261
+      ],
+      [
+        "came",
+        0.272,
+        0.5
+      ],
+      [
+        "soft",
+        0.51,
+        0.965
+      ],
+      [
+        "and",
+        1.138,
+        1.236
+      ],
+      [
+        "a",
+        1.247,
+        1.29
+      ],
+      [
+        "small",
+        1.301,
+        1.647
+      ],
+      [
+        "light",
+        1.658,
+        1.831
+      ],
+      [
+        "flickered",
+        1.842,
+        2.188
+      ],
+      [
+        "back",
+        2.199,
+        2.589
+      ]
+    ]
+  },
+  {
+    "section": 7,
+    "text": "Go home, little one.",
+    "speaker": "thor_hoarse",
+    "line_first": true,
+    "anchor": 436.8,
+    "id": 100,
+    "file": "clips/u_100.wav",
+    "dur": 1.751,
+    "words": [
+      [
+        "Go",
+        0.0,
+        0.155
+      ],
+      [
+        "home",
+        0.171,
+        0.583
+      ],
+      [
+        "little",
+        0.873,
+        1.194
+      ],
+      [
+        "one",
+        1.225,
+        1.622
+      ]
+    ]
+  },
+  {
+    "section": 7,
+    "text": "Never cut the cord.",
+    "speaker": "thor_hoarse",
+    "line_first": false,
+    "anchor": 436.8,
+    "id": 101,
+    "file": "clips/u_101.wav",
+    "dur": 1.409,
+    "words": [
+      [
+        "Never",
+        0.0,
+        0.349
+      ],
+      [
+        "cut",
+        0.379,
+        0.602
+      ],
+      [
+        "the",
+        0.632,
+        0.766
+      ],
+      [
+        "cord",
+        0.796,
+        1.301
+      ]
+    ]
+  },
+  {
+    "section": 7,
+    "text": "...Okay.",
+    "speaker": "kid",
+    "line_first": true,
+    "anchor": 439.2,
+    "id": 102,
+    "file": "clips/u_102.wav",
+    "dur": 0.575,
+    "words": [
+      [
+        "Okay",
+        0.0,
+        0.518
+      ]
+    ]
+  },
+  {
+    "section": 7,
+    "text": "Thor's hammer had won the night, but only the cord had bound him.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 441.6,
+    "id": 103,
+    "file": "clips/u_103.wav",
+    "dur": 2.996,
+    "words": [
+      [
+        "Thor's",
+        0.0,
+        0.241
+      ],
+      [
+        "hammer",
+        0.252,
+        0.561
+      ],
+      [
+        "had",
+        0.572,
+        0.727
+      ],
+      [
+        "won",
+        0.738,
+        0.915
+      ],
+      [
+        "the",
+        0.926,
+        0.981
+      ],
+      [
+        "night",
+        0.992,
+        1.28
+      ],
+      [
+        "but",
+        1.478,
+        1.611
+      ],
+      [
+        "only",
+        1.622,
+        1.832
+      ],
+      [
+        "the",
+        1.843,
+        1.943
+      ],
+      [
+        "cord",
+        1.954,
+        2.23
+      ],
+      [
+        "had",
+        2.241,
+        2.396
+      ],
+      [
+        "bound",
+        2.407,
+        2.661
+      ],
+      [
+        "him",
+        2.672,
+        2.915
+      ]
+    ]
+  },
+  {
+    "section": 7,
+    "text": "The dig team found their kid safe, and Thor was gone.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 444.0,
+    "id": 104,
+    "file": "clips/u_104.wav",
+    "dur": 2.91,
+    "words": [
+      [
+        "The",
+        0.0,
+        0.08
+      ],
+      [
+        "dig",
+        0.091,
+        0.311
+      ],
+      [
+        "team",
+        0.322,
+        0.607
+      ],
+      [
+        "found",
+        0.618,
+        0.893
+      ],
+      [
+        "their",
+        0.904,
+        1.025
+      ],
+      [
+        "kid",
+        1.036,
+        1.255
+      ],
+      [
+        "safe",
+        1.266,
+        1.64
+      ],
+      [
+        "and",
+        1.837,
+        1.958
+      ],
+      [
+        "Thor",
+        1.969,
+        2.255
+      ],
+      [
+        "was",
+        2.265,
+        2.419
+      ],
+      [
+        "gone",
+        2.43,
+        2.815
+      ]
+    ]
+  },
+  {
+    "section": 7,
+    "text": "The Nile ran slow and golden, as if nothing had ever risen from it.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 446.4,
+    "id": 105,
+    "file": "clips/u_105.wav",
+    "dur": 3.337,
+    "words": [
+      [
+        "The",
+        0.0,
+        0.04
+      ],
+      [
+        "Nile",
+        0.045,
+        0.373
+      ],
+      [
+        "ran",
+        0.384,
+        0.613
+      ],
+      [
+        "slow",
+        0.624,
+        0.952
+      ],
+      [
+        "and",
+        0.963,
+        1.061
+      ],
+      [
+        "golden",
+        1.072,
+        1.465
+      ],
+      [
+        "as",
+        1.662,
+        1.804
+      ],
+      [
+        "if",
+        1.815,
+        1.924
+      ],
+      [
+        "nothing",
+        1.935,
+        2.263
+      ],
+      [
+        "had",
+        2.274,
+        2.394
+      ],
+      [
+        "ever",
+        2.405,
+        2.623
+      ],
+      [
+        "risen",
+        2.634,
+        2.907
+      ],
+      [
+        "from",
+        2.918,
+        3.071
+      ],
+      [
+        "it",
+        3.082,
+        3.268
+      ]
+    ]
+  },
+  {
+    "section": 7,
+    "text": "The rite had bound Apep, not killed him.",
+    "speaker": "narrator",
+    "line_first": true,
+    "anchor": 448.8,
+    "id": 106,
+    "file": "clips/u_106.wav",
+    "dur": 2.057,
+    "words": [
+      [
+        "The",
+        0.0,
+        0.057
+      ],
+      [
+        "rite",
+        0.068,
+        0.311
+      ],
+      [
+        "had",
+        0.322,
+        0.454
+      ],
+      [
+        "bound",
+        0.465,
+        0.708
+      ],
+      [
+        "Apep",
+        0.719,
+        1.062
+      ],
+      [
+        "not",
+        1.205,
+        1.459
+      ],
+      [
+        "killed",
+        1.47,
+        1.724
+      ],
+      [
+        "him",
+        1.735,
+        1.967
+      ]
+    ]
+  },
+  {
+    "section": 7,
+    "text": "The cord never holds.",
+    "speaker": "apep_whisper",
+    "line_first": true,
+    "anchor": 466.4,
+    "id": 107,
+    "file": "clips/u_107.wav",
+    "dur": 1.771,
+    "words": [
+      [
+        "The",
+        0.0,
+        0.041
+      ],
+      [
+        "cord",
+        0.059,
+        0.461
+      ],
+      [
+        "never",
+        0.479,
+        0.828
+      ],
+      [
+        "holds",
+        0.846,
+        1.65
+      ]
+    ]
+  }
+]

@@ -1,0 +1,3 @@
+# audio-anim-8min (APEP vs THOR, 8-minute cut)
+Rebuild: `python3 make_voice.py` (edge-tts, needs HTTPS_PROXY; ChristopherNeural -10Hz +12%, char voices apep/thor/kid, Mjolnir -> "Myol-neer", Megingjord -> "Meh-ging-yord") -> `python3 post_voice.py` (voice_dark.wav, words.json, sections.json; gaps 0.32/0.35 s) -> `node ../anim/make_timeline_8min.js` (writes cues.json) -> `python3 make_music.py` (125 BPM, per-chapter layers, pads for FB-1/FB-2, bass drops at Impact Frames #112/#176, hit at #164) -> `bash mix_test.sh` (-14 LUFS, TP <= -1 dBTP).
+Marks: music cuts 0.15 s before #194; silence hold at #198; whisper "The cord never holds" after >= 2.2 s of silence.

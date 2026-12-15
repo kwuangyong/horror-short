@@ -41,3 +41,9 @@ Lỗi hình cần sửa (producer):
 ## Cổng 3 (vòng 2, Boss kiểm lại khung 24.5/32/40/55.7/94/129–142 s) · ĐẠT có ghi chú
 Đã sửa: cú lửng (hình nộm nứt, 3 sợi dây đỏ đứt, gợn sông ngược, mắt Apep vàng-tím đồng tử dọc); chùm đèn pin hình nón, đầu bé không còn bị cắt; xe gỗ + 2 dê trắng đọc rõ. `--check` 180-RULE OK, `validate.js` 0 FAIL (1 WARN shot dài), `sakuga_demo.js` vẫn OK, 144.25 s, 78 cảnh, −14.3 LUFS.
 Còn yếu (ghi nhận, không chặn): đầu Apep ở cảnh `cu` vẫn giống mèo/rồng (mép hood nhọn); khung ~94 s vẫn khá tối (chủ ý "đèn tắt"); chưa nghe phát âm Mjölnir/Megingjörð (người dùng nghe mix-test); cú lửng bình minh còn đơn giản.
+
+## Cổng 3 – Bản 8 phút (Boss)
+- Số liệu: 469,63 s, 200 cảnh, −14,8 LUFS, TP −1,3 dBTP; `validate.js --long` 0 FAIL / 0 WARN / 30 PASS; bản 141 s vẫn 0 FAIL.
+- Sheet 48 khung phủ 8 chương: hook beam, intro Thor, trại, hội trường ngập, FB-1 sepia, FB-2 xanh xám, Apep trồi, xe dê, beam-clash, Impact Frame trắng, dây đỏ, cú lửng (mắt vàng + CTA) đều có mặt. Apep TRÁI, Thor PHẢI giữ nguyên.
+- ĐẠT CÓ GHI CHÚ (chưa nghe âm thanh, chưa soi 1:1): khung t=0 xám; khung trắng #144 hơi dài; starburst FB-1 #32–34 che Apep; FB-2 trời cháy; đầu Apep cận cảnh còn giống mèo/rồng; vài phụ đề chồng râu Thor; render scale 0,5 nên kém nét; nhạc tổng hợp đơn giản; chưa kiểm phát âm Mjölnir/Megingjörð.
+- Ảnh Codex: chưa có trong container, chưa duyệt.

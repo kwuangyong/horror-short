@@ -9,3 +9,5 @@ voices-*.bin
 episodes/apep-vs-thor-long/apep-vs-thor-8min.mp4
 build-8min/
 audio-anim-8min/*.wav
+episodes/apep-vs-thor-long/build-16x9/
+episodes/apep-vs-thor-long/apep-vs-thor-16x9.mp4

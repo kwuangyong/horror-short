@@ -1,0 +1,382 @@
+#!/usr/bin/env python3
+"""image_long.py: 16:9 (1920x1080) long episode built from Codex still images + camera moves (ffmpeg).
+
+Exception approved for the long 16:9 format only (docs/11). Not for 9:16 Shorts.
+
+  image_long.py map   --ep EPDIR [--out shotmap-16x9.json]     script-8min.md + timeline-8min.json -> shotmap
+  image_long.py build --ep EPDIR [--work DIR] [--out final.mp4] [--jobs 4] [--maxrate 2500k] [--crf 26]
+  image_long.py missing --ep EPDIR                              print needed / missing image codes
+
+Image lookup: EPDIR/art/<CODE>.(jpg|jpeg|png|webp). Missing image -> nearest related image of the
+same scene (fallback list in the shotmap), else a labelled placeholder card (code printed).
+"""
+import argparse, json, math, os, re, subprocess, sys, hashlib
+from concurrent.futures import ThreadPoolExecutor
+
+W, H, FPS = 1920, 1080, 30
+EXTS = ('jpg', 'jpeg', 'png', 'webp')
+# optional extra frames (not in image-set): used when present, otherwise fallback silently
+OPTIONAL = {30: ['X04'], 34: ['X05'], 80: ['X01'], 81: ['X02'], 82: ['X03'], 83: ['X01'], 84: ['X03'], 85: ['X01']}
+
+# ------------------------------------------------------------------ map
+SHOT_RE = re.compile(r'^\[SHOT #(\d+) ([\d.]+) ([^|\]]*)\|([^|\]]*)\|\s*img ([^\]]*)\]')
+
+
+def parse_script(path):
+    shots = {}
+    for line in open(path, encoding='utf-8'):
+        m = SHOT_RE.match(line)
+        if not m:
+            continue
+        n = int(m.group(1))
+        imgs = re.findall(r'[A-F]\d\d', m.group(5))
+        shots[n] = dict(n=n, stype=m.group(3).strip(), cam=m.group(4).strip(), imgs=imgs, line=line.strip())
+    return shots
+
+
+FOCI = [(0.5, 0.46), (0.34, 0.5), (0.66, 0.5), (0.5, 0.34), (0.42, 0.62), (0.6, 0.6), (0.5, 0.56)]
+BASE = {  # type -> (zoom start, zoom end)
+    'wide': (1.22, 1.06), 'cu': (1.16, 1.46), 'ecu': (1.32, 1.95), 'low': (1.12, 1.34),
+    'insert': (1.4, 1.85), 'follow': (1.16, 1.28), 'versus': (1.12, 1.38),
+}
+
+
+def build_map(ep):
+    tl = json.load(open(f'{ep}/anim/timeline-8min.json'))
+    sc = parse_script(f'{ep}/script-8min.md')
+    shots = tl['shots']
+    assert len(shots) == len(sc) == 200, (len(shots), len(sc))
+    D = tl['duration']
+    # fallback pools
+    seq = [sc[i + 1]['imgs'] for i in range(200)]
+    out, occ = [], {}
+    for i, s in enumerate(shots):
+        n = i + 1
+        t0 = s['t']; t1 = shots[i + 1]['t'] if i + 1 < len(shots) else D
+        f0 = round(t0 * FPS); f1 = round(t1 * FPS) if i + 1 < len(shots) else round(D * FPS)
+        S = sc[n]
+        imgs = S['imgs']
+        fb = []
+        for d in range(1, 8):  # nearest shots with images, prefer earlier then later
+            for j in (i - d, i + d):
+                if 0 <= j < 200:
+                    for c in seq[j]:
+                        if c not in fb and c not in imgs:
+                            fb.append(c)
+        primary = (imgs[0] if imgs else (seq[i - 1][0] if i and seq[i - 1] else (fb[0] if fb else 'D20')))
+        k = occ.get(primary, 0); occ[primary] = k + 1
+        typ = s['type']; z0, z1 = BASE.get(typ, BASE['wide'])
+        txt = S['cam'].lower() + ' ' + S['stype'].lower()
+        focus = list(FOCI[k % len(FOCI)])
+        a = s.get('actor')
+        if typ not in ('wide',) and a in ('apep', 'thor'):
+            focus[0] = 0.3 if a == 'apep' else 0.7
+        if a == 'kid':
+            focus[0] = 0.5
+        if s.get('at') == 'eye':
+            focus[1] = 0.42
+        # pan direction from the timeline pan hint (x), alternate otherwise
+        px = (s.get('pan') or [0, 0])[0]
+        dirx = 1 if px > 0 else -1 if px < 0 else (1 if n % 2 else -1)
+        amp = {'wide': 0.06, 'follow': 0.10, 'versus': 0.08, 'low': 0.04}.get(typ, 0.035)
+        f_a = [focus[0] - dirx * amp / 2, focus[1]]
+        f_b = [focus[0] + dirx * amp / 2, focus[1] - (0.05 if typ == 'low' else 0.0)]
+        cam = dict(z=[z0, z1], f=[f_a, f_b], ease='smooth')
+        if 'crash' in txt:
+            cam.update(z=[1.1, 3.0], f=[[0.5, 0.42], [0.5, 0.42]], ease='crash')
+        elif 'speed ramp' in txt:
+            cam.update(z=[1.1, 1.9], ease='ramp')
+        elif 'slow-mo' in txt or 'slow' in txt.split('|')[0]:
+            cam.update(z=[1.06, 1.16], ease='slow')
+        if 'spin' in txt or 'emerge' in txt:
+            cam.update(z=[1.04, 1.12], f=[[0.5, 0.5], [0.5, 0.5]])
+        m = re.search(r'dutch\s*(-?\d+)?', txt)
+        dutch = (float(m.group(1)) if m.group(1) else 4.0) if m else (s.get('dutch') or 0)
+        cam['dutch'] = max(-7, min(7, dutch))
+        tr = s.get('tr') or {}
+        whip_in = tr['dir'] if tr.get('type') == 'whip' else 0
+        nxt = (shots[i + 1].get('tr') or {}) if i + 1 < len(shots) else {}
+        whip_out = nxt['dir'] if nxt.get('type') == 'whip' else 0
+        fadein = tr['dur'] if tr.get('type') == 'fade' else 0
+        shake = [dict(t0=round(h['t0'], 3), t1=round(h['t0'] + h['dur'], 3), amp=h['amp'])
+                 for h in tl['shake'] if h['t0'] < t1 and h['t0'] + h['dur'] > t0]
+        fbk = None
+        for f in tl['filters']:
+            if f['t0'] - 1e-3 <= t0 < f['t1']:
+                fbk = 'sepia' if 'sepia' in f['css'] else 'cold'
+        out.append(dict(n=n, t0=round(t0, 3), f0=f0, frames=f1 - f0, tltype=typ, script_type=S['stype'],
+                        imgs=imgs, optional=OPTIONAL.get(n, []), primary=primary, fallback=fb[:6],
+                        camera=cam, whip_in=whip_in, whip_out=whip_out, fade_in=fadein, shake=shake, flashback=fbk))
+    g = dict(duration=D, flash=[dict(t0=round(f['t0'], 3), dur=f['dur'], amp=f['amp'], color=f.get('color', '#ffffff')) for f in tl['flash']],
+             invert=[[round(a, 3), round(max(b, a + 0.1), 3)] for a, b in tl['invert']],
+             tints=[t for t in tl['tints'] if t.get('a', 0) > 0],
+             black=tl['black'],
+             flashback=[dict(t0=round(f['t0'], 3), t1=round(f['t1'], 3), kind='sepia' if 'sepia' in f['css'] else 'cold') for f in tl['filters']],
+             grain=True)
+    return dict(w=W, h=H, fps=FPS, global_=g, shots=out)
+
+
+# ------------------------------------------------------------------ build
+def find_img(art, code):
+    for e in EXTS:
+        for c in (code, code.lower()):
+            p = f'{art}/{c}.{e}'
+            if os.path.exists(p):
+                return p
+    return None
+
+
+def chapter_color(code):
+    h = int(hashlib.md5(code.encode()).hexdigest()[:6], 16)
+    return (30 + (h & 63), 25 + ((h >> 6) & 63), 60 + ((h >> 12) & 90))
+
+
+def placeholder(code, n, path):
+    from PIL import Image, ImageDraw, ImageFont
+    r, g, b = chapter_color(code)
+    im = Image.new('RGB', (W, H), (r // 2, g // 2, b // 2))
+    px = im.load()
+    for y in range(H):  # vertical gradient
+        k = y / H
+        for x in range(0, W, 8):
+            c = (int(r * (0.4 + 0.9 * k)), int(g * (0.4 + 0.9 * k)), int(b * (0.5 + 0.6 * k)))
+            for dx in range(8):
+                px[x + dx, y] = c
+    d = ImageDraw.Draw(im)
+    for x in range(0, W + 1, 120):
+        d.line([(x, 0), (x, H)], fill=(255, 255, 255), width=1)
+    for y in range(0, H + 1, 120):
+        d.line([(0, y), (W, y)], fill=(255, 255, 255), width=1)
+    # left/right markers: Apep LEFT (violet), Thor RIGHT (blue)
+    d.ellipse([300, 380, 700, 780], outline=(190, 120, 255), width=10)
+    d.ellipse([1300, 480, 1560, 740], outline=(90, 200, 255), width=10)
+    try:
+        f1 = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 230)
+        f2 = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 56)
+    except Exception:
+        f1 = f2 = ImageFont.load_default()
+    d.text((W // 2, H // 2 - 40), code, font=f1, fill=(255, 255, 255), anchor='mm')
+    d.text((W // 2, H // 2 + 130), 'MISSING IMAGE  (placeholder)', font=f2, fill=(255, 220, 120), anchor='mm')
+    d.text((60, 40), 'APEP L', font=f2, fill=(190, 120, 255))
+    d.text((W - 60, 40), 'THOR R', font=f2, fill=(90, 200, 255), anchor='ra')
+    im.save(path, quality=92)
+
+
+def resolve(shot, art, phdir):
+    """-> (path, used_code, kind) kind in exact|fallback|placeholder"""
+    cands = shot['imgs'] + shot.get('optional', [])
+    for c in shot['imgs']:
+        p = find_img(art, c)
+        if p:
+            return p, c, 'exact'
+    for c in shot.get('optional', []):
+        p = find_img(art, c)
+        if p:
+            return p, c, 'exact'
+    chain = [shot['primary']] + shot['fallback']
+    for c in chain:
+        p = find_img(art, c)
+        if p:
+            return p, c, 'fallback'
+    code = shot['primary']
+    p = f'{phdir}/ph_{code}.png'
+    if not os.path.exists(p):
+        placeholder(code, shot['n'], p)
+    return p, code, 'placeholder'
+
+
+def ease_expr(kind, pexpr):
+    if kind == 'crash':
+        return f'pow({pexpr},3)'
+    if kind == 'ramp':
+        return f'pow({pexpr},2)'
+    if kind == 'slow':
+        return f'(1-pow(1-{pexpr},2))'
+    return f'({pexpr}*{pexpr}*(3-2*{pexpr}))'
+
+
+def clip_filter(sh, nfr):
+    c = sh['camera']
+    n1 = max(nfr - 1, 1)
+    p = f'(on/{n1})'
+    e = ease_expr(c['ease'], p)
+    z = f"({c['z'][0]}+({c['z'][1]}-{c['z'][0]})*{e})"
+    fx = f"({c['f'][0][0]}+({c['f'][1][0]}-{c['f'][0][0]})*{e})"
+    fy = f"({c['f'][0][1]}+({c['f'][1][1]}-{c['f'][0][1]})*{e})"
+    xoff = ''
+    if sh['whip_in']:
+        xoff += f"-{sh['whip_in']}*0.22*iw*pow(max(0,1-on/6),2)"
+    if sh['whip_out']:
+        xoff += f"+{sh['whip_out']}*0.22*iw*pow(max(0,(on-{nfr - 7})/6),2)"
+    sk = ''
+    for h in sh['shake']:
+        a = max(0, round((h['t0'] - sh['t0']) * FPS)); b = round((h['t1'] - sh['t0']) * FPS)
+        A = min(h['amp'], 30) * 0.9
+        sk_t = f"between(on,{a},{b})*{A:.2f}*(1-(on-{a})/{max(b - a, 1)})"
+        sk += f"+{sk_t}*sin(on*2.7)"
+    sky = sk.replace('sin(on*2.7)', 'cos(on*3.3)')
+    x = f"max(0,min(iw-iw/zoom,{fx}*iw-iw/zoom/2{xoff}{sk}))"
+    y = f"max(0,min(ih-ih/zoom,{fy}*ih-ih/zoom/2{sky}))"
+    f = [f"zoompan=z='{z}':x='{x}':y='{y}':d={nfr}:s={W}x{H}:fps={FPS}"]
+    if c['dutch']:
+        f.append(f"scale={int(W * 1.12)}:{int(H * 1.12)},rotate={c['dutch']}*PI/180:ow=iw:oh=ih:c=black,crop={W}:{H}")
+    fb = sh.get('flashback')
+    if fb == 'sepia':
+        f.append('colorchannelmixer=.393:.769:.189:0:.349:.686:.168:0:.272:.534:.131:0,eq=brightness=0.03:saturation=1.1')
+    elif fb == 'cold':
+        f.append('hue=s=0.3,colorbalance=rs=-0.12:gs=0.02:bs=0.22:rm=-0.08:bm=0.15,eq=brightness=0.03')
+    if sh['whip_in']:
+        f.append("avgblur=sizeX=40:sizeY=1:enable='lt(n,5)'")
+    if sh['whip_out']:
+        f.append(f"avgblur=sizeX=40:sizeY=1:enable='gte(n,{nfr - 5})'")
+    if sh['fade_in']:
+        f.append(f"fade=t=in:st=0:d={sh['fade_in']}")
+    f.append('format=yuv420p')
+    return ','.join(f)
+
+
+def run(cmd, **kw):
+    r = subprocess.run(cmd, capture_output=True, text=True, **kw)
+    if r.returncode:
+        raise RuntimeError(' '.join(cmd[:6]) + '\n' + r.stderr[-1500:])
+    return r
+
+
+def make_clip(args):
+    sh, path, kind, work = args
+    out = f"{work}/clips/{sh['n']:03d}.mp4"
+    nfr = sh['frames']
+    vf = f"scale=3200:1800:force_original_aspect_ratio=increase:flags=lanczos,crop=3200:1800,setsar=1," + clip_filter(sh, nfr)
+    run(['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-framerate', str(FPS), '-i', path, '-vf', vf, '-frames:v', str(nfr),
+         '-r', str(FPS), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '14', '-pix_fmt', 'yuv420p', '-an', out])
+    return out
+
+
+def global_filter(g, D):
+    f = []
+    for fb in g['flashback']:  # letterbox bars for flashbacks
+        f.append(f"drawbox=x=0:y=0:w={W}:h=96:color=black@1:t=fill:enable='between(t,{fb['t0']},{fb['t1']})'")
+        f.append(f"drawbox=x=0:y={H - 96}:w={W}:h=96:color=black@1:t=fill:enable='between(t,{fb['t0']},{fb['t1']})'")
+    for t in g['tints']:
+        a = t['a']; fi = t.get('fadeIn', 0) or 0; fo = t.get('fadeOut', 0) or 0
+        col = '0x' + t['color'].lstrip('#') if len(t['color'].lstrip('#')) == 6 else '0x000000'
+        t0, t1 = t['t0'], t['t1']
+        if t['color'] == '#000000' and a >= 1:
+            continue  # final black handled by fade-out
+        f.append(f"drawbox=x=0:y=0:w={W}:h={H}:color={col}@{a * 0.5:.3f}:t=fill:enable='between(t,{t0:.3f},{t1:.3f})'")
+        f.append(f"drawbox=x=0:y=0:w={W}:h={H}:color={col}@{a * 0.5:.3f}:t=fill:enable='between(t,{t0 + fi:.3f},{max(t1 - fo, t0 + fi):.3f})'")
+    for fl in g['flash']:
+        col = '0x' + fl['color'].lstrip('#')
+        d = max(fl['dur'], 0.08)
+        f.append(f"drawbox=x=0:y=0:w={W}:h={H}:color={col}@{min(fl['amp'], 0.95):.2f}:t=fill:enable='between(t,{fl['t0']:.3f},{fl['t0'] + d * 0.5:.3f})'")
+        f.append(f"drawbox=x=0:y=0:w={W}:h={H}:color={col}@{min(fl['amp'] * 0.4, 0.5):.2f}:t=fill:enable='between(t,{fl['t0'] + d * 0.5:.3f},{fl['t0'] + d:.3f})'")
+    for a, b in g['invert']:
+        f.append(f"hue=s=0:enable='between(t,{a:.3f},{b:.3f})'")
+        f.append(f"negate=enable='between(t,{a:.3f},{b:.3f})'")
+    for bl in g['black']:
+        f.append(f"drawbox=x=0:y=0:w={W}:h={H}:color=black@{bl[2]}:t=fill:enable='between(t,{bl[0]:.3f},{bl[1]:.3f})'")
+    if g.get('grain'):
+        f.append('noise=alls=6:allf=t')
+    f.append(f"fade=t=out:st={D - 1.5:.3f}:d=1.4")
+    return f
+
+
+def ass_16x9(src, dst, font):
+    txt = open(src, encoding='utf-8').read()
+    txt = txt.replace('PlayResX: 1080', f'PlayResX: {W}').replace('PlayResY: 1920', f'PlayResY: {H}')
+    txt = re.sub(r'\\pos\(\d+,\d+\)', f'\\\\pos({W // 2},{H - 150})', txt)
+    def style(m):
+        parts = m.group(0).split(',')
+        parts[1] = font; parts[2] = '64'
+        return ','.join(parts)
+    txt = re.sub(r'^Style: Cap,.*$', style, txt, flags=re.M)
+    open(dst, 'w', encoding='utf-8').write(txt)
+
+
+def cmd_build(a):
+    ep = os.path.abspath(a.ep); art = f'{ep}/art'
+    work = a.work or f'{ep}/build-16x9'
+    os.makedirs(f'{work}/clips', exist_ok=True); os.makedirs(f'{work}/ph', exist_ok=True)
+    sm = json.load(open(a.map or f'{ep}/anim/shotmap-16x9.json'))
+    g = sm['global_']; D = g['duration']
+    jobs, report = [], []
+    for sh in sm['shots']:
+        p, code, kind = resolve(sh, art, f'{work}/ph')
+        report.append((sh['n'], code, kind))
+        out = f"{work}/clips/{sh['n']:03d}.mp4"
+        key = f"{work}/clips/{sh['n']:03d}.key"
+        sig = hashlib.md5((json.dumps(sh, sort_keys=True) + p + str(os.path.getmtime(p))).encode()).hexdigest()
+        if os.path.exists(out) and os.path.exists(key) and open(key).read() == sig and not a.force:
+            continue
+        jobs.append((sh, p, kind, work, key, sig))
+    print(f'clips to render: {len(jobs)} / {len(sm["shots"])}', flush=True)
+    def go(j):
+        make_clip(j[:4]); open(j[4], 'w').write(j[5])
+    with ThreadPoolExecutor(a.jobs) as ex:
+        for i, _ in enumerate(ex.map(go, jobs)):
+            if i % 20 == 0:
+                print(f'  clip {i}/{len(jobs)}', flush=True)
+    kinds = {}
+    for n, code, k in report:
+        kinds.setdefault(k, []).append((n, code))
+    print_missing(sm, art, report)
+    with open(f'{work}/concat.txt', 'w') as f:
+        for sh in sm['shots']:
+            f.write(f"file 'clips/{sh['n']:03d}.mp4'\n")
+    run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', f'{work}/concat.txt', '-c', 'copy', f'{work}/silent.mp4'])
+    font = a.font
+    ass_16x9(a.captions or f'{ep}/audio-anim-8min/captions.ass', f'{work}/captions16.ass', font)
+    chain = global_filter(g, D) + [f"subtitles='{work}/captions16.ass'"]
+    open(f'{work}/post.txt', 'w').write(','.join(chain))
+    audio = a.audio or f'{ep}/audio-anim-8min/mix-test.mp3'
+    out = a.out or f'{ep}/apep-vs-thor-16x9.mp4'
+    run(['ffmpeg', '-v', 'error', '-y', '-i', f'{work}/silent.mp4', '-i', audio, '-filter_script:v', f'{work}/post.txt',
+         '-af', f'afade=t=out:st={D - 0.5:.2f}:d=0.5', '-t', f'{D}', '-c:v', 'libx264', '-preset', 'medium', '-crf', str(a.crf),
+         '-maxrate', a.maxrate, '-bufsize', '5000k', '-pix_fmt', 'yuv420p', '-r', str(FPS), '-c:a', 'aac', '-b:a', '128k', '-ar', '48000',
+         '-movflags', '+faststart', out])
+    print('wrote', out, round(os.path.getsize(out) / 1e6, 1), 'MB')
+
+
+def needed(sm):
+    s = set()
+    for sh in sm['shots']:
+        s.update(sh['imgs'])
+    return sorted(s)
+
+
+def print_missing(sm, art, report=None):
+    need = needed(sm)
+    miss = [c for c in need if not find_img(art, c)]
+    opt = sorted({c for sh in sm['shots'] for c in sh.get('optional', [])})
+    optmiss = [c for c in opt if not find_img(art, c)]
+    print(f'images needed: {len(need)}; present: {len(need) - len(miss)}; MISSING {len(miss)}: {" ".join(miss)}')
+    print(f'optional extras missing: {" ".join(optmiss)}')
+    if report:
+        for k in ('exact', 'fallback', 'placeholder'):
+            print(f'  shots {k}: {sum(1 for r in report if r[2] == k)}')
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('cmd', choices=['map', 'build', 'missing'])
+    ap.add_argument('--ep', required=True)
+    ap.add_argument('--out'); ap.add_argument('--map'); ap.add_argument('--work'); ap.add_argument('--audio'); ap.add_argument('--captions')
+    ap.add_argument('--jobs', type=int, default=4); ap.add_argument('--crf', type=int, default=26)
+    ap.add_argument('--maxrate', default='2500k'); ap.add_argument('--force', action='store_true')
+    ap.add_argument('--font', default='Bebas Neue')
+    a = ap.parse_args()
+    ep = os.path.abspath(a.ep)
+    if a.cmd == 'map':
+        sm = build_map(ep)
+        o = a.out or f'{ep}/anim/shotmap-16x9.json'
+        json.dump(sm, open(o, 'w'), indent=1)
+        print('wrote', o, len(sm['shots']), 'shots')
+    elif a.cmd == 'missing':
+        sm = json.load(open(a.map or f'{ep}/anim/shotmap-16x9.json'))
+        print_missing(sm, f'{ep}/art')
+    else:
+        cmd_build(a)
+
+
+if __name__ == '__main__':
+    main()

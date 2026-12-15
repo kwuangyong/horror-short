@@ -231,13 +231,13 @@ def draw_event(L, ev, t, cam, p, A, zf):
     elif typ == 'pillar':
         vio = is_violet(ev.get('color', '#4cc9f0')) and ev.get('color', '').lower() not in ('#4cc9f0',) and hexrgb(ev['color'])[2] > hexrgb(ev['color'])[1]
         base = cam.pt(A['ap'] if (is_violet(ev.get('color', '#4cc9f0'))) else A['b'], p)
-        w = ev.get('w', 150) * S * zf * 0.9
+        w = ev.get('w', 150) * S * zf * 0.45
         k = math.sin(math.pi * min(1, q * 1.0)) if q < 1 else 0
         gw = w * (0.35 + 0.65 * min(1, q * 4)) * (1 - 0.6 * max(0, q - 0.6) / 0.4)
         cc = col
         L.dw.rectangle([base[0] - gw, -20, base[0] + gw, base[1]], fill=sc(cc, 0.9))
-        L.dm.rectangle([base[0] - gw * 0.55, -20, base[0] + gw * 0.55, base[1]], fill=cc)
-        L.dc.rectangle([base[0] - gw * 0.2, -20, base[0] + gw * 0.2, base[1]], fill=(255, 255, 255))
+        L.dm.rectangle([base[0] - gw * 0.4, -20, base[0] + gw * 0.4, base[1]], fill=sc(cc, 0.8))
+        L.dc.rectangle([base[0] - gw * 0.08, -20, base[0] + gw * 0.08, base[1]], fill=(255, 255, 255))
         for i in range(3):
             rr = (q * 3 + i * 0.33) % 1
             ring(L, base, rr * 360 * zf, cc, max(2, 8 * (1 - rr)))

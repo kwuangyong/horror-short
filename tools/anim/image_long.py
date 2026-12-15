@@ -357,6 +357,7 @@ def cmd_build(a):
     sm = json.load(open(a.map or f'{ep}/anim/shotmap-16x9.json'))
     g = sm['global_']; D = g['duration']
     jobs, report = [], []
+    redo = {int(x) for x in a.redo.split(',') if x}
     tlfx = json.load(open(f'{ep}/anim/timeline-8min.json'))['fx']
     FXSIG = hashlib.md5(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fx_long.py'), 'rb').read()).hexdigest()
     for sh in sm['shots']:
@@ -365,7 +366,7 @@ def cmd_build(a):
         out = f"{work}/clips/{sh['n']:03d}.mp4"
         key = f"{work}/clips/{sh['n']:03d}.key"
         sig = hashlib.md5((FXSIG + json.dumps(sh, sort_keys=True) + p + str(os.path.getmtime(p))).encode()).hexdigest()
-        if os.path.exists(out) and os.path.exists(key) and open(key).read() == sig and not a.force:
+        if os.path.exists(out) and os.path.exists(key) and (open(key).read() == sig or (a.keep and sh['n'] not in redo)) and not a.force:
             continue
         jobs.append((sh, p, kind, work, key, sig, code, tlfx))
     print(f'clips to render: {len(jobs)} / {len(sm["shots"])}', flush=True)
@@ -388,15 +389,17 @@ def cmd_build(a):
     chain = global_filter(g, D) + [f"subtitles='{work}/captions16.ass'"]
     ovs = [o for o in g.get('overlays', []) if find_img(art, o['img'])]
     inputs = []
-    fc = [f"[0:v]{','.join(chain)}[b0]"]
+    fc = [f"[0:v]{','.join(chain)},format=gbrp[b0]"]
     for k, o in enumerate(ovs):
         cx, cy, cw, ch = o['crop']
         inputs += ['-loop', '1', '-framerate', '30', '-i', find_img(art, o['img'])]
-        xe = '(W-w)/2' if o['x'] == 'c' else str(o['x'])
-        fc.append(f"[{k + 2}:v]crop={cw}:{ch}:{cx}:{cy},scale={o['w']}:-1,format=rgba,colorkey=black:0.12:0.10[o{k}]")
-        fc.append(f"[b{k}][o{k}]overlay={xe}:{o['y']}:enable='between(t,{o['t0']},{o['t1']})':shortest=0[b{k + 1}]")
+        hh = round(o['w'] * ch / cw); xx = (W - o['w']) // 2 if o['x'] == 'c' else o['x']
+        fc.append(f"[{k + 2}:v]crop={cw}:{ch}:{cx}:{cy},scale={o['w']}:{hh},pad={W}:{H}:{xx}:{o['y']}:black,format=gbrp[o{k}]")
+        fc.append(f"[b{k}][o{k}]blend=all_mode=screen:enable='between(t,{o['t0']},{o['t1']})'[b{k + 1}]")
+    fc[-1 if ovs else 0] = fc[-1 if ovs else 0]
+    fc.append(f"[b{len(ovs)}]format=yuv420p[vout]")
     open(f'{work}/post.txt', 'w').write(';'.join(fc))
-    last = f'[b{len(ovs)}]'
+    last = '[vout]'
     audio = a.audio or f'{ep}/audio-anim-8min/mix-test.mp3'
     out = a.out or f'{ep}/apep-vs-thor-16x9.mp4'
     run(['ffmpeg', '-v', 'error', '-y', '-i', f'{work}/silent.mp4', '-i', audio] + inputs + ['-filter_complex_script', f'{work}/post.txt', '-map', last, '-map', '1:a',
@@ -432,7 +435,7 @@ def main():
     ap.add_argument('--out'); ap.add_argument('--map'); ap.add_argument('--work'); ap.add_argument('--audio'); ap.add_argument('--captions')
     ap.add_argument('--jobs', type=int, default=4); ap.add_argument('--crf', type=int, default=26)
     ap.add_argument('--maxrate', default='1400k'); ap.add_argument('--force', action='store_true')
-    ap.add_argument('--font', default='Bebas Neue')
+    ap.add_argument('--font', default='Bebas Neue'); ap.add_argument('--keep', action='store_true', help='reuse existing clips except --redo'); ap.add_argument('--redo', default='')
     a = ap.parse_args()
     ep = os.path.abspath(a.ep)
     if a.cmd == 'map':

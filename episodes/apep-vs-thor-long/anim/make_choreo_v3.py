@@ -37,6 +37,13 @@ def cam(c): z0, z1, f0, f1 = CAMS[c]; return dict(z=[z0, z1], f=[list(f0), list(
 def K(b, t, pose, dx=0, dy=0, s=1.0, rot=0, e='io', a=1, flip=1): return dict(t=t, pose=pose, x=b[0] + dx, y=b[1] + dy, s=round(b[2] * s, 4), rot=rot, e=e, a=a, flip=flip)
 def ap(*ks, **kw): return dict(id='apep', keys=[K(A0, *k) for k in ks], **kw)
 def th(*ks, **kw): return dict(id='thor', keys=[K(T0, *k) for k in ks], **kw)
+def hammer(t0, t1, p0, p1, s=0.6, a0=1, a1=1, arc=0):
+    ks = []; n = max(2, int((t1 - t0) * 12))
+    for i in range(n + 1):
+        u = i / n; ks.append(dict(t=round(t0 + (t1 - t0) * u, 3), pose='H01' + 'abcd'[i % 4], x=p0[0] + (p1[0] - p0[0]) * u, y=p0[1] + (p1[1] - p0[1]) * u + arc * math.sin(u * math.pi), s=s, a=a0 + (a1 - a0) * u, e='lin', rot=0, flip=1))
+    return dict(id='hammer', breathe=False, keys=ks)
+
+
 def shot(n, bg, c, *actors): SH[str(n)] = dict(bg=bg, cam=cam(c), actors=list(actors))
 
 
@@ -90,6 +97,52 @@ shot(63, 'BG01', 'w', ap((0, 'P07'), (0.6, 'P20', 0, 150, 1, 0, 'io'), (2.3, 'P2
 # ---- two more stickers: second throw dodge and stalk
 shot(163, 'BG01', 'w', ap((0, 'P02', 40)), cycle('thor', ['TR1', 'TR2', 'TR3', 'TR4'], 0, 1.2, 3100, 2300, 1960, 0.95, fps=8, bob=22, front=True))
 shot(56, 'BG07', 'v', ap((0, 'P03', -100, -50, .85)), dict(id='cart', breathe=False, keys=[dict(t=0, pose='G01', x=3700, y=1950, s=0.7, a=1, e='io', rot=0, flip=1), dict(t=1.1, pose='G01', x=2100, y=1950, s=0.7, a=1, e='io', rot=0, flip=1)]))
+
+
+# ---------------------------------------------------------------- Thor run / jump / stagger in many more fight shots
+TRR = ['TR1', 'TR2', 'TR3', 'TR4']
+def run_l(aid, t0, t1, x0, x1, y=1960, s=0.95, front=True, bob=24): return cycle(aid, TRR, t0, t1, x0, x1, y, s, fps=8, bob=bob, front=front)
+def stag(aid, t0, t1, x0, x1, y=1960, s=0.95, flip=1): return cycle(aid, ['TW1', 'TW2'], t0, t1, x0, x1, y, s, fps=6, bob=14, flip=flip)
+def jump(t, dx0, dx1, dy=-320, dur=0.9, y=0):  # keys for Thor jump: crouch -> up -> land (relative to T0)
+    return [(t, 'TJ1', dx0, y, 1, 0, 'out'), (t + 0.18, 'TJ2', (dx0 + dx1) / 2, y + dy, 1, 0, 'io'), (t + dur * 0.62, 'TJ2', dx1 - (dx1 - dx0) * 0.15, y + dy * 0.4, 1, 0, 'in'), (t + dur, 'TJ3', dx1, y, 1, 0, 'out')]
+
+shot(37, 'BG01', 'w', ap((0, 'P13', 0, 0, 1), (2.0, 'P13', 80)), run_l('thor', 0, 1.6, 3450, 2900))
+shot(41, 'BG01', 't', ap((0, 'P01')), run_l('thor', 0, 0.8, 3200, 2950, front=False))
+shot(52, 'BG07', 'v', ap((0, 'P02', -150, -50, .85)), stag('thor', 0, 1.1, 2700, 2300, y=1900, s=0.8))
+shot(53, 'BG07', 'v', ap((0, 'P02', -150, -50, .85)), th(*jump(0, -600, -950, -300, 1.0, -60)))
+shot(80, 'BG07', 'w', ap((0, 'P02', -250, -50, .8)), run_l('thor', 0, 1.1, 3300, 2400, y=1930, s=0.6, bob=14))
+shot(101, 'BG01', 'v', ap((0, 'P09'), (0.8, 'P10', 120, 0, 1, 0, 'out'), (1.5, 'P11', 40)), th(*jump(0.4, -40, -400, -300, 1.2)))
+shot(109, 'BG01', 'v', ap((0, 'P22', 40)), th((0, 'T22', -120), (1.3, 'T24', 100, 0, 1, 0, 'lin')))
+shot(135, 'BG01', 'w', ap((0, 'P02', 60)), stag('thor', 0, 1.6, 2600, 3050))
+shot(138, 'BG01', 'v', ap((0, 'P02'), (0.3, 'P03', 560, 0, 1, 0, 'out'), (1.0, 'P03', 500), (1.4, 'P02', 200)), th((0, 'T13', 200), (0.2, 'TJ1', 100, 0, 1, 0, 'out'), (0.4, 'TJ2', -60, -240, 1, 0, 'io'), (0.8, 'TJ3', -220, 0, 1, 0, 'out'), (1.4, 'T13', -220)))
+shot(148, 'BG01', 'w', ap((0, 'P22', 40)), th((0, 'T13', 200), (0.3, 'TJ2', 120, -200, 1, 0, 'out'), (0.9, 'TJ3', 60, 0, 1, 0, 'out')))
+shot(162, 'BG01', 'v', ap((0, 'P02', 40)), th((0, 'T21', 30), (1.0, 'T21', 20)))
+shot(164, 'BG01', 'v', ap((0, 'P02', 60), (0.4, 'P07', -40, 0, 1, 0, 'out')), th((0, 'T02', -20), (0.15, 'T03', -80, 0, 1, 0, 'out'), (1.1, 'T04', -90)), hammer(0.15, 0.7, (2700, 1250), (1650, 1500), 0.7))
+shot(165, 'BG01', 'a', ap((0, 'P12', 80), (0.4, 'P07', 60, 0, 1, 0, 'out'), shake=[0.35, 1.0, 26], flash=[(0.4, 0.1)]), th((0, 'TJ1', -700, 0, 1, 0, 'out'), (0.25, 'TJ2', -1100, -260, 1, 0, 'io'), (0.55, 'T29', -1400, -140, 1, 0, 'in'), (1.3, 'T29', -1400, -140)))
+shot(186, 'BG01', 'v', ap((0, 'P09'), (0.4, 'P10', 140, 0, 1, 0, 'out'), (1.1, 'P11', 40)), th(*jump(0.2, 400, -200, -260, 1.0)))
+shot(198, 'BG06', 'w', stag('thor', 0, 1.6, 2400, 3300, y=2010, s=0.95, flip=-1))
+shot(199, 'BG06', 'w', stag('thor', 0, 2.7, 2900, 3500, y=2010, s=0.95, flip=-1))
+shot(200, 'BG06', 'w', stag('thor', 0, 2.7, 3000, 3600, y=2010, s=0.95, flip=-1))
+shot(213, 'BG06', 'w', dict(id='cart', breathe=False, keys=[dict(t=0, pose='G04', x=3000, y=1700, s=0.8, a=1, e='in', rot=0, flip=1), dict(t=1.6, pose='G04', x=3900, y=500, s=0.5, a=1, e='in', rot=0, flip=1)]))
+
+# Apep head sway / tongue flick: any held P01 segment becomes AP1-AP3 sway (+ AP5 tongue)
+def sway(keys, end):
+    out = []
+    for i, k in enumerate(keys):
+        nxt = keys[i + 1] if i + 1 < len(keys) else None
+        t_end = nxt['t'] if nxt else end
+        if k['pose'] == 'P01' and t_end - k['t'] >= 0.45:
+            seq = ['AP1', 'AP2', 'AP3', 'AP2', 'AP1', 'AP5']
+            n = max(2, int((t_end - k['t']) * 5)); same = (nxt is None or nxt['pose'] == 'P01')
+            for j in range(n):
+                u = j / n; q = dict(k); q['t'] = round(k['t'] + (t_end - k['t']) * u, 3); q['pose'] = seq[j % len(seq)]
+                if nxt and same: q['x'] = k['x'] + (nxt['x'] - k['x']) * u; q['y'] = k['y'] + (nxt['y'] - k['y']) * u
+                q['e'] = 'lin'; out.append(q)
+        else: out.append(k)
+    return out
+for n, c in SH.items():
+    for a in c['actors']:
+        if a['id'] == 'apep': a['keys'] = sway(a['keys'], smn[int(n)] / 30)
 
 # hit flashes / squash on the copied fight shots (sticker feel)
 for n, who, t in ((47, 'apep', 0.1), (66, 'apep', 0.05), (100, 'apep', 0.05), (111, 'apep', 0.08), (132, 'apep', 0.05), (159, 'apep', 0.2), (84, 'thor', 0.25), (112, 'thor', 0.1)):

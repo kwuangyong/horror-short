@@ -281,6 +281,16 @@ def step_chain():
             f"scale={W}:{H}:flags=bicubic,format=yuv420p")
 
 
+_CH = {}
+
+
+def _choreo():
+    if not _CH:
+        pth = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'episodes', 'apep-vs-thor-long', 'anim', 'choreo-16x9.json')
+        _CH.update(json.load(open(pth)) if os.path.exists(pth) else {})
+    return _CH
+
+
 def make_clip(args):
     sh, path, kind, work, code, tlfx = args
     out = f"{work}/clips/{sh['n']:03d}.mp4"
@@ -288,10 +298,16 @@ def make_clip(args):
     import fx_long
     if os.environ.get('LIFE', '1') == '1':   # smooth sub-pixel camera + 12 fps secondary motion (life16.py)
         import life16
+        hires = os.environ.get('HIRES_DIR', '/home/user/dark-myth/episodes/apep-vs-thor-long/art')
+        cel = None
+        ch = _choreo()
+        if str(sh['n']) in ch.get('shots', {}):   # posed cels on a clean plate (Codex pose cut-outs)
+            cel = ch['shots'][str(sh['n'])]; path = f"{ch['bgdir']}/{cel['bg']}.png"; code = cel['bg']; hires = ch['bgdir']
+            sh = dict(sh, camera=cel.get('cam') or sh['camera'])
         genl = None if os.environ.get('NO_FX_LONG') else fx_long.render_shot(sh, tlfx, code, ambient_on=not sh.get('flashback'), tone=(255, 170, 90))
         fx2l = f"{work}/fx2/{sh['n']:03d}"
-        return life16.render_clip(sh, path, code, tlfx, work, out, hires_dir=os.environ.get('HIRES_DIR', '/home/user/dark-myth/episodes/apep-vs-thor-long/art'),
-                                  fx_gen=genl, fx2dir=fx2l if os.path.exists(f"{fx2l}/0001.png") else None)
+        return life16.render_clip(sh, path, code, tlfx, work, out, hires_dir=hires,
+                                  fx_gen=genl, fx2dir=fx2l if os.path.exists(f"{fx2l}/0001.png") else None, cel=cel)
     base = f"scale=3200:1800:force_original_aspect_ratio=increase:flags=lanczos,crop=3200:1800,setsar=1," + clip_filter(sh, nfr)
     base0 = base.replace(',format=yuv420p', '')
     gen = None if os.environ.get('NO_FX_LONG') else fx_long.render_shot(sh, tlfx, code, ambient_on=not sh.get('flashback'), tone=(255, 170, 90))
@@ -432,7 +448,7 @@ def cmd_build(a):
         out = f"{work}/clips/{sh['n']:03d}.mp4"
         key = f"{work}/clips/{sh['n']:03d}.key"
         fk2 = f"{work}/fx2/{sh['n']:03d}/.key"; f2 = open(fk2).read() if os.path.exists(fk2) else ''
-        sig = hashlib.md5((FXSIG + f'step{STEP_FPS}life{os.environ.get("LIFE", "1")}v2' + f2 + json.dumps(sh, sort_keys=True) + p + str(os.path.getmtime(p))).encode()).hexdigest()
+        sig = hashlib.md5((FXSIG + str(json.dumps(_choreo().get('shots', {}).get(str(sh['n'])), sort_keys=True)) + f'step{STEP_FPS}life{os.environ.get("LIFE", "1")}v2' + f2 + json.dumps(sh, sort_keys=True) + p + str(os.path.getmtime(p))).encode()).hexdigest()
         if os.path.exists(out) and os.path.exists(key) and (open(key).read() == sig or (a.keep and sh['n'] not in redo)) and not a.force:
             continue
         jobs.append((sh, p, kind, work, key, sig, code, tlfx))

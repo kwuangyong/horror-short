@@ -13,6 +13,7 @@ DEFA = dict(m=(0.28, 0.38), h=(0.74, 0.45), b=(0.74, 0.62), ap=(0.25, 0.72), c=(
 # per-image anchors: m = Apep mouth / Apep-side point, h = Thor hammer / Thor-side point, b = belt (pillar),
 # t = impact target, o = clash orb rest position
 ANCH = {
+    'BG01': dict(m=(0.27, 0.27), h=(0.78, 0.50), t=(0.37, 0.58), o=(0.52, 0.45), b=(0.78, 0.52), ap=(0.3, 0.8)),
     'D01': dict(b=(0.5, 0.58), h=(0.15, 0.7)), 'D02': dict(m=(0.3, 0.5), h=(0.8, 0.5)),
     'D03': dict(m=(0.38, 0.45), h=(0.78, 0.47), o=(0.66, 0.47)),
     'D04': dict(m=(0.25, 0.5), h=(0.75, 0.5), b=(0.5, 0.5), ap=(0.25, 0.6)),

@@ -97,8 +97,92 @@ def screen(base, add):
     return (255 - ((255 - base.astype(np.uint16)) * (255 - add.astype(np.uint16)) // 255)).astype(np.uint8)
 
 
-def render_clip(sh, path, code, tlfx, work, out, hires_dir=None, fx_gen=None, fx2dir=None):
-    n = sh['frames']; cam = sh['camera']; z0, z1 = cam['z']
+# ------------------------------------------------------------------ cels (Codex pose cut-outs composited over a clean plate)
+_CEL = {}
+CEL_DIR = os.environ.get('CEL_DIR', '/home/user/horror-short/episodes/apep-vs-thor-long/cels')
+ACT_FPS = 12.0   # actors animate on twos (limited animation); camera and FX stay at 30 fps
+
+
+def _meta():
+    import json
+    try: return json.load(open(f'{CEL_DIR}/cels.json'))
+    except Exception: return {}
+
+
+CEL_META = _meta()
+
+
+def cel_load(pose):
+    if pose not in _CEL:
+        im = cv2.imread(f'{CEL_DIR}/{pose}.png', cv2.IMREAD_UNCHANGED)
+        if im is None: raise RuntimeError('missing cel ' + pose)
+        _CEL[pose] = im
+    return _CEL[pose]
+
+
+def _ease(e, k):
+    if e == 'out': return 1 - (1 - k) ** 3
+    if e == 'in': return k ** 3
+    if e == 'io': return k * k * (3 - 2 * k)
+    return k
+
+
+def actor_state(keys, t):
+    """keys: [{t,pose,x,y,s,rot,a,flip,e}] -> interpolated state at time t (pose switches at key times)"""
+    cur = keys[0]
+    for kk in keys:
+        if kk['t'] <= t: cur = kk
+    nxt = next((kk for kk in keys if kk['t'] > cur['t']), None)
+    st = dict(pose=cur['pose'], flip=cur.get('flip', 1))
+    for f, d in (('x', 0), ('y', 0), ('s', 1), ('rot', 0), ('a', 1)):
+        v0 = cur.get(f, d)
+        if nxt is not None and t > cur['t']:
+            k = _ease(cur.get('e', 'io'), min(1, (t - cur['t']) / max(nxt['t'] - cur['t'], 1e-6)))
+            v0 = v0 + (nxt.get(f, v0) - v0) * k
+        st[f] = v0
+    return st
+
+
+def draw_cel(frame, st, M3, q, extra_a=1.0):
+    im0 = cel_load(st['pose']); h0, w0 = im0.shape[:2]
+    tot = abs(M3[0, 0]) * q * st['s']            # sprite px -> out px
+    f = min(1.0, max(tot * 1.15, 0.12))
+    key = (st['pose'], round(f, 2))
+    if key not in _CEL: _CEL[key] = cv2.resize(im0, None, fx=f, fy=f, interpolation=cv2.INTER_AREA) if f < 0.999 else im0
+    im = _CEL[key]; mf = CEL_META.get(st['pose']); fx, fy = (mf['foot'][0] * f, h0 * f) if mf else (w0 / 2 * f, h0 * f)
+    sc = st['s'] / f * st['flip']; c, s_ = math.cos(math.radians(st['rot'])), math.sin(math.radians(st['rot']))
+    Sp = np.array([[1, 0, st['x']], [0, 1, st['y']], [0, 0, 1]], np.float64) @ np.array([[c, -s_, 0], [s_, c, 0], [0, 0, 1]]) @ np.array([[sc, 0, 0], [0, st['s'] / f, 0], [0, 0, 1]]) @ np.array([[1, 0, -fx], [0, 1, -fy], [0, 0, 1]], np.float64)
+    T = (M3 @ np.diag([q, q, 1.0]) @ Sp)[:2]
+    wp = cv2.warpAffine(im, T, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0, 0))
+    a = (wp[..., 3:4].astype(np.float32) / 255) * st['a'] * extra_a
+    if a.max() <= 0: return frame
+    return np.clip(frame.astype(np.float32) * (1 - a) + wp[..., :3].astype(np.float32) * a, 0, 255).astype(np.uint8)
+
+
+def draw_cels(frame, cel, t, M, q):
+    M3 = np.vstack([M, [0, 0, 1]]).astype(np.float64)
+    tq = math.floor(t * ACT_FPS + 1e-6) / ACT_FPS
+    for act in cel['actors']:
+        keys = act['keys']
+        st = actor_state(keys, tq)
+        # motion ghosts when moving fast (anime smear)
+        prev = actor_state(keys, max(tq - 1 / ACT_FPS, 0))
+        sp = math.hypot(st['x'] - prev['x'], st['y'] - prev['y']) * ACT_FPS
+        if sp > 1400:
+            for g, al in ((2, 0.16), (1, 0.34)):
+                gs = actor_state(keys, max(tq - g / ACT_FPS, 0)); frame = draw_cel(frame, gs, M3, q, al)
+        # idle breathing when held
+        if act.get('breathe', True) and sp < 50:
+            st['s'] *= 1 + 0.012 * math.sin(2 * math.pi * 1.1 * tq)
+        if act.get('shake'):
+            sh = act['shake']; 
+            if sh[0] <= tq <= sh[1]: st['x'] += sh[2] * math.sin(tq * 90); st['y'] += sh[2] * 0.5 * math.cos(tq * 70)
+        frame = draw_cel(frame, st, M3, q)
+    return frame
+
+
+def render_clip(sh, path, code, tlfx, work, out, hires_dir=None, fx_gen=None, fx2dir=None, cel=None):
+    n = sh['frames']; cam = (cel or {}).get('cam') or sh['camera']; z0, z1 = cam['z']
     src = load_src(path, hires_dir, code, max(z0, z1))
     S, SH = src.shape[1], src.shape[0]
     hair, glow = make_masks(src)
@@ -142,6 +226,7 @@ def render_clip(sh, path, code, tlfx, work, out, hires_dir=None, fx_gen=None, fx
         else:
             M[0, 2] = W / 2 - cx * sc; M[1, 2] = H / 2 - cy * sc
         frame = cv2.warpAffine(src, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+        if cel: frame = draw_cels(frame, cel, k / FPS, M, S / 3840.0)
         # ---- secondary motion on twos (12 fps): hair / beard / scarf / flame sway
         tq = math.floor(t * FLOW_FPS) / FLOW_FPS
         mo = cv2.warpAffine(hair, M, (W, H), flags=cv2.INTER_LINEAR)

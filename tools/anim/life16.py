@@ -159,10 +159,11 @@ def draw_cel(frame, st, M3, q, extra_a=1.0):
     return np.clip(frame.astype(np.float32) * (1 - a) + wp[..., :3].astype(np.float32) * a, 0, 255).astype(np.uint8)
 
 
-def draw_cels(frame, cel, t, M, q):
+def draw_cels(frame, cel, t, M, q, front=False):
     M3 = np.vstack([M, [0, 0, 1]]).astype(np.float64)
     tq = math.floor(t * ACT_FPS + 1e-6) / ACT_FPS
     for act in cel['actors']:
+        if front and not act.get('front'): continue
         keys = act['keys']
         st = actor_state(keys, tq)
         # motion ghosts when moving fast (anime smear)
@@ -177,6 +178,7 @@ def draw_cels(frame, cel, t, M, q):
         if act.get('shake'):
             sh = act['shake']; 
             if sh[0] <= tq <= sh[1]: st['x'] += sh[2] * math.sin(tq * 90); st['y'] += sh[2] * 0.5 * math.cos(tq * 70)
+        if front: st['a'] = st['a'] * 0.88
         frame = draw_cel(frame, st, M3, q)
     return frame
 
@@ -273,6 +275,8 @@ def render_clip(sh, path, code, tlfx, work, out, hires_dir=None, fx_gen=None, fx
                     im = cv2.resize(im, (W, H), interpolation=cv2.INTER_LINEAR)
                     a = im[..., 3:4].astype(np.float32) / 255
                     frame = np.clip(frame.astype(np.float32) * (1 - a) + im[..., :3].astype(np.float32) * a + im[..., :3].astype(np.float32) * a * 0.0, 0, 255).astype(np.uint8)
+        if cel and any(a.get('front') for a in cel['actors']):   # re-draw foreground actors over the energy FX so pillars/beams pass behind them
+            frame = draw_cels(frame, cel, k / FPS, M, S / 3840.0, front=True)
         if fb: frame = tone_flashback(frame, fb)
         fi = sh.get('fade_in') or 0
         if fi and k / FPS < fi:

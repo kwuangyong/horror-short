@@ -124,6 +124,13 @@ def _ease(e, k):
     if e == 'out': return 1 - (1 - k) ** 3
     if e == 'in': return k ** 3
     if e == 'io': return k * k * (3 - 2 * k)
+    if e == 'back': c1 = 1.70158; return 1 + (c1 + 1) * (k - 1) ** 3 + c1 * (k - 1) ** 2
+    if e == 'bounce':
+        n1, d1 = 7.5625, 2.75
+        if k < 1 / d1: return n1 * k * k
+        if k < 2 / d1: k -= 1.5 / d1; return n1 * k * k + 0.75
+        if k < 2.5 / d1: k -= 2.25 / d1; return n1 * k * k + 0.9375
+        k -= 2.625 / d1; return n1 * k * k + 0.984375
     return k
 
 
@@ -150,13 +157,17 @@ def draw_cel(frame, st, M3, q, extra_a=1.0):
     key = (st['pose'], round(f, 2))
     if key not in _CEL: _CEL[key] = cv2.resize(im0, None, fx=f, fy=f, interpolation=cv2.INTER_AREA) if f < 0.999 else im0
     im = _CEL[key]; mf = CEL_META.get(st['pose']); fx, fy = (mf['foot'][0] * f, h0 * f) if mf else (w0 / 2 * f, h0 * f)
-    sc = st['s'] / f * st['flip']; c, s_ = math.cos(math.radians(st['rot'])), math.sin(math.radians(st['rot']))
-    Sp = np.array([[1, 0, st['x']], [0, 1, st['y']], [0, 0, 1]], np.float64) @ np.array([[c, -s_, 0], [s_, c, 0], [0, 0, 1]]) @ np.array([[sc, 0, 0], [0, st['s'] / f, 0], [0, 0, 1]]) @ np.array([[1, 0, -fx], [0, 1, -fy], [0, 0, 1]], np.float64)
+    sx_ = st.get('sx', 1.0); sy_ = st.get('sy', 1.0)
+    sc = st['s'] / f * st['flip'] * sx_; c, s_ = math.cos(math.radians(st['rot'])), math.sin(math.radians(st['rot']))
+    Sp = np.array([[1, 0, st['x']], [0, 1, st['y']], [0, 0, 1]], np.float64) @ np.array([[c, -s_, 0], [s_, c, 0], [0, 0, 1]]) @ np.array([[sc, 0, 0], [0, st['s'] / f * sy_, 0], [0, 0, 1]]) @ np.array([[1, 0, -fx], [0, 1, -fy], [0, 0, 1]], np.float64)
     T = (M3 @ np.diag([q, q, 1.0]) @ Sp)[:2]
     wp = cv2.warpAffine(im, T, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0, 0))
     a = (wp[..., 3:4].astype(np.float32) / 255) * st['a'] * extra_a
     if a.max() <= 0: return frame
-    return np.clip(frame.astype(np.float32) * (1 - a) + wp[..., :3].astype(np.float32) * a, 0, 255).astype(np.uint8)
+    rgb = wp[..., :3].astype(np.float32)
+    fl = st.get('flash', 0)
+    if fl > 0: rgb = rgb + (255 - rgb) * fl            # hit flash: sprite goes white for a beat
+    return np.clip(frame.astype(np.float32) * (1 - a) + rgb * a, 0, 255).astype(np.uint8)
 
 
 def draw_cels(frame, cel, t, M, q, front=False):
@@ -175,6 +186,14 @@ def draw_cels(frame, cel, t, M, q, front=False):
         # idle breathing when held
         if act.get('breathe', True) and sp < 50:
             st['s'] *= 1 + 0.012 * math.sin(2 * math.pi * 1.1 * tq)
+        for (ts, am) in act.get('squash', []):   # squash & stretch impulse (landing / hit): wide+short, then springs back
+            d = tq - ts
+            if 0 <= d < 0.4:
+                w_ = math.exp(-d / 0.11) * math.cos(d * 22) * am; st['sx'] = 1 + w_ * 0.6; st['sy'] = 1 - w_
+        for (ts, du) in act.get('flash', []):
+            if ts <= tq < ts + du: st['flash'] = 0.85
+        if act.get('bob') and sp > 40:           # walking / running bounce
+            st['y'] -= abs(math.sin(tq * math.pi * act['bob'][0])) * act['bob'][1]
         if act.get('shake'):
             sh = act['shake']; 
             if sh[0] <= tq <= sh[1]: st['x'] += sh[2] * math.sin(tq * 90); st['y'] += sh[2] * 0.5 * math.cos(tq * 70)

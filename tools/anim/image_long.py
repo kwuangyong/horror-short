@@ -12,7 +12,7 @@ same scene (fallback list in the shotmap), else a labelled placeholder card (cod
 """
 import argparse, json, math, os, re, subprocess, sys, hashlib
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, ProcessPoolExecutor
 
 W, H, FPS = 1920, 1080, 30
 EXTS = ('jpg', 'jpeg', 'png', 'webp')
@@ -269,7 +269,7 @@ def run(cmd, **kw):
     return r
 
 
-STEP_FPS = float(os.environ.get('STEP_FPS', '8'))   # limited animation: motion/FX update 8x per second, held between (anime "on 3s/4s")
+STEP_FPS = float(os.environ.get('STEP_FPS', '0'))   # limited animation: motion/FX update 8x per second, held between (anime "on 3s/4s")
 
 
 def step_chain():
@@ -285,9 +285,15 @@ def make_clip(args):
     sh, path, kind, work, code, tlfx = args
     out = f"{work}/clips/{sh['n']:03d}.mp4"
     nfr = sh['frames']
+    import fx_long
+    if os.environ.get('LIFE', '1') == '1':   # smooth sub-pixel camera + 12 fps secondary motion (life16.py)
+        import life16
+        genl = None if os.environ.get('NO_FX_LONG') else fx_long.render_shot(sh, tlfx, code, ambient_on=not sh.get('flashback'), tone=(255, 170, 90))
+        fx2l = f"{work}/fx2/{sh['n']:03d}"
+        return life16.render_clip(sh, path, code, tlfx, work, out, hires_dir=os.environ.get('HIRES_DIR', '/home/user/dark-myth/episodes/apep-vs-thor-long/art'),
+                                  fx_gen=genl, fx2dir=fx2l if os.path.exists(f"{fx2l}/0001.png") else None)
     base = f"scale=3200:1800:force_original_aspect_ratio=increase:flags=lanczos,crop=3200:1800,setsar=1," + clip_filter(sh, nfr)
     base0 = base.replace(',format=yuv420p', '')
-    import fx_long
     gen = None if os.environ.get('NO_FX_LONG') else fx_long.render_shot(sh, tlfx, code, ambient_on=not sh.get('flashback'), tone=(255, 170, 90))
     fx2 = f"{work}/fx2/{sh['n']:03d}"
     has2 = os.path.exists(f"{fx2}/0001.png")   # Apep A1-A5 skill FX layer (fx16.js)
@@ -402,6 +408,10 @@ def ass_16x9(src, dst, font, tcut=0):
     open(dst, 'w', encoding='utf-8').write(txt)
 
 
+def _run_job(j):
+    make_clip(j[:4] + j[6:]); open(j[4], 'w').write(j[5])
+
+
 def cmd_build(a):
     ep = os.path.abspath(a.ep); art = f'{ep}/art'
     work = a.work or f'{ep}/build-16x9'
@@ -422,15 +432,13 @@ def cmd_build(a):
         out = f"{work}/clips/{sh['n']:03d}.mp4"
         key = f"{work}/clips/{sh['n']:03d}.key"
         fk2 = f"{work}/fx2/{sh['n']:03d}/.key"; f2 = open(fk2).read() if os.path.exists(fk2) else ''
-        sig = hashlib.md5((FXSIG + f'step{STEP_FPS}' + f2 + json.dumps(sh, sort_keys=True) + p + str(os.path.getmtime(p))).encode()).hexdigest()
+        sig = hashlib.md5((FXSIG + f'step{STEP_FPS}life{os.environ.get("LIFE", "1")}v2' + f2 + json.dumps(sh, sort_keys=True) + p + str(os.path.getmtime(p))).encode()).hexdigest()
         if os.path.exists(out) and os.path.exists(key) and (open(key).read() == sig or (a.keep and sh['n'] not in redo)) and not a.force:
             continue
         jobs.append((sh, p, kind, work, key, sig, code, tlfx))
     print(f'clips to render: {len(jobs)} / {len(sm["shots"])}', flush=True)
-    def go(j):
-        make_clip(j[:4] + j[6:]); open(j[4], 'w').write(j[5])
-    with ThreadPoolExecutor(a.jobs) as ex:
-        for i, _ in enumerate(ex.map(go, jobs)):
+    with ProcessPoolExecutor(a.jobs) as ex:
+        for i, _ in enumerate(ex.map(_run_job, jobs)):
             if i % 20 == 0:
                 print(f'  clip {i}/{len(jobs)}', flush=True)
     kinds = {}

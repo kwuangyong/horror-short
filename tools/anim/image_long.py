@@ -44,7 +44,7 @@ def parse_script(path):
         if not m:
             continue
         n = int(m.group(1))
-        imgs = re.findall(r'[A-F]\d\d', m.group(5))
+        imgs = re.findall(r'[A-FV]\d\d', m.group(5))
         shots[n] = dict(n=n, stype=m.group(3).strip(), cam=m.group(4).strip(), imgs=imgs, line=line.strip())
     return shots
 
@@ -56,21 +56,29 @@ BASE = {  # type -> (zoom start, zoom end)
 }
 
 
+VER = os.environ.get('VER', '')   # '' = v1 (200 shots, intro) ; 'v3' = ancient setting, no intro, 224 shots
+ASSIGN3 = {12: ['D05'], 28: ['D48'], 29: ['D48'], 73: ['C01'], 75: ['D05'], 76: ['C01'], 77: ['D05'], 78: ['C04'],
+           87: ['C06'], 88: ['C07'], 89: ['C10'], 90: ['D29'], 91: ['D23'], 92: ['C07']}
+SWAP3 = {149: ['V04'], 150: ['V04'], 11: ['D05'], 35: ['D22'], 55: ['D28'], 72: ['C01'], 202: ['D58']}
+
+
 def build_map(ep):
-    tl = json.load(open(f'{ep}/anim/timeline-8min.json'))
-    sc = parse_script(f'{ep}/script-8min.md')
+    tl = json.load(open(f'{ep}/anim/timeline-{"v3" if VER else "8min"}.json'))
+    sc = parse_script(f'{ep}/script-8min{"-v3" if VER else ""}.md')
     shots = tl['shots']
-    assert len(shots) == len(sc) == 200, (len(shots), len(sc))
+    N = len(shots)
+    assert len(shots) == len(sc) and (VER or N == 200), (len(shots), len(sc))
     D = tl['duration']
+    ASSIGN_ = ASSIGN3 if VER else ASSIGN; SWAP_ = SWAP3 if VER else SWAP
     # fallback pools
-    seq = [sc[i + 1]['imgs'] for i in range(200)]
+    seq = [sc[i + 1]['imgs'] for i in range(N)]
     out, occ = [], {}
     for i, s in enumerate(shots):
         n = i + 1
         t0 = s['t']; t1 = shots[i + 1]['t'] if i + 1 < len(shots) else D
         f0 = round(t0 * FPS); f1 = round(t1 * FPS) if i + 1 < len(shots) else round(D * FPS)
         S = sc[n]
-        imgs = SWAP.get(n) or S['imgs'] or ASSIGN.get(n, [])
+        imgs = SWAP_.get(n) or S['imgs'] or ASSIGN_.get(n, [])
         fb = []
         for d in range(1, 8):  # nearest shots with images, prefer earlier then later
             for j in (i - d, i + d):
@@ -99,7 +107,7 @@ def build_map(ep):
         cam = dict(z=[z0, z1], f=[f_a, f_b], ease='smooth')
         if primary in IMG_CAM and 'crash' not in txt:
             ic = IMG_CAM[primary]; cam.update(z=ic['z'], f=ic['f'], ease='smooth')
-        if n in FOCUS:
+        if n in FOCUS and not VER:
             cam.update(z=[1.5, 1.9], f=FOCUS[n])
         if 'crash' in txt:
             cam.update(z=[1.1, 3.0], f=[[0.5, 0.42], [0.5, 0.42]], ease='crash')
@@ -124,7 +132,7 @@ def build_map(ep):
             if f['t0'] - 1e-3 <= t0 < f['t1']:
                 fbk = 'sepia' if 'sepia' in f['css'] else 'cold'
         out.append(dict(n=n, t0=round(t0, 3), f0=f0, frames=f1 - f0, tltype=typ, script_type=S['stype'],
-                        imgs=imgs, optional=OPTIONAL.get(n, []), primary=primary, fallback=fb[:6],
+                        imgs=imgs, optional=([] if VER else OPTIONAL.get(n, [])), primary=primary, fallback=fb[:6],
                         camera=cam, whip_in=whip_in, whip_out=whip_out, fade_in=fadein, shake=shake, flashback=fbk))
     g = dict(duration=D, flash=[dict(t0=round(f['t0'], 3), dur=f['dur'], amp=f['amp'], color=f.get('color', '#ffffff')) for f in tl['flash']],
              invert=[[round(a, 3), round(max(b, a + 0.1), 3)] for a, b in tl['invert']],
@@ -133,13 +141,13 @@ def build_map(ep):
              flashback=[dict(t0=round(f['t0'], 3), t1=round(f['t1'], 3), kind='sepia' if 'sepia' in f['css'] else 'cold') for f in tl['filters']],
              grain=True,
              chroma=[round(f['t0'], 3) for f in tl['fx'] if f['type'] in ('impact', 'beam-clash')],
-             overlays=[
+             overlays=([dict(img='E06', t0=round(D - 5.2, 2), t1=round(D - 0.2, 2), crop=[0, 0, 1920, 1080], w=1100, x='c', y=40)] if VER else [
                dict(img='E01', t0=2.0, t1=2.95, crop=[30, 240, 1860, 640], w=1300, x='c', y=90),
                dict(img='E02', t0=4.95, t1=11.69, crop=[45, 235, 1830, 620], w=900, x='c', y=40),
                dict(img='E03', t0=13.05, t1=19.4, crop=[45, 235, 1830, 620], w=900, x='c', y=40),
                dict(img='E04', t0=19.5, t1=20.73, crop=[190, 110, 1500, 900], w=560, x='c', y=120),
                dict(img='E05', t0=19.8, t1=20.73, crop=[0, 170, 1900, 780], w=640, x='c', y=640),
-               dict(img='E06', t0=464.23, t1=469.43, crop=[0, 0, 1920, 1080], w=1100, x='c', y=40)])
+               dict(img='E06', t0=464.23, t1=469.43, crop=[0, 0, 1920, 1080], w=1100, x='c', y=40)]))
     return dict(w=W, h=H, fps=FPS, global_=g, shots=out)
 
 
@@ -286,7 +294,7 @@ _CH = {}
 
 def _choreo():
     if not _CH:
-        pth = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'episodes', 'apep-vs-thor-long', 'anim', 'choreo-16x9.json')
+        pth = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'episodes', 'apep-vs-thor-long', 'anim', 'choreo-v3.json' if os.environ.get('VER') else 'choreo-16x9.json')
         _CH.update(json.load(open(pth)) if os.path.exists(pth) else {})
     return _CH
 
@@ -298,7 +306,7 @@ def make_clip(args):
     import fx_long
     if os.environ.get('LIFE', '1') == '1':   # smooth sub-pixel camera + 12 fps secondary motion (life16.py)
         import life16
-        hires = os.environ.get('HIRES_DIR', '/home/user/dark-myth/episodes/apep-vs-thor-long/art')
+        hires = os.environ.get('HIRES_DIR', '/home/user/horror-short/episodes/apep-vs-thor-long/art-hi')
         cel = None
         ch = _choreo()
         if str(sh['n']) in ch.get('shots', {}):   # posed cels on a clean plate (Codex pose cut-outs)
@@ -432,7 +440,7 @@ def cmd_build(a):
     ep = os.path.abspath(a.ep); art = f'{ep}/art'
     work = a.work or f'{ep}/build-16x9'
     os.makedirs(f'{work}/clips', exist_ok=True); os.makedirs(f'{work}/ph', exist_ok=True)
-    sm = json.load(open(a.map or f'{ep}/anim/shotmap-16x9.json'))
+    sm = json.load(open(a.map or f'{ep}/anim/shotmap-{"v3" if VER else "16x9"}.json'))
     first = int(a.from_shot or 0); tcut = 0.0
     if first:
         tcut = next(x['t0'] for x in sm['shots'] if x['n'] == first)
@@ -440,7 +448,7 @@ def cmd_build(a):
     g = shift_global(sm['global_'], tcut); D = g['duration']
     jobs, report = [], []
     redo = {int(x) for x in a.redo.split(',') if x}
-    tlfx = json.load(open(f'{ep}/anim/timeline-8min.json'))['fx']
+    tlfx = json.load(open(f'{ep}/anim/timeline-{"v3" if VER else "8min"}.json'))['fx']
     FXSIG = hashlib.md5(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fx_long.py'), 'rb').read()).hexdigest()
     for sh in sm['shots']:
         p, code, kind = resolve(sh, art, f'{work}/ph')
@@ -466,7 +474,7 @@ def cmd_build(a):
             f.write(f"file 'clips/{sh['n']:03d}.mp4'\n")
     run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', f'{work}/concat.txt', '-c', 'copy', f'{work}/silent.mp4'])
     font = a.font
-    ass_16x9(a.captions or f'{ep}/audio-anim-8min/captions.ass', f'{work}/captions16.ass', font, tcut)
+    ass_16x9(a.captions or f'{ep}/audio-anim-{"v3" if VER else "8min"}/captions.ass', f'{work}/captions16.ass', font, tcut)
     chain = global_filter(g, D) + [f"subtitles='{work}/captions16.ass'"] + (["fade=t=in:st=0:d=0.6"] if tcut else [])
     ovs = [o for o in g.get('overlays', []) if find_img(art, o['img'])]
     inputs = []
@@ -481,7 +489,7 @@ def cmd_build(a):
     fc.append(f"[b{len(ovs)}]format=yuv420p[vout]")
     open(f'{work}/post.txt', 'w').write(';'.join(fc))
     last = '[vout]'
-    audio = a.audio or f'{ep}/audio-anim-8min/mix-test.mp3'
+    audio = a.audio or f'{ep}/audio-anim-{"v3" if VER else "8min"}/mix-test.mp3'
     out = a.out or f'{ep}/apep-vs-thor-16x9.mp4'
     run(['ffmpeg', '-v', 'error', '-y', '-i', f'{work}/silent.mp4'] + (['-ss', f'{tcut:.3f}'] if tcut else []) + ['-i', audio] + inputs + ['-filter_complex_script', f'{work}/post.txt', '-map', last, '-map', '1:a',
          '-af', (f'afade=t=in:st=0:d=0.6,' if tcut else '') + f'afade=t=out:st={D - 0.5:.2f}:d=0.5', '-t', f'{D}', '-c:v', 'libx264', '-preset', 'medium', '-crf', str(a.crf),
@@ -521,7 +529,7 @@ def main():
     ep = os.path.abspath(a.ep)
     if a.cmd == 'map':
         sm = build_map(ep)
-        o = a.out or f'{ep}/anim/shotmap-16x9.json'
+        o = a.out or f'{ep}/anim/shotmap-{"v3" if VER else "16x9"}.json'
         json.dump(sm, open(o, 'w'), indent=1)
         print('wrote', o, len(sm['shots']), 'shots')
     elif a.cmd == 'missing':

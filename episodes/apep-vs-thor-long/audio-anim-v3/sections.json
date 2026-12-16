@@ -1,0 +1,1094 @@
+{
+  "duration": 339.04,
+  "k": 0.9,
+  "hold": 8.0,
+  "story": 3.05,
+  "sections": {
+    "0": [
+      {
+        "id": 0,
+        "spk": "narrator",
+        "t0": 3.05,
+        "t1": 5.875,
+        "text": "Storm night at Karnak, and a temple child had vanished.",
+        "anchor": 3.0,
+        "sanchor": 3.0,
+        "line_first": true
+      },
+      {
+        "id": 1,
+        "spk": "narrator",
+        "t0": 6.155,
+        "t1": 7.956,
+        "text": "The child had followed a golden scarab.",
+        "anchor": 6.1,
+        "sanchor": 6.1,
+        "line_first": true
+      },
+      {
+        "id": 2,
+        "spk": "narrator",
+        "t0": 8.63,
+        "t1": 11.199,
+        "text": "It led them into a flooded hall, to a wax serpent.",
+        "anchor": 9.2,
+        "sanchor": 9.2,
+        "line_first": true
+      },
+      {
+        "id": 3,
+        "spk": "narrator",
+        "t0": 12.77,
+        "t1": 16.704,
+        "text": "Red cord sealed Apep inside it, because every night he ambushed Ra's boat.",
+        "anchor": 13.8,
+        "sanchor": 13.8,
+        "line_first": true
+      },
+      {
+        "id": 4,
+        "spk": "narrator",
+        "t0": 16.984,
+        "t1": 19.212,
+        "text": "But the child touched the cord, and it snapped.",
+        "anchor": 18.4,
+        "sanchor": 18.4,
+        "line_first": true
+      },
+      {
+        "id": 5,
+        "spk": "narrator",
+        "t0": 19.52,
+        "t1": 22.772,
+        "text": "Apep rose, and the child's cry rode the thunder to Thrudheim.",
+        "anchor": 21.3,
+        "sanchor": 21.3,
+        "line_first": true
+      },
+      {
+        "id": 6,
+        "spk": "narrator",
+        "t0": 23.052,
+        "t1": 24.938,
+        "text": "Thor heard it, and the thunder-god answered.",
+        "anchor": 24.4,
+        "sanchor": 24.4,
+        "line_first": true
+      },
+      {
+        "id": 7,
+        "spk": "narrator",
+        "t0": 25.218,
+        "t1": 26.336,
+        "text": "One of them cannot die.",
+        "anchor": 27.5,
+        "sanchor": 27.5,
+        "line_first": true
+      },
+      {
+        "id": 8,
+        "spk": "narrator",
+        "t0": 26.616,
+        "t1": 28.247,
+        "text": "The other once hooked a world serpent.",
+        "anchor": 29.1,
+        "sanchor": 29.1,
+        "line_first": true
+      }
+    ],
+    "1": [
+      {
+        "id": 9,
+        "spk": "narrator",
+        "t0": 28.527,
+        "t1": 31.266,
+        "text": "Apep lunged for the child, but lightning fell first.",
+        "anchor": 30.8,
+        "sanchor": 30.8,
+        "line_first": true
+      },
+      {
+        "id": 10,
+        "spk": "narrator",
+        "t0": 31.546,
+        "t1": 33.945,
+        "text": "Thor crashed down and caught the fangs on Mjolnir.",
+        "anchor": 32.4,
+        "sanchor": 32.4,
+        "line_first": true
+      },
+      {
+        "id": 11,
+        "spk": "narrator",
+        "t0": 34.606,
+        "t1": 36.749,
+        "text": "His fangs smoked, yet he did not retreat.",
+        "anchor": 37.5,
+        "sanchor": 37.5,
+        "line_first": true
+      },
+      {
+        "id": 12,
+        "spk": "narrator",
+        "t0": 37.029,
+        "t1": 39.086,
+        "text": "Behind him, the child stood frozen.",
+        "anchor": 40.6,
+        "sanchor": 40.6,
+        "line_first": true
+      },
+      {
+        "id": 13,
+        "spk": "narrator",
+        "t0": 39.366,
+        "t1": 41.508,
+        "text": "Thor never turned, but the child understood.",
+        "anchor": 42.3,
+        "sanchor": 42.3,
+        "line_first": true
+      },
+      {
+        "id": 14,
+        "spk": "narrator",
+        "t0": 41.788,
+        "t1": 42.821,
+        "text": "So the child ran.",
+        "anchor": 43.9,
+        "sanchor": 43.9,
+        "line_first": true
+      },
+      {
+        "id": 15,
+        "spk": "narrator",
+        "t0": 43.768,
+        "t1": 46.593,
+        "text": "Now it was thunder against chaos, and neither would yield.",
+        "anchor": 47.2,
+        "sanchor": 47.2,
+        "line_first": true
+      },
+      {
+        "id": 16,
+        "spk": "narrator",
+        "t0": 46.873,
+        "t1": 49.101,
+        "text": "Could a hammer even wound a thing born of chaos?",
+        "anchor": 50.8,
+        "sanchor": 50.8,
+        "line_first": true
+      },
+      {
+        "id": 17,
+        "spk": "narrator",
+        "t0": 49.381,
+        "t1": 52.291,
+        "text": "He cinched his iron gloves, because he needed them to grip it.",
+        "anchor": 52.5,
+        "sanchor": 52.5,
+        "line_first": true
+      },
+      {
+        "id": 18,
+        "spk": "narrator",
+        "t0": 52.571,
+        "t1": 54.543,
+        "text": "Apep circled, and the ruins tilted.",
+        "anchor": 55.8,
+        "sanchor": 55.8,
+        "line_first": true
+      },
+      {
+        "id": 19,
+        "spk": "narrator",
+        "t0": 54.823,
+        "t1": 56.197,
+        "text": "Then his tail lashed out.",
+        "anchor": 57.6,
+        "sanchor": 57.6,
+        "line_first": true
+      },
+      {
+        "id": 20,
+        "spk": "narrator",
+        "t0": 56.683,
+        "t1": 58.654,
+        "text": "Thor slid back, but his boots held.",
+        "anchor": 60.7,
+        "sanchor": 60.7,
+        "line_first": true
+      },
+      {
+        "id": 21,
+        "spk": "narrator",
+        "t0": 58.934,
+        "t1": 62.186,
+        "text": "Apep's tongue flicked past his beard, and Thor did not flinch.",
+        "anchor": 64.1,
+        "sanchor": 64.1,
+        "line_first": true
+      }
+    ],
+    "2": [
+      {
+        "id": 22,
+        "spk": "narrator",
+        "t0": 62.99,
+        "t1": 65.559,
+        "text": "Thor struck first, because his hammer never misses.",
+        "anchor": 69.6,
+        "sanchor": 69.6,
+        "line_first": true
+      },
+      {
+        "id": 23,
+        "spk": "narrator",
+        "t0": 67.4,
+        "t1": 69.03,
+        "text": "It flew home to his iron glove.",
+        "anchor": 74.5,
+        "sanchor": 74.5,
+        "line_first": true
+      },
+      {
+        "id": 24,
+        "spk": "narrator",
+        "t0": 69.31,
+        "t1": 72.05,
+        "text": "Apep let it land, because he wanted to see its limits.",
+        "anchor": 76.2,
+        "sanchor": 76.2,
+        "line_first": true
+      },
+      {
+        "id": 25,
+        "spk": "narrator",
+        "t0": 72.33,
+        "t1": 74.387,
+        "text": "Then his body rose beneath Thor's feet.",
+        "anchor": 77.9,
+        "sanchor": 77.9,
+        "line_first": true
+      },
+      {
+        "id": 26,
+        "spk": "narrator",
+        "t0": 74.667,
+        "t1": 76.639,
+        "text": "The riverbank became a bridge of scales.",
+        "anchor": 79.6,
+        "sanchor": 79.6,
+        "line_first": true
+      },
+      {
+        "id": 27,
+        "spk": "narrator",
+        "t0": 77.607,
+        "t1": 80.347,
+        "text": "Thor leapt from coil to coil, but the head rose higher.",
+        "anchor": 84.5,
+        "sanchor": 84.5,
+        "line_first": true
+      },
+      {
+        "id": 28,
+        "spk": "narrator",
+        "t0": 80.627,
+        "t1": 82.684,
+        "text": "So he whipped his goats along the serpent's back.",
+        "anchor": 86.4,
+        "sanchor": 86.4,
+        "line_first": true
+      },
+      {
+        "id": 29,
+        "spk": "narrator",
+        "t0": 87.2,
+        "t1": 89.854,
+        "text": "Thor leapt onto the hooded head, and smashed it down.",
+        "anchor": 96.5,
+        "sanchor": 96.5,
+        "line_first": true
+      },
+      {
+        "id": 30,
+        "spk": "narrator",
+        "t0": 90.134,
+        "t1": 92.447,
+        "text": "But Apep dove, and flung him from the coil.",
+        "anchor": 99.7,
+        "sanchor": 99.7,
+        "line_first": true
+      },
+      {
+        "id": 31,
+        "spk": "narrator",
+        "t0": 92.727,
+        "t1": 95.638,
+        "text": "So Thor called the storm, and lightning crawled up the hammer.",
+        "anchor": 101.5,
+        "sanchor": 101.5,
+        "line_first": true
+      },
+      {
+        "id": 32,
+        "spk": "narrator",
+        "t0": 95.918,
+        "t1": 98.572,
+        "text": "The bolt tore scales away, but Apep did not fall.",
+        "anchor": 104.7,
+        "sanchor": 104.7,
+        "line_first": true
+      },
+      {
+        "id": 33,
+        "spk": "narrator",
+        "t0": 98.852,
+        "t1": 102.018,
+        "text": "The wound simply closed, because chaos does not stay broken.",
+        "anchor": 108.0,
+        "sanchor": 108.0,
+        "line_first": true
+      },
+      {
+        "id": 34,
+        "spk": "narrator",
+        "t0": 102.298,
+        "t1": 105.721,
+        "text": "Beyond the ruins, villagers searched the dark for one small torch.",
+        "anchor": 111.3,
+        "sanchor": 111.3,
+        "line_first": true
+      },
+      {
+        "id": 35,
+        "spk": "narrator",
+        "t0": 106.001,
+        "t1": 107.46,
+        "text": "Gods had fought Apep before.",
+        "anchor": 113.0,
+        "sanchor": 113.0,
+        "line_first": true
+      },
+      {
+        "id": 36,
+        "spk": "narrator",
+        "t0": 107.74,
+        "t1": 110.224,
+        "text": "Apep swallowed the night, and Ra's boat reeled.",
+        "anchor": 114.5,
+        "sanchor": 114.5,
+        "line_first": true
+      },
+      {
+        "id": 37,
+        "spk": "narrator",
+        "t0": 111.7,
+        "t1": 114.184,
+        "text": "Set's spear and Ra's golden cat drove him off.",
+        "anchor": 121.1,
+        "sanchor": 121.1,
+        "line_first": true
+      },
+      {
+        "id": 38,
+        "spk": "narrator",
+        "t0": 114.58,
+        "t1": 116.467,
+        "text": "But the next night, he was whole again.",
+        "anchor": 125.9,
+        "sanchor": 125.9,
+        "line_first": true
+      }
+    ],
+    "3": [
+      {
+        "id": 39,
+        "spk": "narrator",
+        "t0": 116.747,
+        "t1": 118.889,
+        "text": "So Apep roared, and the whole river shook.",
+        "anchor": 129.2,
+        "sanchor": 129.2,
+        "line_first": true
+      },
+      {
+        "id": 40,
+        "spk": "narrator",
+        "t0": 119.51,
+        "t1": 122.335,
+        "text": "Black spheres burst from his throat, and Thor was thrown.",
+        "anchor": 132.4,
+        "sanchor": 132.4,
+        "line_first": true
+      },
+      {
+        "id": 41,
+        "spk": "narrator",
+        "t0": 123.83,
+        "t1": 125.631,
+        "text": "Thor had hooked a serpent like this once.",
+        "anchor": 137.2,
+        "sanchor": 137.2,
+        "line_first": true
+      },
+      {
+        "id": 42,
+        "spk": "narrator",
+        "t0": 125.911,
+        "t1": 128.309,
+        "text": "In the Edda, he baited his hook with an ox's head.",
+        "anchor": 138.7,
+        "sanchor": 138.7,
+        "line_first": true
+      },
+      {
+        "id": 43,
+        "spk": "narrator",
+        "t0": 128.589,
+        "t1": 131.329,
+        "text": "The World Serpent rose, and Thor raised his hammer.",
+        "anchor": 142.0,
+        "sanchor": 142.0,
+        "line_first": true
+      },
+      {
+        "id": 44,
+        "spk": "narrator",
+        "t0": 132.47,
+        "t1": 134.442,
+        "text": "It slipped away, but he never forgot.",
+        "anchor": 146.8,
+        "sanchor": 146.8,
+        "line_first": true
+      },
+      {
+        "id": 45,
+        "spk": "narrator",
+        "t0": 134.722,
+        "t1": 136.096,
+        "text": "This one would not slip away.",
+        "anchor": 148.5,
+        "sanchor": 148.5,
+        "line_first": true
+      },
+      {
+        "id": 46,
+        "spk": "narrator",
+        "t0": 136.376,
+        "t1": 139.03,
+        "text": "Thor answered with chain lightning, and columns crashed.",
+        "anchor": 150.0,
+        "sanchor": 150.0,
+        "line_first": true
+      },
+      {
+        "id": 47,
+        "spk": "narrator",
+        "t0": 139.31,
+        "t1": 140.429,
+        "text": "Apep shrugged it off.",
+        "anchor": 153.2,
+        "sanchor": 153.2,
+        "line_first": true
+      },
+      {
+        "id": 48,
+        "spk": "narrator",
+        "t0": 140.709,
+        "t1": 143.363,
+        "text": "Then he swept a coil, and stone flew like hail.",
+        "anchor": 154.7,
+        "sanchor": 154.7,
+        "line_first": true
+      },
+      {
+        "id": 49,
+        "spk": "narrator",
+        "t0": 145.25,
+        "t1": 147.819,
+        "text": "Thor reached for his belt, but Apep gave him no time.",
+        "anchor": 161.0,
+        "sanchor": 161.0,
+        "line_first": true
+      },
+      {
+        "id": 50,
+        "spk": "narrator",
+        "t0": 148.099,
+        "t1": 151.18,
+        "text": "Instead, Apep drank the storm's light, and hurled it back.",
+        "anchor": 162.6,
+        "sanchor": 162.6,
+        "line_first": true
+      },
+      {
+        "id": 51,
+        "spk": "narrator",
+        "t0": 152.54,
+        "t1": 154.938,
+        "text": "Lightning met darkness, and neither gave an inch.",
+        "anchor": 169.1,
+        "sanchor": 169.1,
+        "line_first": true
+      },
+      {
+        "id": 52,
+        "spk": "narrator",
+        "t0": 161.45,
+        "t1": 162.995,
+        "text": "The shock flung them both back.",
+        "anchor": 179.0,
+        "sanchor": 179.0,
+        "line_first": true
+      },
+      {
+        "id": 53,
+        "spk": "narrator",
+        "t0": 164.33,
+        "t1": 166.984,
+        "text": "Rubble fell near the sphinx, but the child stayed hidden.",
+        "anchor": 182.2,
+        "sanchor": 182.2,
+        "line_first": true
+      }
+    ],
+    "4": [
+      {
+        "id": 54,
+        "spk": "narrator",
+        "t0": 167.264,
+        "t1": 169.577,
+        "text": "Thor knelt in the rain, and Apep leaned closer.",
+        "anchor": 183.7,
+        "sanchor": 183.7,
+        "line_first": true
+      },
+      {
+        "id": 55,
+        "spk": "narrator",
+        "t0": 170.357,
+        "t1": 172.67,
+        "text": "Some say his gaze could stun even Ra's crew.",
+        "anchor": 187.6,
+        "sanchor": 187.6,
+        "line_first": true
+      },
+      {
+        "id": 56,
+        "spk": "narrator",
+        "t0": 172.95,
+        "t1": 175.263,
+        "text": "Apep's stare found Thor, and he froze.",
+        "anchor": 189.3,
+        "sanchor": 189.3,
+        "line_first": true
+      },
+      {
+        "id": 57,
+        "spk": "narrator",
+        "t0": 176.73,
+        "t1": 178.19,
+        "text": "Could a frozen god still win?",
+        "anchor": 195.6,
+        "sanchor": 195.6,
+        "line_first": true
+      },
+      {
+        "id": 58,
+        "spk": "narrator",
+        "t0": 179.27,
+        "t1": 181.839,
+        "text": "The coils wound tight, and he could not even struggle.",
+        "anchor": 198.8,
+        "sanchor": 198.8,
+        "line_first": true
+      },
+      {
+        "id": 59,
+        "spk": "narrator",
+        "t0": 183.5,
+        "t1": 186.154,
+        "text": "Apep's tongue brushed his cheek, tasting the fear.",
+        "anchor": 203.5,
+        "sanchor": 203.5,
+        "line_first": true
+      },
+      {
+        "id": 60,
+        "spk": "narrator",
+        "t0": 186.434,
+        "t1": 188.918,
+        "text": "Then the fangs came, and venom burned through him.",
+        "anchor": 205.0,
+        "sanchor": 205.0,
+        "line_first": true
+      },
+      {
+        "id": 61,
+        "spk": "narrator",
+        "t0": 190.43,
+        "t1": 193.34,
+        "text": "He tore free, but the river swept his iron glove away.",
+        "anchor": 211.2,
+        "sanchor": 211.2,
+        "line_first": true
+      },
+      {
+        "id": 62,
+        "spk": "narrator",
+        "t0": 194.66,
+        "t1": 198.082,
+        "text": "Without it, the hammer burned his hand, so he staggered nine steps.",
+        "anchor": 215.9,
+        "sanchor": 215.9,
+        "line_first": true
+      },
+      {
+        "id": 63,
+        "spk": "narrator",
+        "t0": 200.24,
+        "t1": 203.065,
+        "text": "He tried to throw, but the hammer slipped from his burning hand.",
+        "anchor": 222.1,
+        "sanchor": 222.1,
+        "line_first": true
+      },
+      {
+        "id": 64,
+        "spk": "narrator",
+        "t0": 203.345,
+        "t1": 207.023,
+        "text": "By now, Apep had healed, outlasted, and broken a god's grip.",
+        "anchor": 225.1,
+        "sanchor": 225.1,
+        "line_first": true
+      },
+      {
+        "id": 65,
+        "spk": "apep",
+        "t0": 207.303,
+        "t1": 208.461,
+        "text": "The night is mine.",
+        "anchor": 226.8,
+        "sanchor": 226.8,
+        "line_first": true
+      },
+      {
+        "id": 66,
+        "spk": "narrator",
+        "t0": 210.063,
+        "t1": 211.438,
+        "text": "Venom crept toward his heart.",
+        "anchor": 231.4,
+        "sanchor": 231.4,
+        "line_first": true
+      },
+      {
+        "id": 67,
+        "spk": "narrator",
+        "t0": 212.343,
+        "t1": 215.424,
+        "text": "Apep savoured it, because chaos loves a god on his knees.",
+        "anchor": 235.2,
+        "sanchor": 235.2,
+        "line_first": true
+      },
+      {
+        "id": 68,
+        "spk": "narrator",
+        "t0": 215.704,
+        "t1": 217.932,
+        "text": "Then one stray blast tore toward the sphinx.",
+        "anchor": 236.7,
+        "sanchor": 236.7,
+        "line_first": true
+      }
+    ],
+    "5": [
+      {
+        "id": 69,
+        "spk": "narrator",
+        "t0": 218.212,
+        "t1": 219.586,
+        "text": "And the child's light went out.",
+        "anchor": 239.6,
+        "sanchor": 239.6,
+        "line_first": true
+      },
+      {
+        "id": 70,
+        "spk": "narrator",
+        "t0": 219.866,
+        "t1": 221.838,
+        "text": "Thor saw it, and something ancient woke.",
+        "anchor": 241.1,
+        "sanchor": 241.1,
+        "line_first": true
+      },
+      {
+        "id": 71,
+        "spk": "narrator",
+        "t0": 222.118,
+        "t1": 223.663,
+        "text": "The storm in his eyes went still.",
+        "anchor": 244.3,
+        "sanchor": 244.3,
+        "line_first": true
+      },
+      {
+        "id": 72,
+        "spk": "narrator",
+        "t0": 224.998,
+        "t1": 227.311,
+        "text": "He cinched Megingjord, and his strength doubled.",
+        "anchor": 249.1,
+        "sanchor": 249.1,
+        "line_first": true
+      },
+      {
+        "id": 73,
+        "spk": "narrator",
+        "t0": 227.591,
+        "t1": 230.16,
+        "text": "Light poured from his belt, and night was forced back.",
+        "anchor": 252.2,
+        "sanchor": 252.2,
+        "line_first": true
+      },
+      {
+        "id": 74,
+        "spk": "narrator",
+        "t0": 230.44,
+        "t1": 232.412,
+        "text": "For the first time, the serpent flinched.",
+        "anchor": 254.1,
+        "sanchor": 254.1,
+        "line_first": true
+      },
+      {
+        "id": 75,
+        "spk": "narrator",
+        "t0": 233.2,
+        "t1": 235.513,
+        "text": "Thor roared, and lightning slammed the pylon.",
+        "anchor": 258.7,
+        "sanchor": 258.7,
+        "line_first": true
+      },
+      {
+        "id": 76,
+        "spk": "narrator",
+        "t0": 235.793,
+        "t1": 238.277,
+        "text": "He charged, and the hammer split a coil in two.",
+        "anchor": 260.2,
+        "sanchor": 260.2,
+        "line_first": true
+      },
+      {
+        "id": 77,
+        "spk": "narrator",
+        "t0": 240.2,
+        "t1": 242.342,
+        "text": "But doubled strength could not heal a burned hand.",
+        "anchor": 266.5,
+        "sanchor": 266.5,
+        "line_first": true
+      }
+    ],
+    "6": [
+      {
+        "id": 78,
+        "spk": "narrator",
+        "t0": 244.61,
+        "t1": 247.264,
+        "text": "Then he saw the wax serpent, its last cord glowing.",
+        "anchor": 271.4,
+        "sanchor": 271.4,
+        "line_first": true
+      },
+      {
+        "id": 79,
+        "spk": "narrator",
+        "t0": 247.544,
+        "t1": 250.625,
+        "text": "Far off, the villagers saw the sky split, and prayed.",
+        "anchor": 274.5,
+        "sanchor": 274.5,
+        "line_first": true
+      },
+      {
+        "id": 80,
+        "spk": "narrator",
+        "t0": 250.905,
+        "t1": 252.962,
+        "text": "But Apep gathered one last crushing beam.",
+        "anchor": 276.1,
+        "sanchor": 276.1,
+        "line_first": true
+      },
+      {
+        "id": 81,
+        "spk": "narrator",
+        "t0": 253.785,
+        "t1": 255.757,
+        "text": "This time, Apep drove Thor back.",
+        "anchor": 280.9,
+        "sanchor": 280.9,
+        "line_first": true
+      },
+      {
+        "id": 82,
+        "spk": "narrator",
+        "t0": 257.66,
+        "t1": 260.656,
+        "text": "The blast threw him against the altar, and his hand found the wax.",
+        "anchor": 285.9,
+        "sanchor": 285.9,
+        "line_first": true
+      },
+      {
+        "id": 83,
+        "spk": "narrator",
+        "t0": 260.936,
+        "t1": 263.846,
+        "text": "He wound the red cord round his fist, so the hammer obeyed.",
+        "anchor": 287.4,
+        "sanchor": 287.4,
+        "line_first": true
+      },
+      {
+        "id": 84,
+        "spk": "narrator",
+        "t0": 264.596,
+        "t1": 267.933,
+        "text": "But thunder alone would not bind Apep, so Thor needed something older.",
+        "anchor": 293.5,
+        "sanchor": 293.5,
+        "line_first": true
+      },
+      {
+        "id": 85,
+        "spk": "thor",
+        "t0": 270.08,
+        "t1": 271.448,
+        "text": "Bound by cord.",
+        "anchor": 299.7,
+        "sanchor": 299.7,
+        "line_first": true
+      },
+      {
+        "id": 86,
+        "spk": "thor",
+        "t0": 271.698,
+        "t1": 273.066,
+        "text": "Burned by fire.",
+        "anchor": 299.7,
+        "sanchor": 299.7,
+        "line_first": false
+      },
+      {
+        "id": 87,
+        "spk": "narrator",
+        "t0": 273.346,
+        "t1": 275.318,
+        "text": "And the old rite closed around the serpent.",
+        "anchor": 301.2,
+        "sanchor": 301.2,
+        "line_first": true
+      },
+      {
+        "id": 88,
+        "spk": "narrator",
+        "t0": 275.598,
+        "t1": 278.423,
+        "text": "Red threads wove through his lightning, and the clash turned.",
+        "anchor": 304.2,
+        "sanchor": 304.2,
+        "line_first": true
+      },
+      {
+        "id": 89,
+        "spk": "narrator",
+        "t0": 278.9,
+        "t1": 281.554,
+        "text": "His beam shattered, and the cord burned across his eye.",
+        "anchor": 309.5,
+        "sanchor": 309.5,
+        "line_first": true
+      },
+      {
+        "id": 90,
+        "spk": "narrator",
+        "t0": 281.834,
+        "t1": 285.086,
+        "text": "Bound and burning, the serpent sank into the Nile, sealed again.",
+        "anchor": 311.0,
+        "sanchor": 311.0,
+        "line_first": true
+      },
+      {
+        "id": 91,
+        "spk": "narrator",
+        "t0": 285.366,
+        "t1": 287.85,
+        "text": "Apep's roar faded, and the storm began to thin.",
+        "anchor": 314.4,
+        "sanchor": 314.4,
+        "line_first": true
+      },
+      {
+        "id": 92,
+        "spk": "narrator",
+        "t0": 288.13,
+        "t1": 290.869,
+        "text": "Thor stood alone, but his burned hand would never forget.",
+        "anchor": 317.8,
+        "sanchor": 317.8,
+        "line_first": true
+      }
+    ],
+    "7": [
+      {
+        "id": 93,
+        "spk": "narrator",
+        "t0": 291.149,
+        "t1": 293.889,
+        "text": "Dawn greyed the clouds, and Thor limped to the sphinx.",
+        "anchor": 319.5,
+        "sanchor": 319.5,
+        "line_first": true
+      },
+      {
+        "id": 94,
+        "spk": "narrator",
+        "t0": 294.169,
+        "t1": 296.226,
+        "text": "Behind him, the black water lay still.",
+        "anchor": 321.2,
+        "sanchor": 321.2,
+        "line_first": true
+      },
+      {
+        "id": 95,
+        "spk": "narrator",
+        "t0": 296.989,
+        "t1": 299.814,
+        "text": "Then he raised Mjolnir, as he once woke his goats.",
+        "anchor": 325.9,
+        "sanchor": 325.9,
+        "line_first": true
+      },
+      {
+        "id": 96,
+        "spk": "narrator",
+        "t0": 300.094,
+        "t1": 303.26,
+        "text": "In the Edda, he hallowed their skins, and the goats stood again.",
+        "anchor": 327.6,
+        "sanchor": 327.6,
+        "line_first": true
+      },
+      {
+        "id": 97,
+        "spk": "narrator",
+        "t0": 303.54,
+        "t1": 305.853,
+        "text": "Thunder came soft, and a small light stirred.",
+        "anchor": 329.3,
+        "sanchor": 329.3,
+        "line_first": true
+      },
+      {
+        "id": 98,
+        "spk": "narrator",
+        "t0": 306.48,
+        "t1": 308.537,
+        "text": "The scarab settled on the torch, glowing.",
+        "anchor": 334.2,
+        "sanchor": 334.2,
+        "line_first": true
+      },
+      {
+        "id": 99,
+        "spk": "thor_hoarse",
+        "t0": 308.817,
+        "t1": 310.568,
+        "text": "Go home, little one.",
+        "anchor": 335.7,
+        "sanchor": 335.7,
+        "line_first": true
+      },
+      {
+        "id": 100,
+        "spk": "thor_hoarse",
+        "t0": 310.818,
+        "t1": 312.227,
+        "text": "Never cut the cord.",
+        "anchor": 335.7,
+        "sanchor": 335.7,
+        "line_first": false
+      },
+      {
+        "id": 101,
+        "spk": "narrator",
+        "t0": 312.507,
+        "t1": 312.943,
+        "text": "...Okay.",
+        "anchor": 337.4,
+        "sanchor": 337.4,
+        "line_first": true
+      },
+      {
+        "id": 102,
+        "spk": "narrator",
+        "t0": 313.587,
+        "t1": 316.754,
+        "text": "Thor's hammer had held the night, but only the cord had bound the serpent.",
+        "anchor": 339.2,
+        "sanchor": 339.2,
+        "line_first": true
+      },
+      {
+        "id": 103,
+        "spk": "narrator",
+        "t0": 317.034,
+        "t1": 319.859,
+        "text": "The villagers found their child safe, and Thor was gone.",
+        "anchor": 342.6,
+        "sanchor": 342.6,
+        "line_first": true
+      },
+      {
+        "id": 104,
+        "spk": "narrator",
+        "t0": 320.139,
+        "t1": 322.964,
+        "text": "The Nile ran slow and golden, as if nothing had risen.",
+        "anchor": 347.5,
+        "sanchor": 347.5,
+        "line_first": true
+      },
+      {
+        "id": 105,
+        "spk": "narrator",
+        "t0": 323.244,
+        "t1": 325.642,
+        "text": "But the rite had only bound Apep, not killed him.",
+        "anchor": 349.1,
+        "sanchor": 349.1,
+        "line_first": true
+      },
+      {
+        "id": 106,
+        "spk": "apep_whisper",
+        "t0": 333.642,
+        "t1": 335.413,
+        "text": "The cord never holds.",
+        "anchor": 359.7,
+        "sanchor": 359.7,
+        "line_first": true
+      }
+    ]
+  }
+}

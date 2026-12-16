@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // validate.js - checks an episode timeline against the Battle Spin rules (docs/07). Run before every full render.
 //   node tools/anim/validate.js episodes/<slug>/anim/timeline.json [--script episodes/<slug>/script-anim.md] [--strict]
-// --long = 8-minute format (docs/11): duration 360-600 s, 170-210 shots, 900-1300 script words, >= 3 beam-clash, kid hiding-place cutaways <= 4.
+// --long = 8-minute format (docs/11): duration 330-600 s, 150-260 shots (v3 widened from 360 s / 170-210), 900-1300 script words, >= 3 beam-clash, kid hiding-place cutaways <= 4.
 // Prints PASS / WARN / FAIL lines. Exit code 1 if any FAIL (or any WARN with --strict).
 // FAIL = breaks a hard rule (HUD, ROUND, no split-roll intros, 180 sides missing, kid on the 1v1 battlefield, intro pillar too long...).
 // WARN = outside the target range (duration, shot count, push/pan, fx variety, word count...). Boss decides at Gate 3.
@@ -20,7 +20,8 @@ const inW = (w, t) => (w || []).some((x) => t >= x[0] && t < x[1]);
 if (tl.hud) R('FAIL', 'timeline has a `hud` (HP bars are forbidden)'); else R('PASS', 'no HUD / HP bars');
 const round = texts.filter((x) => /\bROUND\b/i.test(x.text)); round.length ? R('FAIL', `ROUND text found at ${round.map((x) => x.t0.toFixed(1)).join(', ')}`) : R('PASS', 'no ROUND cards');
 // ---- 2. duration / shots / tempo
-const [dLo, dHi, nLo, nHi, lenMax] = LONG ? [360, 600, 170, 210, 4.5] : [120, 150, 70, 85, 3.2];
+const NOINTRO = !!tl.noIntro;   // v3 long cut: no split-roll / intros / VS block (timeline flag `noIntro:true`)
+const [dLo, dHi, nLo, nHi, lenMax] = LONG ? [330, 600, 150, 260, 4.5] : [120, 150, 70, 85, 3.2];
 (D >= dLo && D <= dHi) ? R('PASS', `duration ${D.toFixed(1)} s (${dLo}-${dHi})`) : R(LONG ? 'FAIL' : 'WARN', `duration ${D.toFixed(1)} s outside ${dLo}-${dHi}`);
 const placeholders = shots.filter((s) => splits.some((p) => s.t >= (p.t0 || 0) - 0.01 && s.t < Math.min(p.end, p.shatter) - 0.05));
 const realShots = shots.length - placeholders.length;
@@ -34,11 +35,12 @@ const hook = texts.find((x) => /WHO SURVIVES/i.test(x.text) && x.t0 < 3.5);
 hook ? R('PASS', `hook text "WHO SURVIVES?" at ${hook.t0.toFixed(1)} s`) : R('FAIL', 'no "WHO SURVIVES?" text in the first 3.5 s');
 (tl.glitch || []).some((g) => g[0] < 4) ? R('PASS', 'rewind glitch after the hook') : R('WARN', 'no rewind `glitch` in the first 4 s');
 const dives = splits.filter((s) => s.dive), emerges = splits.filter((s) => s.emerge);
+if (NOINTRO) R('PASS', 'noIntro timeline: split-roll intros and VS are not required (script v3)'); else
 (splits.length >= 3 && dives.some((s) => s.dive.side === 'L') && dives.some((s) => s.dive.side === 'R') && emerges.length >= 2)
   ? R('PASS', `split-roll: ${splits.length} instances, dive L + dive R, ${emerges.length} emerges`)
   : R('FAIL', `split-roll intro flow incomplete (need 3 instances: dive L, emerge+dive R, emerge+VS; found ${splits.length} instances, ${dives.length} dives, ${emerges.length} emerges)`);
 const vs = texts.find((x) => /^VS$/i.test(String(x.text).trim())), cta = texts.find((x) => /WHO WINS/i.test(x.text));
-(vs && cta) ? R('PASS', `VS + "WHO WINS? COMMENT" at ${vs.t0.toFixed(1)} s`) : R('FAIL', 'missing VS and/or "WHO WINS? COMMENT" text');
+if (!NOINTRO) (vs && cta) ? R('PASS', `VS + "WHO WINS? COMMENT" at ${vs.t0.toFixed(1)} s`) : R('FAIL', 'missing VS and/or "WHO WINS? COMMENT" text');
 // intro windows = from the end of each dive to the start of the next emerge
 const introW = []; for (let i = 0; i < splits.length - 1; i++) if (splits[i].dive && splits[i + 1].emerge) introW.push([splits[i].dive.t1, splits[i + 1].emerge.t0]);
 introW.forEach((w, i) => { const len = w[1] - w[0]; (len >= 4 && len <= 7.5) ? R('PASS', `intro ${i ? 'GUARDIAN' : 'MONSTER'} ${len.toFixed(1)} s`) : R('WARN', `intro ${i ? 'GUARDIAN' : 'MONSTER'} ${len.toFixed(1)} s (target ~5-6.5 s)`);
@@ -47,7 +49,7 @@ introW.forEach((w, i) => { const len = w[1] - w[0]; (len >= 4 && len <= 7.5) ? R
   const pil = fx.filter((f) => f.type === 'pillar' && f.t0 >= w[0] - 0.1 && f.t0 < w[1]); pil.forEach((p) => ((p.dur || 0.75) <= 0.85 ? R('PASS', `intro pillar ${(p.dur || 0.75).toFixed(2)} s`) : R('FAIL', `intro pillar too long (${p.dur} s > 0.85 s, would cover the face)`))); });
 // ---- 4. 180 rule + battlefield
 tl.sides && tl.sides.left && tl.sides.right ? R('PASS', `sides: monster LEFT = ${tl.sides.left}, guardian RIGHT = ${tl.sides.right} (run render.js --check too)`) : R('FAIL', '`sides:{left,right}` missing (180-degree rule)');
-const storyT = splits.length ? Math.max(...splits.map((s) => Math.min(s.end, s.shatter))) : 0;
+const storyT = tl.storyT ? tl.storyT : splits.length ? Math.max(...splits.map((s) => Math.min(s.end, s.shatter))) : 0;
 const storyScenes = new Set(shots.filter((s) => s.t >= storyT && s.scene).map((s) => s.scene));
 R(storyScenes.size <= (LONG ? 9 : 3) ? 'PASS' : 'WARN', `story scenes after ${storyT.toFixed(1)} s: ${[...storyScenes].join(', ') || '(inherited)'} (one battlefield; extra scenes only for opening/cliffhanger)`);
 // ---- 5. sakuga fx

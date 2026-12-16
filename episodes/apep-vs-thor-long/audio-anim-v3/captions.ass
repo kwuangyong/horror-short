@@ -1,0 +1,312 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Bebas Neue,92,&H00EBF2F5&,&H00EBF2F5&,&H00000000,&H96000000,-1,0,0,0,100,100,1,0,1,5,4,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.05,0:00:04.35,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}STORM NIGHT AT KARNAK
+Dialogue: 0,0:00:04.35,0:00:04.80,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND A TEMPLE
+Dialogue: 0,0:00:04.80,0:00:06.16,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}CHILD HAD {\c&H002F26E3&}VANISHED{\c&H00EBF2F5&}
+Dialogue: 0,0:00:06.16,0:00:07.05,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE CHILD HAD FOLLOWED
+Dialogue: 0,0:00:07.05,0:00:08.45,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}A GOLDEN {\c&H002F26E3&}SCARAB{\c&H00EBF2F5&}
+Dialogue: 0,0:00:08.63,0:00:08.92,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}IT LED
+Dialogue: 0,0:00:08.92,0:00:09.66,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THEM INTO A FLOODED
+Dialogue: 0,0:00:09.66,0:00:10.18,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HALL
+Dialogue: 0,0:00:10.18,0:00:11.74,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}TO A WAX {\c&H002F26E3&}SERPENT{\c&H00EBF2F5&}
+Dialogue: 0,0:00:12.77,0:00:13.61,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}RED CORD SEALED
+Dialogue: 0,0:00:13.61,0:00:14.64,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}APEP INSIDE IT
+Dialogue: 0,0:00:14.64,0:00:15.43,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BECAUSE EVERY NIGHT
+Dialogue: 0,0:00:15.43,0:00:16.98,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HE {\c&H002F26E3&}AMBUSHED{\c&H00EBF2F5&} RA'S BOAT
+Dialogue: 0,0:00:16.98,0:00:17.55,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BUT THE CHILD
+Dialogue: 0,0:00:17.55,0:00:18.41,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}TOUCHED THE CORD
+Dialogue: 0,0:00:18.41,0:00:19.52,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND IT {\c&H002F26E3&}SNAPPED{\c&H00EBF2F5&}
+Dialogue: 0,0:00:19.52,0:00:20.45,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}APEP ROSE
+Dialogue: 0,0:00:20.45,0:00:21.36,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND THE CHILD'S CRY
+Dialogue: 0,0:00:21.36,0:00:22.05,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}RODE THE {\c&H002F26E3&}THUNDER{\c&H00EBF2F5&}
+Dialogue: 0,0:00:22.05,0:00:23.05,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}TO THRUDHEIM
+Dialogue: 0,0:00:23.05,0:00:23.77,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THOR HEARD IT
+Dialogue: 0,0:00:23.77,0:00:24.50,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND THE THUNDER-GOD
+Dialogue: 0,0:00:24.50,0:00:25.22,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H002F26E3&}ANSWERED{\c&H00EBF2F5&}
+Dialogue: 0,0:00:25.22,0:00:25.35,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}ONE
+Dialogue: 0,0:00:25.35,0:00:26.62,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}OF THEM CANNOT {\c&H002F26E3&}DIE{\c&H00EBF2F5&}
+Dialogue: 0,0:00:26.62,0:00:27.13,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE OTHER ONCE
+Dialogue: 0,0:00:27.13,0:00:28.53,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HOOKED A {\c&H002F26E3&}WORLD{\c&H00EBF2F5&} {\c&H002F26E3&}SERPENT{\c&H00EBF2F5&}
+Dialogue: 0,0:00:28.53,0:00:29.17,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}APEP LUNGED
+Dialogue: 0,0:00:29.17,0:00:29.96,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}FOR THE CHILD
+Dialogue: 0,0:00:29.96,0:00:30.48,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H002F26E3&}BUT{\c&H00EBF2F5&} LIGHTNING
+Dialogue: 0,0:00:30.48,0:00:31.55,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}FELL FIRST
+Dialogue: 0,0:00:31.55,0:00:32.34,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THOR CRASHED DOWN
+Dialogue: 0,0:00:32.34,0:00:33.14,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND CAUGHT THE {\c&H002F26E3&}FANGS{\c&H00EBF2F5&}
+Dialogue: 0,0:00:33.14,0:00:34.51,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}ON MJOLNIR
+Dialogue: 0,0:00:34.61,0:00:35.63,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HIS FANGS SMOKED
+Dialogue: 0,0:00:35.63,0:00:35.87,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}YET HE
+Dialogue: 0,0:00:35.87,0:00:37.03,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}DID NOT {\c&H002F26E3&}RETREAT{\c&H00EBF2F5&}
+Dialogue: 0,0:00:37.03,0:00:37.75,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BEHIND HIM
+Dialogue: 0,0:00:37.75,0:00:39.37,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE CHILD STOOD {\c&H002F26E3&}FROZEN{\c&H00EBF2F5&}
+Dialogue: 0,0:00:39.37,0:00:40.29,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THOR NEVER TURNED
+Dialogue: 0,0:00:40.29,0:00:40.87,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H002F26E3&}BUT{\c&H00EBF2F5&} THE CHILD
+Dialogue: 0,0:00:40.87,0:00:41.79,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}UNDERSTOOD
+Dialogue: 0,0:00:41.79,0:00:43.34,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}SO THE CHILD {\c&H002F26E3&}RAN{\c&H00EBF2F5&}
+Dialogue: 0,0:00:43.77,0:00:44.29,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}NOW IT WAS
+Dialogue: 0,0:00:44.29,0:00:45.56,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THUNDER AGAINST CHAOS
+Dialogue: 0,0:00:45.56,0:00:45.98,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND NEITHER
+Dialogue: 0,0:00:45.98,0:00:46.87,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}WOULD {\c&H002F26E3&}YIELD{\c&H00EBF2F5&}
+Dialogue: 0,0:00:46.87,0:00:47.38,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}COULD A HAMMER
+Dialogue: 0,0:00:47.38,0:00:48.19,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}EVEN {\c&H002F26E3&}WOUND{\c&H00EBF2F5&} A THING
+Dialogue: 0,0:00:48.19,0:00:49.38,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BORN OF CHAOS
+Dialogue: 0,0:00:49.38,0:00:49.83,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HE CINCHED
+Dialogue: 0,0:00:49.83,0:00:50.90,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HIS {\c&H002F26E3&}IRON{\c&H00EBF2F5&} {\c&H002F26E3&}GLOVES{\c&H00EBF2F5&}
+Dialogue: 0,0:00:50.90,0:00:51.55,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BECAUSE HE NEEDED
+Dialogue: 0,0:00:51.55,0:00:52.57,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THEM TO GRIP IT
+Dialogue: 0,0:00:52.57,0:00:53.46,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}APEP CIRCLED
+Dialogue: 0,0:00:53.46,0:00:54.82,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND THE RUINS {\c&H002F26E3&}TILTED{\c&H00EBF2F5&}
+Dialogue: 0,0:00:54.82,0:00:55.17,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THEN HIS
+Dialogue: 0,0:00:55.17,0:00:56.68,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}TAIL {\c&H002F26E3&}LASHED{\c&H00EBF2F5&} OUT
+Dialogue: 0,0:00:56.68,0:00:57.65,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THOR SLID BACK
+Dialogue: 0,0:00:57.65,0:00:58.93,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BUT HIS BOOTS {\c&H002F26E3&}HELD{\c&H00EBF2F5&}
+Dialogue: 0,0:00:58.93,0:00:59.91,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}APEP'S TONGUE FLICKED
+Dialogue: 0,0:00:59.91,0:01:00.87,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}PAST HIS BEARD
+Dialogue: 0,0:01:00.87,0:01:01.30,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND THOR
+Dialogue: 0,0:01:01.30,0:01:02.71,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}DID NOT {\c&H002F26E3&}FLINCH{\c&H00EBF2F5&}
+Dialogue: 0,0:01:02.99,0:01:04.03,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THOR STRUCK FIRST
+Dialogue: 0,0:01:04.03,0:01:04.45,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BECAUSE HIS
+Dialogue: 0,0:01:04.45,0:01:06.10,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HAMMER NEVER {\c&H002F26E3&}MISSES{\c&H00EBF2F5&}
+Dialogue: 0,0:01:07.40,0:01:07.98,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}IT FLEW HOME
+Dialogue: 0,0:01:07.98,0:01:09.31,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}TO HIS IRON {\c&H002F26E3&}GLOVE{\c&H00EBF2F5&}
+Dialogue: 0,0:01:09.31,0:01:10.39,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}APEP LET IT LAND
+Dialogue: 0,0:01:10.39,0:01:11.05,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BECAUSE HE WANTED
+Dialogue: 0,0:01:11.05,0:01:12.33,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}TO SEE ITS {\c&H002F26E3&}LIMITS{\c&H00EBF2F5&}
+Dialogue: 0,0:01:12.33,0:01:13.32,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THEN HIS BODY ROSE
+Dialogue: 0,0:01:13.32,0:01:14.67,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BENEATH THOR'S {\c&H002F26E3&}FEET{\c&H00EBF2F5&}
+Dialogue: 0,0:01:14.67,0:01:15.55,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE RIVERBANK BECAME
+Dialogue: 0,0:01:15.55,0:01:17.17,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}A BRIDGE OF {\c&H002F26E3&}SCALES{\c&H00EBF2F5&}
+Dialogue: 0,0:01:17.61,0:01:17.95,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THOR LEAPT
+Dialogue: 0,0:01:17.95,0:01:19.16,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}FROM COIL TO COIL
+Dialogue: 0,0:01:19.16,0:01:19.60,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H002F26E3&}BUT{\c&H00EBF2F5&} THE HEAD
+Dialogue: 0,0:01:19.60,0:01:20.63,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}ROSE HIGHER
+Dialogue: 0,0:01:20.63,0:01:21.10,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}SO HE WHIPPED
+Dialogue: 0,0:01:21.10,0:01:21.74,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HIS GOATS ALONG
+Dialogue: 0,0:01:21.74,0:01:23.22,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE SERPENT'S {\c&H002F26E3&}BACK{\c&H00EBF2F5&}
+Dialogue: 0,0:01:27.20,0:01:27.82,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THOR LEAPT ONTO
+Dialogue: 0,0:01:27.82,0:01:28.71,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE HOODED HEAD
+Dialogue: 0,0:01:28.71,0:01:30.13,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND SMASHED IT {\c&H002F26E3&}DOWN{\c&H00EBF2F5&}
+Dialogue: 0,0:01:30.13,0:01:31.09,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BUT APEP DOVE
+Dialogue: 0,0:01:31.09,0:01:31.69,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND FLUNG HIM
+Dialogue: 0,0:01:31.69,0:01:32.73,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}FROM THE {\c&H002F26E3&}COIL{\c&H00EBF2F5&}
+Dialogue: 0,0:01:32.73,0:01:33.25,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}SO THOR
+Dialogue: 0,0:01:33.25,0:01:34.17,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}CALLED THE STORM
+Dialogue: 0,0:01:34.17,0:01:34.98,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND LIGHTNING CRAWLED
+Dialogue: 0,0:01:34.98,0:01:35.92,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}UP THE {\c&H002F26E3&}HAMMER{\c&H00EBF2F5&}
+Dialogue: 0,0:01:35.92,0:01:36.45,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE BOLT TORE
+Dialogue: 0,0:01:36.45,0:01:37.82,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}SCALES AWAY {\c&H002F26E3&}BUT{\c&H00EBF2F5&} APEP
+Dialogue: 0,0:01:37.82,0:01:38.85,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}DID NOT FALL
+Dialogue: 0,0:01:38.85,0:01:39.52,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE WOUND SIMPLY
+Dialogue: 0,0:01:39.52,0:01:40.88,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}CLOSED BECAUSE CHAOS
+Dialogue: 0,0:01:40.88,0:01:42.30,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}DOES NOT STAY {\c&H002F26E3&}BROKEN{\c&H00EBF2F5&}
+Dialogue: 0,0:01:42.30,0:01:43.28,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BEYOND THE RUINS
+Dialogue: 0,0:01:43.28,0:01:44.10,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}VILLAGERS SEARCHED
+Dialogue: 0,0:01:44.10,0:01:44.50,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE DARK
+Dialogue: 0,0:01:44.50,0:01:46.00,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}FOR ONE SMALL {\c&H002F26E3&}TORCH{\c&H00EBF2F5&}
+Dialogue: 0,0:01:46.00,0:01:46.41,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}GODS HAD
+Dialogue: 0,0:01:46.41,0:01:47.74,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}FOUGHT APEP {\c&H002F26E3&}BEFORE{\c&H00EBF2F5&}
+Dialogue: 0,0:01:47.74,0:01:48.45,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}APEP SWALLOWED
+Dialogue: 0,0:01:48.45,0:01:49.04,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE NIGHT
+Dialogue: 0,0:01:49.04,0:01:50.77,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND RA'S BOAT {\c&H002F26E3&}REELED{\c&H00EBF2F5&}
+Dialogue: 0,0:01:51.70,0:01:52.38,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}SET'S SPEAR
+Dialogue: 0,0:01:52.38,0:01:53.39,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND RA'S GOLDEN CAT
+Dialogue: 0,0:01:53.39,0:01:54.58,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}DROVE HIM {\c&H002F26E3&}OFF{\c&H00EBF2F5&}
+Dialogue: 0,0:01:54.58,0:01:55.50,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BUT THE NEXT NIGHT
+Dialogue: 0,0:01:55.50,0:01:56.75,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HE WAS {\c&H002F26E3&}WHOLE{\c&H00EBF2F5&} AGAIN
+Dialogue: 0,0:01:56.75,0:01:57.74,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}SO APEP ROARED
+Dialogue: 0,0:01:57.74,0:01:58.21,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND THE WHOLE
+Dialogue: 0,0:01:58.21,0:01:59.42,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}RIVER {\c&H002F26E3&}SHOOK{\c&H00EBF2F5&}
+Dialogue: 0,0:01:59.51,0:02:00.43,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BLACK SPHERES BURST
+Dialogue: 0,0:02:00.43,0:02:01.22,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}FROM HIS THROAT
+Dialogue: 0,0:02:01.22,0:02:02.84,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND THOR WAS {\c&H002F26E3&}THROWN{\c&H00EBF2F5&}
+Dialogue: 0,0:02:03.83,0:02:04.12,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THOR HAD
+Dialogue: 0,0:02:04.12,0:02:04.81,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HOOKED A SERPENT
+Dialogue: 0,0:02:04.81,0:02:05.91,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}LIKE THIS {\c&H002F26E3&}ONCE{\c&H00EBF2F5&}
+Dialogue: 0,0:02:05.91,0:02:06.62,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}IN THE EDDA
+Dialogue: 0,0:02:06.62,0:02:07.38,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HE BAITED HIS HOOK
+Dialogue: 0,0:02:07.38,0:02:08.59,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}WITH AN OX'S {\c&H002F26E3&}HEAD{\c&H00EBF2F5&}
+Dialogue: 0,0:02:08.59,0:02:09.93,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE WORLD SERPENT ROSE
+Dialogue: 0,0:02:09.93,0:02:10.43,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND THOR
+Dialogue: 0,0:02:10.43,0:02:11.89,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}RAISED HIS {\c&H002F26E3&}HAMMER{\c&H00EBF2F5&}
+Dialogue: 0,0:02:12.47,0:02:13.45,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}IT SLIPPED AWAY
+Dialogue: 0,0:02:13.45,0:02:14.72,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H002F26E3&}BUT{\c&H00EBF2F5&} HE NEVER FORGOT
+Dialogue: 0,0:02:14.72,0:02:15.19,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THIS ONE WOULD
+Dialogue: 0,0:02:15.19,0:02:16.38,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}NOT SLIP {\c&H002F26E3&}AWAY{\c&H00EBF2F5&}
+Dialogue: 0,0:02:16.38,0:02:16.87,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THOR ANSWERED
+Dialogue: 0,0:02:16.87,0:02:17.88,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}WITH CHAIN LIGHTNING
+Dialogue: 0,0:02:17.88,0:02:19.31,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND COLUMNS {\c&H002F26E3&}CRASHED{\c&H00EBF2F5&}
+Dialogue: 0,0:02:19.31,0:02:20.71,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}APEP SHRUGGED IT {\c&H002F26E3&}OFF{\c&H00EBF2F5&}
+Dialogue: 0,0:02:20.71,0:02:21.31,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THEN HE SWEPT
+Dialogue: 0,0:02:21.31,0:02:22.46,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}A COIL AND STONE
+Dialogue: 0,0:02:22.46,0:02:23.92,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}FLEW LIKE {\c&H002F26E3&}HAIL{\c&H00EBF2F5&}
+Dialogue: 0,0:02:25.25,0:02:25.69,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THOR REACHED
+Dialogue: 0,0:02:25.69,0:02:26.40,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}FOR HIS BELT
+Dialogue: 0,0:02:26.40,0:02:27.07,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H002F26E3&}BUT{\c&H00EBF2F5&} APEP GAVE
+Dialogue: 0,0:02:27.07,0:02:28.10,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HIM NO TIME
+Dialogue: 0,0:02:28.10,0:02:29.33,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}INSTEAD APEP DRANK
+Dialogue: 0,0:02:29.33,0:02:30.22,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE STORM'S LIGHT
+Dialogue: 0,0:02:30.22,0:02:31.72,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND HURLED IT {\c&H002F26E3&}BACK{\c&H00EBF2F5&}
+Dialogue: 0,0:02:32.54,0:02:33.80,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}LIGHTNING MET DARKNESS
+Dialogue: 0,0:02:33.80,0:02:34.21,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND NEITHER
+Dialogue: 0,0:02:34.21,0:02:35.47,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}GAVE AN {\c&H002F26E3&}INCH{\c&H00EBF2F5&}
+Dialogue: 0,0:02:41.45,0:02:42.12,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE SHOCK FLUNG
+Dialogue: 0,0:02:42.12,0:02:43.54,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THEM BOTH {\c&H002F26E3&}BACK{\c&H00EBF2F5&}
+Dialogue: 0,0:02:44.33,0:02:44.86,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}RUBBLE FELL
+Dialogue: 0,0:02:44.86,0:02:45.70,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}NEAR THE SPHINX
+Dialogue: 0,0:02:45.70,0:02:46.28,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H002F26E3&}BUT{\c&H00EBF2F5&} THE CHILD
+Dialogue: 0,0:02:46.28,0:02:47.26,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}STAYED HIDDEN
+Dialogue: 0,0:02:47.26,0:02:47.66,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THOR KNELT
+Dialogue: 0,0:02:47.66,0:02:48.31,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}IN THE RAIN
+Dialogue: 0,0:02:48.31,0:02:50.15,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND APEP LEANED {\c&H002F26E3&}CLOSER{\c&H00EBF2F5&}
+Dialogue: 0,0:02:50.36,0:02:50.96,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}SOME SAY HIS
+Dialogue: 0,0:02:50.96,0:02:51.73,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}GAZE COULD STUN
+Dialogue: 0,0:02:51.73,0:02:52.95,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}EVEN RA'S {\c&H002F26E3&}CREW{\c&H00EBF2F5&}
+Dialogue: 0,0:02:52.95,0:02:53.90,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}APEP'S STARE FOUND
+Dialogue: 0,0:02:53.90,0:02:55.80,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THOR AND HE {\c&H002F26E3&}FROZE{\c&H00EBF2F5&}
+Dialogue: 0,0:02:56.73,0:02:57.29,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}COULD A FROZEN
+Dialogue: 0,0:02:57.29,0:02:58.73,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}GOD STILL {\c&H002F26E3&}WIN{\c&H00EBF2F5&}
+Dialogue: 0,0:02:59.27,0:03:00.55,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE COILS WOUND TIGHT
+Dialogue: 0,0:03:00.55,0:03:00.90,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND HE COULD
+Dialogue: 0,0:03:00.90,0:03:02.40,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}NOT EVEN {\c&H002F26E3&}STRUGGLE{\c&H00EBF2F5&}
+Dialogue: 0,0:03:03.50,0:03:04.20,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}APEP'S TONGUE
+Dialogue: 0,0:03:04.20,0:03:05.23,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BRUSHED HIS CHEEK
+Dialogue: 0,0:03:05.23,0:03:06.43,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H002F26E3&}TASTING{\c&H00EBF2F5&} THE FEAR
+Dialogue: 0,0:03:06.43,0:03:07.62,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THEN THE FANGS CAME
+Dialogue: 0,0:03:07.62,0:03:08.05,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND VENOM
+Dialogue: 0,0:03:08.05,0:03:09.42,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H002F26E3&}BURNED{\c&H00EBF2F5&} THROUGH HIM
+Dialogue: 0,0:03:10.43,0:03:11.34,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HE TORE FREE
+Dialogue: 0,0:03:11.34,0:03:12.16,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H002F26E3&}BUT{\c&H00EBF2F5&} THE RIVER SWEPT
+Dialogue: 0,0:03:12.16,0:03:13.89,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HIS IRON GLOVE AWAY
+Dialogue: 0,0:03:14.66,0:03:15.29,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}WITHOUT IT
+Dialogue: 0,0:03:15.29,0:03:16.06,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE HAMMER BURNED HIS
+Dialogue: 0,0:03:16.06,0:03:16.85,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HAND {\c&H002F26E3&}SO{\c&H00EBF2F5&} HE
+Dialogue: 0,0:03:16.85,0:03:18.62,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}STAGGERED NINE STEPS
+Dialogue: 0,0:03:20.24,0:03:21.22,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HE TRIED TO THROW
+Dialogue: 0,0:03:21.22,0:03:22.05,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BUT THE HAMMER {\c&H002F26E3&}SLIPPED{\c&H00EBF2F5&}
+Dialogue: 0,0:03:22.05,0:03:23.34,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}FROM HIS BURNING HAND
+Dialogue: 0,0:03:23.34,0:03:23.98,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BY NOW
+Dialogue: 0,0:03:23.98,0:03:25.05,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}APEP HAD HEALED
+Dialogue: 0,0:03:25.05,0:03:26.32,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}OUTLASTED AND {\c&H002F26E3&}BROKEN{\c&H00EBF2F5&}
+Dialogue: 0,0:03:26.32,0:03:27.30,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}A GOD'S GRIP
+Dialogue: 0,0:03:27.30,0:03:28.99,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00D060B0&}THE NIGHT IS MINE
+Dialogue: 0,0:03:30.06,0:03:30.68,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}VENOM CREPT
+Dialogue: 0,0:03:30.68,0:03:31.98,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}TOWARD HIS {\c&H002F26E3&}HEART{\c&H00EBF2F5&}
+Dialogue: 0,0:03:32.34,0:03:33.34,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}APEP SAVOURED IT
+Dialogue: 0,0:03:33.34,0:03:34.03,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BECAUSE CHAOS
+Dialogue: 0,0:03:34.03,0:03:34.65,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}LOVES A GOD
+Dialogue: 0,0:03:34.65,0:03:35.70,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}ON HIS {\c&H002F26E3&}KNEES{\c&H00EBF2F5&}
+Dialogue: 0,0:03:35.70,0:03:36.76,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THEN ONE STRAY BLAST
+Dialogue: 0,0:03:36.76,0:03:38.21,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}TORE TOWARD THE {\c&H002F26E3&}SPHINX{\c&H00EBF2F5&}
+Dialogue: 0,0:03:38.21,0:03:39.02,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND THE CHILD'S {\c&H002F26E3&}LIGHT{\c&H00EBF2F5&}
+Dialogue: 0,0:03:39.02,0:03:39.87,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}WENT OUT
+Dialogue: 0,0:03:39.87,0:03:40.62,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THOR SAW IT
+Dialogue: 0,0:03:40.62,0:03:41.09,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND SOMETHING
+Dialogue: 0,0:03:41.09,0:03:42.12,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}ANCIENT {\c&H002F26E3&}WOKE{\c&H00EBF2F5&}
+Dialogue: 0,0:03:42.12,0:03:42.74,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE STORM IN HIS
+Dialogue: 0,0:03:42.74,0:03:44.21,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}EYES WENT {\c&H002F26E3&}STILL{\c&H00EBF2F5&}
+Dialogue: 0,0:03:45.00,0:03:46.21,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HE CINCHED MEGINGJORD
+Dialogue: 0,0:03:46.21,0:03:46.48,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND HIS
+Dialogue: 0,0:03:46.48,0:03:47.59,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}STRENGTH {\c&H002F26E3&}DOUBLED{\c&H00EBF2F5&}
+Dialogue: 0,0:03:47.59,0:03:48.39,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}LIGHT POURED FROM HIS
+Dialogue: 0,0:03:48.39,0:03:49.25,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BELT AND NIGHT
+Dialogue: 0,0:03:49.25,0:03:50.44,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}WAS FORCED {\c&H002F26E3&}BACK{\c&H00EBF2F5&}
+Dialogue: 0,0:03:50.44,0:03:51.39,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}FOR THE FIRST TIME
+Dialogue: 0,0:03:51.39,0:03:52.95,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE SERPENT {\c&H002F26E3&}FLINCHED{\c&H00EBF2F5&}
+Dialogue: 0,0:03:53.20,0:03:53.91,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THOR ROARED
+Dialogue: 0,0:03:53.91,0:03:54.45,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND LIGHTNING
+Dialogue: 0,0:03:54.45,0:03:55.79,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H002F26E3&}SLAMMED{\c&H00EBF2F5&} THE PYLON
+Dialogue: 0,0:03:55.79,0:03:56.54,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HE CHARGED
+Dialogue: 0,0:03:56.54,0:03:57.32,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND THE HAMMER SPLIT
+Dialogue: 0,0:03:57.32,0:03:58.82,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}A COIL IN {\c&H002F26E3&}TWO{\c&H00EBF2F5&}
+Dialogue: 0,0:04:00.20,0:04:00.96,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BUT DOUBLED STRENGTH
+Dialogue: 0,0:04:00.96,0:04:01.53,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}COULD NOT HEAL
+Dialogue: 0,0:04:01.53,0:04:02.90,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}A BURNED {\c&H002F26E3&}HAND{\c&H00EBF2F5&}
+Dialogue: 0,0:04:04.61,0:04:05.13,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THEN HE SAW
+Dialogue: 0,0:04:05.13,0:04:06.10,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE WAX SERPENT
+Dialogue: 0,0:04:06.10,0:04:07.54,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}ITS LAST CORD {\c&H002F26E3&}GLOWING{\c&H00EBF2F5&}
+Dialogue: 0,0:04:07.54,0:04:08.30,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}FAR OFF
+Dialogue: 0,0:04:08.30,0:04:09.05,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE VILLAGERS SAW
+Dialogue: 0,0:04:09.05,0:04:09.99,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE SKY SPLIT
+Dialogue: 0,0:04:09.99,0:04:10.91,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND {\c&H002F26E3&}PRAYED{\c&H00EBF2F5&}
+Dialogue: 0,0:04:10.91,0:04:11.64,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BUT APEP GATHERED
+Dialogue: 0,0:04:11.64,0:04:13.47,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}ONE LAST CRUSHING {\c&H002F26E3&}BEAM{\c&H00EBF2F5&}
+Dialogue: 0,0:04:13.78,0:04:14.45,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THIS TIME
+Dialogue: 0,0:04:14.45,0:04:16.29,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}APEP DROVE THOR {\c&H002F26E3&}BACK{\c&H00EBF2F5&}
+Dialogue: 0,0:04:17.66,0:04:18.23,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE BLAST THREW
+Dialogue: 0,0:04:18.23,0:04:19.32,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HIM AGAINST THE ALTAR
+Dialogue: 0,0:04:19.32,0:04:19.79,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND HIS HAND
+Dialogue: 0,0:04:19.79,0:04:20.94,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}FOUND THE {\c&H002F26E3&}WAX{\c&H00EBF2F5&}
+Dialogue: 0,0:04:20.94,0:04:21.61,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HE WOUND THE RED
+Dialogue: 0,0:04:21.61,0:04:22.80,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}CORD ROUND HIS FIST
+Dialogue: 0,0:04:22.80,0:04:24.40,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H002F26E3&}SO{\c&H00EBF2F5&} THE HAMMER OBEYED
+Dialogue: 0,0:04:24.60,0:04:25.37,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BUT THUNDER ALONE
+Dialogue: 0,0:04:25.37,0:04:26.49,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}WOULD NOT BIND APEP
+Dialogue: 0,0:04:26.49,0:04:26.91,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}SO THOR
+Dialogue: 0,0:04:26.91,0:04:28.50,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}NEEDED SOMETHING {\c&H002F26E3&}OLDER{\c&H00EBF2F5&}
+Dialogue: 0,0:04:30.08,0:04:31.70,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00FFB040&}BOUND BY CORD
+Dialogue: 0,0:04:31.70,0:04:33.35,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00FFB040&}BURNED BY FIRE
+Dialogue: 0,0:04:33.35,0:04:33.76,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND THE OLD
+Dialogue: 0,0:04:33.76,0:04:34.44,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}RITE {\c&H002F26E3&}CLOSED{\c&H00EBF2F5&}
+Dialogue: 0,0:04:34.44,0:04:35.60,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AROUND THE SERPENT
+Dialogue: 0,0:04:35.60,0:04:36.49,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}RED THREADS WOVE
+Dialogue: 0,0:04:36.49,0:04:37.42,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THROUGH HIS LIGHTNING
+Dialogue: 0,0:04:37.42,0:04:38.90,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND THE CLASH {\c&H002F26E3&}TURNED{\c&H00EBF2F5&}
+Dialogue: 0,0:04:38.90,0:04:39.92,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HIS BEAM SHATTERED
+Dialogue: 0,0:04:39.92,0:04:40.69,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND THE CORD BURNED
+Dialogue: 0,0:04:40.69,0:04:41.83,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}ACROSS HIS {\c&H002F26E3&}EYE{\c&H00EBF2F5&}
+Dialogue: 0,0:04:41.83,0:04:42.76,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BOUND AND BURNING
+Dialogue: 0,0:04:42.76,0:04:43.53,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE SERPENT SANK
+Dialogue: 0,0:04:43.53,0:04:44.35,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}INTO THE NILE
+Dialogue: 0,0:04:44.35,0:04:45.37,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H002F26E3&}SEALED{\c&H00EBF2F5&} AGAIN
+Dialogue: 0,0:04:45.37,0:04:46.49,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}APEP'S ROAR FADED
+Dialogue: 0,0:04:46.49,0:04:47.03,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND THE STORM
+Dialogue: 0,0:04:47.03,0:04:48.13,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BEGAN TO {\c&H002F26E3&}THIN{\c&H00EBF2F5&}
+Dialogue: 0,0:04:48.13,0:04:49.11,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THOR STOOD ALONE
+Dialogue: 0,0:04:49.11,0:04:49.97,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H002F26E3&}BUT{\c&H00EBF2F5&} HIS BURNED HAND
+Dialogue: 0,0:04:49.97,0:04:51.15,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}WOULD NEVER FORGET
+Dialogue: 0,0:04:51.15,0:04:52.42,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}DAWN GREYED THE CLOUDS
+Dialogue: 0,0:04:52.42,0:04:53.12,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND THOR LIMPED
+Dialogue: 0,0:04:53.12,0:04:54.17,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}TO THE {\c&H002F26E3&}SPHINX{\c&H00EBF2F5&}
+Dialogue: 0,0:04:54.17,0:04:55.27,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BEHIND HIM THE BLACK
+Dialogue: 0,0:04:55.27,0:04:56.77,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}WATER LAY {\c&H002F26E3&}STILL{\c&H00EBF2F5&}
+Dialogue: 0,0:04:56.99,0:04:58.45,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THEN HE RAISED MJOLNIR
+Dialogue: 0,0:04:58.45,0:04:58.93,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AS HE ONCE
+Dialogue: 0,0:04:58.93,0:05:00.09,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}WOKE HIS {\c&H002F26E3&}GOATS{\c&H00EBF2F5&}
+Dialogue: 0,0:05:00.09,0:05:00.91,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}IN THE EDDA HE
+Dialogue: 0,0:05:00.91,0:05:02.07,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HALLOWED THEIR SKINS
+Dialogue: 0,0:05:02.07,0:05:02.60,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND THE GOATS
+Dialogue: 0,0:05:02.60,0:05:03.54,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}STOOD {\c&H002F26E3&}AGAIN{\c&H00EBF2F5&}
+Dialogue: 0,0:05:03.54,0:05:04.65,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THUNDER CAME SOFT
+Dialogue: 0,0:05:04.65,0:05:05.16,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND A SMALL
+Dialogue: 0,0:05:05.16,0:05:06.40,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}LIGHT {\c&H002F26E3&}STIRRED{\c&H00EBF2F5&}
+Dialogue: 0,0:05:06.48,0:05:07.27,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE SCARAB SETTLED
+Dialogue: 0,0:05:07.27,0:05:08.82,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}ON THE TORCH {\c&H002F26E3&}GLOWING{\c&H00EBF2F5&}
+Dialogue: 0,0:05:08.82,0:05:10.82,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}GO HOME LITTLE ONE
+Dialogue: 0,0:05:10.82,0:05:12.51,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}NEVER CUT THE CORD
+Dialogue: 0,0:05:12.51,0:05:13.49,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}OKAY
+Dialogue: 0,0:05:13.59,0:05:14.27,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THOR'S HAMMER HAD
+Dialogue: 0,0:05:14.27,0:05:15.04,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HELD THE NIGHT
+Dialogue: 0,0:05:15.04,0:05:15.76,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H002F26E3&}BUT{\c&H00EBF2F5&} ONLY THE CORD
+Dialogue: 0,0:05:15.76,0:05:17.03,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HAD BOUND THE SERPENT
+Dialogue: 0,0:05:17.03,0:05:17.76,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE VILLAGERS FOUND
+Dialogue: 0,0:05:17.76,0:05:18.79,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THEIR CHILD {\c&H002F26E3&}SAFE{\c&H00EBF2F5&}
+Dialogue: 0,0:05:18.79,0:05:20.14,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}AND THOR WAS GONE
+Dialogue: 0,0:05:20.14,0:05:20.75,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}THE NILE RAN
+Dialogue: 0,0:05:20.75,0:05:21.77,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}SLOW AND GOLDEN
+Dialogue: 0,0:05:21.77,0:05:22.03,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H002F26E3&}AS{\c&H00EBF2F5&} {\c&H002F26E3&}IF{\c&H00EBF2F5&}
+Dialogue: 0,0:05:22.03,0:05:23.24,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}NOTHING HAD RISEN
+Dialogue: 0,0:05:23.24,0:05:23.65,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}BUT THE RITE
+Dialogue: 0,0:05:23.65,0:05:24.81,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}HAD ONLY BOUND APEP
+Dialogue: 0,0:05:24.81,0:05:26.16,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}NOT {\c&H002F26E3&}KILLED{\c&H00EBF2F5&} HIM
+Dialogue: 0,0:05:33.64,0:05:35.79,Cap,,0,0,0,,{\pos(540,1344)\fscx78\fscy78\t(0,90,\fscx104\fscy104)\t(90,140,\fscx100\fscy100)}{\c&H00EBF2F5&}THE CORD NEVER HOLDS

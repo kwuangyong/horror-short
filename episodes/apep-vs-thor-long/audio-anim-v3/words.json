@@ -1,0 +1,6365 @@
+[
+  {
+    "word": "Storm",
+    "start": 3.05,
+    "end": 3.377,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "night",
+    "start": 3.387,
+    "end": 3.582,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "at",
+    "start": 3.593,
+    "end": 3.679,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Karnak",
+    "start": 3.69,
+    "end": 4.187,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 4.35,
+    "end": 4.447,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "a",
+    "start": 4.458,
+    "end": 4.512,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "temple",
+    "start": 4.523,
+    "end": 4.793,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "child",
+    "start": 4.804,
+    "end": 5.15,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "had",
+    "start": 5.161,
+    "end": 5.29,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "vanished",
+    "start": 5.301,
+    "end": 5.809,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "The",
+    "start": 6.155,
+    "end": 6.195,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "child",
+    "start": 6.204,
+    "end": 6.567,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "had",
+    "start": 6.577,
+    "end": 6.705,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "followed",
+    "start": 6.716,
+    "end": 7.036,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "a",
+    "start": 7.047,
+    "end": 7.1,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "golden",
+    "start": 7.111,
+    "end": 7.42,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "scarab",
+    "start": 7.431,
+    "end": 7.847,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "It",
+    "start": 8.63,
+    "end": 8.728,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "led",
+    "start": 8.739,
+    "end": 8.91,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "them",
+    "start": 8.921,
+    "end": 9.05,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "into",
+    "start": 9.061,
+    "end": 9.254,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "a",
+    "start": 9.264,
+    "end": 9.318,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "flooded",
+    "start": 9.329,
+    "end": 9.651,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "hall",
+    "start": 9.661,
+    "end": 9.994,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "to",
+    "start": 10.176,
+    "end": 10.283,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "a",
+    "start": 10.294,
+    "end": 10.369,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "wax",
+    "start": 10.38,
+    "end": 10.68,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "serpent",
+    "start": 10.691,
+    "end": 11.141,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Red",
+    "start": 12.77,
+    "end": 13.001,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "cord",
+    "start": 13.011,
+    "end": 13.301,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "sealed",
+    "start": 13.312,
+    "end": 13.602,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Apep",
+    "start": 13.613,
+    "end": 13.892,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "inside",
+    "start": 13.903,
+    "end": 14.311,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "it",
+    "start": 14.322,
+    "end": 14.419,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "because",
+    "start": 14.644,
+    "end": 14.956,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "every",
+    "start": 14.966,
+    "end": 15.171,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "night",
+    "start": 15.181,
+    "end": 15.418,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "he",
+    "start": 15.428,
+    "end": 15.589,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "ambushed",
+    "start": 15.6,
+    "end": 16.008,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Ra's",
+    "start": 16.019,
+    "end": 16.288,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "boat",
+    "start": 16.298,
+    "end": 16.621,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "But",
+    "start": 16.984,
+    "end": 17.041,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 17.051,
+    "end": 17.125,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "child",
+    "start": 17.136,
+    "end": 17.537,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "touched",
+    "start": 17.548,
+    "end": 17.823,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 17.833,
+    "end": 17.907,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "cord",
+    "start": 17.918,
+    "end": 18.235,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 18.414,
+    "end": 18.531,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "it",
+    "start": 18.541,
+    "end": 18.626,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "snapped",
+    "start": 18.636,
+    "end": 19.144,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Apep",
+    "start": 19.52,
+    "end": 19.814,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "rose",
+    "start": 19.825,
+    "end": 20.269,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 20.453,
+    "end": 20.561,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 20.572,
+    "end": 20.637,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "child's",
+    "start": 20.648,
+    "end": 21.059,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "cry",
+    "start": 21.07,
+    "end": 21.352,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "rode",
+    "start": 21.362,
+    "end": 21.612,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 21.622,
+    "end": 21.698,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "thunder",
+    "start": 21.709,
+    "end": 22.034,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "to",
+    "start": 22.045,
+    "end": 22.142,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Thrudheim",
+    "start": 22.153,
+    "end": 22.716,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Thor",
+    "start": 23.052,
+    "end": 23.217,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "heard",
+    "start": 23.228,
+    "end": 23.437,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "it",
+    "start": 23.448,
+    "end": 23.595,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 23.773,
+    "end": 23.846,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 23.857,
+    "end": 23.93,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "thunder-god",
+    "start": 23.94,
+    "end": 24.485,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "answered",
+    "start": 24.496,
+    "end": 24.936,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "One",
+    "start": 25.218,
+    "end": 25.344,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "of",
+    "start": 25.354,
+    "end": 25.417,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "them",
+    "start": 25.427,
+    "end": 25.604,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "cannot",
+    "start": 25.615,
+    "end": 25.927,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "die",
+    "start": 25.938,
+    "end": 26.271,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "The",
+    "start": 26.616,
+    "end": 26.675,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "other",
+    "start": 26.686,
+    "end": 26.899,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "once",
+    "start": 26.91,
+    "end": 27.123,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "hooked",
+    "start": 27.133,
+    "end": 27.336,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "a",
+    "start": 27.347,
+    "end": 27.411,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "world",
+    "start": 27.421,
+    "end": 27.688,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "serpent",
+    "start": 27.699,
+    "end": 28.178,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Apep",
+    "start": 28.527,
+    "end": 28.82,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "lunged",
+    "start": 28.831,
+    "end": 29.156,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "for",
+    "start": 29.167,
+    "end": 29.254,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 29.265,
+    "end": 29.33,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "child",
+    "start": 29.341,
+    "end": 29.797,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "but",
+    "start": 29.96,
+    "end": 30.112,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "lightning",
+    "start": 30.123,
+    "end": 30.47,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "fell",
+    "start": 30.481,
+    "end": 30.709,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "first",
+    "start": 30.72,
+    "end": 31.197,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Thor",
+    "start": 31.546,
+    "end": 31.669,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "crashed",
+    "start": 31.68,
+    "end": 32.04,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "down",
+    "start": 32.051,
+    "end": 32.324,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 32.335,
+    "end": 32.433,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "caught",
+    "start": 32.444,
+    "end": 32.662,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 32.673,
+    "end": 32.738,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "fangs",
+    "start": 32.749,
+    "end": 33.131,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "on",
+    "start": 33.142,
+    "end": 33.273,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Mjolnir",
+    "start": 33.284,
+    "end": 33.906,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "His",
+    "start": 34.606,
+    "end": 34.743,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "fangs",
+    "start": 34.753,
+    "end": 35.032,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "smoked",
+    "start": 35.043,
+    "end": 35.46,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "yet",
+    "start": 35.631,
+    "end": 35.76,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "he",
+    "start": 35.771,
+    "end": 35.856,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "did",
+    "start": 35.867,
+    "end": 36.006,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "not",
+    "start": 36.017,
+    "end": 36.199,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "retreat",
+    "start": 36.21,
+    "end": 36.67,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Behind",
+    "start": 37.029,
+    "end": 37.339,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "him",
+    "start": 37.35,
+    "end": 37.59,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 37.753,
+    "end": 37.84,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "child",
+    "start": 37.851,
+    "end": 38.243,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "stood",
+    "start": 38.254,
+    "end": 38.515,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "frozen",
+    "start": 38.526,
+    "end": 39.027,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Thor",
+    "start": 39.366,
+    "end": 39.479,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "never",
+    "start": 39.489,
+    "end": 39.758,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "turned",
+    "start": 39.769,
+    "end": 40.124,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "but",
+    "start": 40.286,
+    "end": 40.393,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 40.404,
+    "end": 40.469,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "child",
+    "start": 40.479,
+    "end": 40.856,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "understood",
+    "start": 40.867,
+    "end": 41.459,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "So",
+    "start": 41.788,
+    "end": 41.947,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 41.957,
+    "end": 42.039,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "child",
+    "start": 42.049,
+    "end": 42.377,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "ran",
+    "start": 42.387,
+    "end": 42.735,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Now",
+    "start": 43.768,
+    "end": 44.035,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "it",
+    "start": 44.046,
+    "end": 44.1,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "was",
+    "start": 44.111,
+    "end": 44.275,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "thunder",
+    "start": 44.286,
+    "end": 44.57,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "against",
+    "start": 44.581,
+    "end": 44.897,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "chaos",
+    "start": 44.908,
+    "end": 45.378,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 45.563,
+    "end": 45.727,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "neither",
+    "start": 45.738,
+    "end": 45.967,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "would",
+    "start": 45.978,
+    "end": 46.098,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "yield",
+    "start": 46.109,
+    "end": 46.524,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Could",
+    "start": 46.873,
+    "end": 46.962,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "a",
+    "start": 46.973,
+    "end": 47.017,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "hammer",
+    "start": 47.028,
+    "end": 47.375,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "even",
+    "start": 47.385,
+    "end": 47.624,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "wound",
+    "start": 47.635,
+    "end": 47.841,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "a",
+    "start": 47.852,
+    "end": 47.895,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "thing",
+    "start": 47.906,
+    "end": 48.177,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "born",
+    "start": 48.188,
+    "end": 48.394,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "of",
+    "start": 48.405,
+    "end": 48.481,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "chaos",
+    "start": 48.491,
+    "end": 49.045,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "He",
+    "start": 49.381,
+    "end": 49.469,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "cinched",
+    "start": 49.48,
+    "end": 49.817,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 49.827,
+    "end": 49.99,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "iron",
+    "start": 50.001,
+    "end": 50.295,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "gloves",
+    "start": 50.306,
+    "end": 50.762,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "because",
+    "start": 50.903,
+    "end": 51.186,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "he",
+    "start": 51.197,
+    "end": 51.273,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "needed",
+    "start": 51.284,
+    "end": 51.544,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "them",
+    "start": 51.555,
+    "end": 51.696,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "to",
+    "start": 51.707,
+    "end": 51.794,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "grip",
+    "start": 51.805,
+    "end": 52.033,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "it",
+    "start": 52.044,
+    "end": 52.229,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Apep",
+    "start": 52.571,
+    "end": 52.839,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "circled",
+    "start": 52.85,
+    "end": 53.287,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 53.458,
+    "end": 53.565,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 53.575,
+    "end": 53.65,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "ruins",
+    "start": 53.661,
+    "end": 54.034,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "tilted",
+    "start": 54.045,
+    "end": 54.482,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Then",
+    "start": 54.823,
+    "end": 54.99,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 55.001,
+    "end": 55.161,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "tail",
+    "start": 55.172,
+    "end": 55.491,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "lashed",
+    "start": 55.502,
+    "end": 55.811,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "out",
+    "start": 55.822,
+    "end": 56.121,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Thor",
+    "start": 56.683,
+    "end": 56.82,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "slid",
+    "start": 56.831,
+    "end": 57.132,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "back",
+    "start": 57.143,
+    "end": 57.509,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "but",
+    "start": 57.649,
+    "end": 57.746,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 57.757,
+    "end": 57.907,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "boots",
+    "start": 57.918,
+    "end": 58.198,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "held",
+    "start": 58.209,
+    "end": 58.596,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Apep's",
+    "start": 58.934,
+    "end": 59.294,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "tongue",
+    "start": 59.305,
+    "end": 59.586,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "flicked",
+    "start": 59.597,
+    "end": 59.899,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "past",
+    "start": 59.91,
+    "end": 60.212,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 60.223,
+    "end": 60.331,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "beard",
+    "start": 60.342,
+    "end": 60.665,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 60.871,
+    "end": 61.022,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Thor",
+    "start": 61.032,
+    "end": 61.292,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "did",
+    "start": 61.302,
+    "end": 61.432,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "not",
+    "start": 61.443,
+    "end": 61.626,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "flinch",
+    "start": 61.637,
+    "end": 62.112,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Thor",
+    "start": 62.99,
+    "end": 63.139,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "struck",
+    "start": 63.149,
+    "end": 63.44,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "first",
+    "start": 63.451,
+    "end": 63.871,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "because",
+    "start": 64.032,
+    "end": 64.323,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 64.334,
+    "end": 64.441,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "hammer",
+    "start": 64.452,
+    "end": 64.743,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "never",
+    "start": 64.754,
+    "end": 65.001,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "misses",
+    "start": 65.012,
+    "end": 65.497,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "It",
+    "start": 67.4,
+    "end": 67.47,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "flew",
+    "start": 67.48,
+    "end": 67.743,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "home",
+    "start": 67.753,
+    "end": 67.974,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "to",
+    "start": 67.984,
+    "end": 68.079,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 68.089,
+    "end": 68.236,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "iron",
+    "start": 68.247,
+    "end": 68.531,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "glove",
+    "start": 68.541,
+    "end": 68.961,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Apep",
+    "start": 69.31,
+    "end": 69.591,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "let",
+    "start": 69.602,
+    "end": 69.743,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "it",
+    "start": 69.754,
+    "end": 69.851,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "land",
+    "start": 69.862,
+    "end": 70.219,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "because",
+    "start": 70.393,
+    "end": 70.663,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "he",
+    "start": 70.674,
+    "end": 70.761,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "wanted",
+    "start": 70.772,
+    "end": 71.043,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "to",
+    "start": 71.053,
+    "end": 71.118,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "see",
+    "start": 71.129,
+    "end": 71.324,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "its",
+    "start": 71.335,
+    "end": 71.454,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "limits",
+    "start": 71.465,
+    "end": 71.942,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Then",
+    "start": 72.33,
+    "end": 72.491,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 72.502,
+    "end": 72.642,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "body",
+    "start": 72.653,
+    "end": 72.976,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "rose",
+    "start": 72.987,
+    "end": 73.31,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "beneath",
+    "start": 73.32,
+    "end": 73.633,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Thor's",
+    "start": 73.643,
+    "end": 73.956,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "feet",
+    "start": 73.966,
+    "end": 74.322,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "The",
+    "start": 74.667,
+    "end": 74.714,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "riverbank",
+    "start": 74.725,
+    "end": 75.235,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "became",
+    "start": 75.246,
+    "end": 75.539,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "a",
+    "start": 75.55,
+    "end": 75.616,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "bridge",
+    "start": 75.626,
+    "end": 75.887,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "of",
+    "start": 75.898,
+    "end": 75.974,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "scales",
+    "start": 75.985,
+    "end": 76.571,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Thor",
+    "start": 77.607,
+    "end": 77.716,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "leapt",
+    "start": 77.727,
+    "end": 77.939,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "from",
+    "start": 77.95,
+    "end": 78.109,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "coil",
+    "start": 78.119,
+    "end": 78.438,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "to",
+    "start": 78.449,
+    "end": 78.544,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "coil",
+    "start": 78.555,
+    "end": 78.958,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "but",
+    "start": 79.16,
+    "end": 79.266,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 79.277,
+    "end": 79.351,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "head",
+    "start": 79.362,
+    "end": 79.585,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "rose",
+    "start": 79.596,
+    "end": 79.872,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "higher",
+    "start": 79.882,
+    "end": 80.307,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "So",
+    "start": 80.627,
+    "end": 80.746,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "he",
+    "start": 80.757,
+    "end": 80.864,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "whipped",
+    "start": 80.875,
+    "end": 81.089,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 81.1,
+    "end": 81.228,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "goats",
+    "start": 81.239,
+    "end": 81.464,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "along",
+    "start": 81.474,
+    "end": 81.731,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 81.742,
+    "end": 81.806,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "serpent's",
+    "start": 81.817,
+    "end": 82.202,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "back",
+    "start": 82.213,
+    "end": 82.62,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Thor",
+    "start": 87.2,
+    "end": 87.316,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "leapt",
+    "start": 87.327,
+    "end": 87.568,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "onto",
+    "start": 87.579,
+    "end": 87.808,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 87.819,
+    "end": 87.907,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "hooded",
+    "start": 87.918,
+    "end": 88.191,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "head",
+    "start": 88.202,
+    "end": 88.509,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 88.706,
+    "end": 88.848,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "smashed",
+    "start": 88.859,
+    "end": 89.286,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "it",
+    "start": 89.297,
+    "end": 89.363,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "down",
+    "start": 89.374,
+    "end": 89.757,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "But",
+    "start": 90.134,
+    "end": 90.209,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Apep",
+    "start": 90.22,
+    "end": 90.534,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "dove",
+    "start": 90.545,
+    "end": 90.87,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 91.087,
+    "end": 91.206,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "flung",
+    "start": 91.217,
+    "end": 91.51,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "him",
+    "start": 91.52,
+    "end": 91.683,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "from",
+    "start": 91.694,
+    "end": 91.835,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 91.846,
+    "end": 91.911,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "coil",
+    "start": 91.921,
+    "end": 92.409,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "So",
+    "start": 92.727,
+    "end": 92.938,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Thor",
+    "start": 92.948,
+    "end": 93.243,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "called",
+    "start": 93.254,
+    "end": 93.483,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 93.494,
+    "end": 93.57,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "storm",
+    "start": 93.581,
+    "end": 93.962,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 94.169,
+    "end": 94.289,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "lightning",
+    "start": 94.3,
+    "end": 94.649,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "crawled",
+    "start": 94.66,
+    "end": 94.965,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "up",
+    "start": 94.976,
+    "end": 95.107,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 95.118,
+    "end": 95.183,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "hammer",
+    "start": 95.194,
+    "end": 95.609,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "The",
+    "start": 95.918,
+    "end": 95.966,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "bolt",
+    "start": 95.977,
+    "end": 96.211,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "tore",
+    "start": 96.221,
+    "end": 96.445,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "scales",
+    "start": 96.455,
+    "end": 96.817,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "away",
+    "start": 96.828,
+    "end": 97.157,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "but",
+    "start": 97.37,
+    "end": 97.487,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Apep",
+    "start": 97.498,
+    "end": 97.806,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "did",
+    "start": 97.817,
+    "end": 97.934,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "not",
+    "start": 97.945,
+    "end": 98.125,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "fall",
+    "start": 98.136,
+    "end": 98.53,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "The",
+    "start": 98.852,
+    "end": 98.907,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "wound",
+    "start": 98.918,
+    "end": 99.185,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "simply",
+    "start": 99.195,
+    "end": 99.505,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "closed",
+    "start": 99.516,
+    "end": 99.997,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "because",
+    "start": 100.136,
+    "end": 100.446,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "chaos",
+    "start": 100.456,
+    "end": 100.873,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "does",
+    "start": 100.884,
+    "end": 101.023,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "not",
+    "start": 101.034,
+    "end": 101.258,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "stay",
+    "start": 101.269,
+    "end": 101.504,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "broken",
+    "start": 101.514,
+    "end": 101.974,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Beyond",
+    "start": 102.298,
+    "end": 102.591,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 102.602,
+    "end": 102.667,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "ruins",
+    "start": 102.678,
+    "end": 103.131,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "villagers",
+    "start": 103.282,
+    "end": 103.736,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "searched",
+    "start": 103.746,
+    "end": 104.092,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 104.103,
+    "end": 104.2,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "dark",
+    "start": 104.211,
+    "end": 104.491,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "for",
+    "start": 104.502,
+    "end": 104.642,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "one",
+    "start": 104.653,
+    "end": 104.869,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "small",
+    "start": 104.88,
+    "end": 105.161,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "torch",
+    "start": 105.171,
+    "end": 105.646,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Gods",
+    "start": 106.001,
+    "end": 106.266,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "had",
+    "start": 106.277,
+    "end": 106.396,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "fought",
+    "start": 106.407,
+    "end": 106.634,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Apep",
+    "start": 106.644,
+    "end": 106.936,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "before",
+    "start": 106.947,
+    "end": 107.423,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Apep",
+    "start": 107.74,
+    "end": 108.016,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "swallowed",
+    "start": 108.027,
+    "end": 108.441,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 108.452,
+    "end": 108.506,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "night",
+    "start": 108.517,
+    "end": 108.843,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 109.039,
+    "end": 109.159,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Ra's",
+    "start": 109.17,
+    "end": 109.507,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "boat",
+    "start": 109.518,
+    "end": 109.747,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "reeled",
+    "start": 109.758,
+    "end": 110.171,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Set's",
+    "start": 111.7,
+    "end": 111.981,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "spear",
+    "start": 111.992,
+    "end": 112.368,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 112.379,
+    "end": 112.486,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Ra's",
+    "start": 112.497,
+    "end": 112.765,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "golden",
+    "start": 112.776,
+    "end": 113.12,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "cat",
+    "start": 113.13,
+    "end": 113.377,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "drove",
+    "start": 113.388,
+    "end": 113.624,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "him",
+    "start": 113.635,
+    "end": 113.732,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "off",
+    "start": 113.742,
+    "end": 114.14,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "But",
+    "start": 114.58,
+    "end": 114.636,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 114.647,
+    "end": 114.722,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "next",
+    "start": 114.733,
+    "end": 115.001,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "night",
+    "start": 115.012,
+    "end": 115.291,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "he",
+    "start": 115.505,
+    "end": 115.602,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "was",
+    "start": 115.613,
+    "end": 115.752,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "whole",
+    "start": 115.763,
+    "end": 115.988,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "again",
+    "start": 115.999,
+    "end": 116.396,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "So",
+    "start": 116.747,
+    "end": 116.931,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Apep",
+    "start": 116.942,
+    "end": 117.248,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "roared",
+    "start": 117.259,
+    "end": 117.565,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 117.744,
+    "end": 117.86,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 117.871,
+    "end": 117.934,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "whole",
+    "start": 117.945,
+    "end": 118.198,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "river",
+    "start": 118.209,
+    "end": 118.431,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "shook",
+    "start": 118.441,
+    "end": 118.821,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Black",
+    "start": 119.51,
+    "end": 119.742,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "spheres",
+    "start": 119.753,
+    "end": 120.108,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "burst",
+    "start": 120.119,
+    "end": 120.42,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "from",
+    "start": 120.43,
+    "end": 120.527,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 120.538,
+    "end": 120.678,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "throat",
+    "start": 120.689,
+    "end": 121.022,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 121.216,
+    "end": 121.334,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Thor",
+    "start": 121.345,
+    "end": 121.646,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "was",
+    "start": 121.657,
+    "end": 121.829,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "thrown",
+    "start": 121.84,
+    "end": 122.238,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Thor",
+    "start": 123.83,
+    "end": 123.985,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "had",
+    "start": 123.996,
+    "end": 124.114,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "hooked",
+    "start": 124.124,
+    "end": 124.338,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "a",
+    "start": 124.348,
+    "end": 124.402,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "serpent",
+    "start": 124.412,
+    "end": 124.796,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "like",
+    "start": 124.807,
+    "end": 124.956,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "this",
+    "start": 124.967,
+    "end": 125.149,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "once",
+    "start": 125.159,
+    "end": 125.575,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "In",
+    "start": 125.911,
+    "end": 125.972,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 125.983,
+    "end": 126.058,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Edda",
+    "start": 126.068,
+    "end": 126.378,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "he",
+    "start": 126.624,
+    "end": 126.72,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "baited",
+    "start": 126.731,
+    "end": 127.009,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 127.019,
+    "end": 127.148,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "hook",
+    "start": 127.158,
+    "end": 127.372,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "with",
+    "start": 127.383,
+    "end": 127.479,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "an",
+    "start": 127.489,
+    "end": 127.575,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "ox's",
+    "start": 127.586,
+    "end": 127.917,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "head",
+    "start": 127.927,
+    "end": 128.248,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "The",
+    "start": 128.589,
+    "end": 128.642,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "World",
+    "start": 128.653,
+    "end": 128.921,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Serpent",
+    "start": 128.931,
+    "end": 129.306,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "rose",
+    "start": 129.317,
+    "end": 129.735,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 129.928,
+    "end": 130.078,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Thor",
+    "start": 130.089,
+    "end": 130.421,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "raised",
+    "start": 130.431,
+    "end": 130.742,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 130.753,
+    "end": 130.86,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "hammer",
+    "start": 130.871,
+    "end": 131.288,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "It",
+    "start": 132.47,
+    "end": 132.559,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "slipped",
+    "start": 132.57,
+    "end": 132.874,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "away",
+    "start": 132.885,
+    "end": 133.232,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "but",
+    "start": 133.449,
+    "end": 133.547,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "he",
+    "start": 133.558,
+    "end": 133.634,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "never",
+    "start": 133.645,
+    "end": 133.906,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "forgot",
+    "start": 133.916,
+    "end": 134.394,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "This",
+    "start": 134.722,
+    "end": 134.876,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "one",
+    "start": 134.887,
+    "end": 135.057,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "would",
+    "start": 135.068,
+    "end": 135.185,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "not",
+    "start": 135.195,
+    "end": 135.387,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "slip",
+    "start": 135.398,
+    "end": 135.632,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "away",
+    "start": 135.643,
+    "end": 136.037,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Thor",
+    "start": 136.376,
+    "end": 136.547,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "answered",
+    "start": 136.557,
+    "end": 136.86,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "with",
+    "start": 136.87,
+    "end": 137.011,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "chain",
+    "start": 137.022,
+    "end": 137.313,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "lightning",
+    "start": 137.324,
+    "end": 137.702,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 137.875,
+    "end": 138.004,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "columns",
+    "start": 138.015,
+    "end": 138.404,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "crashed",
+    "start": 138.414,
+    "end": 138.976,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Apep",
+    "start": 139.31,
+    "end": 139.58,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "shrugged",
+    "start": 139.59,
+    "end": 139.898,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "it",
+    "start": 139.909,
+    "end": 139.973,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "off",
+    "start": 139.983,
+    "end": 140.376,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Then",
+    "start": 140.709,
+    "end": 140.863,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "he",
+    "start": 140.874,
+    "end": 140.983,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "swept",
+    "start": 140.994,
+    "end": 141.3,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "a",
+    "start": 141.311,
+    "end": 141.365,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "coil",
+    "start": 141.376,
+    "end": 141.791,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 141.998,
+    "end": 142.096,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "stone",
+    "start": 142.107,
+    "end": 142.445,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "flew",
+    "start": 142.456,
+    "end": 142.685,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "like",
+    "start": 142.696,
+    "end": 142.904,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "hail",
+    "start": 142.915,
+    "end": 143.318,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Thor",
+    "start": 145.25,
+    "end": 145.407,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "reached",
+    "start": 145.418,
+    "end": 145.676,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "for",
+    "start": 145.687,
+    "end": 145.784,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 145.795,
+    "end": 145.914,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "belt",
+    "start": 145.924,
+    "end": 146.237,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "but",
+    "start": 146.399,
+    "end": 146.507,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Apep",
+    "start": 146.517,
+    "end": 146.862,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "gave",
+    "start": 146.873,
+    "end": 147.056,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "him",
+    "start": 147.067,
+    "end": 147.186,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "no",
+    "start": 147.196,
+    "end": 147.337,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "time",
+    "start": 147.347,
+    "end": 147.768,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Instead",
+    "start": 148.099,
+    "end": 148.568,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Apep",
+    "start": 148.742,
+    "end": 149.036,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "drank",
+    "start": 149.047,
+    "end": 149.319,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 149.33,
+    "end": 149.418,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "storm's",
+    "start": 149.428,
+    "end": 149.821,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "light",
+    "start": 149.832,
+    "end": 150.082,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 150.224,
+    "end": 150.322,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "hurled",
+    "start": 150.333,
+    "end": 150.605,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "it",
+    "start": 150.616,
+    "end": 150.703,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "back",
+    "start": 150.714,
+    "end": 151.118,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Lightning",
+    "start": 152.54,
+    "end": 152.905,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "met",
+    "start": 152.916,
+    "end": 153.101,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "darkness",
+    "start": 153.112,
+    "end": 153.625,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 153.799,
+    "end": 153.963,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "neither",
+    "start": 153.974,
+    "end": 154.203,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "gave",
+    "start": 154.214,
+    "end": 154.389,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "an",
+    "start": 154.399,
+    "end": 154.476,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "inch",
+    "start": 154.487,
+    "end": 154.869,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "The",
+    "start": 161.45,
+    "end": 161.492,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "shock",
+    "start": 161.503,
+    "end": 161.85,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "flung",
+    "start": 161.861,
+    "end": 162.111,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "them",
+    "start": 162.122,
+    "end": 162.274,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "both",
+    "start": 162.285,
+    "end": 162.513,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "back",
+    "start": 162.524,
+    "end": 162.937,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Rubble",
+    "start": 164.33,
+    "end": 164.585,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "fell",
+    "start": 164.596,
+    "end": 164.846,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "near",
+    "start": 164.857,
+    "end": 165.01,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 165.021,
+    "end": 165.108,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "sphinx",
+    "start": 165.119,
+    "end": 165.577,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "but",
+    "start": 165.697,
+    "end": 165.806,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 165.817,
+    "end": 165.882,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "child",
+    "start": 165.893,
+    "end": 166.264,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "stayed",
+    "start": 166.275,
+    "end": 166.569,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "hidden",
+    "start": 166.58,
+    "end": 166.94,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Thor",
+    "start": 167.264,
+    "end": 167.378,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "knelt",
+    "start": 167.389,
+    "end": 167.645,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "in",
+    "start": 167.656,
+    "end": 167.709,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 167.72,
+    "end": 167.784,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "rain",
+    "start": 167.795,
+    "end": 168.126,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 168.308,
+    "end": 168.425,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Apep",
+    "start": 168.436,
+    "end": 168.746,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "leaned",
+    "start": 168.756,
+    "end": 169.034,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "closer",
+    "start": 169.045,
+    "end": 169.547,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Some",
+    "start": 170.357,
+    "end": 170.588,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "say",
+    "start": 170.598,
+    "end": 170.801,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 170.811,
+    "end": 170.95,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "gaze",
+    "start": 170.96,
+    "end": 171.237,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "could",
+    "start": 171.248,
+    "end": 171.376,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "stun",
+    "start": 171.386,
+    "end": 171.716,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "even",
+    "start": 171.727,
+    "end": 171.961,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Ra's",
+    "start": 171.972,
+    "end": 172.227,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "crew",
+    "start": 172.238,
+    "end": 172.611,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Apep's",
+    "start": 172.95,
+    "end": 173.293,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "stare",
+    "start": 173.304,
+    "end": 173.587,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "found",
+    "start": 173.598,
+    "end": 173.893,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Thor",
+    "start": 173.904,
+    "end": 174.231,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 174.427,
+    "end": 174.514,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "he",
+    "start": 174.525,
+    "end": 174.634,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "froze",
+    "start": 174.645,
+    "end": 175.201,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Could",
+    "start": 176.73,
+    "end": 176.803,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "a",
+    "start": 176.813,
+    "end": 176.867,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "frozen",
+    "start": 176.878,
+    "end": 177.278,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "god",
+    "start": 177.289,
+    "end": 177.58,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "still",
+    "start": 177.591,
+    "end": 177.84,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "win",
+    "start": 177.85,
+    "end": 178.131,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "The",
+    "start": 179.27,
+    "end": 179.32,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "coils",
+    "start": 179.331,
+    "end": 179.733,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "wound",
+    "start": 179.744,
+    "end": 180.027,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "tight",
+    "start": 180.037,
+    "end": 180.352,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 180.548,
+    "end": 180.624,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "he",
+    "start": 180.635,
+    "end": 180.744,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "could",
+    "start": 180.754,
+    "end": 180.885,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "not",
+    "start": 180.896,
+    "end": 181.069,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "even",
+    "start": 181.08,
+    "end": 181.308,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "struggle",
+    "start": 181.319,
+    "end": 181.797,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Apep's",
+    "start": 183.5,
+    "end": 183.874,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "tongue",
+    "start": 183.884,
+    "end": 184.191,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "brushed",
+    "start": 184.202,
+    "end": 184.508,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 184.519,
+    "end": 184.65,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "cheek",
+    "start": 184.661,
+    "end": 185.033,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "tasting",
+    "start": 185.23,
+    "end": 185.591,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 185.602,
+    "end": 185.679,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "fear",
+    "start": 185.69,
+    "end": 186.106,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Then",
+    "start": 186.434,
+    "end": 186.621,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 186.632,
+    "end": 186.718,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "fangs",
+    "start": 186.729,
+    "end": 187.086,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "came",
+    "start": 187.096,
+    "end": 187.399,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 187.615,
+    "end": 187.723,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "venom",
+    "start": 187.734,
+    "end": 188.036,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "burned",
+    "start": 188.047,
+    "end": 188.339,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "through",
+    "start": 188.35,
+    "end": 188.555,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "him",
+    "start": 188.566,
+    "end": 188.825,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "He",
+    "start": 190.43,
+    "end": 190.521,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "tore",
+    "start": 190.533,
+    "end": 190.792,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "free",
+    "start": 190.803,
+    "end": 191.165,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "but",
+    "start": 191.345,
+    "end": 191.469,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 191.481,
+    "end": 191.571,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "river",
+    "start": 191.582,
+    "end": 191.831,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "swept",
+    "start": 191.842,
+    "end": 192.147,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 192.158,
+    "end": 192.327,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "iron",
+    "start": 192.339,
+    "end": 192.643,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "glove",
+    "start": 192.655,
+    "end": 192.858,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "away",
+    "start": 192.869,
+    "end": 193.287,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Without",
+    "start": 194.66,
+    "end": 194.976,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "it",
+    "start": 194.987,
+    "end": 195.105,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 195.287,
+    "end": 195.373,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "hammer",
+    "start": 195.384,
+    "end": 195.707,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "burned",
+    "start": 195.717,
+    "end": 195.932,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 195.943,
+    "end": 196.051,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "hand",
+    "start": 196.061,
+    "end": 196.362,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "so",
+    "start": 196.588,
+    "end": 196.717,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "he",
+    "start": 196.728,
+    "end": 196.835,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "staggered",
+    "start": 196.846,
+    "end": 197.265,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "nine",
+    "start": 197.276,
+    "end": 197.501,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "steps",
+    "start": 197.512,
+    "end": 198.017,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "He",
+    "start": 200.24,
+    "end": 200.311,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "tried",
+    "start": 200.321,
+    "end": 200.578,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "to",
+    "start": 200.589,
+    "end": 200.653,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "throw",
+    "start": 200.663,
+    "end": 201.016,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "but",
+    "start": 201.219,
+    "end": 201.326,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 201.336,
+    "end": 201.4,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "hammer",
+    "start": 201.411,
+    "end": 201.732,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "slipped",
+    "start": 201.742,
+    "end": 202.041,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "from",
+    "start": 202.052,
+    "end": 202.159,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 202.17,
+    "end": 202.287,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "burning",
+    "start": 202.298,
+    "end": 202.586,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "hand",
+    "start": 202.597,
+    "end": 203.013,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "By",
+    "start": 203.345,
+    "end": 203.422,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "now",
+    "start": 203.433,
+    "end": 203.793,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Apep",
+    "start": 203.978,
+    "end": 204.294,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "had",
+    "start": 204.305,
+    "end": 204.447,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "healed",
+    "start": 204.458,
+    "end": 204.818,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "outlasted",
+    "start": 205.046,
+    "end": 205.646,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 205.831,
+    "end": 205.973,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "broken",
+    "start": 205.984,
+    "end": 206.311,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "a",
+    "start": 206.322,
+    "end": 206.377,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "god's",
+    "start": 206.388,
+    "end": 206.704,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "grip",
+    "start": 206.715,
+    "end": 207.042,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "The",
+    "start": 207.303,
+    "end": 207.343,
+    "speaker": "apep",
+    "spk": "apep"
+  },
+  {
+    "word": "night",
+    "start": 207.349,
+    "end": 207.666,
+    "speaker": "apep",
+    "spk": "apep"
+  },
+  {
+    "word": "is",
+    "start": 207.681,
+    "end": 207.825,
+    "speaker": "apep",
+    "spk": "apep"
+  },
+  {
+    "word": "mine",
+    "start": 207.84,
+    "end": 208.388,
+    "speaker": "apep",
+    "spk": "apep"
+  },
+  {
+    "word": "Venom",
+    "start": 210.063,
+    "end": 210.352,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "crept",
+    "start": 210.362,
+    "end": 210.666,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "toward",
+    "start": 210.676,
+    "end": 210.885,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 210.896,
+    "end": 211.011,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "heart",
+    "start": 211.021,
+    "end": 211.377,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Apep",
+    "start": 212.343,
+    "end": 212.621,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "savoured",
+    "start": 212.632,
+    "end": 212.984,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "it",
+    "start": 212.995,
+    "end": 213.113,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "because",
+    "start": 213.337,
+    "end": 213.636,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "chaos",
+    "start": 213.647,
+    "end": 214.021,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "loves",
+    "start": 214.031,
+    "end": 214.266,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "a",
+    "start": 214.277,
+    "end": 214.341,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "god",
+    "start": 214.352,
+    "end": 214.64,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "on",
+    "start": 214.651,
+    "end": 214.758,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 214.768,
+    "end": 214.886,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "knees",
+    "start": 214.897,
+    "end": 215.367,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Then",
+    "start": 215.704,
+    "end": 215.886,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "one",
+    "start": 215.896,
+    "end": 216.098,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "stray",
+    "start": 216.108,
+    "end": 216.362,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "blast",
+    "start": 216.373,
+    "end": 216.754,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "tore",
+    "start": 216.765,
+    "end": 216.998,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "toward",
+    "start": 217.009,
+    "end": 217.242,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 217.252,
+    "end": 217.326,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "sphinx",
+    "start": 217.337,
+    "end": 217.856,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "And",
+    "start": 218.212,
+    "end": 218.273,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 218.283,
+    "end": 218.346,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "child's",
+    "start": 218.357,
+    "end": 218.799,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "light",
+    "start": 218.809,
+    "end": 219.009,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "went",
+    "start": 219.02,
+    "end": 219.178,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "out",
+    "start": 219.188,
+    "end": 219.525,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Thor",
+    "start": 219.866,
+    "end": 220.008,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "saw",
+    "start": 220.019,
+    "end": 220.285,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "it",
+    "start": 220.296,
+    "end": 220.434,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 220.615,
+    "end": 220.721,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "something",
+    "start": 220.732,
+    "end": 221.083,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "ancient",
+    "start": 221.094,
+    "end": 221.392,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "woke",
+    "start": 221.403,
+    "end": 221.765,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "The",
+    "start": 222.118,
+    "end": 222.17,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "storm",
+    "start": 222.181,
+    "end": 222.502,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "in",
+    "start": 222.512,
+    "end": 222.575,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 222.585,
+    "end": 222.73,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "eyes",
+    "start": 222.74,
+    "end": 223.031,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "went",
+    "start": 223.041,
+    "end": 223.197,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "still",
+    "start": 223.207,
+    "end": 223.611,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "He",
+    "start": 224.998,
+    "end": 225.07,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "cinched",
+    "start": 225.08,
+    "end": 225.403,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Megingjord",
+    "start": 225.413,
+    "end": 226.036,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 226.208,
+    "end": 226.337,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 226.348,
+    "end": 226.466,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "strength",
+    "start": 226.477,
+    "end": 226.821,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "doubled",
+    "start": 226.831,
+    "end": 227.25,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Light",
+    "start": 227.591,
+    "end": 227.801,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "poured",
+    "start": 227.812,
+    "end": 228.127,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "from",
+    "start": 228.138,
+    "end": 228.247,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 228.258,
+    "end": 228.377,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "belt",
+    "start": 228.388,
+    "end": 228.704,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 228.899,
+    "end": 229.008,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "night",
+    "start": 229.019,
+    "end": 229.237,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "was",
+    "start": 229.248,
+    "end": 229.389,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "forced",
+    "start": 229.4,
+    "end": 229.704,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "back",
+    "start": 229.715,
+    "end": 230.107,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "For",
+    "start": 230.44,
+    "end": 230.512,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 230.522,
+    "end": 230.597,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "first",
+    "start": 230.608,
+    "end": 230.887,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "time",
+    "start": 230.898,
+    "end": 231.219,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 231.391,
+    "end": 231.476,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "serpent",
+    "start": 231.487,
+    "end": 231.841,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "flinched",
+    "start": 231.851,
+    "end": 232.355,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Thor",
+    "start": 233.2,
+    "end": 233.383,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "roared",
+    "start": 233.394,
+    "end": 233.72,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 233.905,
+    "end": 234.058,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "lightning",
+    "start": 234.068,
+    "end": 234.438,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "slammed",
+    "start": 234.449,
+    "end": 234.83,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 234.841,
+    "end": 234.906,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "pylon",
+    "start": 234.917,
+    "end": 235.461,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "He",
+    "start": 235.793,
+    "end": 235.883,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "charged",
+    "start": 235.894,
+    "end": 236.361,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 236.545,
+    "end": 236.654,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 236.664,
+    "end": 236.719,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "hammer",
+    "start": 236.73,
+    "end": 237.044,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "split",
+    "start": 237.055,
+    "end": 237.305,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "a",
+    "start": 237.316,
+    "end": 237.37,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "coil",
+    "start": 237.381,
+    "end": 237.728,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "in",
+    "start": 237.739,
+    "end": 237.848,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "two",
+    "start": 237.859,
+    "end": 238.217,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "But",
+    "start": 240.2,
+    "end": 240.298,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "doubled",
+    "start": 240.308,
+    "end": 240.582,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "strength",
+    "start": 240.593,
+    "end": 240.951,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "could",
+    "start": 240.962,
+    "end": 241.109,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "not",
+    "start": 241.12,
+    "end": 241.288,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "heal",
+    "start": 241.299,
+    "end": 241.52,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "a",
+    "start": 241.531,
+    "end": 241.594,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "burned",
+    "start": 241.605,
+    "end": 241.847,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "hand",
+    "start": 241.858,
+    "end": 242.3,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Then",
+    "start": 244.61,
+    "end": 244.772,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "he",
+    "start": 244.782,
+    "end": 244.901,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "saw",
+    "start": 244.912,
+    "end": 245.117,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 245.128,
+    "end": 245.235,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "wax",
+    "start": 245.246,
+    "end": 245.538,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "serpent",
+    "start": 245.548,
+    "end": 245.926,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "its",
+    "start": 246.099,
+    "end": 246.228,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "last",
+    "start": 246.239,
+    "end": 246.53,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "cord",
+    "start": 246.541,
+    "end": 246.778,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "glowing",
+    "start": 246.789,
+    "end": 247.21,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Far",
+    "start": 247.544,
+    "end": 247.797,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "off",
+    "start": 247.808,
+    "end": 248.136,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 248.3,
+    "end": 248.398,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "villagers",
+    "start": 248.409,
+    "end": 248.857,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "saw",
+    "start": 248.868,
+    "end": 249.043,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 249.054,
+    "end": 249.163,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "sky",
+    "start": 249.174,
+    "end": 249.447,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "split",
+    "start": 249.458,
+    "end": 249.808,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 249.994,
+    "end": 250.103,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "prayed",
+    "start": 250.114,
+    "end": 250.573,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "But",
+    "start": 250.905,
+    "end": 250.968,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Apep",
+    "start": 250.978,
+    "end": 251.286,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "gathered",
+    "start": 251.297,
+    "end": 251.626,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "one",
+    "start": 251.636,
+    "end": 251.849,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "last",
+    "start": 251.859,
+    "end": 252.146,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "crushing",
+    "start": 252.156,
+    "end": 252.528,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "beam",
+    "start": 252.539,
+    "end": 252.868,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "This",
+    "start": 253.785,
+    "end": 253.942,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "time",
+    "start": 253.953,
+    "end": 254.266,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Apep",
+    "start": 254.45,
+    "end": 254.752,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "drove",
+    "start": 254.763,
+    "end": 255.023,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Thor",
+    "start": 255.033,
+    "end": 255.282,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "back",
+    "start": 255.293,
+    "end": 255.692,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "The",
+    "start": 257.66,
+    "end": 257.709,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "blast",
+    "start": 257.719,
+    "end": 258.061,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "threw",
+    "start": 258.071,
+    "end": 258.221,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "him",
+    "start": 258.231,
+    "end": 258.359,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "against",
+    "start": 258.37,
+    "end": 258.669,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 258.679,
+    "end": 258.743,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "altar",
+    "start": 258.754,
+    "end": 259.127,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 259.319,
+    "end": 259.394,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 259.405,
+    "end": 259.511,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "hand",
+    "start": 259.522,
+    "end": 259.778,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "found",
+    "start": 259.789,
+    "end": 260.034,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 260.045,
+    "end": 260.098,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "wax",
+    "start": 260.109,
+    "end": 260.589,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "He",
+    "start": 260.936,
+    "end": 261.027,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "wound",
+    "start": 261.038,
+    "end": 261.286,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 261.297,
+    "end": 261.362,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "red",
+    "start": 261.373,
+    "end": 261.6,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "cord",
+    "start": 261.611,
+    "end": 261.849,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "round",
+    "start": 261.86,
+    "end": 262.108,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 262.119,
+    "end": 262.249,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "fist",
+    "start": 262.26,
+    "end": 262.617,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "so",
+    "start": 262.8,
+    "end": 262.93,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 262.941,
+    "end": 263.017,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "hammer",
+    "start": 263.027,
+    "end": 263.363,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "obeyed",
+    "start": 263.373,
+    "end": 263.795,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "But",
+    "start": 264.596,
+    "end": 264.701,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "thunder",
+    "start": 264.711,
+    "end": 265.024,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "alone",
+    "start": 265.034,
+    "end": 265.357,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "would",
+    "start": 265.368,
+    "end": 265.487,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "not",
+    "start": 265.497,
+    "end": 265.702,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "bind",
+    "start": 265.713,
+    "end": 265.96,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Apep",
+    "start": 265.971,
+    "end": 266.316,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "so",
+    "start": 266.488,
+    "end": 266.693,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Thor",
+    "start": 266.703,
+    "end": 266.897,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "needed",
+    "start": 266.908,
+    "end": 267.156,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "something",
+    "start": 267.166,
+    "end": 267.5,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "older",
+    "start": 267.511,
+    "end": 267.899,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Bound",
+    "start": 270.08,
+    "end": 270.399,
+    "speaker": "thor",
+    "spk": "thor"
+  },
+  {
+    "word": "by",
+    "start": 270.415,
+    "end": 270.597,
+    "speaker": "thor",
+    "spk": "thor"
+  },
+  {
+    "word": "cord",
+    "start": 270.63,
+    "end": 271.325,
+    "speaker": "thor",
+    "spk": "thor"
+  },
+  {
+    "word": "Burned",
+    "start": 271.698,
+    "end": 272.038,
+    "speaker": "thor",
+    "spk": "thor"
+  },
+  {
+    "word": "by",
+    "start": 272.071,
+    "end": 272.255,
+    "speaker": "thor",
+    "spk": "thor"
+  },
+  {
+    "word": "fire",
+    "start": 272.272,
+    "end": 273.008,
+    "speaker": "thor",
+    "spk": "thor"
+  },
+  {
+    "word": "And",
+    "start": 273.346,
+    "end": 273.407,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 273.418,
+    "end": 273.504,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "old",
+    "start": 273.514,
+    "end": 273.75,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "rite",
+    "start": 273.761,
+    "end": 274.039,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "closed",
+    "start": 274.05,
+    "end": 274.425,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "around",
+    "start": 274.436,
+    "end": 274.693,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 274.704,
+    "end": 274.757,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "serpent",
+    "start": 274.768,
+    "end": 275.25,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Red",
+    "start": 275.598,
+    "end": 275.806,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "threads",
+    "start": 275.816,
+    "end": 276.174,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "wove",
+    "start": 276.185,
+    "end": 276.477,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "through",
+    "start": 276.488,
+    "end": 276.672,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 276.683,
+    "end": 276.835,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "lightning",
+    "start": 276.845,
+    "end": 277.246,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 277.42,
+    "end": 277.506,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 277.517,
+    "end": 277.582,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "clash",
+    "start": 277.593,
+    "end": 277.929,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "turned",
+    "start": 277.94,
+    "end": 278.384,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "His",
+    "start": 278.9,
+    "end": 279.036,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "beam",
+    "start": 279.046,
+    "end": 279.293,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "shattered",
+    "start": 279.304,
+    "end": 279.723,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 279.916,
+    "end": 280.012,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 280.023,
+    "end": 280.098,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "cord",
+    "start": 280.109,
+    "end": 280.42,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "burned",
+    "start": 280.431,
+    "end": 280.678,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "across",
+    "start": 280.689,
+    "end": 281.011,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 281.021,
+    "end": 281.172,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "eye",
+    "start": 281.182,
+    "end": 281.483,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Bound",
+    "start": 281.834,
+    "end": 282.088,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 282.099,
+    "end": 282.205,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "burning",
+    "start": 282.216,
+    "end": 282.558,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 282.761,
+    "end": 282.847,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "serpent",
+    "start": 282.858,
+    "end": 283.21,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "sank",
+    "start": 283.221,
+    "end": 283.52,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "into",
+    "start": 283.531,
+    "end": 283.691,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 283.702,
+    "end": 283.777,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Nile",
+    "start": 283.787,
+    "end": 284.13,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "sealed",
+    "start": 284.354,
+    "end": 284.653,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "again",
+    "start": 284.664,
+    "end": 285.017,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Apep's",
+    "start": 285.366,
+    "end": 285.721,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "roar",
+    "start": 285.732,
+    "end": 285.935,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "faded",
+    "start": 285.945,
+    "end": 286.32,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 286.491,
+    "end": 286.598,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 286.609,
+    "end": 286.684,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "storm",
+    "start": 286.694,
+    "end": 287.015,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "began",
+    "start": 287.026,
+    "end": 287.325,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "to",
+    "start": 287.336,
+    "end": 287.411,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "thin",
+    "start": 287.422,
+    "end": 287.785,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Thor",
+    "start": 288.13,
+    "end": 288.262,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "stood",
+    "start": 288.273,
+    "end": 288.49,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "alone",
+    "start": 288.501,
+    "end": 288.881,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "but",
+    "start": 289.109,
+    "end": 289.207,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 289.218,
+    "end": 289.37,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "burned",
+    "start": 289.381,
+    "end": 289.641,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "hand",
+    "start": 289.652,
+    "end": 289.956,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "would",
+    "start": 289.967,
+    "end": 290.097,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "never",
+    "start": 290.108,
+    "end": 290.358,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "forget",
+    "start": 290.369,
+    "end": 290.814,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Dawn",
+    "start": 291.149,
+    "end": 291.398,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "greyed",
+    "start": 291.409,
+    "end": 291.697,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 291.708,
+    "end": 291.772,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "clouds",
+    "start": 291.782,
+    "end": 292.273,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 292.422,
+    "end": 292.561,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Thor",
+    "start": 292.572,
+    "end": 292.817,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "limped",
+    "start": 292.828,
+    "end": 293.105,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "to",
+    "start": 293.116,
+    "end": 293.19,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 293.201,
+    "end": 293.286,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "sphinx",
+    "start": 293.297,
+    "end": 293.82,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Behind",
+    "start": 294.169,
+    "end": 294.467,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "him",
+    "start": 294.478,
+    "end": 294.711,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 294.881,
+    "end": 294.976,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "black",
+    "start": 294.987,
+    "end": 295.262,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "water",
+    "start": 295.273,
+    "end": 295.549,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "lay",
+    "start": 295.559,
+    "end": 295.739,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "still",
+    "start": 295.75,
+    "end": 296.174,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Then",
+    "start": 296.989,
+    "end": 297.155,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "he",
+    "start": 297.166,
+    "end": 297.295,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "raised",
+    "start": 297.306,
+    "end": 297.63,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Mjolnir",
+    "start": 297.641,
+    "end": 298.267,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "as",
+    "start": 298.451,
+    "end": 298.569,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "he",
+    "start": 298.58,
+    "end": 298.656,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "once",
+    "start": 298.666,
+    "end": 298.915,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "woke",
+    "start": 298.926,
+    "end": 299.142,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "his",
+    "start": 299.152,
+    "end": 299.271,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "goats",
+    "start": 299.282,
+    "end": 299.746,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "In",
+    "start": 300.094,
+    "end": 300.156,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 300.167,
+    "end": 300.244,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Edda",
+    "start": 300.255,
+    "end": 300.571,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "he",
+    "start": 300.8,
+    "end": 300.898,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "hallowed",
+    "start": 300.908,
+    "end": 301.225,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "their",
+    "start": 301.235,
+    "end": 301.366,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "skins",
+    "start": 301.377,
+    "end": 301.879,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 302.075,
+    "end": 302.195,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 302.205,
+    "end": 302.282,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "goats",
+    "start": 302.293,
+    "end": 302.587,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "stood",
+    "start": 302.598,
+    "end": 302.794,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "again",
+    "start": 302.805,
+    "end": 303.197,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Thunder",
+    "start": 303.54,
+    "end": 303.805,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "came",
+    "start": 303.816,
+    "end": 304.04,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "soft",
+    "start": 304.051,
+    "end": 304.489,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 304.649,
+    "end": 304.745,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "a",
+    "start": 304.756,
+    "end": 304.799,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "small",
+    "start": 304.809,
+    "end": 305.151,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "light",
+    "start": 305.162,
+    "end": 305.333,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "stirred",
+    "start": 305.343,
+    "end": 305.803,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "The",
+    "start": 306.48,
+    "end": 306.534,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "scarab",
+    "start": 306.544,
+    "end": 306.911,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "settled",
+    "start": 306.922,
+    "end": 307.257,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "on",
+    "start": 307.268,
+    "end": 307.354,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 307.365,
+    "end": 307.419,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "torch",
+    "start": 307.43,
+    "end": 307.818,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "glowing",
+    "start": 308.023,
+    "end": 308.488,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Go",
+    "start": 308.817,
+    "end": 308.972,
+    "speaker": "thor_hoarse",
+    "spk": "thor_hoarse"
+  },
+  {
+    "word": "home",
+    "start": 308.988,
+    "end": 309.4,
+    "speaker": "thor_hoarse",
+    "spk": "thor_hoarse"
+  },
+  {
+    "word": "little",
+    "start": 309.69,
+    "end": 310.011,
+    "speaker": "thor_hoarse",
+    "spk": "thor_hoarse"
+  },
+  {
+    "word": "one",
+    "start": 310.042,
+    "end": 310.439,
+    "speaker": "thor_hoarse",
+    "spk": "thor_hoarse"
+  },
+  {
+    "word": "Never",
+    "start": 310.818,
+    "end": 311.167,
+    "speaker": "thor_hoarse",
+    "spk": "thor_hoarse"
+  },
+  {
+    "word": "cut",
+    "start": 311.197,
+    "end": 311.42,
+    "speaker": "thor_hoarse",
+    "spk": "thor_hoarse"
+  },
+  {
+    "word": "the",
+    "start": 311.45,
+    "end": 311.584,
+    "speaker": "thor_hoarse",
+    "spk": "thor_hoarse"
+  },
+  {
+    "word": "cord",
+    "start": 311.614,
+    "end": 312.119,
+    "speaker": "thor_hoarse",
+    "spk": "thor_hoarse"
+  },
+  {
+    "word": "Okay",
+    "start": 312.507,
+    "end": 312.89,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Thor's",
+    "start": 313.587,
+    "end": 313.823,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "hammer",
+    "start": 313.834,
+    "end": 314.138,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "had",
+    "start": 314.149,
+    "end": 314.258,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "held",
+    "start": 314.268,
+    "end": 314.475,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 314.486,
+    "end": 314.54,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "night",
+    "start": 314.551,
+    "end": 314.833,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "but",
+    "start": 315.04,
+    "end": 315.159,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "only",
+    "start": 315.17,
+    "end": 315.365,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 315.376,
+    "end": 315.463,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "cord",
+    "start": 315.474,
+    "end": 315.746,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "had",
+    "start": 315.756,
+    "end": 315.898,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "bound",
+    "start": 315.908,
+    "end": 316.137,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 316.147,
+    "end": 316.202,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "serpent",
+    "start": 316.213,
+    "end": 316.69,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "The",
+    "start": 317.034,
+    "end": 317.074,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "villagers",
+    "start": 317.084,
+    "end": 317.529,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "found",
+    "start": 317.54,
+    "end": 317.747,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "their",
+    "start": 317.757,
+    "end": 317.855,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "child",
+    "start": 317.866,
+    "end": 318.203,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "safe",
+    "start": 318.214,
+    "end": 318.594,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 318.789,
+    "end": 318.92,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Thor",
+    "start": 318.93,
+    "end": 319.213,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "was",
+    "start": 319.224,
+    "end": 319.376,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "gone",
+    "start": 319.387,
+    "end": 319.767,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "The",
+    "start": 320.139,
+    "end": 320.179,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Nile",
+    "start": 320.184,
+    "end": 320.505,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "ran",
+    "start": 320.516,
+    "end": 320.74,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "slow",
+    "start": 320.751,
+    "end": 321.071,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "and",
+    "start": 321.082,
+    "end": 321.167,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "golden",
+    "start": 321.178,
+    "end": 321.573,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "as",
+    "start": 321.766,
+    "end": 321.905,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "if",
+    "start": 321.915,
+    "end": 322.022,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "nothing",
+    "start": 322.033,
+    "end": 322.353,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "had",
+    "start": 322.364,
+    "end": 322.503,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "risen",
+    "start": 322.514,
+    "end": 322.909,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "But",
+    "start": 323.244,
+    "end": 323.301,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "the",
+    "start": 323.312,
+    "end": 323.388,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "rite",
+    "start": 323.399,
+    "end": 323.637,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "had",
+    "start": 323.648,
+    "end": 323.788,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "only",
+    "start": 323.799,
+    "end": 324.016,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "bound",
+    "start": 324.027,
+    "end": 324.297,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "Apep",
+    "start": 324.308,
+    "end": 324.655,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "not",
+    "start": 324.806,
+    "end": 325.055,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "killed",
+    "start": 325.066,
+    "end": 325.315,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "him",
+    "start": 325.326,
+    "end": 325.564,
+    "speaker": "narrator",
+    "spk": "narrator"
+  },
+  {
+    "word": "The",
+    "start": 333.642,
+    "end": 333.683,
+    "speaker": "apep_whisper",
+    "spk": "apep_whisper"
+  },
+  {
+    "word": "cord",
+    "start": 333.701,
+    "end": 334.103,
+    "speaker": "apep_whisper",
+    "spk": "apep_whisper"
+  },
+  {
+    "word": "never",
+    "start": 334.121,
+    "end": 334.47,
+    "speaker": "apep_whisper",
+    "spk": "apep_whisper"
+  },
+  {
+    "word": "holds",
+    "start": 334.488,
+    "end": 335.292,
+    "speaker": "apep_whisper",
+    "spk": "apep_whisper"
+  }
+]

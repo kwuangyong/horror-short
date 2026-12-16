@@ -16,7 +16,8 @@ def key(bgr):
     return np.clip(f, 0, 255).astype(np.uint8), (a * 255).astype(np.uint8)
 
 def main(src, out, ids):
-    os.makedirs(out, exist_ok=True); meta = {}
+    os.makedirs(out, exist_ok=True)
+    mp = f'{out}/cels.json'; meta = json.load(open(mp)) if os.path.exists(mp) else {}
     files = sorted(glob.glob(f'{src}/*.png'))
     for p in files:
         i = os.path.basename(p)[:-4]

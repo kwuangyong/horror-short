@@ -185,6 +185,9 @@ def draw_cels(frame, cel, t, M, q, front=False):
 
 def render_clip(sh, path, code, tlfx, work, out, hires_dir=None, fx_gen=None, fx2dir=None, cel=None):
     n = sh['frames']; cam = (cel or {}).get('cam') or sh['camera']; z0, z1 = cam['z']
+    cap = float(os.environ.get('ZCAP', '1.18'))   # keep the whole frame readable: no deep push-ins (crash-zooms keep their punch)
+    if cam.get('ease') != 'crash':
+        z0, z1 = min(z0, cap), min(z1, cap); cam = dict(cam, z=[z0, z1])
     src = load_src(path, hires_dir, code, max(z0, z1))
     S, SH = src.shape[1], src.shape[0]
     hair, glow = make_masks(src)

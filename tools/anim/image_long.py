@@ -448,7 +448,7 @@ def cmd_build(a):
         out = f"{work}/clips/{sh['n']:03d}.mp4"
         key = f"{work}/clips/{sh['n']:03d}.key"
         fk2 = f"{work}/fx2/{sh['n']:03d}/.key"; f2 = open(fk2).read() if os.path.exists(fk2) else ''
-        sig = hashlib.md5((FXSIG + str(json.dumps(_choreo().get('shots', {}).get(str(sh['n'])), sort_keys=True)) + f'step{STEP_FPS}life{os.environ.get("LIFE", "1")}v2' + f2 + json.dumps(sh, sort_keys=True) + p + str(os.path.getmtime(p))).encode()).hexdigest()
+        sig = hashlib.md5((FXSIG + str(json.dumps(_choreo().get('shots', {}).get(str(sh['n'])), sort_keys=True)) + f'step{STEP_FPS}life{os.environ.get("LIFE", "1")}v3cap{os.environ.get("ZCAP", "1.18")}' + f2 + json.dumps(sh, sort_keys=True) + p + str(os.path.getmtime(p))).encode()).hexdigest()
         if os.path.exists(out) and os.path.exists(key) and (open(key).read() == sig or (a.keep and sh['n'] not in redo)) and not a.force:
             continue
         jobs.append((sh, p, kind, work, key, sig, code, tlfx))
